@@ -14,6 +14,7 @@
       <outline type="rss" text="阮一峰的网络日志" title="阮一峰的网络日志" xmlUrl="https://www.ruanyifeng.com/blog/atom.xml" htmlUrl="https://www.ruanyifeng.com/blog/"/>
       <outline type="rss" text="中国数字时代 CDT 中文" title="中国数字时代 CDT 中文" xmlUrl="https://chinadigitaltimes.net/chinese/feed/" htmlUrl="https://chinadigitaltimes.net/chinese/"/>
       <outline type="rss" text="新·品葱" title="新·品葱" xmlUrl="https://pincong.rocks/feed" htmlUrl="https://pincong.rocks/"/>
+      <outline type="rss" text="资源分享师" title="资源分享师" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UC_xA9Rqnme55LCQOJIMcyJQ" htmlUrl="https://www.youtube.com/@ZYFXS"/>
     </outline>
     <outline text="深度技巧" title="深度技巧">
       <outline type="rss" text="WonderLantern GitHub 组织动态" title="WonderLantern GitHub 组织动态" xmlUrl="https://github.com/WonderLantern.atom" htmlUrl="https://github.com/WonderLantern"/>
