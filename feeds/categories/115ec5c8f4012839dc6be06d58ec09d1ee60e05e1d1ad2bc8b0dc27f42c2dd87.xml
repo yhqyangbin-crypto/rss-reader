@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>urn:uuid:d3e72add-12f0-5082-a4e8-49c5748ca40a</id>
+  <title>深度技巧 — Feeds</title>
+  <updated>2026-12-02T12:28:33.000Z</updated>
+  <author>
+    <name>Feeds</name>
+  </author>
+  <generator uri="https://github.com/llun/feeds">FeedsFetcher</generator>
+  <link rel="self" type="application/atom+xml" href="https://yhqyangbin-crypto.github.io/rss-reader/feeds/categories/115ec5c8f4012839dc6be06d58ec09d1ee60e05e1d1ad2bc8b0dc27f42c2dd87.xml"/>
+  <link rel="alternate" type="text/html" href="https://yhqyangbin-crypto.github.io/rss-reader/"/>
+  <subtitle>Distinct stored items belonging to 深度技巧</subtitle>
+  <entry>
+    <id>urn:uuid:a8a539ce-4cb0-5558-a4f0-d118d140f068</id>
+    <title>WonderLantern added RealCaCl2 to WonderLantern/z30-sapp</title>
+    <updated>2026-12-02T12:28:33.000Z</updated>
+    <author>
+      <name>WonderLantern</name>
+    </author>
+    <published>2026-12-02T12:28:33.000Z</published>
+    <link rel="alternate" href="https://github.com/WonderLantern/z30-sapp"/>
+    <category term="深度技巧"/>
+    <content type="html">&lt;div&gt;&lt;div&gt;
+
+&lt;div&gt;
+  &lt;div&gt;
+    &lt;div&gt;
+      &lt;span&gt;&lt;a href="https://github.com/WonderLantern"&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/19e35b9f8ccdcfd55cc76b9ba6cc339d3cd3686ca71d3c0c3da18709a5335c33.png" width="32" height="32" alt="@WonderLantern" /&gt;&lt;/a&gt;&lt;/span&gt;
+      &lt;a href="https://github.com/WonderLantern"&gt;WonderLantern&lt;/a&gt;
+      
+      added
+      &lt;a href="https://github.com/RealCaCl2"&gt;RealCaCl2&lt;/a&gt;
+      to
+      &lt;a href="https://github.com/WonderLantern/z30-sapp"&gt;WonderLantern/z30-sapp&lt;/a&gt;
+      &lt;span&gt;
+        · December 2, 2026 04:28
+      &lt;/span&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;&lt;/div&gt;</content>
+    <source>
+      <title>WonderLantern GitHub 组织动态</title>
+      <link rel="self" href="https://github.com/WonderLantern.atom"/>
+      <link rel="alternate" href="https://github.com/WonderLantern"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:16767765-7b55-5f28-a224-a13023a0047e</id>
+    <title>WonderLantern added honokaoshi83-max to WonderLantern/z5-sapp-rescue</title>
+    <updated>2026-12-02T00:09:32.000Z</updated>
+    <author>
+      <name>WonderLantern</name>
+    </author>
+    <published>2026-12-02T00:09:32.000Z</published>
+    <link rel="alternate" href="https://github.com/WonderLantern/z5-sapp-rescue"/>
+    <category term="深度技巧"/>
+    <content type="html">&lt;div&gt;&lt;div&gt;
+
+&lt;div&gt;
+  &lt;div&gt;
+    &lt;div&gt;
+      &lt;span&gt;&lt;a href="https://github.com/WonderLantern"&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/19e35b9f8ccdcfd55cc76b9ba6cc339d3cd3686ca71d3c0c3da18709a5335c33.png" width="32" height="32" alt="@WonderLantern" /&gt;&lt;/a&gt;&lt;/span&gt;
+      &lt;a href="https://github.com/WonderLantern"&gt;WonderLantern&lt;/a&gt;
+      
+      added
+      &lt;a href="https://github.com/honokaoshi83-max"&gt;honokaoshi83-max&lt;/a&gt;
+      to
+      &lt;a href="https://github.com/WonderLantern/z5-sapp-rescue"&gt;WonderLantern/z5-sapp-rescue&lt;/a&gt;
+      &lt;span&gt;
+        · December 1, 2026 16:09
+      &lt;/span&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;&lt;/div&gt;</content>
+    <source>
+      <title>WonderLantern GitHub 组织动态</title>
+      <link rel="self" href="https://github.com/WonderLantern.atom"/>
+      <link rel="alternate" href="https://github.com/WonderLantern"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:6537d3d5-71ae-5558-a9d5-8ba518882b65</id>
+    <title>WonderLantern added honokaoshi83-max to WonderLantern/wonder-lantern-z5</title>
+    <updated>2026-11-12T04:44:17.000Z</updated>
+    <author>
+      <name>WonderLantern</name>
+    </author>
+    <published>2026-11-12T04:44:17.000Z</published>
+    <link rel="alternate" href="https://github.com/WonderLantern/wonder-lantern-z5"/>
+    <category term="深度技巧"/>
+    <content type="html">&lt;div&gt;&lt;div&gt;
+
+&lt;div&gt;
+  &lt;div&gt;
+    &lt;div&gt;
+      &lt;span&gt;&lt;a href="https://github.com/WonderLantern"&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/19e35b9f8ccdcfd55cc76b9ba6cc339d3cd3686ca71d3c0c3da18709a5335c33.png" width="32" height="32" alt="@WonderLantern" /&gt;&lt;/a&gt;&lt;/span&gt;
+      &lt;a href="https://github.com/WonderLantern"&gt;WonderLantern&lt;/a&gt;
+      
+      added
+      &lt;a href="https://github.com/honokaoshi83-max"&gt;honokaoshi83-max&lt;/a&gt;
+      to
+      &lt;a href="https://github.com/WonderLantern/wonder-lantern-z5"&gt;WonderLantern/wonder-lantern-z5&lt;/a&gt;
+      &lt;span&gt;
+        · November 11, 2026 20:44
+      &lt;/span&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;&lt;/div&gt;</content>
+    <source>
+      <title>WonderLantern GitHub 组织动态</title>
+      <link rel="self" href="https://github.com/WonderLantern.atom"/>
+      <link rel="alternate" href="https://github.com/WonderLantern"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:5c3199d9-8808-587b-b84c-baec96b3929b</id>
+    <title>WonderLantern added honokaoshi83-max to WonderLantern/z5-qemu</title>
+    <updated>2026-11-12T04:44:15.000Z</updated>
+    <author>
+      <name>WonderLantern</name>
+    </author>
+    <published>2026-11-12T04:44:15.000Z</published>
+    <link rel="alternate" href="https://github.com/WonderLantern/z5-qemu"/>
+    <category term="深度技巧"/>
+    <content type="html">&lt;div&gt;&lt;div&gt;
+
+&lt;div&gt;
+  &lt;div&gt;
+    &lt;div&gt;
+      &lt;span&gt;&lt;a href="https://github.com/WonderLantern"&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/19e35b9f8ccdcfd55cc76b9ba6cc339d3cd3686ca71d3c0c3da18709a5335c33.png" width="32" height="32" alt="@WonderLantern" /&gt;&lt;/a&gt;&lt;/span&gt;
+      &lt;a href="https://github.com/WonderLantern"&gt;WonderLantern&lt;/a&gt;
+      
+      added
+      &lt;a href="https://github.com/honokaoshi83-max"&gt;honokaoshi83-max&lt;/a&gt;
+      to
+      &lt;a href="https://github.com/WonderLantern/z5-qemu"&gt;WonderLantern/z5-qemu&lt;/a&gt;
+      &lt;span&gt;
+        · November 11, 2026 20:44
+      &lt;/span&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;&lt;/div&gt;</content>
+    <source>
+      <title>WonderLantern GitHub 组织动态</title>
+      <link rel="self" href="https://github.com/WonderLantern.atom"/>
+      <link rel="alternate" href="https://github.com/WonderLantern"/>
+    </source>
+  </entry>
+</feed>
