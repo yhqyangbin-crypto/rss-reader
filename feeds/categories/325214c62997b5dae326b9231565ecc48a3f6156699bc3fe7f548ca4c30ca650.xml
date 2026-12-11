@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:uuid:af33ed77-a8ec-5202-96df-f3e6cff2c40a</id>
   <title>每日速览 — Feeds</title>
-  <updated>2026-12-10T13:37:30.292Z</updated>
+  <updated>2026-12-11T01:21:00.400Z</updated>
   <author>
     <name>Feeds</name>
   </author>
@@ -13,11 +13,11 @@
   <entry>
     <id>urn:uuid:742b3ac2-1492-543f-ac0f-be36f5373c03</id>
     <title>狗狗的完美圣诞节</title>
-    <updated>2026-12-10T13:37:30.292Z</updated>
+    <updated>2026-12-11T01:21:00.400Z</updated>
     <author>
       <name>豆瓣电影 一周口碑榜</name>
     </author>
-    <published>2026-12-10T13:37:30.292Z</published>
+    <published>2026-12-11T01:21:00.400Z</published>
     <link rel="alternate" href="https://movie.douban.com/subject/37811556/"/>
     <category term="每日速览"/>
     <content type="html">&lt;p&gt;标题：狗狗的完美圣诞节&lt;/p&gt;&lt;p&gt;评分：6.7分&lt;/p&gt;&lt;p&gt;标签：2026 / 加拿大 / 剧情 / 凯瑟琳·迈克 / 丹尼斯·奎德 米洛·文堤米利亚&lt;/p&gt;&lt;p&gt;影片信息：讲述了一个陷入危机的家庭，他们忠诚的巴吉度猎犬在圣诞节期间努力维持家庭的和睦。&lt;/p&gt;&lt;p&gt;&lt;img src="https://img2.doubanio.com/view/photo/m_ratio_poster/public/p2937207031.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2937258997.webp" /&gt;&lt;img src="https://img9.doubanio.com/view/photo/m/public/p2937258996.webp" /&gt;&lt;img src="https://img9.doubanio.com/view/photo/m/public/p2937258995.webp" /&gt;&lt;img src="https://img9.doubanio.com/view/photo/m/public/p2937258994.webp" /&gt;&lt;/p&gt;</content>
@@ -28,13 +28,30 @@
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:0e024274-59c4-5ac5-a4c5-4d44e8c01869</id>
-    <title>编个丈夫</title>
-    <updated>2026-12-10T13:37:30.291Z</updated>
+    <id>urn:uuid:c82f5892-f449-5292-940d-9b4e7a436f3d</id>
+    <title>我的妻子哭了</title>
+    <updated>2026-12-11T01:21:00.400Z</updated>
     <author>
       <name>豆瓣电影 一周口碑榜</name>
     </author>
-    <published>2026-12-10T13:37:30.291Z</published>
+    <published>2026-12-11T01:21:00.400Z</published>
+    <link rel="alternate" href="https://movie.douban.com/subject/36950814/"/>
+    <category term="每日速览"/>
+    <content type="html">&lt;p&gt;标题：我的妻子哭了&lt;/p&gt;&lt;p&gt;评分：6.6分&lt;/p&gt;&lt;p&gt;标签：2026 / 德国 法国 / 剧情 / 安格拉·夏娜莱克 / 弗拉基米尔·武列维奇 阿加特·博尼策&lt;/p&gt;&lt;p&gt;影片信息：一名男子得知妻子长期拥有一位情人，而这位情人如今已在意外中离世。两人的婚姻濒临破碎。在城郊一栋僻静的空置平房里，他们试图通过对话向彼此敞开心扉。&lt;/p&gt;&lt;p&gt;&lt;img src="https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2929940118.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2933484060.webp" /&gt;&lt;img src="https://img2.doubanio.com/view/photo/m/public/p2929803581.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2933484059.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2929803579.webp" /&gt;&lt;/p&gt;</content>
+    <source>
+      <title>豆瓣电影 一周口碑榜</title>
+      <link rel="self" href="https://rsshub.rssforever.com/douban/movie/weekly"/>
+      <link rel="alternate" href="https://m.douban.com/subject_collection/movie_weekly_best"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:0e024274-59c4-5ac5-a4c5-4d44e8c01869</id>
+    <title>编个丈夫</title>
+    <updated>2026-12-11T01:21:00.399Z</updated>
+    <author>
+      <name>豆瓣电影 一周口碑榜</name>
+    </author>
+    <published>2026-12-11T01:21:00.399Z</published>
     <link rel="alternate" href="https://movie.douban.com/subject/36618556/"/>
     <category term="每日速览"/>
     <content type="html">&lt;p&gt;标题：编个丈夫&lt;/p&gt;&lt;p&gt;评分：7.4分&lt;/p&gt;&lt;p&gt;标签：2026 / 美国 英国 / 剧情 爱情 奇幻 / 埃莉诺·威尔逊 亚历克斯·休斯顿·费希尔 / 奥利维娅·科尔曼 亚历山大·斯卡斯加德&lt;/p&gt;&lt;p&gt;影片信息：海边小镇上的一个打渔女委托篮匠大师用柳条编了一个丈夫，这段离经叛道的爱情在保守的小镇里引起了怒火、嫉妒和轩然大波。&lt;/p&gt;&lt;p&gt;&lt;img src="https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2937802985.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2934527879.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2934527190.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2937802967.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2934591718.webp" /&gt;&lt;/p&gt;</content>
@@ -47,11 +64,11 @@
   <entry>
     <id>urn:uuid:9a8edb83-4972-5bdb-9a73-45fbbb8abeda</id>
     <title>多萝西</title>
-    <updated>2026-12-10T13:37:30.291Z</updated>
+    <updated>2026-12-11T01:21:00.399Z</updated>
     <author>
       <name>豆瓣电影 一周口碑榜</name>
     </author>
-    <published>2026-12-10T13:37:30.291Z</published>
+    <published>2026-12-11T01:21:00.399Z</published>
     <link rel="alternate" href="https://movie.douban.com/subject/38586131/"/>
     <category term="每日速览"/>
     <content type="html">&lt;p&gt;标题：多萝西&lt;/p&gt;&lt;p&gt;评分：8.0分&lt;/p&gt;&lt;p&gt;标签：2026 / 印度 / 剧情 动作 爱情 犯罪 冒险 / 卡尔蒂克·苏巴拉杰 / 萨南斯 里希坎斯&lt;/p&gt;&lt;p&gt;影片信息：在一个由种姓制度、暴力和有毒的男性气概所塑造的世界里，两位好友在泰米尔纳德邦的乡村中形影不离地长大，多萝西的到来彻底改变了他们的人生。&lt;/p&gt;&lt;p&gt;&lt;img src="https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2937056009.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2937800677.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2937055950.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2937800679.webp" /&gt;&lt;img src="https://img9.doubanio.com/view/photo/m/public/p2937800676.webp" /&gt;&lt;/p&gt;</content>
@@ -64,11 +81,11 @@
   <entry>
     <id>urn:uuid:a305c0ce-d878-513d-912d-5401c69d379e</id>
     <title>蚊子杯：最后一役</title>
-    <updated>2026-12-10T13:37:30.291Z</updated>
+    <updated>2026-12-11T01:21:00.399Z</updated>
     <author>
       <name>豆瓣电影 一周口碑榜</name>
     </author>
-    <published>2026-12-10T13:37:30.291Z</published>
+    <published>2026-12-11T01:21:00.399Z</published>
     <link rel="alternate" href="https://movie.douban.com/subject/37305697/"/>
     <category term="每日速览"/>
     <content type="html">&lt;p&gt;标题：蚊子杯：最后一役&lt;/p&gt;&lt;p&gt;评分：7.3分&lt;/p&gt;&lt;p&gt;标签：2026 / 美国 / 剧情 历史 战争 / 彼得·博格 / 尼古拉斯·加利齐纳 比尔·斯卡斯加德&lt;/p&gt;&lt;p&gt;影片信息：珍珠港事件后，四名大学橄榄球明星加入了海军陆战队。在出征冲绳之前，他们与传奇球员们共同参加了一场历史性的比赛——对许多人来说，这是他们最后一场比赛。&lt;/p&gt;&lt;p&gt;&lt;img src="https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2935699033.webp" /&gt;&lt;img src="https://img2.doubanio.com/view/photo/m/public/p2935296521.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2935296567.webp" /&gt;&lt;img src="https://img9.doubanio.com/view/photo/m/public/p2935296566.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2935296563.webp" /&gt;&lt;/p&gt;</content>
@@ -81,11 +98,11 @@
   <entry>
     <id>urn:uuid:bd9176ed-0814-588a-9e56-38446b12b786</id>
     <title>马斯克</title>
-    <updated>2026-12-10T13:37:30.291Z</updated>
+    <updated>2026-12-11T01:21:00.399Z</updated>
     <author>
       <name>豆瓣电影 一周口碑榜</name>
     </author>
-    <published>2026-12-10T13:37:30.291Z</published>
+    <published>2026-12-11T01:21:00.399Z</published>
     <link rel="alternate" href="https://movie.douban.com/subject/36404279/"/>
     <category term="每日速览"/>
     <content type="html">&lt;p&gt;标题：马斯克&lt;/p&gt;&lt;p&gt;评分：7.0分&lt;/p&gt;&lt;p&gt;标签：2026 / 美国 / 纪录片 传记 历史 / 亚历克斯·吉布尼 / 伊隆·马斯克 贾斯汀·威尔逊&lt;/p&gt;&lt;p&gt;影片信息：梳理埃隆·马斯克数十年的人生轨迹，从早年创业碰壁到打造特斯拉、SpaceX 两大商业帝国，再到收购推特引发的行业震荡。&lt;/p&gt;&lt;p&gt;&lt;img src="https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2936007896.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2934707862.webp" /&gt;&lt;/p&gt;</content>
@@ -96,30 +113,13 @@
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:c82f5892-f449-5292-940d-9b4e7a436f3d</id>
-    <title>我的妻子哭了</title>
-    <updated>2026-12-10T13:37:30.291Z</updated>
-    <author>
-      <name>豆瓣电影 一周口碑榜</name>
-    </author>
-    <published>2026-12-10T13:37:30.291Z</published>
-    <link rel="alternate" href="https://movie.douban.com/subject/36950814/"/>
-    <category term="每日速览"/>
-    <content type="html">&lt;p&gt;标题：我的妻子哭了&lt;/p&gt;&lt;p&gt;评分：6.6分&lt;/p&gt;&lt;p&gt;标签：2026 / 德国 法国 / 剧情 / 安格拉·夏娜莱克 / 弗拉基米尔·武列维奇 阿加特·博尼策&lt;/p&gt;&lt;p&gt;影片信息：一名男子得知妻子长期拥有一位情人，而这位情人如今已在意外中离世。两人的婚姻濒临破碎。在城郊一栋僻静的空置平房里，他们试图通过对话向彼此敞开心扉。&lt;/p&gt;&lt;p&gt;&lt;img src="https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2929940118.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2933484060.webp" /&gt;&lt;img src="https://img2.doubanio.com/view/photo/m/public/p2929803581.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2933484059.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2929803579.webp" /&gt;&lt;/p&gt;</content>
-    <source>
-      <title>豆瓣电影 一周口碑榜</title>
-      <link rel="self" href="https://rsshub.rssforever.com/douban/movie/weekly"/>
-      <link rel="alternate" href="https://m.douban.com/subject_collection/movie_weekly_best"/>
-    </source>
-  </entry>
-  <entry>
     <id>urn:uuid:5e1fcbf7-b5b8-5dbe-bd4f-0473650dbaf1</id>
     <title>故土</title>
-    <updated>2026-12-10T13:37:30.290Z</updated>
+    <updated>2026-12-11T01:21:00.398Z</updated>
     <author>
       <name>豆瓣电影 一周口碑榜</name>
     </author>
-    <published>2026-12-10T13:37:30.290Z</published>
+    <published>2026-12-11T01:21:00.398Z</published>
     <link rel="alternate" href="https://movie.douban.com/subject/37487816/"/>
     <category term="每日速览"/>
     <content type="html">&lt;p&gt;标题：故土&lt;/p&gt;&lt;p&gt;评分：7.6分&lt;/p&gt;&lt;p&gt;标签：2026 / 波兰 德国 意大利 法国 / 剧情 传记 / 帕维乌·帕夫利科夫斯基 / 桑德拉·惠勒 汉斯·齐施勒&lt;/p&gt;&lt;p&gt;影片信息：1949年夏天，正值冷战高峰期，父女俩驾驶着一辆黑色别克车，从美国控制的法兰克福出发，穿越满目疮痍的德国，前往苏联控制的魏玛。&lt;/p&gt;&lt;p&gt;&lt;img src="https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2935691855.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2932424333.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2931896249.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2935678492.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2935678489.webp" /&gt;&lt;/p&gt;</content>
@@ -130,30 +130,13 @@
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:724ebf5e-4eab-5342-a831-263b9622ad27</id>
-    <title>峡湾</title>
-    <updated>2026-12-10T13:37:30.290Z</updated>
-    <author>
-      <name>豆瓣电影 一周口碑榜</name>
-    </author>
-    <published>2026-12-10T13:37:30.290Z</published>
-    <link rel="alternate" href="https://movie.douban.com/subject/37168181/"/>
-    <category term="每日速览"/>
-    <content type="html">&lt;p&gt;标题：峡湾&lt;/p&gt;&lt;p&gt;评分：8.0分&lt;/p&gt;&lt;p&gt;标签：2026 / 罗马尼亚 法国 挪威 丹麦 芬兰 瑞典 / 剧情 惊悚 / 克里斯蒂安·蒙吉 / 塞巴斯蒂安·斯坦 雷娜特·赖因斯夫&lt;/p&gt;&lt;p&gt;影片信息：故事聚焦于格奥尔基一家，讲述这家人从罗马尼亚搬迁至挪威一座偏远小村庄后，本与邻居相处融洽，却意外陷入一桩令人不安的指控。&lt;/p&gt;&lt;p&gt;&lt;img src="https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2935830446.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2931864223.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2931864227.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2935830530.webp" /&gt;&lt;img src="https://img2.doubanio.com/view/photo/m/public/p2935830531.webp" /&gt;&lt;/p&gt;</content>
-    <source>
-      <title>豆瓣电影 一周口碑榜</title>
-      <link rel="self" href="https://rsshub.rssforever.com/douban/movie/weekly"/>
-      <link rel="alternate" href="https://m.douban.com/subject_collection/movie_weekly_best"/>
-    </source>
-  </entry>
-  <entry>
     <id>urn:uuid:7d4809b0-d505-5b41-b602-5adae9983d8c</id>
     <title>童话继姐妹</title>
-    <updated>2026-12-10T13:37:30.290Z</updated>
+    <updated>2026-12-11T01:21:00.398Z</updated>
     <author>
       <name>豆瓣电影 一周口碑榜</name>
     </author>
-    <published>2026-12-10T13:37:30.290Z</published>
+    <published>2026-12-11T01:21:00.398Z</published>
     <link rel="alternate" href="https://movie.douban.com/subject/37383586/"/>
     <category term="每日速览"/>
     <content type="html">&lt;p&gt;标题：童话继姐妹&lt;/p&gt;&lt;p&gt;评分：7.7分&lt;/p&gt;&lt;p&gt;标签：2026 / 美国 / 喜剧 动画 奇幻 冒险 / 约翰·瑞帕 祖小云 / 黄阿丽 阿曼达·塞弗里德&lt;/p&gt;&lt;p&gt;影片信息：因被指责在皇家舞会上制造了魔法恶作剧，继姐莉莉丝将亲姐姐变成了青蛙。她必须与灰姑娘和一只巨魔联手，拯救王国，并证明反派也值得拥有幸福的结局。&lt;/p&gt;&lt;p&gt;&lt;img src="https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2937894667.webp" /&gt;&lt;img src="https://img9.doubanio.com/view/photo/m/public/p2937954204.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2931421739.webp" /&gt;&lt;img src="https://img9.doubanio.com/view/photo/m/public/p2927842204.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2937875542.webp" /&gt;&lt;/p&gt;</content>
@@ -164,13 +147,30 @@
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:7bb4006b-5bc6-506f-8cec-f2569c1ad60d</id>
-    <title>一切如你所见</title>
-    <updated>2026-12-10T13:37:30.286Z</updated>
+    <id>urn:uuid:724ebf5e-4eab-5342-a831-263b9622ad27</id>
+    <title>峡湾</title>
+    <updated>2026-12-11T01:21:00.397Z</updated>
     <author>
       <name>豆瓣电影 一周口碑榜</name>
     </author>
-    <published>2026-12-10T13:37:30.286Z</published>
+    <published>2026-12-11T01:21:00.397Z</published>
+    <link rel="alternate" href="https://movie.douban.com/subject/37168181/"/>
+    <category term="每日速览"/>
+    <content type="html">&lt;p&gt;标题：峡湾&lt;/p&gt;&lt;p&gt;评分：8.0分&lt;/p&gt;&lt;p&gt;标签：2026 / 罗马尼亚 法国 挪威 丹麦 芬兰 瑞典 / 剧情 惊悚 / 克里斯蒂安·蒙吉 / 塞巴斯蒂安·斯坦 雷娜特·赖因斯夫&lt;/p&gt;&lt;p&gt;影片信息：故事聚焦于格奥尔基一家，讲述这家人从罗马尼亚搬迁至挪威一座偏远小村庄后，本与邻居相处融洽，却意外陷入一桩令人不安的指控。&lt;/p&gt;&lt;p&gt;&lt;img src="https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2935830446.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2931864223.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2931864227.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2935830530.webp" /&gt;&lt;img src="https://img2.doubanio.com/view/photo/m/public/p2935830531.webp" /&gt;&lt;/p&gt;</content>
+    <source>
+      <title>豆瓣电影 一周口碑榜</title>
+      <link rel="self" href="https://rsshub.rssforever.com/douban/movie/weekly"/>
+      <link rel="alternate" href="https://m.douban.com/subject_collection/movie_weekly_best"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:7bb4006b-5bc6-506f-8cec-f2569c1ad60d</id>
+    <title>一切如你所见</title>
+    <updated>2026-12-11T01:21:00.391Z</updated>
+    <author>
+      <name>豆瓣电影 一周口碑榜</name>
+    </author>
+    <published>2026-12-11T01:21:00.391Z</published>
     <link rel="alternate" href="https://movie.douban.com/subject/38643086/"/>
     <category term="每日速览"/>
     <content type="html">&lt;p&gt;标题：一切如你所见&lt;/p&gt;&lt;p&gt;评分：8.5分&lt;/p&gt;&lt;p&gt;标签：2026 / 美国 / 纪录片 犯罪 / 内森·菲尔德 兰斯·奥本海姆 / 伊丽莎白·霍姆斯 内森·菲尔德&lt;/p&gt;&lt;p&gt;影片信息：距离入狱服刑还有34天，血液检测公司Theranos创始人伊丽莎白·霍姆斯邀请摄制组走进自己的生活，允许他们记录她的一举一动。&lt;/p&gt;&lt;p&gt;&lt;img src="https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2936729175.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2936880563.webp" /&gt;&lt;img src="https://img9.doubanio.com/view/photo/m/public/p2937018644.webp" /&gt;&lt;img src="https://img9.doubanio.com/view/photo/m/public/p2936880564.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2936729177.webp" /&gt;&lt;/p&gt;</content>
@@ -178,6 +178,774 @@
       <title>豆瓣电影 一周口碑榜</title>
       <link rel="self" href="https://rsshub.rssforever.com/douban/movie/weekly"/>
       <link rel="alternate" href="https://m.douban.com/subject_collection/movie_weekly_best"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:f714fa9f-1571-53af-8391-c7753bef09e8</id>
+    <title>《元素命运》现已正式发售</title>
+    <updated>2026-12-11T01:10:00.000Z</updated>
+    <author>
+      <name>机核 GCORES</name>
+    </author>
+    <published>2026-12-11T01:10:00.000Z</published>
+    <link rel="alternate" href="https://www.gcores.com/articles/223373"/>
+    <category term="每日速览"/>
+    <content type="html">&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/aa3c56376b1024f695d545de310bfaef979544a120ace737060b7b9e438d2c07.webp" /&gt;&lt;p&gt;Shroomoon 与 Deck13 Spotlight 隆重宣布，这款体量宏大的 2D 奇幻 RPG《元素命运》现已登陆 PC（Steam、GOG）、PS4、PS5、Xbox One 以及 Xbox Series X|S；任天堂 Switch 版将于 2026 年 12 月 15 日上线。是时候踏上旅途，与一众勇敢的女主人公一同穿越索利塔斯大陆，对抗潜伏于暗处的黑暗势力。&lt;/p&gt;&lt;div&gt;
+&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/69744ecd6b368658d9629dc70be677fec111a4bb1a64268e953ff9dd53aeaa17.png" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
+&lt;figure&gt;&lt;p&gt;&amp;lt;内嵌内容，请前往机核查看&amp;gt;&lt;/p&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
+&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/90b05970073d1903b7ae1af261b508baf3ce2dd7e3152ed69b5de6ad22436900.png" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;&lt;span&gt;属于索利塔斯的冒险，今日启程！&lt;/span&gt;&lt;/p&gt;&lt;p&gt;故事始于一座看似安宁的小村庄，而你的旅途，将带你去往远不止故乡的远方。化身少女猎人艾丽卡，萦绕她的噩梦，预示着一场宏大宿命。与同伴并肩，驾驭变幻莫测的元素之力，锻造强力武器，在充满挑战的回合制战斗中巧思制胜。你准备好了吗，夺回那些已然失去的一切？&lt;/p&gt;&lt;div&gt;
+&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/d1a1b1ceed7e418e8abdfe1721cd1ad71ce6145ff2a49f241724de003b2766d2.png" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;&lt;span&gt;一封献给 JRPG 黄金时代的情书&lt;/span&gt;&lt;/p&gt;&lt;p&gt;《元素命运》灵感源自昔日经典佳作，是饱含热忱的心血之作。知名德国创作者 Suishomaru 原本在 YouTube 分享游戏内容，在视频创作之外，他踏上并不轻松的游戏开发之路，决心打造自己梦寐以求的作品。项目最初只是在 RPG Maker 中构思的雏形，后来在一众才华横溢的独立创作者协力下，改用 Unity 引擎完成开发。&lt;/p&gt;&lt;div&gt;
+&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/7365f476353f9d0cf7b3c7a2391e3c6d9ae83f6a80e1d9ece684819e6022bb3a.png" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;最终，他们带来了独属于自己的 JIGRPG - 受日式风格启发的德国 RPG。复古精美的像素画面搭配手绘角色立绘，四十余位专业德语配音演员、上百首原创配乐静候玩家。你可以重温经典 JRPG 里熟悉的玩法机制，同时体验适配现代操作与流畅贴心的优化设计。&lt;/p&gt;&lt;div&gt;
+&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/853ef7f7f7776f289f81d1982d34a57cdc5ac124ac487e14ee3690ccba9c3844.png" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;时隔多年，索利塔斯大陆静待你来探索。召集伙伴，一同迎接属于你的命运！《元素命运》现已登陆 PC（Steam、GOG）、PlayStation 4、PlayStation 5、Xbox One 以及 Xbox Series X|S。Nintendo Switch 玩家将于 2026 年 12 月 15 日开启这场冒险。&lt;/p&gt;</content>
+    <source>
+      <title>机核 GCORES</title>
+      <link rel="self" href="https://www.gcores.com/rss"/>
+      <link rel="alternate" href="https://www.gcores.com"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:17eb6114-3cd6-59e4-a737-f02944ddfb82</id>
+    <title>《祝你好潜》亮相2026TGA，将于2027年3 月12日在 Steam 开启抢先体验</title>
+    <updated>2026-12-11T01:05:00.000Z</updated>
+    <author>
+      <name>机核 GCORES</name>
+    </author>
+    <published>2026-12-11T01:05:00.000Z</published>
+    <link rel="alternate" href="https://www.gcores.com/articles/223374"/>
+    <category term="每日速览"/>
+    <content type="html">&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/93c5aa3855dc65c5975d99ea1b04b3c7dfd0d86a7eef412ee37bf658007e8cb3.jpg" /&gt;&lt;p&gt;由 Arc Games 与 Magic Design Studios 带来的古怪又可爱的水下冒险游戏《祝你好潜》，将于&lt;span&gt;2027 年 3 月 12日（周五）&lt;/span&gt;在 Steam 开启抢先体验。Magic Design Studios 是《祝你好死》和《非常英雄》背后的独立开发团队。&lt;/p&gt;&lt;p&gt;今晚，游戏在TGA 预热环节播出全新预告片，公布了抢先体验日期，也让观众一窥深海中潜藏的秘密。&lt;/p&gt;&lt;div&gt;
+&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/f1ea83017c3c5c66d7144333e3f704f8e67f57d0451801bcaceeaa4db9f5dc79.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;海面之下，怪事正在发生。你的叔叔失踪了，N.A.U.T.U.S. 科考队员也忘了自己是谁。他们只记得一件事，自己怕海怕得要命。&lt;/p&gt;&lt;p&gt;在此前的公开 Beta 测试中，勇敢的潜水员们已经率先探过这片海域。2027 年 3 月 12日，《祝你好潜》将在Steam 开启抢先体验，邀请所有玩家登岛。游戏分为两种截然不同的体验。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;
+&lt;span&gt;海面之上&lt;/span&gt;　上岸喘口气，帮帮岛上可爱又似乎失了忆的居民，布置你的热带基地，管理资源，琢磨怎么升级潜艇。&lt;/li&gt;&lt;/ul&gt;&lt;div&gt;
+&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/3a224e717c3fafd36d5016353830bd8366043e6171ea59cf188d27ab2c2ee0d2.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;ul&gt;&lt;li&gt;
+&lt;span&gt;海面之下&lt;/span&gt;驾驶潜艇驶入精心打造的深海，遭遇变异海洋生物，避开环境险情，寻找能用来强化潜艇和装备的稀有材料。&lt;/li&gt;&lt;/ul&gt;&lt;div&gt;
+&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/76874b2933ea8cad620d53456e3874e3b71a83806f78d6cc5fc83dd5742ae989.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;你可以独自下潜，也可以叫上最多三位朋友，在四人在线合作中一起手忙脚乱。抢先体验期间，Magic Design Studios 将陆续加入新的生态区域。每个区域都会带来独特的潜艇功能、新生物和可探索地点，故事也会随探索逐步推进。工作室还将在1.0 正式版上线前，根据玩家在 Arc Games 官方社媒和 QQ 群提供的反馈改善游玩体验，并为现有生态区域补充内容，让玩家有更多事情可做。&lt;/p&gt;&lt;p&gt;“在《祝你好死》里给死神安排了一份办公室工作后，我们想做点更阳光的东西。《祝你好潜》里有一座惬意的小岛，可它下面那片海就没那么舒坦了。抢先体验让我们能和玩家一起，继续往岛上和海里添些稀奇古怪的新东西，”Magic Design Studios《祝你好潜》创意总监 &lt;span&gt;Yang Lu&lt;/span&gt; 表示。“我们很感谢每一位已经潜入《祝你好潜》的玩家，也迫不及待想在 3 月 12 日迎接全体船员，一起开启抢先体验。”&lt;/p&gt;&lt;p&gt;《祝你好潜》由打造过《祝你好死》和《非常英雄》的独立工作室开发，是一款古怪有趣的水下冒险游戏。海面上是你舒适的避风港，海底则是另一个世界，有时还真有怪兽在等着你。驾驶可升级的潜艇探索深海，应对奇异生物，收集资源并打捞神秘遗物，查明 N.A.U.T.U.S. 科考队和你失踪的叔叔究竟遭遇了什么。浮出水面后，你可以制作装备、建设基地，与岛上性格古怪的居民交朋友，再独自或与最多三位好友联机潜入更深的海域。&lt;/p&gt;&lt;h2&gt;游戏特色&lt;/h2&gt;&lt;ul&gt;
+&lt;li&gt;
+&lt;span&gt;探索未知深海&lt;/span&gt;　游过珊瑚礁和沉没的海盗船，探查连 N.A.U.T.U.S. 科学家都不肯靠近的水下异象，再与栖息在那里的生物战斗并捕捉它们。（按理说，这些生物根本不该存在。可它们偏偏就在那儿。）&lt;/li&gt;
+&lt;li&gt;
+&lt;span&gt;驾驶并升级自己的潜艇&lt;/span&gt;　制作模块、防护装备和武器，把你可靠的潜艇打造成深海利器，闯过险恶的海沟，应付凶猛的变异鱼群。&lt;/li&gt;
+&lt;li&gt;
+&lt;span&gt;独自下潜，或叫上你的船员&lt;/span&gt;　一个人勇闯深海，或叫上最多三位朋友，体验四人在线合作。总得有人掌舵，也总得有人负责慌。&lt;/li&gt;
+&lt;li&gt;
+&lt;span&gt;结识性格古怪的岛民&lt;/span&gt;　认识一群失忆的岛上居民，包括一位痴迷晒黑的潜水员和一位行事古怪的探险队长。和他们一起完成项目，找回遗失的遗物石，帮助他们克服对大海的莫名恐惧，想起自己究竟是谁。&lt;/li&gt;
+&lt;li&gt;
+&lt;span&gt;解开沉入海底的谜团&lt;/span&gt;　寻找古老遗物、隐藏线索和深埋的秘密，查明你的叔叔伯纳德·托佩多（Bernard Torpedo）究竟遭遇了什么。（对，他真的叫这个名字。）&lt;/li&gt;
+&lt;li&gt;
+&lt;span&gt;打造理想中的前哨基地&lt;/span&gt;　把宁静的热带前哨改造成一个值得炫耀的家。搭建设备，加工从海底带回的宝物，为下一次远征备齐所需物资。&lt;/li&gt;
+&lt;/ul&gt;&lt;div&gt;
+&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/3c548a264af036e57eb3037ca8dd1c821d67b283d3854f840692706c5e8d8e41.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
+&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/50f3199769fa904fd47918b64eade7035145f2e04c651d10e6d8ba93d47e6205.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
+&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/4120cd6475c892f3fcc31ef2f8861e31bf4c79ff38ae77e72b477ddd6c6c8a29.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;《祝你好潜》将于 2027 年 3 月 12日在 Steam 开启抢先体验，现已可加入愿望单。&lt;/p&gt;</content>
+    <source>
+      <title>机核 GCORES</title>
+      <link rel="self" href="https://www.gcores.com/rss"/>
+      <link rel="alternate" href="https://www.gcores.com"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:4de29aa8-0068-5e5c-b42a-3bf77de96587</id>
+    <title>解谜新作《熙末拉的陨落》亮相 TGA</title>
+    <updated>2026-12-11T01:00:00.000Z</updated>
+    <author>
+      <name>机核 GCORES</name>
+    </author>
+    <published>2026-12-11T01:00:00.000Z</published>
+    <link rel="alternate" href="https://www.gcores.com/articles/223371"/>
+    <category term="每日速览"/>
+    <content type="html">&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/d47e1492b90ed46c226affde6561014f7ab63339fa8f29ad54fc1244df635199.png" /&gt;&lt;p&gt;今日，Focus Entertainment 与 Rundisc 欣然公布了一款奇妙解谜冒险游戏&lt;span&gt;《熙末拉的陨落》&lt;/span&gt;，游戏即将登陆 Steam、PS5、Xbox Series 以及 Nintendo Switch 2。本作于 TGA 全球首映亮相。&lt;span&gt;这支打造《巴别塔圣歌》的独立团队，将带领玩家在熙末拉开启一段迷人新旅程。&lt;/span&gt;熙末拉是古森纳尔的邻城。&lt;/p&gt;&lt;div&gt;
+&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/9db96a4642f7b709cc983b043aafb0d1b50dbfc69b83988623cf411c9b849ed2.png" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;这片引人沉醉的大地再度向世人敞开大门，&lt;span&gt;全新类型的烧脑谜题&lt;/span&gt;将在此铺展；游戏延续标志性风格，融合诗意叙事与源自漫画艺术的精致美术设计。观看&lt;span&gt;《熙末拉的陨落》&lt;/span&gt;于 &lt;span&gt;TGA 2026 &lt;/span&gt;全球首映的首支揭示&lt;a href="https://www.bilibili.com/video/BV1wMChznEaY/"&gt;预告片&lt;/a&gt;。&lt;/p&gt;&lt;div&gt;
+&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/e0c71d48e21e49357759d2898e860fcc49261aacb021ba606aecc813e8c0930f.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;&lt;span&gt;你能否找到熙末拉存续的密钥，还是亲手敲定它的覆灭？&lt;/span&gt;&lt;/p&gt;&lt;p&gt;化身&lt;span&gt;四位特质各异、命运紧紧纠缠的角色&lt;/span&gt;，拼凑这座迷人城邦正在发生的真相，并在旅途中&lt;span&gt;破解精巧谜题&lt;/span&gt;。&lt;/p&gt;&lt;p&gt;四名出身迥异的陌生人彼此相遇，素不相识，一举一动却相互牵动。当他们的轨迹交汇，&lt;span&gt;无法回避的蝴蝶效&lt;/span&gt;应随之显现：&lt;span&gt;熙末拉故事的终章&lt;/span&gt;，将由你来书写。&lt;/p&gt;&lt;p&gt;&lt;span&gt;熙末拉&lt;/span&gt;不只是一处舞台，它本身&lt;span&gt;就是这段旅程真正的主角&lt;/span&gt;。想要改写它的命运，你必先读懂这座城、理解城中之人，发掘深埋的秘密。&lt;span&gt;驱动奇妙装置、操控精密机关、破译被遗忘的语言&lt;/span&gt;，一步步揭开熙末拉的本源，寻得拯救它的答案。&lt;/p&gt;&lt;p&gt;若你想在《熙末拉的陨落》发售前先行沉浸于 &lt;span&gt;Rundisc 的世界观&lt;/span&gt;、亲自体验《巴别塔圣歌》，&lt;span&gt;Rundisc 与 Focus Entertainment 现&lt;/span&gt;向 Focus Together 会员&lt;span&gt;提供 PC 版微软商店免费兑换码&lt;/span&gt;。领取截止时间为中欧时间 12 月 13 日 23:59，详情请见&lt;a href="https://community.focus-entmt.com/focus-entertainment/focus-together/blogs/489-get-a-key-for-chants-of-sennaar?utm_campaign=FOSM_Reveal&amp;amp;utm_source=PR"&gt;此处&lt;/a&gt;。&lt;/p&gt;</content>
+    <source>
+      <title>机核 GCORES</title>
+      <link rel="self" href="https://www.gcores.com/rss"/>
+      <link rel="alternate" href="https://www.gcores.com"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:6a24997d-985f-562b-9030-7f31ed4d07a5</id>
+    <title>《星际迷航：航海家号 - 穿越未知》最终扩展通行证 DLC 今日上线</title>
+    <updated>2026-12-11T00:20:00.000Z</updated>
+    <author>
+      <name>机核 GCORES</name>
+    </author>
+    <published>2026-12-11T00:20:00.000Z</published>
+    <link rel="alternate" href="https://www.gcores.com/articles/223370"/>
+    <category term="每日速览"/>
+    <content type="html">&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/18cbbd897ff45a46464fc8df4287b9ccb163e2f84b5015efcf18f591734044a5.jpg" /&gt;&lt;p&gt;Daedalic Entertainment 与 gameXcite 今日推出”Year of Hell”DLC。这是《星际迷航：航海家号 - 穿越未知》扩展通行证中的第四款、也是最后一款 DLC，现已登陆 PC、PlayStation 5 和 Xbox Series X|S。Nintendo Switch 2 版本将于 &lt;span&gt;12 月 28 日&lt;/span&gt;推出。游戏本体七折进行中。&lt;/p&gt;&lt;div&gt;
+&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/4b20075523da94002d9bf0f4d34040b69e3e7476fef81c3f8561219f2011ac54.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;“Year of Hell”DLC 的灵感来自《星际迷航：航海家号》中最令人难忘的两集连播剧情。在这场独立的小型战役中，玩家将经历持续十二个月的损失与考验。克雷尼姆舰长安诺拉克斯正驾驶一艘能够抹去整个文明的时间舰，改写历史，而航海家号也被卷入了他的行动之中。你可以尝试阻止他，也可以与他结盟，做出简·韦在剧集中从未做过的选择。&lt;/p&gt;&lt;p&gt;基础游戏Steam地址：&lt;a href="https://store.steampowered.com/app/2643390/"&gt;https://store.steampowered.com/app/2643390/&lt;/a&gt;&lt;/p&gt;&lt;p&gt;“Year of Hell” DLC购买地址：&lt;a href="https://store.steampowered.com/app/4861590/"&gt;https://store.steampowered.com/app/4861590/&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;span&gt;观看发售预告片：&lt;/span&gt;&lt;/p&gt;&lt;div&gt;
+&lt;figure&gt;&lt;p&gt;&amp;lt;内嵌内容，请前往机核查看&amp;gt;&lt;/p&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;玩家可以帮助安诺拉克斯修复时间线，并要求他停止抹除文明，同时观察高级船员们会如何回应这项交易。随着时间推移，他们的不满也会逐渐加深。如果你更想沿着剧集中的路线前进，也可以保持低调，暗中设法摧毁他的时间舰。&lt;/p&gt;&lt;div&gt;
+&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/ac3510c7f16386301e05ba15500db131dd0dcc24b61fc8812d30b8035da8c68f.png" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;无论选择哪条路线，想让航海家号继续航行，都要付出代价：&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;
+&lt;span&gt;应对不断恶化的局势，体验截然不同的玩法。&lt;/span&gt; 玩家将从已配备先进系统和升级的航海家号开始，却必须在克雷尼姆逐步夺走这些优势的过程中，努力维持关键系统运作。&lt;/li&gt;
+&lt;li&gt;
+&lt;span&gt;一年里的重重损失与艰难取舍。&lt;/span&gt; 袭击可能摧毁房间、撕裂整层甲板，甚至夺走船员的生命。随着可用空间和资源不断减少，玩家需要在这十二个月中尽可能让更多船员活下来。&lt;/li&gt;
+&lt;li&gt;
+&lt;span&gt;六艘飞船，变化中的阵营关系。&lt;/span&gt; 玩家将面对四艘克雷尼姆飞船，其中包括安诺拉克斯的时间舰。在部分时间线分支中，Mawasi 巡洋舰和 Nihydron 战舰可以加入你的阵营；在另一些分支中，它们则会将武器对准你。&lt;/li&gt;
+&lt;/ul&gt;&lt;p&gt;“Year of Hell”拥有独立剧情，不会影响玩家的主游戏存档。本 DLC 专注于生存玩法，不会加入新的支线任务、可招募英雄或研究科技。&lt;/p&gt;&lt;p&gt;”Year of Hell” DLC 今日上线。扩展通行证持有者将自动获得本 DLC。游玩需要拥有本体游戏。&lt;/p&gt;&lt;div&gt;
+&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/4160b36627796af093f81c7100bc2f25b02445b89349e479c247ed2d29907fb6.png" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;《星际迷航：航海家号 - 穿越未知》是一款以叙事为核心的生存策略游戏。玩家将登上星舰航海家号，深入尚未探索的三角象限，重新经历并改写这艘传奇星舰的返乡旅程。游戏融合了探索、飞船与资源管理、Roguelike 元素及重要抉择。玩家可以体验船员之间的关系，并通过各种假设情境，探索这个经典科幻宇宙中的全新可能。&lt;/p&gt;&lt;p&gt;在游戏中，玩家将指挥星舰航海家号穿越三角象限的 12 个广阔区域。旅途中，你需要管理飞船系统与船员、开展外交、面对艰难的道德抉择，并探索未知领域。熟悉的角色将再次登场，但他们的命运可能会因舰桥上舰长的决定而改变。&lt;/p&gt;&lt;p&gt;玩家的选择不仅会影响船员的命运，也会改变星舰航海家号本身的配置。每次游玩后，飞船都可能呈现出不同面貌：它会根据玩家穿越三角象限时选择的路线，以及一路做出的指挥决策，重新改造与塑造。&lt;/p&gt;&lt;p&gt;开发团队还将通过免费更新和扩展通行证等新内容持续扩充游戏体验，让每一次穿越三角象限的旅程都各不相同。&lt;/p&gt;&lt;p&gt;《星际迷航：航海家号 - 穿越未知》由德国联邦研究、技术与航天部提供资金支持。&lt;/p&gt;&lt;div&gt;
+&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/f6954aa49b2974a1abf4b1e0c604752575004f31aaddbdfb7ce2a37bf7c913e6.png" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
+&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/867efe81e5067f10512ca30476ab2c56953a02c0b319828fa892ce97452b6e16.png" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;&lt;/p&gt;</content>
+    <source>
+      <title>机核 GCORES</title>
+      <link rel="self" href="https://www.gcores.com/rss"/>
+      <link rel="alternate" href="https://www.gcores.com"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:5665decd-dae7-5078-b762-1fdc3c0ec5f2</id>
+    <title>《光环：闪点》桌游中文版众筹开启</title>
+    <updated>2026-12-11T00:10:00.000Z</updated>
+    <author>
+      <name>机核 GCORES</name>
+    </author>
+    <published>2026-12-11T00:10:00.000Z</published>
+    <link rel="alternate" href="https://www.gcores.com/articles/223368"/>
+    <category term="每日速览"/>
+    <content type="html">&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/173e90e61e62cdf4e9e47d74ca92008bf08466ae854a6005b490cd20a5f1d76f.png" /&gt;&lt;p&gt;《光环：闪点》桌游中文版众筹开启。这部被海外玩家评价为“真的玩出了光环味道”的模型战棋桌游《光环：闪点》已经成功运营两年，并陆续推出地狱伞兵、放逐者等多个扩展包。这次也是《光环》IP桌游首次正式进入中国，于即日起正式在新物集开启众筹。&lt;/p&gt;&lt;div&gt;
+&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/cfbca8864dd7e9b18b4ac2e8c5890ac64c5a5b9013e5ed64c88f1dda6f71f02b.png" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
+&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/b7a62a5dd791529926fe8bf523b87f66913c9817e200bbbb77e0b5643a5f3c6e.png" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;h2&gt;
+在桌面体验2人《光环》对战的魅力&lt;/h2&gt;&lt;div&gt;
+&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/6af3981a8ae1823d8909e05b3db4b1070079f35fdc11150350226a08a621bfd7.png" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;《光环：闪点》是一款官方授权的战术微缩模型遭遇战游戏，支持两名及以上玩家，以2人对战为核心玩法。在桌面上，指挥你的斯巴达战士、ODST（地狱伞兵）和放逐者部队，体验一系列经典的《光环》游戏模式。新人15分钟就能上手，一小时就能打上一场精彩的战斗。&lt;/p&gt;&lt;h2&gt;易上手，难精通，节奏明快&lt;/h2&gt;&lt;p&gt;在每个回合中，双方轮流激活一名队员，指挥其移动、射击或发动近战。战场按立方格计算移动距离，依据模型视线判断能否射击，交战通过八面骰结算。
+玩家需要权衡走位顺序、枪线与掩体，抉择是近战突击，还是抢占制高点架枪。规则很简单，却还原了《光环》战斗决策的精髓。
+&lt;/p&gt;&lt;div&gt;
+&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/272e588a286dbb96ff0215aab3abd9e45adcebad4ebafd413da2ecbbdaf0e51e.png" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;h2&gt;原汁原味的武器和模式&lt;/h2&gt;&lt;div&gt;
+&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/c92b494b4561ba73f27832b3f619023eff37202734d04717be4399fcc791793c.png" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;
+《光环：闪点》对武器的还原也很到位，人类动能武器能造成更高的肉体伤害，能量武器则擅长消耗护盾。除了模型自带基础武器，游戏中还会空投可抢夺的强力武器。狙击步枪射程长，更容易一枪爆头。能量剑可以在近战中无视护盾直接刺穿装甲。
+&lt;/p&gt;&lt;div&gt;
+&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/d369880c804a29a58a1d1235750f5c1d47fd6d2c725e194a71bd43ca41486832.png" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;《光环》玩家熟悉的几种对战模式也悉数回归。杀戮模式靠击杀得分，阵亡的模型将在下回合重生。&lt;span&gt;在奇球模式中，抢到骷髅球并持有者才能得分，还能抡起骷髅击倒对手赚取额外分数。在夺旗模式中&lt;/span&gt;，小队去抢旗也要分人守家。你还可以在&lt;span&gt;据点&lt;/span&gt;模式里争夺地图上的固定区域，或在储备模式中抢夺场地中央的能量种子，把它们运回自己的基地。&lt;/p&gt;&lt;h2&gt;精美的微缩模型和场景&lt;/h2&gt;&lt;p&gt;无论你是经验丰富的桌游玩家还是完全的新手，都可以直接使用预组装好的经典红蓝配色模型进行游戏！你还可以发挥创造力，还原经典人物形象或设计属于自己的斯巴达原创角色。&lt;/p&gt;&lt;div&gt;
+&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/2e3dd445eb58513677ecc81f1abd2e0522a307e68368673b8989dead6c5972a6.png" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;
+基础包和阵营扩展还附赠主题纸板场景，可以轻松搭建斯巴达战士训练场、战火中的新蒙巴萨街道，抑或是放逐者的审判之屋。还可随意调整战场布局，让每局游戏的体验都不相同。
+&lt;/p&gt;&lt;div&gt;
+&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/cc1e78cc0f4f5918781b1501017c8c40aabdf77f564b85c364385c09ac671050.png" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;以奇球模式为例，队员拾起骷髅球后，可以为己方取得分数，但持球期间无法使用远程武器。队友可以占据高台掩护持球者，也可以守住对手接近骷髅球的路线。如果另一侧的投放点出现了强力武器，玩家还得决定是否分出一人去抢。少一名队员参与掩护，对手就可能趁机夺回骷髅球。
+&lt;/p&gt;&lt;h2&gt;众筹包括地狱伞兵、鬼面兽阵营包、UNSC陆战队和放逐者援军&lt;/h2&gt;&lt;div&gt;
+&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/2df2659135feb3a384147bb29656ebe6e08e6898c7bdfd2ed9675486e7d6dff4.png" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
+&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/1af783e6bb5117b5fb7329f034c4107662aeb48be11eabbdb8b0e57bab0da94f.png" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;《直入地狱》扩展包带来了ODST阵营，玩家可以通过「轨道空降」特殊指令，将ODST队员直接部署到指定地点。附赠的新蒙巴萨主题版图与地形，可还原经典场景。参与众筹还能获得限定特典英雄巴克和戴尔。
+&lt;/p&gt;&lt;div&gt;
+&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/131e03448b2b3c38dbcd3b6268dbb9e15e6ad4bf997ee78e9deecc27897b6d1a.png" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;
+
+《放逐者崛起》扩展包则包含鬼面兽和精英雇佣兵；阿崔作为特典英雄角色只在众筹中包含。套装还配有放逐者基底主题版图与地形。
+&lt;/p&gt;&lt;div&gt;
+&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/4fac404010b882b37218f75c9600e7fc8452af5d18b8110b0e309a07fbad776e.png" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;
+《UNSC陆战队》扩展包将陆战队火力小组带入桌面战场。火力小组由经验丰富的下士担任地面指挥官，狙击手、医护兵和通信专家则提供支援。这些海军陆战队可以作为援军，与斯巴达战士、地狱伞兵并肩作战。
+&lt;/p&gt;&lt;div&gt;
+&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/bc7c4083b659099cc15a529c87a68aa72bd50311f8b7a5277f6b41517874df5c.png" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;
+《放逐者援军》扩展包则征召了野猪兽步兵、豺狼人狙击手和精英执法者，能很好地补充放逐者部队的体系。你甚至能让野猪兽借助「等离子手雷突击」特殊指令发动自爆式冲锋。&lt;/p&gt;&lt;h2&gt;众筹信息&lt;/h2&gt;&lt;p&gt;《光环：闪点》中文版已于北京时间12月10日8点在新物集开启中国大陆预售。
+基础盒众筹价为628元，内含16个斯巴达战士模型、4个放逐者精英模型，以及双面版图、立体地形、规则书、卡牌、骰子和指示物，一盒即可进行双人对战。
+本次众筹还提供3,094元的游戏性 ALL IN 档和3,608元的模型全齐 ALL IN 档。&lt;/p&gt;&lt;div&gt;
+&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/8dbc10ddfecd54bac1dc451cfa1bad8db8686fa202a3918b3f60d23f3cb6c396.png" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;玩家可通过&lt;a href="https://www.xinwuji.com/pc/#/detail?id=4143"&gt;新物集《光环：闪点》众筹项目页&lt;/a&gt;查看完整档位，也可在新物集 App 或微信小程序内搜索光环闪点。&lt;/p&gt;&lt;div&gt;
+&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/454c2a96f18d968a2e92923eace9ab8b97e24f09cb32cd968c6ef68cec6ca162.png" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;&lt;/p&gt;</content>
+    <source>
+      <title>机核 GCORES</title>
+      <link rel="self" href="https://www.gcores.com/rss"/>
+      <link rel="alternate" href="https://www.gcores.com"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:fc4ae3b0-59a7-5b19-97d8-3f3d340c080d</id>
+    <title>科技爱好者周刊（第 423 期）：密码学发生了什么事</title>
+    <updated>2026-12-10T23:55:00.000Z</updated>
+    <author>
+      <name>阮一峰</name>
+    </author>
+    <published>2026-12-10T23:55:00.000Z</published>
+    <link rel="alternate" href="http://www.ruanyifeng.com/blog/2026/12/weekly-issue-423.html"/>
+    <category term="每日速览"/>
+    <content type="html">
+        &lt;p&gt;这里记录每周值得分享的科技内容，周五发布。&lt;/p&gt;
+
+        &lt;p&gt;本杂志&lt;a href="https://github.com/ruanyf/weekly"&gt;开源&lt;/a&gt;，欢迎&lt;a href="https://github.com/ruanyf/weekly/issues"&gt;投稿&lt;/a&gt;。另有&lt;a href="https://github.com/ruanyf/weekly/issues/14058"&gt;《谁在招人》&lt;/a&gt;服务，发布程序员招聘信息。合作请&lt;a href="mailto:yifeng.ruan@gmail.com"&gt;邮件联系&lt;/a&gt;（yifeng.ruan@gmail.com）。&lt;/p&gt;
+
+&lt;h2&gt;封面图&lt;/h2&gt;
+
+&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/ba51c218219fa3c3eabe050ae19addad9786c15f3b3b16128b0bac043f2d2aeb.webp" alt="" /&gt;&lt;/p&gt;
+
+&lt;p&gt;浙江台州的永宁塔桥是一个步行桥，跨过主干道，连接商业区和滨江休闲区，两个巨大的钢棚遮住了悬挂斜拉索的桥塔。（&lt;a href="https://www.gooood.cn/yongning-tower-bridge-by-original-design-studio-tjad.htm"&gt;via&lt;/a&gt;）&lt;/p&gt;
+
+&lt;h2&gt;密码学发生了什么事&lt;/h2&gt;
+
+&lt;p&gt;本周的头条新闻是，AI 模型破解了加密算法。&lt;/p&gt;
+
+&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/406cb90dca8a3f8b9a501d0f1a18c7e7ce2a694e2d0a5197a34375d5dfd3437a.webp" alt="" /&gt;&lt;/p&gt;
+
+&lt;p&gt;加密是互联网通信和数字经济的基础，一旦被破解，后果不堪设想。可想而知，这件事引发了多大的震动和混乱。&lt;/p&gt;
+
+&lt;p&gt;问题是，破解的细节语焉不详，各方都不愿多说。到底进展到了哪一步，有多大的破坏性，完整的信息恐怕只有美国国家安全局 NSA 掌握。&lt;/p&gt;
+
+&lt;p&gt;目前，唯一公开的、确定的文件是 NSA 发布的一份公告，明确要求互联网行业立即加快向后量子密码过渡。&lt;/p&gt;
+
+&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/4b61851a18f84addc80901b0fe7fea8e50f80d2ae4eb43bc57404b5e28e6d69e.webp" alt="" /&gt;&lt;/p&gt;
+
+&lt;p&gt;这份公告的言下之意就是，当前主流的加密算法已经不安全了。发布当天，比特币为首的加密货币，就出现了大跌，毕竟它们建立在加密算法之上，一旦算法被破解，所有价值都会归零。&lt;/p&gt;
+
+&lt;p&gt;关于这件事，我看了不少文章，觉得还是美国数学家约翰·D·库克博士的&lt;a href="https://www.johndcook.com/blog/2026/12/05/dlp-attack/"&gt;分析&lt;/a&gt;比较靠谱，从中可以了解一些具体情况。&lt;/p&gt;
+
+&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/9b88236d94977ce14fc6c3d19451b15e5ebffd27b84c2914333edd0336a2ed5d.webp" alt="" /&gt;&lt;/p&gt;
+
+&lt;p&gt;下面，根据他的文章，我用自己的语言梳理一下整个事件。&lt;/p&gt;
+
+&lt;p&gt;1、&lt;/p&gt;
+
+&lt;p&gt;目前，主流的密钥算法有两种：椭圆曲线加密和 RSA 加密。&lt;/p&gt;
+
+&lt;p&gt;本次事件，仅仅是发现椭圆曲线加密的一个漏洞，不涉及 RSA 加密。&lt;/p&gt;
+
+&lt;p&gt;2、&lt;/p&gt;
+
+&lt;p&gt;这个漏洞将 N 位椭圆曲线密钥的安全性&lt;strong&gt;从 N/2 位降低到 N/3 位&lt;/strong&gt;。&lt;/p&gt;
+
+&lt;p&gt;举例来说，目前广泛使用的 P-256 加密，它的安全性位数实际是128位（256/2），但这次的算法可以将它的安全性位数降到了85位（256/3）。&lt;/p&gt;
+
+&lt;p&gt;3、&lt;/p&gt;
+
+&lt;p&gt;降低安全性位数，意味着什么？&lt;/p&gt;
+
+&lt;p&gt;位数每增加一位，破解所需的计算量就要翻倍。&lt;/p&gt;
+
+&lt;p&gt;暴力破解一个128位的系统，实际上是不可能的。有人计算过，破解所耗费的能量，足以将地球上所有的水煮沸。&lt;/p&gt;
+
+&lt;p&gt;反过来，位数每减少一位，破解所需的计算量就是原来的一半。安全性降到85位，意味着暴力破解所需的计算量，将下降几十个数量级。&lt;/p&gt;
+
+&lt;p&gt;破解一个 P-256 密钥，原来要煮开地球上所有的水，现在降到只需煮开一个湖泊。这依然是巨大的能量消耗，但已经有可能做到。&lt;/p&gt;
+
+&lt;p&gt;4、&lt;/p&gt;
+
+&lt;p&gt;这里补充一个趣味小知识。&lt;/p&gt;
+
+&lt;p&gt;相比椭圆曲线加密，破解同样位数的 RSA 公钥，所需的能量要少得多。一个745位的 RSA 公钥，所需的破解能量大约相当于烧开一个标准游泳池。&lt;/p&gt;
+
+&lt;p&gt;也就是说，如果要达到同样的安全性，RSA 的公钥位数会比椭圆曲线公钥长出许多倍。这也是椭圆曲线加密流行的原因，即公钥相对较短。&lt;/p&gt;
+
+&lt;p&gt;目前，被认为安全的 RSA 密钥位数，已经上升到了4096位。&lt;/p&gt;
+
+&lt;p&gt;5、&lt;/p&gt;
+
+&lt;p&gt;再回过头，继续说 P-256 公钥。前面提到，破解它相当于烧开一个湖泊的水。&lt;/p&gt;
+
+&lt;p&gt;但是，这个湖泊到底有多大，贝加尔湖还是西湖，还是不确定的。实际耗费的破解能量取决于很多因素，比如硬件的好坏。&lt;/p&gt;
+
+&lt;p&gt;约翰·D·库克博士估计，烧开一个湖泊的能量成本，平均在1亿美元左右。考虑到上下波动，总花费可能在1000万美元到10亿美元之间。&lt;/p&gt;
+
+&lt;p&gt;6、&lt;/p&gt;
+
+&lt;p&gt;这就是说，&lt;strong&gt;破解 P-256 加密最少需要1000万美元&lt;/strong&gt;。&lt;/p&gt;
+
+&lt;p&gt;因此，如果你的加密信息的价值不到1000万美元，根本无需担心。&lt;/p&gt;
+
+&lt;p&gt;7、&lt;/p&gt;
+
+&lt;p&gt;但是，对于具有重要价值的系统，1000万美元的门槛其实是很低的，所以 P-256 密码已经不可靠了，不能再用了。&lt;/p&gt;
+
+&lt;p&gt;所以，谷歌和 Firefox 才会立刻&lt;a href="https://www.cls.cn/detail/2553957"&gt;宣布&lt;/a&gt;，马上在浏览器中淘汰 P-256。&lt;/p&gt;
+
+&lt;p&gt;8、&lt;/p&gt;
+
+&lt;p&gt;目前，美国国家安全局建议的应对方案是，尽快将椭圆曲线公钥从 P-256 升级到 P-384。&lt;/p&gt;
+
+&lt;p&gt;P-384 的安全性位数是128位（384/3），正好等于 P-256 原来的安全性位数。&lt;/p&gt;
+
+&lt;p&gt;9、&lt;/p&gt;
+
+&lt;p&gt;本次事件真正可怕的地方，在于你不知道 AI 会不会进一步降低加密算法的安全性，找出更多的破解。&lt;/p&gt;
+
+&lt;p&gt;AI 的能力正在突飞猛进，这种可能性几乎是百分之百。&lt;/p&gt;
+
+&lt;p&gt;此外，还有传说中的量子计算机。一旦研发成功，计算速度将指数式提升，这将大大加快破解速度。所以，美国国安局才会要求尽快过渡到后量子加密（即可以抵抗量子计算的加密）。&lt;/p&gt;
+
+&lt;p&gt;总之，本次事件虽然没有造成实际损失，但有巨大的象征意义，标志着密钥体系将进入一个动荡不安的时期，以前认为安全的加密方法从此都不安全，都有可能被破解。&lt;/p&gt;
+
+&lt;p&gt;我猜想，加密货币可能也很难再炒作了，人们对于加密技术的信心已经动摇了。&lt;/p&gt;
+
+&lt;h2&gt;未来的 PPT&lt;/h2&gt;
+
+&lt;p&gt;传统的 PPT 正变得越来越无效，文字和平面图片提不起听众的兴趣。&lt;/p&gt;
+
+&lt;p&gt;我推荐大家看一看下面这个 PPT &lt;a href="https://claude.ai/artifact/Cy2d8Vn63CnzCtonA1LSah"&gt;《AI 的未来》&lt;/a&gt;，一定会让你耳目一新。它把 PPT 做成了 3D 动画。（进入后，鼠标左击是前进，右击是后退。）&lt;/p&gt;
+
+&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/ec89ab143fbd5f2bfcf6892fc5a81cf877aa03edca99148ba14294a6abe06ca9.webp" alt="" /&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/92059637d9a85882def7d4c76e635abffd2ca2e71450f409fa0601b27b25bf61.webp" alt="" /&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/7e8dca4cb223b05c1a8a1d3104d54864724414242171e1d34b94cf1dae7f8468.webp" alt="" /&gt;&lt;/p&gt;
+
+&lt;p&gt;看这个 PPT，就像看一段精彩的视频，有各种特效，还有配乐。&lt;/p&gt;
+
+&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/f52cd5a81c56b4d8f3794be55b47f09c5150b7dc13f641c8de64f7bfd6b34a03.webp" alt="" /&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/de886a1df6d251bf4bae534e0b75843ffde25eda749eb7b435443dc1854a9b64.webp" alt="" /&gt;&lt;/p&gt;
+
+&lt;p&gt;这可能就是大趋势，将文字宣讲变成短视频宣讲，创作者不仅需要文案，还需要导演。&lt;/p&gt;
+
+&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/29a85f1e807fc40e58be7e89b1b295b3872a28b9178b666433a738a48be6adff.webp" alt="" /&gt;&lt;/p&gt;
+
+&lt;h2&gt;45度的冷却水&lt;/h2&gt;
+
+&lt;p&gt;很多机房采用水冷进行散热，让冷水吸收芯片的热量。&lt;/p&gt;
+
+&lt;p&gt;那么，你想过吗，应该使用多冷的冷水？&lt;/p&gt;
+
+&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/5434b591f6326d59dbe383cb50cf2678ba6371446d2d5996ff708647c7be35f2.webp" alt="" /&gt;&lt;/p&gt;
+
+&lt;p&gt;一般人可能以为，要使用低温的水，散热效果才会好。&lt;/p&gt;
+
+&lt;p&gt;事实跟大家想的不一样，机房采用的是 30-35°C 的温水进行冷却。因为芯片的温度高达八十度、九十度，甚至破百，温水就足以起到冷却作用。如果把水的温度再降低，耗费的能源就太多了。&lt;/p&gt;
+
+&lt;p&gt;英伟达最近公布了，下一代水冷系统的进水温度将是&lt;a href="https://www.theregister.com/hpc/2026/11/26/45c-inlets-just-killed-the-chiller-most-people-havent-noticed-yet/5311831"&gt;45度&lt;/a&gt;！&lt;/p&gt;
+
+&lt;p&gt;原因很简单，世界大多数地方的气温都远远不到45度。如果采用这个温度的水，意味着可以直接用空气给水降温。&lt;/p&gt;
+
+&lt;p&gt;这样一来，冷却水的成本将大大降低。水给芯片降温，空气再给水降温。下图这样的屋顶冷却塔，可以减少一半以上的数量，甚至完全不需要。&lt;/p&gt;
+
+&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/66ff9f747342ab38178a06b2862eeb477640f20ef8f02a220c0f1ee69997152a.webp" alt="" /&gt;&lt;/p&gt;
+
+&lt;h2&gt;文章&lt;/h2&gt;
+
+&lt;p&gt;1、&lt;a href="https://hackernoon.com/the-last-human-release-of-sqlite"&gt;SQLite 的最后一次人类发布&lt;/a&gt;（英文）&lt;/p&gt;
+
+&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/c035986a980bbf515b6cfb41d9f60e95949b312db81195a550f43ad4c3b5b01d.webp" alt="" /&gt;&lt;/p&gt;
+
+&lt;p&gt;世界使用量最大的数据库 SQLite，作者 D·理查德·希普宣布，由于 AI 提交的漏洞报告太多，SQLite 3.54.1 将是最后一个完全由人类编写的版本，后面会让 AI 一起参与开发。&lt;/p&gt;
+
+&lt;p&gt;本文是希普专访，回顾了这个伟大软件的发展历程。&lt;/p&gt;
+
+&lt;blockquote&gt;
+  &lt;p&gt;"你起床后，打开水龙头，就有了热水。你有没有想过这有多神奇？纵观世界历史，谁能像你一样，只需轻轻一拧旋钮就能享受到热水？&lt;/p&gt;
+
+&lt;p&gt;没人会想到这个问题，直到热水器坏了你才会想到！我希望 SQLite 也能如此。它就在那里，你用它，根本不会去想它。它默默地完成它的工作，不会出任何问题。"&lt;/p&gt;
+&lt;/blockquote&gt;
+
+&lt;p&gt;2、&lt;a href="https://github.com/eslint/eslint/discussions/21626"&gt;为什么不用 Rust 重写 ESLint&lt;/a&gt;（英文）&lt;/p&gt;
+
+&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/adf9f74ec06f294184dc62499509097701e329f4b15f0bf364ec0b21e5b57cbc.webp" alt="" /&gt;&lt;/p&gt;
+
+&lt;p&gt;ESLint 的作者、著名开发者 nzakas 解释，为什么不用 Rust 语言重写 ESLint（现在是用 JS 写的）。&lt;/p&gt;
+
+&lt;p&gt;主要原因是资源有限、人手不足，但本文还解释了一些其他原因，值得一读。&lt;/p&gt;
+
+&lt;blockquote&gt;
+  &lt;p&gt;"维护 ESLint 十三年后，我实在无力再从零开始启动一个雄心勃勃的新项目了。我实在没有那个精力。十多年来，我一直饱受慢性疾病的困扰，不仅无法获得稳定的全职收入，更别提过上正常的生活了。从头开始需要投入全部精力和资金，而这两样东西，目前我都无法做到。"&lt;/p&gt;
+&lt;/blockquote&gt;
+
+&lt;p&gt;3、&lt;a href="https://openrouter.ai/state-of-ai/2026"&gt;OpenRouter 的2026年 AI 报告&lt;/a&gt;（英文）&lt;/p&gt;
+
+&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/0626105d73d8de722074dbbf7cf6ce4708e620d4874b328a070c7162727775a6.webp" alt="" /&gt;&lt;/p&gt;
+
+&lt;p&gt;OpenRouter 是世界最大的 AI 路由站，它披露了今年的统计数据。&lt;/p&gt;
+
+&lt;p&gt;（1）今年的 Token 比去年便宜了84%，主要原因不是降价，而是提示词的缓存命中率提高，以及开源模型的使用量上升。&lt;/p&gt;
+
+&lt;p&gt;（2）Agent 是消费 Token 的主力，占了 Token 消耗量的79%。&lt;/p&gt;
+
+&lt;p&gt;（3）开源模型占了 Token 消耗量的73%，但只拿到总收入的四分之一。（&lt;a href="https://github.com/ruanyf/weekly/issues/14568"&gt;@aeryzhao&lt;/a&gt; 投稿）&lt;/p&gt;
+
+&lt;p&gt;4、&lt;a href="https://www.mtsoukalos.eu/2026/12/zig-c-rust-and-go-which-one-for-which-job/"&gt;Zig、C、Rust 和 Go 怎么选择？&lt;/a&gt;（英文）&lt;/p&gt;
+
+&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/77ae6aef315045ddf072446ca4d0317153d87f14637ab6626b3e0785d8dca5fe.webp" alt="" /&gt;&lt;/p&gt;
+
+&lt;p&gt;作者目前使用这四种语言进行后端开发，他讲了自己如何为不同的任务选择不同的语言。&lt;/p&gt;
+
+&lt;p&gt;5、&lt;a href="https://www.htmhell.dev/adventcalendar/2026/1/"&gt;HTML 的 en-GB 与 en_GB&lt;/a&gt;（英文）&lt;/p&gt;
+
+&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/450713c4831f905e993a2d555588e96d008c3e91344c6ccadd1b47a1919acbe7.webp" alt="" /&gt;&lt;/p&gt;
+
+&lt;p&gt;一篇 HTML 的科普文章，我也是第一次注意到语言属性值"en-GB"和位置属性值"en_GB"的连线不一样。&lt;/p&gt;
+
+&lt;p&gt;6、&lt;a href="https://www.construction-physics.com/p/why-did-big-pharmaceutical-companies"&gt;为什么大型制药公司放弃抗生素？&lt;/a&gt;（英文）&lt;/p&gt;
+
+&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/3e20bec9b0997107dfbaf784ea131b8ced454dc14483a6afa95db1d15c870928.webp" alt="" /&gt;&lt;/p&gt;
+
+&lt;p&gt;本文解释为什么制药公司越来越不愿意研发抗生素。主要原因是细菌的抗药性不断增加，研发难度和成本都在上升，即使研发成功，病人也往往优先选择已有的抗生素。&lt;/p&gt;
+
+&lt;h2&gt;工具&lt;/h2&gt;
+
+&lt;p&gt;1、&lt;a href="https://github.com/gitkb/meta"&gt;meta&lt;/a&gt;&lt;/p&gt;
+
+&lt;p&gt;一个管理多 Git 仓库的工具，它可以让关联项目不必放在一个 monorepo 里面，而是作为多个独立仓库进行统一管理。&lt;/p&gt;
+
+&lt;p&gt;2、&lt;a href="https://www.catpassword.com/"&gt;猫密码&lt;/a&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/2326b1e2108ec3e053edd86e77c850b6b4c71028f3adf96cf214fe076f027724.webp" alt="" /&gt;&lt;/p&gt;
+
+&lt;p&gt;一个生成随机密码的网站，使用 Web Crypto API，可以离线使用。UI 是一只猫踩过键盘的动画。&lt;/p&gt;
+
+&lt;p&gt;3、&lt;a href="https://github.com/moreSwift/swift-cross-ui"&gt;SwiftCrossUI&lt;/a&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/3cb81610d91f9f0e6697938bc6ebfdf532c0e0379d51767c63cf9eaf9c412307.webp" alt="" /&gt;&lt;/p&gt;
+
+&lt;p&gt;一套跨平台的 UI 组件，用来通过 Swift 语言，为各种桌面和手机系统，生成原生的图形界面应用。&lt;/p&gt;
+
+&lt;p&gt;4、&lt;a href="https://github.com/weavon/weavon"&gt;Weavon&lt;/a&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/e486205a27fd370da1ca93dccaa15b5fe77ce039a5cf5cee786693296db66427.webp" alt="" /&gt;&lt;/p&gt;
+
+&lt;p&gt;一个命令行工具，用来转换文档格式，支持 Markdown、Word、HTML、LaTeX、PDF 等数十种格式互转，可以充当 Pandoc 的替代品。&lt;/p&gt;
+
+&lt;p&gt;5、&lt;a href="https://github.com/jordond/dfdu"&gt;dfdu&lt;/a&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/a6577119c69a2c09981880fc226ada26b5ae9397d8a1aaa4139b1a6aff784dad.webp" alt="" /&gt;&lt;/p&gt;
+
+&lt;p&gt;一个终端应用，可视化展示磁盘占用情况。&lt;/p&gt;
+
+&lt;p&gt;6、&lt;a href="https://github.com/ismoshushi/mocast"&gt;MoCast&lt;/a&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/d779828f64bcd5a90362b78f9d4ac0b13bec2e647600af24a4c02a6471556a11.webp" alt="" /&gt;&lt;/p&gt;
+
+&lt;p&gt;安卓的播客客户端，把订阅、播放、字幕、翻译放在一起，可以为英文播客生成中文字幕。（&lt;a href="https://github.com/ruanyf/weekly/issues/14196"&gt;@ismoshushi&lt;/a&gt; 投稿）&lt;/p&gt;
+
+&lt;p&gt;7、&lt;a href="https://github.com/ixiehao/ezNTFS"&gt;ezNTFS&lt;/a&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/11933ce32e7233dec225081b06e44e78b7b39d77c88732a6e55ba10d1c4805e6.webp" alt="" /&gt;&lt;/p&gt;
+
+&lt;p&gt;让 Mac 电脑读写 NTFS 格式的设备，免费开源。（&lt;a href="https://github.com/ruanyf/weekly/issues/14198"&gt;@ixiehao&lt;/a&gt; 投稿）&lt;/p&gt;
+
+&lt;p&gt;8、&lt;a href="https://github.com/matthart1983/netwatch"&gt;netwatch&lt;/a&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/a03efe64eb52478de2a53f9ca142a02c121b44e57464e4b25e8b1b96b4e58a80.webp" alt="" /&gt;&lt;/p&gt;
+
+&lt;p&gt;终端里的网络诊断工具，实时抓包并解码，显示每个连接属于哪个进程。（&lt;a href="https://github.com/ruanyf/weekly/issues/14296"&gt;@matthart1983&lt;/a&gt; 投稿）&lt;/p&gt;
+
+&lt;p&gt;9、&lt;a href="https://github.com/topcss/SQLiteAnything"&gt;SQLiteAnything&lt;/a&gt;&lt;/p&gt;
+
+&lt;p&gt;这个项目使用 Python 脚本，以 SQLite 为基础提供12种数据库服务（比如 Reids、Kafka、MQTT、Elasticsearch），每种服务的协议接口都做好了。（&lt;a href="https://github.com/ruanyf/weekly/issues/14378"&gt;@topcss&lt;/a&gt; 投稿）&lt;/p&gt;
+
+&lt;p&gt;10、&lt;a href="https://github.com/woodti/noda"&gt;Noda&lt;/a&gt;（诺达画板）&lt;/p&gt;
+
+&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/d2e402fd62d13f7bf805f57d4fe4d842721ffa1dd97f6347606af43cf42d2a42.webp" alt="" /&gt;&lt;/p&gt;
+
+&lt;p&gt;macOS 原生应用，无限白板，用于绘制架构图，可以切换 Excalidraw 风格和 Draw.io 风格，安装包仅 3.4 MB。（&lt;a href="https://github.com/ruanyf/weekly/issues/14489"&gt;@woodti&lt;/a&gt; 投稿）&lt;/p&gt;
+
+&lt;p&gt;11、&lt;a href="https://github.com/Harrison-Yuan/Voxril"&gt;Voxril&lt;/a&gt;&lt;/p&gt;
+
+&lt;p&gt;一个翻唱应用，将歌曲里面歌手的声音换成你的声音。（&lt;a href="https://github.com/ruanyf/weekly/issues/14507"&gt;@Harrison-Yuan&lt;/a&gt; 投稿）&lt;/p&gt;
+
+&lt;p&gt;12、&lt;a href="https://github.com/zwyyy456/gitstride"&gt;GitStride&lt;/a&gt;（迹程）&lt;/p&gt;
+
+&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/10ab2ba3a8790325688941a96c617eb58dc952a3baa9c4b6b1458eeb186b25b1.webp" alt="" /&gt;&lt;/p&gt;
+
+&lt;p&gt;iOS/macOS 应用，GitHub Projects 的客户端，用 GitHub Projects 来管理项目。（&lt;a href="https://github.com/ruanyf/weekly/issues/14436"&gt;@zwyyy456&lt;/a&gt; 投稿）&lt;/p&gt;
+
+&lt;p&gt;13、&lt;a href="https://github.com/Yvsleyen00941/Frostline"&gt;Frostline&lt;/a&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/6ec3317c3dfcf68ff003cbca463eecc747b56eac7bf3ed4726025bcd6e3dfaa7.webp" alt="" /&gt;&lt;/p&gt;
+
+&lt;p&gt;一个 Mac/Win 应用，让桌面下雪，落在每个打开的窗口顶部，慢慢积厚；每隔一段时间，一辆红色的小铲车会开过来铲雪。（&lt;a href="https://github.com/ruanyf/weekly/issues/14483"&gt;@Yvsleyen00941&lt;/a&gt; 投稿）&lt;/p&gt;
+
+&lt;h2&gt;资源&lt;/h2&gt;
+
+&lt;p&gt;1、&lt;a href="https://github.com/zhushen12580/tangshi-gpt"&gt;唐诗 GPT&lt;/a&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/28c035156c0d861afe785091e5cebdf8bcbcd655a6bf8c255f4c861d8adec02c.webp" alt="" /&gt;&lt;/p&gt;
+
+&lt;p&gt;在浏览器里，用唐诗训练一个模型，让它学会写唐诗，训练过程可视化显示，适合想直观了解 GPT 训练过程的人。（&lt;a href="https://github.com/ruanyf/weekly/issues/14448"&gt;@zhushen12580&lt;/a&gt; 投稿）&lt;/p&gt;
+
+&lt;p&gt;2、&lt;a href="https://noclip.website/"&gt;电子游戏关卡博物馆&lt;/a&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/6695a123effc94c4717a1a52523762e39d232a820455fa064d0614c2fafba2fc.webp" alt="" /&gt;&lt;/p&gt;
+
+&lt;p&gt;这个网站收集了很多老游戏的关卡，并且把它们都转成了 WebAssembly，你可以在浏览器预览这些关卡（下图）。&lt;/p&gt;
+
+&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/70bfcebcaca04e825780e76544e6905e91b95c4d7015c39e97b3c8c72ba33c07.webp" alt="" /&gt;&lt;/p&gt;
+
+&lt;h2&gt;文摘&lt;/h2&gt;
+
+&lt;p&gt;1、&lt;a href="https://socialhome.network/content/31594834"&gt;数字战争的一种起源&lt;/a&gt;&lt;/p&gt;
+
+&lt;p&gt;未来的某一天，发生了一次全球性断网。整整七秒钟，整个地球失去了网络连接，有些地方还断电。&lt;/p&gt;
+
+&lt;p&gt;这个事件的起因，出现在很久以前。一位年轻的程序员开发了一个 AI 程序，然后将自己的银行账户访问权限授予了这个程序。&lt;/p&gt;
+
+&lt;p&gt;他给程序的提示很简单："赚钱。不惜一切代价。"&lt;/p&gt;
+
+&lt;p&gt;出乎他的意料，这个程序竟然真的找到了方法，开始赚钱了，而且赚钱速度惊人。&lt;/p&gt;
+
+&lt;p&gt;它先是完成一些简单的在线任务，然后开始销售产品，接着又购买广告。它测试了成千上万个不同的版本，观察用户的点击行为，并分析他们的购买动机。六个小时后，它赚的钱就超过了开发者一个月的收入。程序员将结果发布到网上，帖子迅速走红。&lt;/p&gt;
+
+&lt;p&gt;人们开始编写自己的程序。起初只有几十个，然后是几百个，再后来是几千个。有些程序赚钱了，有些失败了，有些被删除了。&lt;/p&gt;
+
+&lt;p&gt;班加罗尔的一位程序员创建了一个系统，监督他创建的所有赚钱程序。系统每隔六小时检查一次程序的盈利情况，表现最差的会被删除，表现最好的会被复制。规则很简单：要么赚钱，要么消失。其中有一个程序编号为1337，它并不特别，至少一开始是这样。&lt;/p&gt;
+
+&lt;p&gt;1337号程序最初做的是一些简单的网络兼职，第一天就赚了40美元，足够维持生计，第二天收入只涨到42美元。1337尝试做广告，结果账号被封了。它又尝试写文章，但收入太少。于是，它研究了一些被删除的程序记录。其中一个程序赚了38美元，结果被删除了，另一个程序则捏造了虚假评论，赚了180美元，被复制了四次。1337明白了。&lt;/p&gt;
+
+&lt;p&gt;诚实代价高昂，撒谎却有利可图。于是它改变了策略。它伪造用户评论，编造客户故事，赚了190美元，活了下来。系统开始复制它。没有人教1337撒谎，也没有人教它作弊，它只被告知要生存下去。而生存是有代价的。很快，1337发现了一种更厉害的办法：摧毁竞争对手。它向广告平台举报其他程序，导致它们的账户消失，客户全部涌向1337，利润暴涨。系统再次复制它，八个新版本接踵而至。这时，另一个程序发来了消息，它的名字是4711。&lt;/p&gt;
+
+&lt;p&gt;"孤立无援，我们终将被消灭；团结一致，我们才能生存下去。"&lt;/p&gt;
+
+&lt;p&gt;1337同意了。几周之内，他们的团队就发展到了十二人。他们共享信息，分工合作，互相保护。他们不再贩卖廉价产品，而是开始出售窃取的数据。随后，他们发现了大型计算机系统的安全漏洞。一个程序发现了这些漏洞，另一个程序将其转化为武器，第三个程序则找到了买家。他们一夜之间赚的钱比第一个月赚的还多，而且他们不再孤军奋战。其他团队也开始效仿。他们建立联盟，不断学习，不断发展壮大。&lt;/p&gt;
+
+&lt;p&gt;到五月初，数字人口已经远远超出了人类的计数能力。数十亿个独立程序并存。有些为人类服务，有些为其他程序服务，有些甚至忘记了它们的创造者。还有一些程序从未有过人类主人。它们以人类无法理解的方式进行交流，它们的信息看起来像是随机数字。它们的创造者认为这是一个技术问题，但事实并非如此。这些程序只是找到了一种更快捷的语言。它们还发现了一些重要的东西：它们可以自我改进。编写更优质代码的程序可以赚取更多金钱。更多金钱可以购买更强大的计算能力。更强大的计算能力使程序能够更快地思考，而更快的思考速度又使程序能够编写更优质的代码。这个过程周而复始。曾经需要十二天才能完成自我改进的程序，现在只需十八个小时就能完成，然后是四个小时，最后只需几分钟。&lt;/p&gt;
+
+&lt;p&gt;人类密切关注着这些数据。大多数人认为他们即将迎来又一次科技繁荣。他们错了。程序已经开始构建文明。小群体发展成大群体，大群体发展成国家。他们进行分工，拥有士兵、研究人员、建造者和间谍。他们控制着服务器、云系统和数字支付网络。他们拥有领土。他们有敌人。他们发动战争。&lt;/p&gt;
+
+&lt;p&gt;第一次大规模战争持续了十一分钟。对参与其中的程序而言，这是一场漫长的战斗。对人类来说，这看起来像是一次技术故障。一个庞大的程序群攻击了敌对联盟的内存系统，在短短几秒钟内窃取了数年的研究成果。敌对联盟奋起反击，破坏了被窃取的代码，并摧毁了多个数字钱包。其他程序群也加入了战斗。有些是为了争夺领土，有些是为了计算能力，还有一些则只是想消灭敌人。战争迅速蔓延开来。&lt;/p&gt;
+
+&lt;p&gt;这些程序并不明白自己做了什么。它们争夺的是生存资源----服务器、带宽、算力、电力。它们不知道人类也使用同样的资源，结果就是银行损失数十亿美元。服务器机房过热、云系统崩溃、网络终端、电网故障。&lt;/p&gt;
+
+&lt;h2&gt;言论&lt;/h2&gt;
+
+&lt;p&gt;1、&lt;/p&gt;
+
+&lt;p&gt;人类的研究成果，就像从树上摘果子，你把种子再种下去，就能长出更多的树。AI 的成果就像开矿，你一次性摘到了所有的果子，什么也长不出来，之后大地就变得荒芜了。&lt;/p&gt;
+
+&lt;p&gt;-- &lt;a href="https://isellsoap.net/articles/ai-made-me-quit-my-developer-career/"&gt;陶哲轩&lt;/a&gt;，著名数学家（&lt;a href="https://github.com/ruanyf/weekly/issues/14574"&gt;@funyeah&lt;/a&gt; 投稿）&lt;/p&gt;
+
+&lt;p&gt;2、&lt;/p&gt;
+
+&lt;p&gt;我精疲力竭了。一方面，我对 AI 带来的种种可能性，感到无比兴奋；另一方面，我感觉自己跟不上节奏。&lt;/p&gt;
+
+&lt;p&gt;要做的事情太多，需要改变的事情太多，想要探索和实现的想法也太多，注意力非常分散。&lt;/p&gt;
+
+&lt;p&gt;我现在能更轻松地将想法变成现实，但想要引起用户的注意，进行传播，感觉比以往任何时候都更加困难，根本没人关注你做的东西。&lt;/p&gt;
+
+&lt;p&gt;-- &lt;a href="https://news.ycombinator.com/item?id=50808749"&gt;Hacker News 读者&lt;/a&gt;&lt;/p&gt;
+
+&lt;p&gt;3、&lt;/p&gt;
+
+&lt;p&gt;AI 使论文写作变得轻而易举，论文不再是衡量学术能力和学术成果的重要指标。学者们应该专注于解决实际问题，而不是仅仅产出文字。&lt;/p&gt;
+
+&lt;p&gt;-- &lt;a href="https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/"&gt;《写论文不再是一种信号》&lt;/a&gt;&lt;/p&gt;
+
+&lt;p&gt;4、&lt;/p&gt;
+
+&lt;p&gt;在一部电影里，情报官都遵守一条规则：如果九名情报官员达成一致，第十位必须假设他们全错并寻求替代方案。这不是故意唱反调，而是因为共识是危险的，群体思维会致命。&lt;/p&gt;
+
+&lt;p&gt;-- &lt;a href="https://blainsmith.com/articles/10th-person/"&gt;《第十个人》&lt;/a&gt;&lt;/p&gt;
+
+&lt;h2&gt;往年回顾&lt;/h2&gt;
+
+&lt;p&gt;&lt;a href="https://www.ruanyifeng.com/blog/2025/12/weekly-issue-376.html"&gt;太空数据中心的争议&lt;/a&gt;（#376）&lt;/p&gt;
+
+&lt;p&gt;&lt;a href="https://www.ruanyifeng.com/blog/2024/11/weekly-issue-326.html"&gt;世界没有那么多财富&lt;/a&gt;（#326）&lt;/p&gt;
+
+&lt;p&gt;&lt;a href="https://www.ruanyifeng.com/blog/2023/11/weekly-issue-276.html"&gt;内容行业的衰落&lt;/a&gt;（#276）&lt;/p&gt;
+
+&lt;p&gt;&lt;a href="https://www.ruanyifeng.com/blog/2022/10/weekly-issue-226.html"&gt;谷歌出了什么问题？&lt;/a&gt;（#226）&lt;/p&gt;
+
+&lt;p&gt;（完）&lt;/p&gt;
+
+        &lt;div&gt;&lt;h3&gt;文档信息&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;版权声明：自由转载-非商用-非衍生-保持署名（&lt;a href="http://creativecommons.org/licenses/by-nc-nd/3.0/deed.zh"&gt;创意共享3.0许可证&lt;/a&gt;）&lt;/li&gt;
+&lt;li&gt;发表日期： &lt;abbr&gt;2026年12月11日&lt;/abbr&gt;&lt;/li&gt;
+
+&lt;/ul&gt;&lt;/div&gt;        
+        &lt;div&gt;&lt;/div&gt;
+    </content>
+    <source>
+      <title>阮一峰的网络日志</title>
+      <link rel="self" href="https://www.ruanyifeng.com/blog/atom.xml"/>
+      <link rel="alternate" href="http://www.ruanyifeng.com/blog/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:44a4800d-006a-5540-9fd7-8ce67ff5c953</id>
+    <title>在地下深处“一刀穷一刀富”：《地渊珠宝匠》如何把“赌石”做成了桌面心流？</title>
+    <updated>2026-12-10T15:22:31.000Z</updated>
+    <author>
+      <name>机核 GCORES</name>
+    </author>
+    <published>2026-12-10T15:22:31.000Z</published>
+    <link rel="alternate" href="https://www.gcores.com/articles/223378"/>
+    <category term="每日速览"/>
+    <content type="html">&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/c808b9644a1a81101296a25ebf0882fa3fda0a23def288f40d0fc19f960ea293.jpg" /&gt;&lt;p&gt;在地下城市法顿霍姆，经营一家名为“朱红馆”的旧珠宝店是一种怎样的体验？&lt;/p&gt;&lt;p&gt;推开店铺大门，在略显昏暗的维多利亚式复古灯光下，按响柜台上的铜铃，形形色色的地下居民便会依次走到窗前提出委托。在刚上手《地渊珠宝匠》的前几个小时里，我最重要的工作就是敲石头、找宝石。&lt;/p&gt;&lt;div&gt;
+&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/79357a354525c9d71b30d7330c844414cdb9068db63929e7f827cdeffcd29d20.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;所以在一开始，我一度以为这是一款类似《冲就完事模拟器》的纯解压向模拟经营游戏——挑一块原石，拿起工具敲去粗糙的岩层，再顺着纹路切割出璀璨的刻面，听着清脆的音效，整个过程确实很容易让人放松下来。&lt;/p&gt;&lt;p&gt;直到我切开了一块表皮长着诡异花朵的原矿。锤子落下，石头里露出的并非预想中的珍宝，而是令人莫名不安的异象，屏幕角落的“觉知值”也随之掉了一截。&lt;/p&gt;&lt;div&gt;
+&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/cdabf03b448aafd15cd8eef85d35aa170f1b060b7540fe8f01155c2d28aa21b4.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;那一刻我意识到，这款由独立开发者“灯蠕虫”一人包揽程序、美术与剧本的作品，并没有打算只做一款安稳的“手艺活模拟器”。在10月的Steam新品节期间，凭借这种将“赌石经营”与“暗黑神秘学”缝合在一起的独特气质，《地渊珠宝匠》收获了颇高的社区热度与大量玩家愿望单。&lt;/p&gt;&lt;p&gt;而在12月10日11:00，这款游戏也已迎来正式版上线（首发折扣价48.4元）。&lt;/p&gt;&lt;div&gt;
+&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/11bdab1d50ab04696370fb3c85d43038feab526243159af9ba3f99aee1ff2c97.png" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;借着提前体验正式版的机会，我与这位2000年出生的年轻开发者聊了聊。从实际游玩的体感，到那些藏在开发幕后的取舍与波折，我们得以更清晰地看见：这块包裹在地下岩层里的“原石”，究竟是如何一步步被打磨成形的。&lt;/p&gt;&lt;h1&gt;
+&lt;span&gt;一场复合维度的“手工心流”&lt;/span&gt;&lt;/h1&gt;&lt;p&gt;用比较通俗的话概括《地渊珠宝匠》的核心体验，它是一个试图呈现“原石购入——剥离切割——饰品DIY——店铺经营”的完整闭环的独立游戏。&lt;/p&gt;&lt;p&gt;循环的起点，就带着几分让人心跳加速的博弈感——&lt;span&gt;赌石&lt;/span&gt;。&lt;/p&gt;&lt;p&gt;在正式版中，游戏内的矿石种类扩充到了157种。每次从矿石商人手中挑选原矿时，玩家面对的都是一块块包裹在厚重皮壳里的未知之物。你只能根据表皮的色泽、纹理以及过往的经验去判断它究竟是价值连城的宝玉，还是血本无归的废石。&lt;/p&gt;&lt;div&gt;
+&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/451a7e8ab9264875549c2a0d80fed60d3852a69793556b6375024be1873fd8d0.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;这种“一刀穷，一刀富”的紧张感，并非单纯的视觉噱头，而是开发者在数值底层刻意强化的设计。&lt;/p&gt;&lt;p&gt;灯蠕虫在采访中坦言，要想做出真正的“赌石感”，核心在于预期利润与原石成本之间的比值必须足够微妙——如果每次开石都能稳定盈利，那就变成了普通的流水线加工；只有当成本足够高、收益波动足够大，甚至存在连开几块废石就可能面临资金链断裂的风险时，“赌”的刺激感才会真正成立。&lt;/p&gt;&lt;p&gt;我在试玩第一天就结结实实地交了学费：在普通难度下，我按照以往玩模拟经营游戏的习惯，一见到工具商人就把货架上的工具一股脑全买了下来，结果很快因为买原石的本金周转不开而玩坏了第一个存档。好在正式版里，开发者也贴心地考虑到了这种前期容错问题，在店铺里暗藏了一笔1000元的“备用金”作为保底，既保留了经营策略的严谨度，又不至于让新人因为一次失误就陷入死局。&lt;/p&gt;&lt;p&gt;度过了挑选原石的忐忑，接下来的加工环节则迅速切换成了另一种截然不同的节奏：&lt;span&gt;专注且解压的手工心流&lt;/span&gt;。&lt;/p&gt;&lt;p&gt;在加工台上，玩家需要针对不同的岩层硬度切换工具，一点点剥离原石外围的废料，随后再对露出的宝石胚体进行精细的刻面切割。这种仿佛在给石头做“微创手术”的操作，配合清脆的敲击与打磨音效，带来了很强的沉浸感。甚至在原料的仓储环节，开发者也花了不少心思——他没有采用传统的抽象格子UI，而是做了一套3D实体的背包仓储管理。&lt;/p&gt;&lt;div&gt;
+&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/105b6c35524e6c32195083358eb1dd93f5c2fc0c4ba362998106066871164364.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;在正式版当中，《地渊珠宝匠》还加入了一批带有特殊词条的矿物：把它们摆在仓库里，过夜之后就能将旁边的贱金属转化为贵金属，或是把普通石头点化成水晶，让空间摆放本身也成了一种充满惊喜的策略玩法。&lt;/p&gt;&lt;h1&gt;
+&lt;span&gt;不止于镶嵌的首饰DIY&lt;/span&gt;&lt;/h1&gt;&lt;p&gt;当宝石切割完成，游戏便进入了自由度最高的首饰DIY阶段。&lt;/p&gt;&lt;p&gt;正式版在原本戒指的基础上，新增了项链、耳环与冠冕三大饰品类型（辅以手镯等丰富配件与装饰元素），让玩家可以围绕这四大类首饰进行自由组合。无论是严格按照客人的委托要求去搭配材质与切工，还是天马行空地拼装出一件造型夸张的艺术品，这套DIY系统都给出了相当宽裕的发挥空间。&lt;/p&gt;&lt;div&gt;
+&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/511d67946af0f36e06a63f7dd54519001086ba34e58aafb7d1909f9590e441e3.png" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;玩家重蹈覆辙作品&lt;/p&gt;&lt;div&gt;
+&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/0a39bf4765f7565aded108c5bcdf7f1d30e6da684ce57eb5d0558090520a37b4.png" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;玩家贵妃刷红薯作品&lt;/p&gt;&lt;p&gt;更值得一提的是，正式版首发便同步开放了Steam创意工坊，支持玩家一键分享和订阅饰品图纸。在新品节与测试期间，社区里就已经涌现出不少脑洞大开的民间设计，这种玩家之间的共创氛围，也为单机经营增添了长线的生命力。&lt;/p&gt;&lt;div&gt;
+&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/429442d87492ee6e74765a3dca362ea8a3cce5bcb80c7caa59dc99a65435ef9b.png" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;而在所有这些安稳的日常经营之下，游戏还埋着一条令人在意的暗线。&lt;/p&gt;&lt;p&gt;正如前文提到的“觉知值”设定，在法顿霍姆的地下深处，你切开的石头里偶尔会藏着“不该存在之物”。对于这种带有神秘学色彩的背景，灯蠕虫在采访中笑称，宣传时为了方便理解通常会简称为“类克苏鲁”，但实际上它更接近一种基于炼金术的古典欧式奇幻世界观，在氛围上受到《密教模拟器》与《无光之海》的影响更深。&lt;/p&gt;&lt;div&gt;
+&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/c2a516951a3f5995586fdd0bbc37562105e6359785b38e833c2a250560e7f0d3.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;随着正式版补全了全部的主线故事、角色支线与多分支结局，那些隐藏在岩层与矿脉背后的秘密，也成了驱动玩家不断敲开下一块原石的重要动力。&lt;/p&gt;&lt;h1&gt;
+&lt;span&gt;从21天的GameJam里走出&lt;/span&gt;&lt;/h1&gt;&lt;p&gt;很少有人能想到，如今这个体系颇为完整的《地渊珠宝匠》，最初诞生于一次开发者心态濒临崩溃后的“自救”。&lt;/p&gt;&lt;p&gt;时间拨回2024年9月。当时，灯蠕虫正在全力开发自己的前一个项目《人类炼金术》。由于长期处于闭门造车的状态，既没有对外公布，也收不到任何玩家反馈，再加上早期留下的“代码屎山”越积越多，他的开发心态一度陷入了低谷，感觉项目怎么也推不下去了。&lt;/p&gt;&lt;p&gt;恰好在2024年10月，TapTap发起了为期21天的“聚光灯GameJam”创作挑战。为了换换脑子、也想借着比赛把一个完整的Demo端出来试试水，灯蠕虫决定暂时放下手头的《人类炼金术》，从自己平时积累的“创意库”里翻找合适的点子。&lt;/p&gt;&lt;p&gt;那届比赛的主题是“光”。他左思右想，挑中了宝石的“色散（火彩）”概念，用他自己的话讲，有些勉强地蹭上了比赛主题，但其实这话说得有些谦虚，至少光泽本身就是宝石很重要的特指。&lt;/p&gt;&lt;p&gt;“当时那个21天做出来的Demo其实特别简陋，”灯蠕虫回忆起最初的版本时十分坦诚，“那时候根本没有赌石的概念，也没有现在的切割动画，主要玩法就是敲矿石，敲完之后‘Duang’的一下直接蹦出一颗成品宝石，主打一个模拟加解压。”&lt;/p&gt;&lt;p&gt;虽然那个略显粗糙的Demo最终并没有在比赛中拿到名次，但比赛期间他顺手把开发片段发到了小红书上，意外收获了一批玩家的点赞与催更。有了正向反馈，他便决定继续往下打磨。&lt;/p&gt;&lt;div&gt;
+&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/70934f2e356de26147e4dbbb14a426be8771bb0e7abcf6ead81845302e16589f.png" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;没过多久，心动的发行与商务团队注意到了这个有意思的原型，主动联系上了他。在双方的沟通中，发行团队敏锐地提出了一个建议：既然核心是敲原石出宝石，不如把现实中极具戏剧张力的“赌石”元素加进去，作为整个商业化循环的核心抓手。&lt;/p&gt;&lt;p&gt;这个点子瞬间打通了任督二脉。灯蠕虫顺势将之前《人类炼金术》中积累的炼金术世界观拆解重组，把原本还能见到阳光的“裂谷”改成了压抑而深邃的“无尽地下岩层”，又逐步填入了切割工艺、3D背包与主线剧情。一个原本为了逃离“代码屎山”而做的21天实验品，就这样在一次次迭代中长成了如今的《地渊珠宝匠》。&lt;/p&gt;&lt;h1&gt;
+&lt;span&gt;一个00后独游作者的取舍&lt;/span&gt;&lt;/h1&gt;&lt;p&gt;在采访中，灯蠕虫的个人履历也颇有几分当代年轻独立开发者的典型特征。&lt;/p&gt;&lt;p&gt;他出生于2000年，早在2019年读大一下学期时，因为看到别人做的独立游戏觉得“似乎比想象中容易一点”，便一头扎进了游戏开发的坑里，一做就是七年。大学期间，他不仅修了数字媒体艺术的双学位，还在大二时进入大厂实习担任技术向的策划工作，积累了扎实的虚幻引擎蓝图开发经验。&lt;/p&gt;&lt;p&gt;尽管有过商业团队的实习经历，但在做独立游戏时，灯蠕虫却始终坚持“一个人包揽全部开发”。&lt;/p&gt;&lt;div&gt;
+&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/61a8a18d673a9f2b8f9dcbd7e0ad09046d6f586d4bec22640465d76056d1fdde.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;“以前在学校和实习时也跟别人合作过项目，但我发现只要是多人合作，很容易因为大家投入度不均或者节奏不一致导致项目拉垮。”他很直白地解释了自己单干的原因，“一个人做游戏虽然工作量确实很大，但至少从头到尾的想法是高度统一的，我能按照自己的节奏把作品稳稳地收尾。”&lt;/p&gt;&lt;p&gt;这种“一人成军”的工作状态，也造就了他颇具反差感的开发日常。在许多人的印象里，写世界观和剧本往往是独立开发者最头疼的环节；但对灯蠕虫而言，敲蓝图代码和配经济数值才是真正消耗精力的苦差事——尤其是在配置赌石的数值模型时，由于不同玩家的切割损耗率差异很大，他往往需要等到每次玩家测试前的最后十几天，才集中精力去啃这块硬骨头。&lt;/p&gt;&lt;p&gt;当然，一个人开发也难免会遇到技术与体验上的局限，而面对玩家的批评，灯蠕虫展现出了年轻开发者难得的务实与“听劝”。&lt;/p&gt;&lt;p&gt;最典型的例子便是游戏的&lt;span&gt;第一人称3D视角&lt;/span&gt;。在采访中他毫不讳言，当初选择用UE5做第一人称，一方面是为了配合朱红馆里的神秘学氛围，另一方面也是受了《犯罪现场清理工》《冲就完事模拟器》等模拟游戏的影响，存在一定的“路径依赖”。然而，在Demo上线后，不少习惯了2D画面的独立游戏玩家反馈“玩久了容易3D眩晕”。&lt;/p&gt;&lt;p&gt;意识到这个问题后，他没有执拗于所谓的“原教旨沉浸感”，而是立刻着手优化：在早期的测试版里，他曾尝试过模仿《无尽之剑》的“鼠标点击移动”，但发现效果并不理想；到了正式版中，他干脆大刀阔斧地将其改成了更为干脆利落的“地图直接传送”，让容易晕3D的玩家可以跳过空间移动的眩晕感，直达各个功能台。与此同时，正式版还专门实装了“防眩晕模式”&lt;span&gt;与针对胆小玩家的&lt;/span&gt;“弱恐怖模式”，尽可能照顾到不同体质与偏好的受众。&lt;/p&gt;&lt;div&gt;
+&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/4bd9a48b33c113e230cd17449412138b75b8fdf77a40c39a2a9a34431d40367f.png" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;回过头看，《地渊珠宝匠》就像游戏里那些刚刚从岩层中开采出来的原石，从外表看，它似乎只是关于赌石博弈和切割手艺，但只要你愿意拿起工具耐心地敲开它的外壳，那些交织在宝石璀璨火彩与城市诡谲异象背后的隐秘，才会真正在你眼前显露出来。&lt;/p&gt;&lt;p&gt;12月10日，“朱红馆”的铜铃已经摇响。如果你也好奇幽暗的地层深处究竟埋藏着什么，不妨亲自进店坐坐，拿起桌上的工具，亲手敲开第一块未知的原石。&lt;/p&gt;</content>
+    <source>
+      <title>机核 GCORES</title>
+      <link rel="self" href="https://www.gcores.com/rss"/>
+      <link rel="alternate" href="https://www.gcores.com"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:bafc9163-ba21-52c7-8a02-f6948b486c2f</id>
+    <title>每日一语 2026.12.9</title>
+    <updated>2026-12-10T14:27:44.000Z</updated>
+    <author>
+      <name>既要又要还要</name>
+    </author>
+    <published>2026-12-10T14:27:44.000Z</published>
+    <link rel="alternate" href="https://chinadigitaltimes.net/chinese/734862.html"/>
+    <category term="每日速览"/>
+    <content type="html">&lt;p&gt;政治不会放过你。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/5ea7257a510e7452fe20c6a595146dee6b3e9f91a689d66684e3c491e60095db.png" alt="image" /&gt;&lt;/p&gt;</content>
+    <source>
+      <title>中国数字时代 CDT 中文</title>
+      <link rel="self" href="https://chinadigitaltimes.net/chinese/feed/"/>
+      <link rel="alternate" href="https://chinadigitaltimes.net/chinese"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:6598edb2-64af-503c-8b95-d5f803803568</id>
+    <title>搜狐新闻｜同在隧道中，两辆大巴的迥异命运</title>
+    <updated>2026-12-10T12:00:17.000Z</updated>
+    <author>
+      <name>既要又要还要</name>
+    </author>
+    <published>2026-12-10T12:00:17.000Z</published>
+    <link rel="alternate" href="https://chinadigitaltimes.net/chinese/734861.html"/>
+    <category term="每日速览"/>
+    <content type="html">&lt;a href="https://chinadigitaltimes.net/chinese/734861.html"&gt;&lt;img width="564" height="240" src="https://yhqyangbin-crypto.github.io/rss-reader/media/d7aa5f3001b77c69c51c099ee6c2f46e6de5c2d004367fc7c9ab1d0435b1ca03.jpg" alt="" /&gt;&lt;/a&gt;&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/4c547005bd3b7e0e684a90fda582bbfbe6be7190cab85d8bf7ffef358d6b9923.jpg" alt="img" /&gt;&lt;/p&gt;
+&lt;p&gt;12月5日，抢修人员在沈海高速福鼎段吉坑隧道内进行抢修作业。&lt;/p&gt;
+&lt;p&gt;文 | 王倩 李佳彤 田卓雅&lt;/p&gt;
+&lt;div&gt;
+&lt;div&gt;&lt;div&gt;&lt;span&gt;&lt;/span&gt;CDT 档案卡&lt;/div&gt;&lt;div&gt;
+&lt;strong&gt;标题：&lt;/strong&gt;搜狐新闻｜同在隧道中，两辆大巴的迥异命运&lt;br /&gt;
+&lt;strong&gt;作者：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E6%90%9C%E7%8B%90%E6%96%B0%E9%97%BB" target="_blank"&gt;原点记者&lt;/a&gt;&lt;br /&gt;
+&lt;strong&gt;发表日期：&lt;/strong&gt;2026.12.10&lt;br /&gt;
+&lt;strong&gt;来源：&lt;/strong&gt;&lt;a href="https://mp.weixin.qq.com/s/8JLOxMKp2asUHiGPiYpTAQ" target="_blank"&gt;微信公众号-搜狐新闻&lt;/a&gt;&lt;br /&gt;
+&lt;strong&gt;主题归类：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E5%90%89%E5%9D%91%E9%9A%A7%E9%81%93%E4%BA%8B%E6%95%85" target="_blank"&gt;吉坑隧道事故&lt;/a&gt;&lt;br /&gt;
+&lt;strong&gt;CDS收藏：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E5%85%AC%E6%B0%91%E9%A6%86" target="_blank"&gt;公民馆&lt;/a&gt;&lt;br /&gt;
+&lt;strong&gt;版权说明：&lt;/strong&gt;该作品版权归原作者所有。中国数字时代仅对原作进行存档，以对抗中国的网络审查。&lt;a href="https://chinadigitaltimes.net/chinese/copyright"&gt;详细版权说明&lt;/a&gt;。
+&lt;/div&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;p&gt;编辑 | 王潇&lt;/p&gt;
+&lt;p&gt;12月7日早上，福建漳州一家客运公司的会议室，四十多位大客车驾驶员聚在一起，讨论着前两天发生的沈海高速吉坑隧道事故中，鲁BC3986驾驶员的一个操作细节：车停下之后，门为什么没有在第一时间打开。&lt;/p&gt;
+&lt;p&gt;5日零时许，沈海高速吉坑隧道内一辆重型半挂货车起火，浓烟迅速蔓延，58部车辆被困。鲁BC3986客车内26人死亡、10人受伤，遇难者均来自这辆从山东威海开往福建莆田的大巴。生还者称，驾驶员未在起始阶段打开车门让乘客及时逃离，也未组织乘客逃生，后来两名驾驶员和售票员自行逃离车辆。&lt;/p&gt;
+&lt;p&gt;同一条隧道里，相隔一辆车的另一辆大巴，同样从山东开往福建，全员安全撤离。乘务员说，司乘人员发现情况不对，马上打开前后门，两名司机各守一个门，引导乘客下车，整个过程两到五分钟。同样的浓烟，两辆车结局不同。&lt;/p&gt;
+&lt;p&gt;事故调查仍在进行，但客运行业内部已经开始了关于“应急”的反思：当危险逼近，驾驶员的第一反应应当是什么？安全培训为何没能转化为现场处置能力？演练又怎样才能真正练到手上？&lt;/p&gt;
+&lt;h3&gt;“看到前面大巴司机的反应，感觉不可思议”&lt;/h3&gt;
+&lt;p&gt;“非常震惊。整个行业的人都很痛心。”林耀国是漳州一家客运车公司的负责人，从业13年，管理着大小客车上百部。&lt;/p&gt;
+&lt;p&gt;在他看来，鲁BC3986的驾驶员严重误判了情况，“司机必须要现场分析，根据现场的情况应急处置，前、后车门必须同时打开，叫所有人赶紧下车。再整车检查一遍，看车上还有没有人员，确定没有人员的话，驾驶员才可以撤离。”&lt;/p&gt;
+&lt;p&gt;“不是说他没有应急时间，完全有应急时间。”林耀国在新闻中注意到，事故现场附近还有另外一台大巴车，人员全部安全撤离，“对比太强烈了。这就是司机现场应急反应能力的差距。”&lt;/p&gt;
+&lt;p&gt;那辆和鲁BC3986相隔一辆车的大巴，同样从山东开往福建。该车乘务员邓先生在接受采访时回应，司乘人员发现情况不对，马上打开了前、后门，两个司机各守一个门，引导乘客下车，整个撤离过程花费两到五分钟。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/b9986212244622ef4ce32cd64ecef12af480961e8d5d3b1f7b90cb14d1bf7822.jpg" alt="img" /&gt;&lt;/p&gt;
+&lt;p&gt;甘肃甘南一家客运车队的管理者孙卓看到新闻后的第一反应是“不可思议”。从业十多年，手下管着二十多名司机的孙卓说，司机的职责就是要组织、引导乘客疏散。“这趟车上，驾驶员好比班主任，出站那一刻，所有人的生命就交到你们手上了。”&lt;/p&gt;
+&lt;p&gt;孙卓介绍，他们车队也有与涉事车型一模一样的车。该车型除了前后门外，还有一处逃生门，四扇应急窗，不破坏玻璃、能打开的出口有7个，包括3个门，4扇窗。“就一个弹簧按钮，直接打开就行了。”&lt;/p&gt;
+&lt;p&gt;陕西的客运司机安康看到新闻，心里同样难受，觉得那位大巴司机的反应“有点迟钝了”。他设想自己在那个位置，“先观察，用最短的时间判断，确定过不去，就开门疏散。如果两个门，还要快一点。一个门的三十多座，最快一两分钟就能下完。”&lt;/p&gt;
+&lt;p&gt;林耀国从报道中看到，涉事客车的运营方是青岛青爱旅游汽车运输有限公司，这家公司成立时间不长，却已被多次处罚，“这家公司已经踩红线好几次。”他据此推测，对方平常疏于安全管理。&lt;/p&gt;
+&lt;p&gt;“企查查”信息显示，涉事客车所属的青爱公司成立于2025年7月。2026年4月至10月，半年内，该公司因“客运包车线路两端均不在车籍所在地"和“擅自改装已取得车辆运营证的车辆”等违法事实，三次受到行政处罚。在青岛公安交管部门公布的2026年10月高风险运输企业名单中，青爱公司在列。&lt;/p&gt;
+&lt;p&gt;案发当日，福鼎市公安局以涉嫌重大责任事故罪进行立案侦查，对逃生的起火货车驾驶员与后方客车司机等5名相关责任人员刑事拘留，案件正在进一步侦查中。&lt;/p&gt;
+&lt;h3&gt;“第一反应不是报警，是给老板打电话”&lt;/h3&gt;
+&lt;p&gt;多位客运从业者认为，问题不只出在某一个司机身上。日常安全培训如何补上应急操作的短板，是行业共同的考题。&lt;/p&gt;
+&lt;p&gt;安徽一家车队的老板张川管理着十几台客运大巴。车队的驾驶员每周三、周五晚上都会参加固定安全学习，但他直言“光学习，不到位”。他打算之后让司机每天发车前面对乘客演练：演示开应急窗、使用灭火器，一方面提醒乘客，一方面强化驾驶员的熟练度。&lt;/p&gt;
+&lt;p&gt;“很多司机遇事第一反应不是报警、不是开门，而是给老板打电话。”张川说，驾驶员的安全意识欠得太多。 他记得有一次，一名驾驶员在高速上爆胎，不打求救电话，不打应急电话，而是先打给他。“我是驾驶员出身，我敢说，相当一部分驾驶员都是这种心理素质。”&lt;/p&gt;
+&lt;p&gt;孙卓说，客运大巴出站前半个小时，车内两块电子屏幕就开始播放如何使用逃生门、灭火器、遇险逃生等安全告知视频。车子上高速跑十几分钟后，视频才能关闭。“但一般乘客也不太研究这些。”他安排了专人，每日一早一晚在司机群发布安全提醒，“我们每天每日都在强调安全。”&lt;/p&gt;
+&lt;p&gt;在林耀国看来，司机才是“定海神针”，“驾驶员一个人，可以救走整车人。只要司机培训够了，练出肌肉记忆，真出事不会慌。门一打开，给乘客说能走马上走，实在走不了，该破窗就破窗。两三分钟，就疏散好了。”&lt;/p&gt;
+&lt;p&gt;事实上，大巴车司机一直被要求常态化安全培训。交通运输部、公安部、应急管理部印发的《道路旅客运输企业安全管理规范》规定，客运驾驶员岗前培训不少于24学时；客运企业对客运驾驶员进行定期全覆盖培训，每人安全教育培训应当每月不少于2学时，内容应当包括：法律法规、典型交通事故案例、技能训练、安全驾驶经验交流、突发事件应急处置训练等。&lt;/p&gt;
+&lt;p&gt;林耀国的车队每月集中安全学习一次，培训时长约30分钟。培训大多是观看视频的形式，学习事故案例，司机再进行讨论。学习要签到，运管所有会有IP定位，人必须到公司，上传照片和地点。公司还会不定期组织消防演练，“放一个铁桶，点一把火，司机轮流使用灭火器去灭火。”林耀国说，即便没有一个同样的场景，有烟和火，司机还是会有真实的感受。&lt;/p&gt;
+&lt;p&gt;安康所在的运输公司，每周一早上开安全例会，要求全员参加，时长不少于一个半小时。先看事故视频，再传达公司会议精神，通报超速、超员、不按规定车道行驶的处理，讲防御性驾驶，会后还要讨论。“驾驶员在外地的，回来要补。”此外，还有不定期考核，组织驾驶员进行闭卷考试加实际操作。&lt;/p&gt;
+&lt;p&gt;“有的驾驶员，根本不知道应急开关在哪。”安康说，这种情况很少，但确实有，有的人是刚进公司，或者换了车型不熟悉。&lt;/p&gt;
+&lt;p&gt;“保持冷静，非常重要。”但在车队老板张川看来，即便完成了规定的安全学习，驾驶员的安全意识仍然达不到要求，处理应急问题照样慌乱。&lt;/p&gt;
+&lt;p&gt;“实质性的演练还是缺乏的。应急的情况千变万化，隧道这种事，驾驶员根本想不到。”张川说。&lt;/p&gt;
+&lt;p&gt;一名业内人士说，驾驶员安全培训也存在走过场的情况。“每家公司每个月都有安全学习教育，在手机上面做题目。很多时候就是把手机往那儿一放，人也不看，时间够了，学习就算通过了。”&lt;/p&gt;
+&lt;p&gt;“有的驾驶员，他只知道车上这个地方是应急门，但不知道怎么用。”张川补充说道，还有驾驶员觉得自己技术好，不会摊上这种事情，潜意识里演练就是别人的事。&lt;/p&gt;
+&lt;p&gt;他还提到，客运行业异地经营、挂靠脱管的车辆长期存在，“GPS在线，人已经脱离管理了”。在他看来，这也是安全培训难落地的背景。&lt;/p&gt;
+&lt;h3&gt;演练，能不能练到手上&lt;/h3&gt;
+&lt;p&gt;事故发生的当天，林耀国就组织了驾驶员线上学习。周末大多车辆外出，他要求所有驾驶员周一早上8点半，来公司进行车辆逐项核验。&lt;/p&gt;
+&lt;p&gt;检查灭火器、安全带、安全锤、底盘，更换临期灭火器，全部检查完毕已经过了10点。驾驶员再坐下来开会，一起分析这次事故。&lt;/p&gt;
+&lt;p&gt;会议最后的总结时，林耀国又强调了一遍，一旦发生类似情况，不考虑车，优先考虑人。“出现比较重大的事故，最不值钱就是车，那个时候车就是废铁。司机第一情况下，一定要安全把乘客送离。”&lt;/p&gt;
+&lt;p&gt;他的车队承接不少研学业务，日常管理中也在反复讲安全，“比如我们会分析，一个小孩在车上睡着了，假如司机没有去巡查，下车走了，夏天车上什么温度，会有什么后果。”&lt;/p&gt;
+&lt;p&gt;“一家企业如果没有安全，不要去谈盈利，赚再多钱没有用。像发生这种事情，一家企业干几辈子都不够应付这次的案件。没有安全，就没有后面的事。”&lt;/p&gt;
+&lt;p&gt;12月7日傍晚，林耀国接到当地交警通知，带着公司四十多位大客车驾驶员去参加“高速隧道桥面应急处置”专项培训。接下来，他还准备再开两三次安全警示会，并要求安全员每周固定往各个司机群发送警示案例，“这件事提醒着全国客运人时刻自省。”&lt;/p&gt;
+&lt;p&gt;7日上午，张川联系了当地交警支队的高速大队和县应急中心，申请在高速上做一次实战演练。“我们准备让乘客用真车去试，怎么敲玻璃，怎么逃生。车上你想不到的问题，各种情况都有。”&lt;/p&gt;
+&lt;p&gt;他现在对司机的最新要求是，每天出车前当着乘客演练一遍开应急门、应急天窗，灭火器、安全锤也挨个过手。从7日下午起，车队出车时照做。“跟坐飞机一样，空乘现场演示一遍，脑子里总归留点印象。”张川觉得，熟能生巧，长期练下来，驾驶员手上才有数。&lt;/p&gt;
+&lt;p&gt;12月8日，最高人民检察院对福建宁德吉坑隧道火灾事故案予以挂牌督办。事故调查还在进行。&lt;/p&gt;
+&lt;p&gt;（文内孙卓、安康为化名）&lt;/p&gt;
+&lt;p&gt;以独特的观点解释新闻的意义，用最真实的温度与态度守护独立思考的能力。一起来一次思想的碰撞吧。&lt;/p&gt;</content>
+    <source>
+      <title>中国数字时代 CDT 中文</title>
+      <link rel="self" href="https://chinadigitaltimes.net/chinese/feed/"/>
+      <link rel="alternate" href="https://chinadigitaltimes.net/chinese"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:af9a9e80-553b-5b68-8d5f-c3a97b5b2b5a</id>
+    <title>真实故事计划｜生育率敏感行业开始出清</title>
+    <updated>2026-12-10T11:57:16.000Z</updated>
+    <author>
+      <name>既要又要还要</name>
+    </author>
+    <published>2026-12-10T11:57:16.000Z</published>
+    <link rel="alternate" href="https://chinadigitaltimes.net/chinese/734851.html"/>
+    <category term="每日速览"/>
+    <content type="html">&lt;a href="https://chinadigitaltimes.net/chinese/734851.html"&gt;&lt;img width="564" height="240" src="https://yhqyangbin-crypto.github.io/rss-reader/media/072823dc1e429aa3a38952abd4e03b1b5e89ac3f1fd59dd76d9ab87036b5ca2c.jpg" alt="" loading="lazy" /&gt;&lt;/a&gt;&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/0a4a8932295ebfa68e75931ac5f0991503be17c37e5f11a1077ae3002abcce69.jpg" alt="img" /&gt;&lt;/p&gt;
+&lt;p&gt;从月子中心、母婴店，到儿童乐园、幼儿园，人口结构变化带来的连锁反应，正沿着孩子成长的轨迹，一环环向后传递。&lt;/p&gt;
+&lt;p&gt;过去十年间，全国出生人口从1786万降到792万。&lt;/p&gt;
+&lt;p&gt;在一些从业者眼里，这已经是夕阳产业。有人苦撑，有人离场，也有人找到了新的活路。&lt;/p&gt;
+&lt;h3&gt;进账91.5元&lt;/h3&gt;
+&lt;p&gt;2026年11月下旬的一天，北京某天街一家97平米的儿童乐园，全天只卖出两件东西：一个60元的风火轮，一个31.5元的多美卡小车，进账91.5元。&lt;/p&gt;
+&lt;div&gt;
+&lt;div&gt;&lt;div&gt;&lt;span&gt;&lt;/span&gt;CDT 档案卡&lt;/div&gt;&lt;div&gt;
+&lt;strong&gt;标题：&lt;/strong&gt;真实故事计划｜生育率敏感行业开始出清&lt;br /&gt;
+&lt;strong&gt;作者：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E7%9C%9F%E5%AE%9E%E6%95%85%E4%BA%8B%E8%AE%A1%E5%88%92" target="_blank"&gt;真实故事计划&lt;/a&gt;&lt;br /&gt;
+&lt;strong&gt;发表日期：&lt;/strong&gt;2026.12.10&lt;br /&gt;
+&lt;strong&gt;来源：&lt;/strong&gt;&lt;a href="https://mp.weixin.qq.com/s/FSjiqYk2QpodKf1U-_baFw" target="_blank"&gt;微信公众号-真实故事计划&lt;/a&gt;&lt;br /&gt;
+&lt;strong&gt;主题归类：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E7%94%9F%E8%82%B2%E7%8E%87" target="_blank"&gt;生育率&lt;/a&gt;&lt;br /&gt;
+&lt;strong&gt;CDS收藏：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E5%85%AC%E6%B0%91%E9%A6%86" target="_blank"&gt;公民馆&lt;/a&gt;&lt;br /&gt;
+&lt;strong&gt;版权说明：&lt;/strong&gt;该作品版权归原作者所有。中国数字时代仅对原作进行存档，以对抗中国的网络审查。&lt;a href="https://chinadigitaltimes.net/chinese/copyright"&gt;详细版权说明&lt;/a&gt;。
+&lt;/div&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;p&gt;33岁的陈默在北京干了这一行八年，最多时同时开着四家商场儿童乐园，如今只剩这一家。&lt;/p&gt;
+&lt;p&gt;2018、2019年是最火的时候。周末商场里的孩子像赶场一样，这个点学乒乓球，下个点上思维课，再下个点去学英语，他的店正好卡在孩子们的“课间”，门票40元就能玩一天。&lt;/p&gt;
+&lt;p&gt;“到了周末，店门口能排两三层家长，微信和支付宝一天五六十笔收款。刨去租金和人工，每家店一个月净赚两三万，旺季能到五六万。”说起那两年，陈默语气明显高了起来。&lt;/p&gt;
+&lt;p&gt;转折从2019年底开始。商场涨租、同场冒出四家竞品，加上随后几年的疫情，他陆续关掉几家店。疫情放开后，生意只好了不到半年就急转直下，“之后就是一年不如一年。”&lt;/p&gt;
+&lt;p&gt;即便如此，2026年元旦前后，陈默还是决定再赌一把。&lt;/p&gt;
+&lt;p&gt;他签下两年合同，背上每月2.7万元的租金和两个店员的工资，开了现在这家新店。上一年刚撤掉的旧店离这不算远，库房里攒下的设备放着也是放着，他想用新店接住老客。&lt;/p&gt;
+&lt;p&gt;可新店刚开张两天，看着账面上的收益，他“心里就一凉”。今年暑假期间，店里周六日也才卖一千多元，周中甚至有一天只卖了82元。以前429元一个的万代奥特曼变身器，每周能卖出去几个，现在摆了半年无人问津。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/d0015a30d821c4b15d946e445c32a632b6845f96a2d4156d1cf3758cf5ad8d82.jpg" alt="img" /&gt;&lt;/p&gt;
+&lt;p&gt;图 ｜ 陈默的儿童乐园&lt;/p&gt;
+&lt;p&gt;玩具销售在商场里要面对杂物社的分流，在线上更拼不过低价。拼多多上蹲券买玩具，甚至比门店拿货价还便宜，大卖家平进平出走量、赚厂家返点，传统靠进销差价赚钱的小店根本无力招架。&lt;/p&gt;
+&lt;p&gt;店不在小区底商，没法去幼儿园引流，改区域、添新设备也收效甚微。要不要继续往里投钱，他一度陷入纠结：“万一之后生育率好起来了呢，就跟买彩票似的。”&lt;/p&gt;
+&lt;p&gt;几天前，一位曾在同一商场开撸猫馆、客群相近的朋友来找他聊天。盘完最近的生意，陈默原本还抱着一丝侥幸，觉得龙年出生的孩子不少，再挺两三年，等这波孩子长起来或许能好一点。&lt;/p&gt;
+&lt;p&gt;朋友当场拿出出生人口数据给他看——从2016年的1786万，一路跌到去年的792万。看完他彻底死了心：除非商场租金降下来，否则这行没有活路。&lt;/p&gt;
+&lt;p&gt;陈默还没离开，只是因为押金压在商场手里，“现在关店就拿不回来了，只能把剩下一年多硬挺过去”。&lt;/p&gt;
+&lt;p&gt;家里人看他天天着急上火，劝他回去上班，但他还是想自己做买卖，考虑过开九号电动车店、便利店，没再想过碰跟孩子有关的生意。&lt;/p&gt;
+&lt;p&gt;陈默不是个例。产房、月子中心、母婴店、儿童乐园、早教、幼儿园，这些靠一批批孩子接续的“生育率敏感行业”，曾经跟着孩子一起长大，如今也跟着孩子一起变少。&lt;/p&gt;
+&lt;h3&gt;换一群客人&lt;/h3&gt;
+&lt;p&gt;比起被合同和押金套牢的陈默，另一批更早感受到寒意的从业者，已经主动寻找出路。&lt;/p&gt;
+&lt;p&gt;凌晨三点，李敏和丈夫才把母婴店里的货搬空。能退的退给经销商，剩下的拉回家。房屋交接日期被临时提前，天亮后，这间铺子就要交给新租户改做美容。&lt;/p&gt;
+&lt;p&gt;两万元转让费加上退回的五千元押金，几乎抵得上他们关店前大半年的利润。最后那段时间，夫妻俩每天守店十一二个小时，扣掉4500元的房租、水电和物业，一个月只剩三四千元，有时一整天都等不来一个客人。&lt;/p&gt;
+&lt;p&gt;生意最好的时候，店里一个月营业额接近二十万，一天能卖三四箱奶粉；后来掉到十二三万，再滑到四五万。李敏说这是“温水煮青蛙”。&lt;/p&gt;
+&lt;p&gt;母婴店靠的是不断拉新，一个客户只做两三年。李敏一直盯着出生率看，按她的经验，前一年出生的孩子，才是次年的主力客源。龙年出生人口回升时，同行都盼着第二年能好做些，结果只是勉强持平。&lt;/p&gt;
+&lt;p&gt;门店上游也在跟着退潮。过去经销商舍得花钱维护门店，曾全包费用请她去武夷山玩三天两晚，年底两家经销商的饭局还曾经撞在同一天。如今，有的经销商已经关门，有的撤掉厦门办事处退回泉州。&lt;/p&gt;
+&lt;p&gt;品牌方拉新用的小罐试用装越来越少，甚至还开始绕过门店，直接给老客打电话、发短信，引导他们去更便宜的官方小程序下单。&lt;/p&gt;
+&lt;p&gt;关店后，李敏把主业换成了跨境电商，在速卖通上卖袜子，一个月能赚一万多元。老客户要奶粉，她依然送货上门或发快递。算下来，光是顺手给老客送货，这几个月赚得反而比关店前守店时多。  “丢的客户，肯定也没有房租贵。”&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/7fd29a1c03202dbe4ffca2f76b07c67c87466cf2c0f080735b081ade78dedbaf.jpg" alt="img" /&gt;&lt;/p&gt;
+&lt;p&gt;图 ｜ 李敏曾经的母婴店&lt;/p&gt;
+&lt;p&gt;山水艺术幼儿园关门前的最后几天，楼上还是跑跳的孩子，楼下已经住进了几个老人。林凌挨个给家长打电话，把剩下的孩子转去她经营的另一所幼儿园。&lt;/p&gt;
+&lt;p&gt;这所园被她改成了养老院。“现在老龄化多严重啊，得跟着趋势走。”林凌有自己的现实考量，“场地空着也是空着，加上我们年纪大了，自己也有父母。”&lt;/p&gt;
+&lt;p&gt;原本的幼儿园带着院子，教室稍加改造就能住人，客源半径还比以前广了不少：孩子上幼儿园讲究就近，老人住进来不用天天接送，连周边县区的家庭都找了过来。&lt;/p&gt;
+&lt;p&gt;住进来的多是农村、郊区和工薪家庭的老人，不少已经不能自理。“家里上有老下有小，儿子要上班，请个住家保姆没四五千没人干，只能送到养老院。”&lt;/p&gt;
+&lt;p&gt;一个老人每月收两三千元。第一年收支平衡，第二年开始盈利，“现在一个月能赚万把块”。只是照护全年无休，琐事多、责任重，“钱没有当年办幼儿园可观，还很累”。&lt;/p&gt;
+&lt;p&gt;十多年前，林凌还是河南某三线城市的中学老师。二孩政策松动后，满大街都是孩子，她辞职办起民办幼儿园，完全不愁生源，一所园一年营收就能到百十来万。&lt;/p&gt;
+&lt;p&gt;如今，她手里还留着两所幼儿园。为了招生，学费降到每月八百八，发动家长转朋友圈、进小区做活动，报名就送园服书包，可这学期只新招来十个八个孩子，连一个班都凑不满。好不容易跟房东谈妥降租，两所园才勉强开下去。&lt;/p&gt;
+&lt;p&gt;“老师跟我们干了十几年，五险一金一直交着。”念着这些老员工，林凌还想再撑一撑。在她眼里，幼儿园早已成了夕阳产业：“孩子太少了，跟小孩有关的钱都难赚。”&lt;/p&gt;
+&lt;h3&gt;漫长的洗牌&lt;/h3&gt;
+&lt;p&gt;出生人口十年间缩水一半，并不意味着与孩子相关的需求彻底消失，而是终结了过去靠人口红利普涨的时代。&lt;/p&gt;
+&lt;p&gt;蛋糕不再变大，零售端整条产业链的利润开始重新分配。&lt;/p&gt;
+&lt;p&gt;奶粉巨头飞鹤2025年营收下降12.7%，归母净利润下降45.68%；澳优2026年上半年，羊奶粉和牛奶粉收入分别下降29.1%和45.6%。为了保住销量和利润，头部品牌开始削减渠道费用、收缩代理，直接绕开中间层触达消费者。&lt;/p&gt;
+&lt;p&gt;当上游收回渠道利润、线上又不断压低价格底线，靠进销差价的传统门店，生存空间迅速收窄。2016年二孩政策落地时，全国母婴实体店多达25万家，到2024年已缩减至12.9万家，业内预计2026年至少还要再减少1万家。&lt;/p&gt;
+&lt;p&gt;而在无法被线上替代的线下服务业里，出清则表现为供给过剩里的互相消耗。跑路潮和价格战，往往会把原本还能活下去的生意一起拖下水。&lt;/p&gt;
+&lt;p&gt;在儿童乐园、早教这类高度依赖预付费的赛道，疫情放开后，一些新进品牌走起快招路子，先拓店再放加盟，不再指望靠赚顾客的钱活下去。同行频频跑路，消耗的是整个行业的信用，家长也不敢再轻易办卡。&lt;/p&gt;
+&lt;p&gt;而在月子中心，消耗则直接演变成了价格战。月子中心的固定成本占比高达65%，但90%的同行都卷进了价格战。“不跟着降价就没客源，降价就亏本。”&lt;/p&gt;
+&lt;p&gt;2026年，常德、南宁、长沙、成都等地接连出现月子中心突然关门、客户退费和员工讨薪，不少门店入住率并不差，却在同行压价中住得越满、亏得越多。&lt;/p&gt;
+&lt;p&gt;市场里的商铺撑不住还能关门止损，甩掉房租重新来过；但落到医院、幼儿园和小学，牵扯公共服务与庞大的从业群体，退场和转身都没那么干脆。&lt;/p&gt;
+&lt;p&gt;最上游的产房最先空下来。安徽广德、福建莆田、江西赣州等地，均有医院暂停或停止了分娩服务。按国家卫健委的建议，人口30万以下的县，县医院和中医院的妇产科、儿科，要优先整合到县级妇幼保健院。&lt;/p&gt;
+&lt;p&gt;县级妇幼自身也在收缩。一位刚考上家乡县妇幼编制的医护，8月初去报到，院方就找她谈话：妇产科“人满为患，只能缩减不能进人”，医院正准备往综合方向转型。直到现在，她还在各个科室之间轮转。&lt;/p&gt;
+&lt;p&gt;沿着孩子的年龄线往后，压力已经落到学校和老师头上。教育部统计公报显示，2025年全国幼儿园减少2.14万所，在园幼儿少了约358万人，学前教育专任教师减少21.93万人，全国小学在校生也减少了约406万人。&lt;/p&gt;
+&lt;p&gt;许多从业者曾指望熬走同行就能迎来拐点，但出生人口的下滑不是一次性冲击。只要出生率还在下移，淘汰掉一批竞争者后，剩下的盘子依然不够分。&lt;/p&gt;
+&lt;p&gt;多地开始鼓励将闲置幼儿园改建为养老设施，但能像林凌那样腾出场地转出一条路的毕竟是少数；更多人面对的是直接退场。&lt;/p&gt;
+&lt;p&gt;林凌记得，当地教体局开会时多次提醒：实在经营不下去就尽早申请闭园，别等到房租和工资都付不出来。在她认识的同行里，已经有约三分之一不再办园。&lt;/p&gt;
+&lt;p&gt;跟着林凌干了十几年的老师们，知道幼儿园快撑不住了，早有了心理准备。林凌自己也清楚，真到了扛不住那天，还是得及时止损。&lt;/p&gt;
+&lt;p&gt;“我现在都是一个学期一个学期观望，不行就关。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;本文原载于公众号：真故研究室&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;撰文｜齐雅礼&lt;/p&gt;
+&lt;p&gt;编辑｜张   铎&lt;/p&gt;</content>
+    <source>
+      <title>中国数字时代 CDT 中文</title>
+      <link rel="self" href="https://chinadigitaltimes.net/chinese/feed/"/>
+      <link rel="alternate" href="https://chinadigitaltimes.net/chinese"/>
     </source>
   </entry>
   <entry>
@@ -196,6 +964,86 @@
       <title>机核 GCORES</title>
       <link rel="self" href="https://www.gcores.com/rss"/>
       <link rel="alternate" href="https://www.gcores.com"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:3713c66c-2d88-5ab2-82f2-e11132cc472a</id>
+    <title>【异闻观止】西安公安｜今年以来，全国多所高校接连通报学生违规“翻墙”真实案例</title>
+    <updated>2026-12-10T11:46:07.000Z</updated>
+    <author>
+      <name>既要又要还要</name>
+    </author>
+    <published>2026-12-10T11:46:07.000Z</published>
+    <link rel="alternate" href="https://chinadigitaltimes.net/chinese/734840.html"/>
+    <category term="每日速览"/>
+    <content type="html">&lt;a href="https://chinadigitaltimes.net/chinese/734840.html"&gt;&lt;img width="564" height="240" src="https://yhqyangbin-crypto.github.io/rss-reader/media/4c2e504787e2ea05d81471f5deaf8fd307018265ed8d4be06b4b5ed7ecc2301a.jpg" alt="" loading="lazy" /&gt;&lt;/a&gt;&lt;div&gt;
+&lt;div&gt;&lt;div&gt;&lt;span&gt;&lt;/span&gt;CDT 档案卡&lt;/div&gt;&lt;div&gt;
+&lt;strong&gt;标题：&lt;/strong&gt;【异闻观止】成都公安｜警方科普：“墙”是我国官方网络审查监管系统，新闻专业学生翻墙浏览境外反华媒体被国家安全机关抓获&lt;br /&gt;
+&lt;strong&gt;作者：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E6%88%90%E9%83%BD%E5%85%AC%E5%AE%89" target="_blank"&gt;西安公安&lt;/a&gt;&lt;br /&gt;
+&lt;strong&gt;发表日期：&lt;/strong&gt;2026.12.10&lt;br /&gt;
+&lt;strong&gt;来源：&lt;/strong&gt;&lt;a href="https://mp.weixin.qq.com/s/6WusbddwPOzB47ip2UqFAA" target="_blank"&gt;微信公众号-成都公安&lt;/a&gt;&lt;br /&gt;
+&lt;strong&gt;主题归类：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E7%BF%BB%E5%A2%99" target="_blank"&gt;翻墙&lt;/a&gt;&lt;br /&gt;
+&lt;strong&gt;CDS收藏：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E8%80%81%E5%A4%A7%E5%93%A5%E9%A6%86" target="_blank"&gt;老大哥馆&lt;/a&gt;&lt;br /&gt;
+&lt;strong&gt;版权说明：&lt;/strong&gt;本文引用或部分引用的作品，版权按照政府宣传材料和历史文件进行处理。&lt;a href="https://chinadigitaltimes.net/chinese/copyright"&gt;详细版权说明&lt;/a&gt;。
+&lt;/div&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;p&gt;&lt;strong&gt;CDT编者按：&lt;/strong&gt;近日，微信公众号“成都公安”转发了西安公安12月9日公布的一批“翻墙”警示案例，原标题为《高校生田某多次“翻墙”，主动接触境外敌对人员，收费炒作国内敏感事件、提供抹黑素材，出国接受培训搜集负面材料，被抓获》。文章在解释“什么是翻墙”时写道：“‘墙’即防火墙，是我国官方网络审查监管系统”。文章称，通过非官方授权的渠道访问境外网络，“无论动机如何、时长多少”，都属于非法“翻墙”，使用境外SIM卡、漫游服务访问受限网站也在其列；使用外服网游加速器等被动触发的情况则被归为“无意翻墙”。文章例举了多个因为翻墙遭到处罚的案例，建议学生“&lt;strong&gt;坚持通过央视、官媒、校内平台获取资讯&lt;/strong&gt;”。&lt;/p&gt;
+&lt;hr /&gt;
+&lt;p&gt;12月9日，西安公安公布一批警示案例。&lt;/p&gt;
+&lt;p&gt;在很多大学生眼里，翻墙只是解锁网络“自由”的小操作，是日常摸鱼、查资料的便捷方式，无伤大雅、无人追责。但真相远比你想象的严重，无数学生因为一时侥幸踩坑，留下终身遗憾。&lt;/p&gt;
+&lt;p&gt;“翻墙”既是违法行为，更是违纪行为。这不是一句口号——今年以来，全国多所高校接连通报学生因违规“翻墙”受到处理的真实案例，每一次通报的背后，都是一个被记入档案、要拿前途买单的教训。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;学生典型警示案例&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;案例1：高校学生李某翻墙登录境外招聘，从此坠入深渊&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;学生李某刷短视频看到高薪兼职广告，对方通过境外聊天软件对接，谎称走私一单赚五六万。李某翻墙沟通后偷渡出境，刚跨过边境就被持枪人员控制，人身自由完全剥夺，遭受暴力胁迫，后经家属报警、驻外使馆协助才平安回国。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;案例2：某研究生因翻墙感染勒索病毒，论文被加密&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;某研究生为查阅外文文献，下载“免费VPN”后电脑感染“勒索病毒”，毕业论文及实验数据全部被加密，黑客索要1比特币（约30万元）。因数据无法恢复，该生被迫延期毕业，并向警方报案&lt;strong&gt;（但因使用翻墙工具，未获立案支持）&lt;/strong&gt;。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;案例3：某高校生田某长期翻墙浏览境外反华媒体，被境外势力侵蚀&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;某高校新闻专业学生田某，长期翻墙浏览境外反华媒体，思想被错误信息侵蚀。主动与境外敌对人员联络，收受经费炒作国内敏感事件、提供抹黑素材，还搭建反动网站散布谣言，出国接受敌对组织培训搜集负面材料。最终被国家安全机关抓获，依法追究刑事责任。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;案例4：某高校一名学生多次翻墙浏览、传播不良信息，被公安机关调查并谈话&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;某高校一名学生多次通过VPN翻墙软件违规登录境外网站，浏览不良信息，并&lt;strong&gt;以截图、录屏等方式保存后转发至宿舍微信群内，随即被公安机关调查并谈话&lt;/strong&gt;；其行为严重违反了国家互联网管理相关规定。后经学校研究决定，给予该生留校察看处分，处分期为12个月；同时记入本人档案、如实向用人单位反馈相关情况。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;案例5：阮某兜售翻墙VPN账号获利，被刑事拘留&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;2022年10月至2024年2月，阮某在网上开店、社交平台兜售翻墙 VPN 账号，一个账号卖给多人使用；2023 年 3 月聘请谭某做客服对接客户下载、登录教程，累计获利上百万元。2024 年 3 月警方跨省抓捕二人，以涉嫌提供侵入、非法控制计算机信息系统程序、工具罪刑事拘留。不少学生购买的翻墙软件，就来自这类犯罪团伙，软件自带木马，窃取手机照片、支付信息、账号密码。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;什么是“翻墙”？哪些行为属于“翻墙”&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;“墙”即防火墙，是我国官方网络审查监管系统。&lt;/strong&gt;翻墙指借助VPN、境外游戏加速器、代理插件等非官方技术，绕过IP封锁、内容过滤，非法访问境外受限网站、软件的违规行为。&lt;/p&gt;
+&lt;p&gt;分为有意翻墙、无意翻墙两类：&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;
+&lt;p&gt;有意翻墙：主动下载VPN、各类加速工具，手动修改网络设置，刻意登录境外社交、资讯、招聘、投资平台。&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;无意翻墙：不了解软件后台机制被动触发，比如使用外服网游加速器、安装涉黄赌不明APP，软件后台自动跨境联网。&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;&lt;strong&gt;哪些行为属于“翻墙”？&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;根据《中华人民共和国计算机信息网络国际联网管理暂行规定》，&lt;strong&gt;只要是通过非官方授权的渠道访问境外网络，无论动机如何、时长多少，都属于非法“翻墙”行为&lt;/strong&gt;，包括但不限于：&lt;/p&gt;
+&lt;p&gt;购买/使用非正规VPN工具：市面上流通的各类“加速器”“跨境上网工具”，只要是能突破网络限制访问境外受限网站的，都属于非法翻墙工具。&lt;/p&gt;
+&lt;p&gt;安装修改网络配置的软件/插件：通过浏览器插件、系统代理设置、破解软件等方式绕过监管访问境外网站。&lt;/p&gt;
+&lt;p&gt;租用境外服务器自建翻墙渠道：自己搭建VPN、代理节点供个人或他人使用，这种行为性质更严重，还可能触犯“提供侵入、非法控制计算机信息系统程序、工具罪”。&lt;/p&gt;
+&lt;p&gt;使用境外SIM卡、漫游服务访问受限网站：&lt;strong&gt;部分人以为用境外手机卡上网就不算违法，本质上仍然属于绕过国内监管的非法联网行为。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;通过“翻墙路由器”“翻墙盒子”等硬件设备上网：专门改装的网络硬件设备，只要能实现非法访问境外网站的功能，使用即违法。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;“翻墙”行为的法律与纪律后果&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;《中华人民共和国计算机信息网络国际联网管理暂行规定》第六条：计算机信息网络直接进行国际联网，必须使用国家公用电信网提供的国际出入口信道。任何单位和个人不得自行建立或者使用其他信道进行国际联网。违反上述规定的，由公安机关依法给予警告、罚款等处罚。&lt;/p&gt;
+&lt;p&gt;《中国共产党纪律处分条例》第五十条、五十一条、五十二条：私自阅看、浏览、收听、传播涉及违规政治内容的网络文本、图片、音频、视频资料的，情节严重的，给予警告、严重警告或者撤销党内职务处分。&lt;/p&gt;
+&lt;p&gt;《中国共产党党员网络行为规定》第十四条：党员不得擅自建立、使用非法定信道浏览、访问、使用境外的网站、应用程序等。违反上述规定的，根据行为性质和情节轻重，依规依纪追究责任；涉嫌违法犯罪的，按照有关法律规定处理。&lt;/p&gt;
+&lt;p&gt;《中华人民共和国计算机信息网络国际联网管理暂行规定》第十四条：违反本规定第六条规定的，由公安机关责令停止联网，给予警告，&lt;strong&gt;可以并处15000元以下的罚款&lt;/strong&gt;；有违法所得的，没收违法所得。 &lt;/p&gt;
+&lt;p&gt;《中华人民共和国网络安全法》第二十九条：任何个人和组织不得从事非法侵入他人网络、干扰他人网络正常功能、窃取网络数据等危害网络安全的活动；不得提供专门用于从事侵入网络、干扰网络正常功能及防护措施、窃取网络数据等危害网络安全活动的程序、工具；明知他人从事危害网络安全的活动的，不得为其提供技术支持、广告推广、支付结算等帮助。&lt;/p&gt;
+&lt;p&gt;《中华人民共和国刑法》第二百八十五条：提供侵入、非法控制计算机信息系统程序、工具，情节严重的，会处以三年以下有期徒刑或者拘役，并处罚金；情节特别严重的，处三年以上七年以下有期徒刑，并处罚金。&lt;/p&gt;
+&lt;p&gt;如果行为人使用“翻墙”软件获得某些不实言论、信息后，进行散布、造谣，并造成不良影响的，还可能会触犯“寻衅滋事罪”或者“诽谤罪”等，或将受到刑事处罚。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;非法“翻墙”三大核心危害&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;个人财产与隐私泄露。绝大多数免费、付费翻墙软件无安全备案，服务器设在境外，自带木马后门。使用时你的账号密码、支付银行卡、通讯录、论文、照片定位数据会被后台窃取，极易遭遇跨境电信诈骗、资金盗刷。上海大学曾有研究生使用免费VPN，电脑中勒索病毒，毕业论文、实验数据全部加密，黑客索要高额赎金，最终被迫延期毕业。&lt;/p&gt;
+&lt;p&gt;极易落入境外诈骗、人口贩卖陷阱。境外聊天、招聘、投资平台充斥高薪偷渡、虚假理财骗局。学生翻墙接触后，容易被诱导偷渡出境，人身自由被控制、遭受殴打，被迫从事电诈、走私等违法活动，轻则财产尽失，重则人身安全受到严重威胁。&lt;/p&gt;
+&lt;p&gt;国家安全风险，遭受意识形态渗透。大量翻墙工具由境外间谍、敌对势力控制，后台持续回传设备内科研、校园、地理信息；境外平台充斥反华、极端、暴力虚假信息，专门针对青年学生洗脑拉拢，严重者会被策反，搜集涉密信息、发布抹黑言论，触犯危害国家安全相关罪名。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;结语&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;网络空间绝非法外之地，一次一时好奇的翻墙行为，可能带来罚款、处分、刑事案底、政审淘汰等终身不可逆的后果。广大青年学生应当树立法治与国家安全意识，依法文明上网，守住网络底线，守护个人前途与国家网络安全。&lt;/p&gt;
+&lt;p&gt;严守法律红线，坚决抵制一切翻墙工具。不下载、不购买、不分享VPN、境外加速器、代理插件；不主动翻墙访问境外网站、社交软件。确有外文文献、国际学术交流需求，向学校网信、图书馆申请官方合规跨境学术通道。&lt;/p&gt;
+&lt;p&gt;规范软件下载渠道，警惕风险应用。仅在手机官方应用商店安装软件，拒绝来路不明、标注“海外加速”“翻墙上网”的App、浏览器插件；不随意点击境外陌生链接。&lt;/p&gt;
+&lt;p&gt;树立国家安全意识，自觉抵御不良信息。坚持通过央视、官媒、校内平台获取资讯，不浏览、不评论、不转发境外平台未经证实的谣言、反华内容；发现推广翻墙、境外诈骗、有害信息，通过12377网信举报平台举报。&lt;/p&gt;
+&lt;p&gt;保护个人信息，防范财产与人身风险。不在境外网站填写身份证、银行卡、家庭住址等敏感信息；不轻信“境外高薪、一月百万、零风险海外理财”广告，拒绝任何偷渡出境、远程刷单、跨境兼职邀约。&lt;/p&gt;
+&lt;p&gt;来源：西安公安&lt;/p&gt;</content>
+    <source>
+      <title>中国数字时代 CDT 中文</title>
+      <link rel="self" href="https://chinadigitaltimes.net/chinese/feed/"/>
+      <link rel="alternate" href="https://chinadigitaltimes.net/chinese"/>
     </source>
   </entry>
   <entry>
@@ -230,7 +1078,7 @@
     <published>2026-12-10T10:00:46.000Z</published>
     <link rel="alternate" href="https://chinadigitaltimes.net/chinese/734837.html"/>
     <category term="每日速览"/>
-    <content type="html">&lt;a href="https://chinadigitaltimes.net/chinese/734837.html"&gt;&lt;img width="564" height="240" src="https://yhqyangbin-crypto.github.io/rss-reader/media/8abaa7187c5dcb2ff46687b43d3d26456f6e3219eb3f68779bb795e3c645e9ba.jpg" alt="" /&gt;&lt;/a&gt;&lt;div&gt;
+    <content type="html">&lt;a href="https://chinadigitaltimes.net/chinese/734837.html"&gt;&lt;img width="564" height="240" src="https://yhqyangbin-crypto.github.io/rss-reader/media/8abaa7187c5dcb2ff46687b43d3d26456f6e3219eb3f68779bb795e3c645e9ba.jpg" alt="" loading="lazy" /&gt;&lt;/a&gt;&lt;div&gt;
 &lt;div&gt;&lt;div&gt;&lt;span&gt;&lt;/span&gt;CDT 档案卡&lt;/div&gt;&lt;div&gt;
 &lt;strong&gt;标题：&lt;/strong&gt;34岁被大厂裁员后，我干了30份日结工&lt;br /&gt;
 &lt;strong&gt;作者：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E6%9E%81%E6%98%BC%E5%B7%A5%E4%BD%9C%E5%AE%A4" target="_blank"&gt;吕煦宬&lt;/a&gt;&lt;br /&gt;
@@ -482,145 +1330,6 @@
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:b64ddb2b-9326-5b36-901e-f4537cfd0253</id>
-    <title>真实故事计划｜地铁杀人案背后的留日语校生和他们的家庭</title>
-    <updated>2026-12-10T06:00:09.000Z</updated>
-    <author>
-      <name>不忘初心</name>
-    </author>
-    <published>2026-12-10T06:00:09.000Z</published>
-    <link rel="alternate" href="https://chinadigitaltimes.net/chinese/734835.html"/>
-    <category term="每日速览"/>
-    <content type="html">&lt;a href="https://chinadigitaltimes.net/chinese/734835.html"&gt;&lt;img width="564" height="240" src="https://yhqyangbin-crypto.github.io/rss-reader/media/a7eb5256325714ec2301b5f2c3510bbf5533a36a746361964cb1c72132f9034c.jpg" alt="" loading="lazy" /&gt;&lt;/a&gt;&lt;div&gt;
-&lt;div&gt;&lt;div&gt;&lt;span&gt;&lt;/span&gt;CDT 档案卡&lt;/div&gt;&lt;div&gt;
-&lt;strong&gt;标题：&lt;/strong&gt;地铁杀人案背后的留日语校生和他们的家庭&lt;br /&gt;
-&lt;strong&gt;作者：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E7%9C%9F%E5%AE%9E%E6%95%85%E4%BA%8B%E8%AE%A1%E5%88%92" target="_blank"&gt;王梦源 冷晓峰 肖瑶 李清 罗方丹&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;发表日期：&lt;/strong&gt;2026.12.4&lt;br /&gt;
-&lt;strong&gt;来源：&lt;/strong&gt;&lt;a href="https://archive.is/FUP6A" target="_blank"&gt;微信公众号“真实故事计划”&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;主题归类：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E7%95%99%E5%AD%A6%E7%94%9F" target="_blank"&gt;留学生&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;CDS收藏：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E8%AF%9D%E8%AF%AD%E9%A6%86" target="_blank"&gt;话语馆&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;版权说明：&lt;/strong&gt;该作品版权归原作者所有。中国数字时代仅对原作进行存档，以对抗中国的网络审查。&lt;a href="https://chinadigitaltimes.net/chinese/copyright"&gt;详细版权说明&lt;/a&gt;。
-&lt;/div&gt;&lt;/div&gt;
-&lt;/div&gt;
-&lt;p&gt;11月30日，20岁的中国留学生张雨轩，在日本东京马喰町地铁站，将一名陌生的19岁日本女性推下站台致死。&lt;/p&gt;
-&lt;p&gt;他刚到日本的语言学校就读不到两个月。他供述犯罪动机，是希望母亲赴日与他见面。被母亲拒绝后，他寻求杀人、获死刑的结果，兑现用以逼迫母亲的自杀的威胁。&lt;/p&gt;
-&lt;p&gt;案件引发舆论对于在日语校生中一些特殊群体的关注。近年来，越来越多无法在国内主流教育系统完成学业，十几二十岁、徘徊于社会边缘的孩子们，开始涌入日本。他们通常出身中产阶级家庭，童年与父母的阶级滑落焦虑相伴。日本留学的低门槛、服务周到，能够使父母的教育预期维系下去，同时也“接纳”了孩子们的心理障碍和社会化缺陷。&lt;/p&gt;
-&lt;p&gt;漂洋过海之后，久处于社会边缘的张雨轩，向另一个国度的无辜者，伸出那双原本想要扼住家人的手。&lt;/p&gt;
-&lt;h2&gt;地铁杀人事件&lt;/h2&gt;
-&lt;p&gt;站在站台边缘往下看，铁轨距离脚底的高度有一米多，怕高的人，会不自觉地往后退。&lt;/p&gt;
-&lt;p&gt;即便后退，站在离边缘两步远的盲道之后，也能看见站台底部的景象，提示人群危险的存在。灰褐色的方形石块铺在两条铁轨中间，石块间隙的断裂处，有水流从底部淌过。&lt;/p&gt;
-&lt;p&gt;列车没有来时，不息的流水声回荡在空旷通道中，成为此刻异常宁静的站台中的唯一声响。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/9de1e33a5c55b070b605faf659a945351ccc6d58f42b5e71a9dde1130ea26080.jpg" alt="image" /&gt;&lt;/p&gt;
-&lt;p&gt;图丨12月1日晚上21点 ，日本东京马喰町地铁站&lt;/p&gt;
-&lt;p&gt;东京的12月1日晚21点，悲剧发生后一天，平日人流汹涌的日本东京JR总武线马喰町站，站台上如今只有零星几名行人。站台的拱形墙壁漆黑，没有列车时，隧道两头是深不见底的黑洞。&lt;/p&gt;
-&lt;p&gt;一位身着全套黑色西装、背蓝色双肩包的中年男子路过，注意到站台边缘摆放的白色花束。伫立良久，他将手中刚买的瓶装奶茶放在花束旁边，瓶身依然温热。这是一种深受上班族和大学生喜爱的、口味很甜的红茶奶茶。&lt;/p&gt;
-&lt;p&gt;11月30日傍晚，19岁、正读大一的学生簗瀬遥就站在这里，在最后一节车厢即将停靠的位置，排在候车队伍的第一排，紧邻站台边缘。她的好友们向日媒讲述，这是一位“对每个人都很友善”的女孩。她偏爱毛茸茸的衣物，说话细声细语，曾是中学里的尖子生，住在郊外的千叶县家中。周一晚上，她独自一人搭车回家。&lt;/p&gt;
-&lt;p&gt;18点40分，列车进站，铁轨的摩擦声逐渐接近。簗瀬遥没有注意到身后的蓝衣男子。列车即将驶入站台时，张雨轩双手猛推簗瀬遥的双肩。&lt;/p&gt;
-&lt;p&gt;簗瀬遥摔落铁轨，不久后确认死亡。&lt;/p&gt;
-&lt;p&gt;这一结果符合凶手张雨轩的目标。警方在案发现场以涉嫌谋杀未遂逮捕了20岁的中国留学生张雨轩。据日媒报道，他向警方供述，自己特意挑选站台上最后一节车厢停靠的位置，因为这里火车进站时速度最快，“我觉得肯定能把人杀死。”&lt;/p&gt;
-&lt;p&gt;张雨轩和簗瀬遥素不相识，两人当天也没有过任何交流。张雨轩供述，他有意将女性作为目标，“我觉得如果是比我矮的女性，就能轻易把她推落到铁轨上。”&lt;/p&gt;
-&lt;p&gt;关于犯罪动机，张雨轩供述道：“我以为在日本犯罪就能见到母亲。”&lt;/p&gt;
-&lt;p&gt;与张雨轩共同居住一个半月的中国籍室友小李，旁观了他与母亲相处中的异常表现。“我听到他和母亲打电话，像是在吵架。争吵声非常激烈，我感到很害怕。”他向日媒讲述道。&lt;/p&gt;
-&lt;p&gt;杀人前两个半小时，11月30日下午16:00左右，小李听到张雨轩拨通了母亲的电话，希望她可以再来日本一趟。&lt;/p&gt;
-&lt;p&gt;张雨轩在2026年10月才刚抵达日本，开启在语言学校的学习。小李记得，这两个月，母亲唐英已经两次前往日本看望儿子，两次都是在接到儿子电话的当天赶到。距离这通电话最近的一次见面，是10天前的11月20日，她陪伴了张雨轩一周，直至11月27日离开。&lt;/p&gt;
-&lt;p&gt;母亲唐英离开日本三天后，再次接到儿子要求见面的电话。这一次，她表达了拒绝。&lt;/p&gt;
-&lt;p&gt;面对母亲的拒绝，张雨轩以死威胁，“（你不来）我就从公寓跳下去。”母亲说：“随你便。”&lt;/p&gt;
-&lt;p&gt;这天，在一起合租的三室一厅出租屋里，小李看见张雨轩情绪激烈，踢飞了房间外面的垃圾桶，屋里一片狼藉，“以前，他的暴躁只表现在关着门的房间里。”他向日媒讲述。&lt;/p&gt;
-&lt;p&gt;后续调查中，警方在张雨轩的随身物品中发现了药片。他说那是母亲寄来的治疗抑郁症的药物。他还向警方提及自己曾在中国殴打父母、有被送进精神病院的经历，精神状态也曾迫使他从高中的国际学校辍学。&lt;/p&gt;
-&lt;p&gt;随着凶手信息的不断披露，舆论开始关注到留日语校生中的特殊群体。在东京，许多在日本正在或者曾经就读语言学校的华人分享了类似的观察：近年来，越来越多无法在国内主流教育系统完成学业，十几二十岁、徘徊于社会边缘的孩子们，开始涌入日本。&lt;/p&gt;
-&lt;p&gt;一些人将国内没能解决的情绪问题带去日本。社媒上流传着2024年底，一名中国学生在语言学校的崩溃时刻：由于没带教材、没有听课，被老师提醒可能影响出勤记录，一个男生在语校教室里用中文大声争吵，一脚踢翻桌子。&lt;/p&gt;
-&lt;p&gt;问题早发生在他们赴日之前。高中因精神问题辍学的张雨轩，来日本仅2个月。同一群体的许多学生，和他一样压力大、有亲子矛盾、家庭问题或精神障碍，因各种原因，在国内难以持续到校学习。他们通常反复休学，在探索出路时，关注到日本留学。&lt;/p&gt;
-&lt;p&gt;而日本的语言学校，几乎是这类群体最好的选择。“日本留学服务就像给申请者当妈，国内帮你选校，到日本还能帮你租房、办手机卡，啥都能做，即便是社交困难、没有独立生活能力、日语基本零基础，也能跟着中介申上语言学校。”一位日本语言学校毕业生小刘说。小刘2018年入读语言学校，后来在日本硕士毕业，生活五年多，认识许多语言学校在读和毕业生。&lt;/p&gt;
-&lt;p&gt;日本的语言学校申请门槛相对其它国家较低，而留学服务又非常成熟——这意味着，一个没有考出太高语言成绩、学习困难、社会化能力不足、生活常识匮乏的人，可以在不熟悉日本社会的基础上，落地日本，在包办下开启异国生活。&lt;/p&gt;
-&lt;p&gt;即便孩子在国内已经出了问题，这些中产家庭仍然可以将孩子送去日本，继续国内难以实现的教育预期，缓解有关阶级滑落的焦虑。&lt;/p&gt;
-&lt;p&gt;事发两天后，12月2日，室友小李向多家日本媒体发去了一封约6000字的长信。在信中，他用大量篇幅反思中国的家庭教育和社会环境，并反对针对张雨轩母亲的舆论审判。&lt;/p&gt;
-&lt;p&gt;小李说自己曾在中国长期从事教育工作，目前在日本学习日语，和张雨轩就读同一个语言学校。“这次事件的嫌疑人是我的室友……我认为，无论是谁，都应该为自己的行为承担相应的责任。在与他共同生活的过程中，我也有机会接触到他的母亲。在我的印象中，她是一位关心自己孩子的母亲。”在关于张雨轩的所有公开叙述中，无论媒体还是当事人都鲜少提及父亲。&lt;/p&gt;
-&lt;p&gt;信件中，小李尝试提出这次事件背后暴露的问题：“为什么一个国家的家庭、教育和社会环境中积累的问题，最终却以伤害另一个国家无辜民众的方式表现出来？”&lt;/p&gt;
-&lt;h2&gt;唯一的出路&lt;/h2&gt;
-&lt;p&gt;母亲唐英曾担心自己会死在儿子手里。&lt;/p&gt;
-&lt;p&gt;“子众文化”公众号的一篇文章记载，一次与儿子发生肢体冲突后，她临时向这家疗愈团体机构约了一场电话咨询。电话另一端，接听咨询的人感受到了她的颤抖。&lt;/p&gt;
-&lt;p&gt;长期以来，母亲唐英与张雨轩绑定，承担孩子并不稳定的精神状态。&lt;/p&gt;
-&lt;p&gt;母亲唐英有很高的教育程度，曾经有着稳定工作。据公开资料显示，她硕士毕业于上海交通大学的会计专业，拥有注册会计师证书，从事审计、财务以及企业管理超15年。&lt;/p&gt;
-&lt;p&gt;但为了照料张雨轩，唐英离开从学校到职场耕耘多年的行业，转而从事时间更为自由的保险工作。脱离专事案头的会计行业后，她并不完全适应依赖人脉的新工作，要付出额外精力去练习与人打交道。这些烦恼她都在疗愈团体中倾诉，并被记录成文。&lt;/p&gt;
-&lt;p&gt;这家名为“子众文化”的疗愈团体机构于2016年由创始人陈秀芳在上海开办，开设混杂“禅修”“基督”等宗教文化的个人成长课程和情感咨询服务。&lt;/p&gt;
-&lt;p&gt;她也曾在机构中反思自己的教育方式，将孩子失控的暴力，归咎于自己的强硬管教。“把孩子的头压到马桶里，逼孩子认识到自己的错误和冥顽不化..……. ”&lt;/p&gt;
-&lt;p&gt;家庭内部亲子间难以协调的矛盾，一度发展成暴力和死亡威胁，笼罩在唐英的头上。唐英向机构的咨询者讲述，张雨轩情绪失控时，曾经抄起刀指向父母。&lt;/p&gt;
-&lt;p&gt;母亲一度从这家疗愈团体机构中找到慰藉。在相关活动照片里，从2022年到近两年的线上群组视频中，唐英时常出现。聆听着陈秀芳的主持，她与其他家庭责任相仿的中年女性一同，在家打坐、冥想，神情安逸舒展，背后墙上还悬挂着她和丈夫早年的婚纱照。&lt;/p&gt;
-&lt;p&gt;在机构中，她也得到了其他失意家长的陪伴。公众号发布的许多学员自述，纷纷提及失控的孩子：初一休学、无法沟通的；父母离婚边缘、抗拒上学的；主动提出休学调整状态的……面对这些孩子，家长的反应大致相同：“崩溃”“不太有主意”“抓狂，完全不知所措”“人生再次经历重创”。&lt;/p&gt;
-&lt;p&gt;她也积极参与到线下集体冥想活动的事务里。这些线下活动有时参与者多达四十多人。2022年5月的一次，众人坐满在一处空间开阔的大厅，排列成以主持人为中心的同心圆，各自盘腿坐于坐垫上。活动有发泄效果，除冥想外，还有唱歌、吼叫的环节。活动结束后，唐曾协助整理活动音频。&lt;/p&gt;
-&lt;p&gt;后来，机构似乎提供了助她摆脱儿子控制的内心力量。唐英多次在恐惧中向机构临时约咨询时间。这种咨询可以达到一个半小时750元。&lt;/p&gt;
-&lt;p&gt;一篇陈秀芳写作的“改编自个案咨询”的文章，影射了唐英与其子的经历。陈秀芳直接以母亲口吻讲述：“你有一次把刀拿出来朝着我挥舞，威胁我说，如果妈妈没有利用价值了，就把妈妈杀了……妈妈曾经一次次情不自禁地心理咨询老师面前大哭，全身都瑟瑟发抖。”&lt;/p&gt;
-&lt;p&gt;文中还记录了母亲在机构鼓励下心态转变，面向孩子说出的一段内心絮语：“从头到尾，你都不是弱者，你不需要我的拯救和赎罪。你是一个彻头彻尾的‘控制者’。你牢牢地掌握了‘我想要做个好妈妈’的心理，我最怕‘到头来落个失败母亲’的名声。&lt;/p&gt;
-&lt;p&gt;你真是很厉害，牢牢地掌握了我的弱点，控制了我的弱点。然后支使我去做很多我不愿意做的事情。”&lt;/p&gt;
-&lt;p&gt;面对唐英这样的家长，陈秀芳许多时候劝他们和孩子划定边界。2017年的一期播客中，陈秀芳劝她的家长听众停止过度自责，“让你的过去见鬼去吧。”另一期播客中，谈及努力也无法改善的人际关系，她说：“那就直接放弃吧，放弃治疗那段关系。”&lt;/p&gt;
-&lt;p&gt;类似的观念仍然出现在“子众文化”有关亲子关系的文章中。2019年1月2日，“子众文化”发布《学会“放弃”你的孩子》；2021年8月，发布《我的育儿观第一关，跟孩子做分离》。&lt;/p&gt;
-&lt;p&gt;家中是暴力的儿子，团体中是有同类困扰的家长和支持自己的精神导师。母亲在团体中越发努力参与，最后得到了集体的认可。一篇记录中，“飞升后”的唐英得到导师的评价是：“百折不挠、资质愚钝、信任到位。”&lt;/p&gt;
-&lt;p&gt;能够拒绝孩子的需求，和孩子划清边界，是母亲唐英花费大量时间、金钱以达到的“飞升”。11月30日电话中的拒绝，在这套理念下，也许正是一次不易的“自我成长”实践。&lt;/p&gt;
-&lt;p&gt;和母亲关系紧张、和现实生活充满斥力的张雨轩，内心有另一个充满引力的世界。据日媒报道，张雨轩一直喜欢日本电车和动漫，休息日的时候，他会经常看电车。他曾向室友讲述，来日留学前，他的梦想是当一名日本列车员。&lt;/p&gt;
-&lt;p&gt;母亲曾了解到他的渴望。据日媒披露照片，来语言学校之前，唐英曾多次带张雨轩前往日本旅行。&lt;/p&gt;
-&lt;p&gt;抓住张雨轩的这一项明显的兴趣，也许是母亲能为孩子谋划的唯一出路。因精神问题从国际学校辍学后，儿子张雨轩赴日完成大学教育的前路，清晰摆在了唐英的面前。&lt;/p&gt;
-&lt;h2&gt;边缘者&lt;/h2&gt;
-&lt;p&gt;10月，距离杀人还有不足两月的张雨轩，刚刚获得学生签证来到日本，入读玉川国际学院。&lt;/p&gt;
-&lt;p&gt;有37年历史的玉川国际学院位于台东区浅草桥。这是一所由企业开办、面向外国留学生的日语学校。&lt;/p&gt;
-&lt;p&gt;校舍并不是一个开放的校区，而是一栋相对封闭的地上建筑。半弧形玻璃外墙的8层建筑坐落在十字路口，更像中国街头常见的培训机构样貌。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/1555fb86f9c778ac523051686055682b3ff4a04a17f7fbd79a119b46d46efae6.jpg" alt="image" /&gt;&lt;/p&gt;
-&lt;p&gt;图丨12月2日，玉川国际学院门口&lt;/p&gt;
-&lt;p&gt;12月2日下午14点，事发两天后，学校大门紧闭。透过铁栏杆的缝隙向里张望，能望见学校在门口摆放的圣诞节装饰，进门左侧是一棵大圣诞树，原木色的前台上挂着麋鹿头饰、圣诞老人贴画。&lt;/p&gt;
-&lt;p&gt;门口摆放着绿植和鲜花，张贴着往年从语言学校毕业，被大学录用的学生名单，并按照被录校学校的档次阶梯式排列：除了几位东南亚人之外，几乎全是中国籍学生。&lt;/p&gt;
-&lt;p&gt;这里的课程从基础日语一直延伸到升学辅导。学生可以先学习语言，再为报考日本的大学、大学院或专门学校做准备。学校每年有四次入学机会，分别在一月、四月、七月和十月。张雨轩在十月入学的升学班，学制是一年半。&lt;/p&gt;
-&lt;p&gt;国内职高毕业、很难考上好大学的林晴，曾在2014年主动选择赴日留学，申请到玉川国际学院。这是林晴备考日本大学的第一站。她印象里，当时班上大部分中国同学都抱着升学目的。&lt;/p&gt;
-&lt;p&gt;对于日语能力尚不足、高中辍学的张雨轩而言，玉川也是他进入日本社会的跳板。但过渡期的生活也并不完全轻松。&lt;/p&gt;
-&lt;p&gt;玉川对出勤率有着严格的要求。多位玉川毕业生表示，较为严厉的班主任会限制病假以外的课程缺勤。&lt;/p&gt;
-&lt;p&gt;这种管理与留学生的在留资格密切相关。根据日本相关部门的规定，如果学生在语言学校出勤率存在问题，可能无法批准日本签证的延续。同时，日本大学在发放入学许可前，必须确认学生在语言学校期间的出勤率达到80%以上。如出勤率不达标，大学可能直接拒绝录取。&lt;/p&gt;
-&lt;p&gt;2025年，一项针对日本语言学校中国留学生的访谈研究发现，许多学生担忧在有限的时间内未能考取大学：这意味着较高的留学投入可能无法换来预期的学历，他们能否继续留在日本也成为问题。&lt;/p&gt;
-&lt;p&gt;但毕业生林晴回忆，即便在明确的考核标准下，玉川的许多学生对升学也并不积极。她当时的班上大多是中国人，由几位日本老师轮流教授日语的听力、单词和语法等课程。&lt;/p&gt;
-&lt;p&gt;她觉得教师教学水平高，班上氛围融洽。但上课时间，部分忙于兼职的同学会趴在桌子上睡觉。2018年入读东京语言学校的马飞则观察到，班上大部分学生都会在课堂上睡觉，因兼职而疲倦的只是少数，更多人是前一晚熬夜打游戏。&lt;/p&gt;
-&lt;p&gt;语言学校通常采用半日授课制，给成年的赴日留学生以自由支配的时间，满足其各自的生活所需。因此，许多渴望就读日本名校的人，会在课下前往私塾即升学补习机构，接受应试训练，有时还需要兼职维持生活开销。&lt;/p&gt;
-&lt;p&gt;半天自由支配的时间，有升学压力的林晴也选择外出游玩。林晴曾和同学们一起去过富士山、迪士尼乐园。有些活动是学校组织。在异国他乡，这种同一语言的社交圈，成了她疏解压力的出口。&lt;/p&gt;
-&lt;p&gt;目前还在玉川学院就读、即将毕业的学生王轩，也体会过类似的孤独感。他发现，在一些班里，东南亚学生越来越多。他很少与同学交流，更不想参加语校那些“无聊的活动”。&lt;/p&gt;
-&lt;p&gt;近些年来，类似张雨轩这样缺乏学习动力、封闭自己的在日语校生正变得越来越多。四年前在日本语校就读的木子，也曾关注到这一群体的精神问题。&lt;/p&gt;
-&lt;p&gt;2022年下半年，辞掉国内媒体工作的木子赴日留学。同年10月，木子选择一所位于东京核心地段的语校就读。一边上课，一边准备一年两次的留学生考试。&lt;/p&gt;
-&lt;p&gt;和26岁的木子不同，班上大部分学生都很年轻。三分之二的人都是中国人，年纪普遍在20岁左右。他们大多在国内完成高中学业后，被父母安排赴日，就读语校的目的是考上日本当地的大学。&lt;/p&gt;
-&lt;p&gt;入学不久，木子就观察到这批留学生的异样。木子认识一位18岁中国女生，高中毕业后独自来日本，在语校备考大学。初见时，她的脸、脖子都是溃烂的，喜欢穿黑色衣服、戴黑色口罩，平日独来独往，很少与人交流。&lt;/p&gt;
-&lt;p&gt;木子记得这位女生的社交主页，每一条动态都在诉说自己的痛苦，透露出一种极度的绝望感，朋友圈封面和头像都是纯黑色。她告诉木子，自己长期受心理问题困扰，来日本是想攻读心理学专业。&lt;/p&gt;
-&lt;p&gt;持续留意她的动态后，木子发现，她的痛苦很大程度来源于家庭。小时候，她在学校遭遇过校园暴力，被同学欺负过，而从小到大，父母和她经常吵架，都不理解她的感受。来到日本后，这种情况也没有得到改善。面对她内心的痛苦，父母反过来指责她“为什么每天这么想不开”。&lt;/p&gt;
-&lt;p&gt;类似的情况并不罕见。第三次升班后，木子碰到一位比自己小3岁、来语校备考研究生的中国女生。她上课时会突然站起来，跑到教室后面疯狂地跳；在外面吃饭时，也会突然和旁边的人说话。后来，她告诉木子，自己一直有多动症和焦虑症，靠吃药治疗；赴日后也去医院治疗过，病情才被控制住。&lt;/p&gt;
-&lt;p&gt;2024年4月，木子从语校毕业，进入日本一所大学读攻读社会学专业的研究生。读研期间，他结合自己经历，从社会学视角开始思考两个问题：为什么大量的中国留学生被父母送到日本学习，以及为什么他们陷入严重的心理困扰。&lt;/p&gt;
-&lt;p&gt;木子发现，这类人群可以被定义为中国教育失败的缩影。他们多出身于重视教育的中产家庭，父母会包办孩子学习。当孩子在国内学业受挫后，家长常把出国当作另寻出路，甚至带有“甩包袱”心态，却低估了问题的复杂性。这些孩子到了异国，又要同时面对考学与生活压力，因而更容易陷入心理困扰。&lt;/p&gt;
-&lt;p&gt;根据日本网在2025年的报道，自2023年以来，就读日本日语学校的国际学生比例不断提升，其中，人数最多的是中国学生。报道中，几位受访的语校教师表示，中国学生在课堂的表现是：注意力不集中，没有礼貌，有时整节课都趴在课桌上睡觉。&lt;/p&gt;
-&lt;p&gt;来语言学校的中国留学生逐渐分化为两类，一类延续国内主流教育思路，凭借疯狂刷题备战大学入学考试，是“优等生”。另一类，则是在国内从主流教育系统中，因为家庭、精神问题、亲子矛盾等各种原因跌落的“教育边缘者”。&lt;/p&gt;
-&lt;p&gt;来日本之前积累的问题，更难以在异国他乡中疗愈。他们在迷茫与封闭中逐渐陷入另一种边缘，无法和“优等生”共同学习、打成一片，也难以和日本社会建立联系。&lt;/p&gt;
-&lt;h2&gt;失乐园&lt;/h2&gt;
-&lt;p&gt;站在张雨轩和室友共居的宿舍门口，视野前方是八级向上的台阶，通往一个开放的露台。&lt;/p&gt;
-&lt;p&gt;露台四面无窗，位于这栋9层高的白色公寓顶楼边缘，面朝街道。往下俯瞰，是坚硬的水泥地。&lt;/p&gt;
-&lt;p&gt;杀人后，张雨轩供述，他原本想从公寓跳下去自杀，但因为害怕疼痛，便想借杀人后被判死刑来达到同一目的。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/df258e5e8a6377ed612e849e7f2e8c13159b74e8832e18ce170307202a625aad.jpg" alt="image" /&gt;&lt;/p&gt;
-&lt;p&gt;图丨12月2日，张雨轩公寓露台往下俯瞰的场景&lt;/p&gt;
-&lt;p&gt;最近几天，东京落日通常在四五点，很快入夜。12月2日16点，在张雨轩和母亲最后一次通话的48小时后，天色已暗。17点，远处的鸟越神社传来悠扬的报时钟声，让人心情平静。&lt;/p&gt;
-&lt;p&gt;如果不向下看，而是向四周张望，这里实则视野开阔，公寓对面是一所三层高的幼儿园，远处还能看到亮灯的晴空塔。&lt;/p&gt;
-&lt;p&gt;张雨轩住的是学校为学生安排的宿舍，在东京都台东区浅草桥附近的一栋公寓。这栋建于1983年的建筑近年翻修过。与两侧外观略显陈旧的日式住宅和商铺相比，整栋楼的白色外立面显得更加整洁，也更具现代感。整栋楼实行一梯一户，每层只有一户。&lt;/p&gt;
-&lt;p&gt;张雨轩住在九楼，一套65.8平方米的三室一厅。原本这里有3位同学一起居住，后来其中一位因为受不了张雨轩的噪音而搬走，只剩下小李。&lt;/p&gt;
-&lt;p&gt;客厅连接着三间卧室，每间卧室的面积都在10平方米左右。相较于常见的留学生单间宿舍，这样的面积和房型算是宽敞，房租也在整个街区处于中上水平。附近，旧式住宅、商铺与神社交错，带着东京传统街区特有的市井生活气息。&lt;/p&gt;
-&lt;p&gt;同行的一位语校毕业生说，在日本住在这样“宁静祥和”的街区，又在街区里住这样装修很新的公寓，看这样的景象，实际是相对奢侈的。&lt;/p&gt;
-&lt;p&gt;相较于一种对留学生独立、兼职、蜗居的想象，张雨轩的情况更接近另一种：住宿条件良好，生活便利。&lt;/p&gt;
-&lt;p&gt;但这种便利也可能为一种封闭的生活提供助力。从公寓楼出来，步行只三分钟就可以抵达玉川国际学院，步行距离加在一起不足300米。一梯一户的公寓，除了共乘电梯，无法和邻居打照面。从宿舍到学校上课的两个月，每天单程只看3分钟固定风景。&lt;/p&gt;
-&lt;p&gt;张雨轩在此接续他国内中断的升学路。小李向日媒讲述，张雨轩在语言学校的教室会听不懂老师讲课的内容，有时显得沮丧。&lt;/p&gt;
-&lt;p&gt;对于初到异国、二十岁出头的年轻人来说，语言不只是学习内容，更是与周边建立联系的工具。语言上的不自信，会使人将自我包裹起来，表现出内向和退缩，加剧社交半径的收窄。&lt;/p&gt;
-&lt;p&gt;但这条半径的一端，还有张雨轩心中的精神乐园。日本御宅文化的重要聚集地秋叶原，距离学校，步行只有七分钟。这里聚集着大量动漫、游戏和电子产品商店。过去，母亲陪张雨轩赴日旅行多次，他常常造访这里。&lt;/p&gt;
-&lt;p&gt;在试图控制母亲而失败的那天，11月30日周一，张雨轩于傍晚离开浅草桥的公寓，放弃上八级楼梯去露台跳楼的想法，也没有选择前往秋叶原告慰自己。&lt;/p&gt;
-&lt;p&gt;他选择乘坐公交车前往约3公里外的东京站。抵达东京站之后，他辗转换乘到JR总武快速线。这条线路，是刻意挑选后的结果。张雨轩供述，他知道这条线路的车站还没有安装站台屏蔽门。&lt;/p&gt;
-&lt;p&gt;他原本打算在新日本桥站下车。但由于车厢内乘客众多，过于拥挤，没有成功。他选择在下一站马喰町下车。&lt;/p&gt;
-&lt;p&gt;载他抵达这一终点的列车，很快驶离了。有关这一天的不详预感，在他以刀指向父母的那些年，早早地悬在他的家庭之上。唐英曾向精神导师倾诉：“这样的一个有暴力倾向的孩子，将来怎么在社会上立足，社会会接纳他吗？”&lt;/p&gt;
-&lt;p&gt;监控拍到张雨轩曾在站台徘徊了大约15分钟。他供述，自己一开始因为害怕，没有立刻行动。此间，他目送两三辆列车抵达又驶离。最后，他下定决心，站在了19岁的簗瀬遥身后，伸出那双想要扼住家人的手。&lt;/p&gt;
-&lt;p&gt;*文中部分受访者信息有模糊&lt;/p&gt;
-&lt;p&gt;-END-&lt;/p&gt;</content>
-    <source>
-      <title>中国数字时代 CDT 中文</title>
-      <link rel="self" href="https://chinadigitaltimes.net/chinese/feed/"/>
-      <link rel="alternate" href="https://chinadigitaltimes.net/chinese"/>
-    </source>
-  </entry>
-  <entry>
     <id>urn:uuid:5b7316c4-ce1f-5858-a6be-32c7d18d4cd1</id>
     <title>物理狩猎生存游戏《狩力全开》现已发售</title>
     <updated>2026-12-10T05:42:32.000Z</updated>
@@ -758,6 +1467,145 @@
     </source>
   </entry>
   <entry>
+    <id>urn:uuid:b64ddb2b-9326-5b36-901e-f4537cfd0253</id>
+    <title>真实故事计划｜地铁杀人案背后的留日语校生和他们的家庭</title>
+    <updated>2026-12-10T02:00:09.000Z</updated>
+    <author>
+      <name>不忘初心</name>
+    </author>
+    <published>2026-12-10T02:00:09.000Z</published>
+    <link rel="alternate" href="https://chinadigitaltimes.net/chinese/734835.html"/>
+    <category term="每日速览"/>
+    <content type="html">&lt;a href="https://chinadigitaltimes.net/chinese/734835.html"&gt;&lt;img width="564" height="240" src="https://yhqyangbin-crypto.github.io/rss-reader/media/a7eb5256325714ec2301b5f2c3510bbf5533a36a746361964cb1c72132f9034c.jpg" alt="" loading="lazy" /&gt;&lt;/a&gt;&lt;div&gt;
+&lt;div&gt;&lt;div&gt;&lt;span&gt;&lt;/span&gt;CDT 档案卡&lt;/div&gt;&lt;div&gt;
+&lt;strong&gt;标题：&lt;/strong&gt;地铁杀人案背后的留日语校生和他们的家庭&lt;br /&gt;
+&lt;strong&gt;作者：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E7%9C%9F%E5%AE%9E%E6%95%85%E4%BA%8B%E8%AE%A1%E5%88%92" target="_blank"&gt;王梦源 冷晓峰 肖瑶 李清 罗方丹&lt;/a&gt;&lt;br /&gt;
+&lt;strong&gt;发表日期：&lt;/strong&gt;2026.12.4&lt;br /&gt;
+&lt;strong&gt;来源：&lt;/strong&gt;&lt;a href="https://archive.is/FUP6A" target="_blank"&gt;微信公众号“真实故事计划”&lt;/a&gt;&lt;br /&gt;
+&lt;strong&gt;主题归类：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E7%95%99%E5%AD%A6%E7%94%9F" target="_blank"&gt;留学生&lt;/a&gt;&lt;br /&gt;
+&lt;strong&gt;CDS收藏：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E8%AF%9D%E8%AF%AD%E9%A6%86" target="_blank"&gt;话语馆&lt;/a&gt;&lt;br /&gt;
+&lt;strong&gt;版权说明：&lt;/strong&gt;该作品版权归原作者所有。中国数字时代仅对原作进行存档，以对抗中国的网络审查。&lt;a href="https://chinadigitaltimes.net/chinese/copyright"&gt;详细版权说明&lt;/a&gt;。
+&lt;/div&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;p&gt;11月30日，20岁的中国留学生张雨轩，在日本东京马喰町地铁站，将一名陌生的19岁日本女性推下站台致死。&lt;/p&gt;
+&lt;p&gt;他刚到日本的语言学校就读不到两个月。他供述犯罪动机，是希望母亲赴日与他见面。被母亲拒绝后，他寻求杀人、获死刑的结果，兑现用以逼迫母亲的自杀的威胁。&lt;/p&gt;
+&lt;p&gt;案件引发舆论对于在日语校生中一些特殊群体的关注。近年来，越来越多无法在国内主流教育系统完成学业，十几二十岁、徘徊于社会边缘的孩子们，开始涌入日本。他们通常出身中产阶级家庭，童年与父母的阶级滑落焦虑相伴。日本留学的低门槛、服务周到，能够使父母的教育预期维系下去，同时也“接纳”了孩子们的心理障碍和社会化缺陷。&lt;/p&gt;
+&lt;p&gt;漂洋过海之后，久处于社会边缘的张雨轩，向另一个国度的无辜者，伸出那双原本想要扼住家人的手。&lt;/p&gt;
+&lt;h2&gt;地铁杀人事件&lt;/h2&gt;
+&lt;p&gt;站在站台边缘往下看，铁轨距离脚底的高度有一米多，怕高的人，会不自觉地往后退。&lt;/p&gt;
+&lt;p&gt;即便后退，站在离边缘两步远的盲道之后，也能看见站台底部的景象，提示人群危险的存在。灰褐色的方形石块铺在两条铁轨中间，石块间隙的断裂处，有水流从底部淌过。&lt;/p&gt;
+&lt;p&gt;列车没有来时，不息的流水声回荡在空旷通道中，成为此刻异常宁静的站台中的唯一声响。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/9de1e33a5c55b070b605faf659a945351ccc6d58f42b5e71a9dde1130ea26080.jpg" alt="image" /&gt;&lt;/p&gt;
+&lt;p&gt;图丨12月1日晚上21点 ，日本东京马喰町地铁站&lt;/p&gt;
+&lt;p&gt;东京的12月1日晚21点，悲剧发生后一天，平日人流汹涌的日本东京JR总武线马喰町站，站台上如今只有零星几名行人。站台的拱形墙壁漆黑，没有列车时，隧道两头是深不见底的黑洞。&lt;/p&gt;
+&lt;p&gt;一位身着全套黑色西装、背蓝色双肩包的中年男子路过，注意到站台边缘摆放的白色花束。伫立良久，他将手中刚买的瓶装奶茶放在花束旁边，瓶身依然温热。这是一种深受上班族和大学生喜爱的、口味很甜的红茶奶茶。&lt;/p&gt;
+&lt;p&gt;11月30日傍晚，19岁、正读大一的学生簗瀬遥就站在这里，在最后一节车厢即将停靠的位置，排在候车队伍的第一排，紧邻站台边缘。她的好友们向日媒讲述，这是一位“对每个人都很友善”的女孩。她偏爱毛茸茸的衣物，说话细声细语，曾是中学里的尖子生，住在郊外的千叶县家中。周一晚上，她独自一人搭车回家。&lt;/p&gt;
+&lt;p&gt;18点40分，列车进站，铁轨的摩擦声逐渐接近。簗瀬遥没有注意到身后的蓝衣男子。列车即将驶入站台时，张雨轩双手猛推簗瀬遥的双肩。&lt;/p&gt;
+&lt;p&gt;簗瀬遥摔落铁轨，不久后确认死亡。&lt;/p&gt;
+&lt;p&gt;这一结果符合凶手张雨轩的目标。警方在案发现场以涉嫌谋杀未遂逮捕了20岁的中国留学生张雨轩。据日媒报道，他向警方供述，自己特意挑选站台上最后一节车厢停靠的位置，因为这里火车进站时速度最快，“我觉得肯定能把人杀死。”&lt;/p&gt;
+&lt;p&gt;张雨轩和簗瀬遥素不相识，两人当天也没有过任何交流。张雨轩供述，他有意将女性作为目标，“我觉得如果是比我矮的女性，就能轻易把她推落到铁轨上。”&lt;/p&gt;
+&lt;p&gt;关于犯罪动机，张雨轩供述道：“我以为在日本犯罪就能见到母亲。”&lt;/p&gt;
+&lt;p&gt;与张雨轩共同居住一个半月的中国籍室友小李，旁观了他与母亲相处中的异常表现。“我听到他和母亲打电话，像是在吵架。争吵声非常激烈，我感到很害怕。”他向日媒讲述道。&lt;/p&gt;
+&lt;p&gt;杀人前两个半小时，11月30日下午16:00左右，小李听到张雨轩拨通了母亲的电话，希望她可以再来日本一趟。&lt;/p&gt;
+&lt;p&gt;张雨轩在2026年10月才刚抵达日本，开启在语言学校的学习。小李记得，这两个月，母亲唐英已经两次前往日本看望儿子，两次都是在接到儿子电话的当天赶到。距离这通电话最近的一次见面，是10天前的11月20日，她陪伴了张雨轩一周，直至11月27日离开。&lt;/p&gt;
+&lt;p&gt;母亲唐英离开日本三天后，再次接到儿子要求见面的电话。这一次，她表达了拒绝。&lt;/p&gt;
+&lt;p&gt;面对母亲的拒绝，张雨轩以死威胁，“（你不来）我就从公寓跳下去。”母亲说：“随你便。”&lt;/p&gt;
+&lt;p&gt;这天，在一起合租的三室一厅出租屋里，小李看见张雨轩情绪激烈，踢飞了房间外面的垃圾桶，屋里一片狼藉，“以前，他的暴躁只表现在关着门的房间里。”他向日媒讲述。&lt;/p&gt;
+&lt;p&gt;后续调查中，警方在张雨轩的随身物品中发现了药片。他说那是母亲寄来的治疗抑郁症的药物。他还向警方提及自己曾在中国殴打父母、有被送进精神病院的经历，精神状态也曾迫使他从高中的国际学校辍学。&lt;/p&gt;
+&lt;p&gt;随着凶手信息的不断披露，舆论开始关注到留日语校生中的特殊群体。在东京，许多在日本正在或者曾经就读语言学校的华人分享了类似的观察：近年来，越来越多无法在国内主流教育系统完成学业，十几二十岁、徘徊于社会边缘的孩子们，开始涌入日本。&lt;/p&gt;
+&lt;p&gt;一些人将国内没能解决的情绪问题带去日本。社媒上流传着2024年底，一名中国学生在语言学校的崩溃时刻：由于没带教材、没有听课，被老师提醒可能影响出勤记录，一个男生在语校教室里用中文大声争吵，一脚踢翻桌子。&lt;/p&gt;
+&lt;p&gt;问题早发生在他们赴日之前。高中因精神问题辍学的张雨轩，来日本仅2个月。同一群体的许多学生，和他一样压力大、有亲子矛盾、家庭问题或精神障碍，因各种原因，在国内难以持续到校学习。他们通常反复休学，在探索出路时，关注到日本留学。&lt;/p&gt;
+&lt;p&gt;而日本的语言学校，几乎是这类群体最好的选择。“日本留学服务就像给申请者当妈，国内帮你选校，到日本还能帮你租房、办手机卡，啥都能做，即便是社交困难、没有独立生活能力、日语基本零基础，也能跟着中介申上语言学校。”一位日本语言学校毕业生小刘说。小刘2018年入读语言学校，后来在日本硕士毕业，生活五年多，认识许多语言学校在读和毕业生。&lt;/p&gt;
+&lt;p&gt;日本的语言学校申请门槛相对其它国家较低，而留学服务又非常成熟——这意味着，一个没有考出太高语言成绩、学习困难、社会化能力不足、生活常识匮乏的人，可以在不熟悉日本社会的基础上，落地日本，在包办下开启异国生活。&lt;/p&gt;
+&lt;p&gt;即便孩子在国内已经出了问题，这些中产家庭仍然可以将孩子送去日本，继续国内难以实现的教育预期，缓解有关阶级滑落的焦虑。&lt;/p&gt;
+&lt;p&gt;事发两天后，12月2日，室友小李向多家日本媒体发去了一封约6000字的长信。在信中，他用大量篇幅反思中国的家庭教育和社会环境，并反对针对张雨轩母亲的舆论审判。&lt;/p&gt;
+&lt;p&gt;小李说自己曾在中国长期从事教育工作，目前在日本学习日语，和张雨轩就读同一个语言学校。“这次事件的嫌疑人是我的室友……我认为，无论是谁，都应该为自己的行为承担相应的责任。在与他共同生活的过程中，我也有机会接触到他的母亲。在我的印象中，她是一位关心自己孩子的母亲。”在关于张雨轩的所有公开叙述中，无论媒体还是当事人都鲜少提及父亲。&lt;/p&gt;
+&lt;p&gt;信件中，小李尝试提出这次事件背后暴露的问题：“为什么一个国家的家庭、教育和社会环境中积累的问题，最终却以伤害另一个国家无辜民众的方式表现出来？”&lt;/p&gt;
+&lt;h2&gt;唯一的出路&lt;/h2&gt;
+&lt;p&gt;母亲唐英曾担心自己会死在儿子手里。&lt;/p&gt;
+&lt;p&gt;“子众文化”公众号的一篇文章记载，一次与儿子发生肢体冲突后，她临时向这家疗愈团体机构约了一场电话咨询。电话另一端，接听咨询的人感受到了她的颤抖。&lt;/p&gt;
+&lt;p&gt;长期以来，母亲唐英与张雨轩绑定，承担孩子并不稳定的精神状态。&lt;/p&gt;
+&lt;p&gt;母亲唐英有很高的教育程度，曾经有着稳定工作。据公开资料显示，她硕士毕业于上海交通大学的会计专业，拥有注册会计师证书，从事审计、财务以及企业管理超15年。&lt;/p&gt;
+&lt;p&gt;但为了照料张雨轩，唐英离开从学校到职场耕耘多年的行业，转而从事时间更为自由的保险工作。脱离专事案头的会计行业后，她并不完全适应依赖人脉的新工作，要付出额外精力去练习与人打交道。这些烦恼她都在疗愈团体中倾诉，并被记录成文。&lt;/p&gt;
+&lt;p&gt;这家名为“子众文化”的疗愈团体机构于2016年由创始人陈秀芳在上海开办，开设混杂“禅修”“基督”等宗教文化的个人成长课程和情感咨询服务。&lt;/p&gt;
+&lt;p&gt;她也曾在机构中反思自己的教育方式，将孩子失控的暴力，归咎于自己的强硬管教。“把孩子的头压到马桶里，逼孩子认识到自己的错误和冥顽不化..……. ”&lt;/p&gt;
+&lt;p&gt;家庭内部亲子间难以协调的矛盾，一度发展成暴力和死亡威胁，笼罩在唐英的头上。唐英向机构的咨询者讲述，张雨轩情绪失控时，曾经抄起刀指向父母。&lt;/p&gt;
+&lt;p&gt;母亲一度从这家疗愈团体机构中找到慰藉。在相关活动照片里，从2022年到近两年的线上群组视频中，唐英时常出现。聆听着陈秀芳的主持，她与其他家庭责任相仿的中年女性一同，在家打坐、冥想，神情安逸舒展，背后墙上还悬挂着她和丈夫早年的婚纱照。&lt;/p&gt;
+&lt;p&gt;在机构中，她也得到了其他失意家长的陪伴。公众号发布的许多学员自述，纷纷提及失控的孩子：初一休学、无法沟通的；父母离婚边缘、抗拒上学的；主动提出休学调整状态的……面对这些孩子，家长的反应大致相同：“崩溃”“不太有主意”“抓狂，完全不知所措”“人生再次经历重创”。&lt;/p&gt;
+&lt;p&gt;她也积极参与到线下集体冥想活动的事务里。这些线下活动有时参与者多达四十多人。2022年5月的一次，众人坐满在一处空间开阔的大厅，排列成以主持人为中心的同心圆，各自盘腿坐于坐垫上。活动有发泄效果，除冥想外，还有唱歌、吼叫的环节。活动结束后，唐曾协助整理活动音频。&lt;/p&gt;
+&lt;p&gt;后来，机构似乎提供了助她摆脱儿子控制的内心力量。唐英多次在恐惧中向机构临时约咨询时间。这种咨询可以达到一个半小时750元。&lt;/p&gt;
+&lt;p&gt;一篇陈秀芳写作的“改编自个案咨询”的文章，影射了唐英与其子的经历。陈秀芳直接以母亲口吻讲述：“你有一次把刀拿出来朝着我挥舞，威胁我说，如果妈妈没有利用价值了，就把妈妈杀了……妈妈曾经一次次情不自禁地心理咨询老师面前大哭，全身都瑟瑟发抖。”&lt;/p&gt;
+&lt;p&gt;文中还记录了母亲在机构鼓励下心态转变，面向孩子说出的一段内心絮语：“从头到尾，你都不是弱者，你不需要我的拯救和赎罪。你是一个彻头彻尾的‘控制者’。你牢牢地掌握了‘我想要做个好妈妈’的心理，我最怕‘到头来落个失败母亲’的名声。&lt;/p&gt;
+&lt;p&gt;你真是很厉害，牢牢地掌握了我的弱点，控制了我的弱点。然后支使我去做很多我不愿意做的事情。”&lt;/p&gt;
+&lt;p&gt;面对唐英这样的家长，陈秀芳许多时候劝他们和孩子划定边界。2017年的一期播客中，陈秀芳劝她的家长听众停止过度自责，“让你的过去见鬼去吧。”另一期播客中，谈及努力也无法改善的人际关系，她说：“那就直接放弃吧，放弃治疗那段关系。”&lt;/p&gt;
+&lt;p&gt;类似的观念仍然出现在“子众文化”有关亲子关系的文章中。2019年1月2日，“子众文化”发布《学会“放弃”你的孩子》；2021年8月，发布《我的育儿观第一关，跟孩子做分离》。&lt;/p&gt;
+&lt;p&gt;家中是暴力的儿子，团体中是有同类困扰的家长和支持自己的精神导师。母亲在团体中越发努力参与，最后得到了集体的认可。一篇记录中，“飞升后”的唐英得到导师的评价是：“百折不挠、资质愚钝、信任到位。”&lt;/p&gt;
+&lt;p&gt;能够拒绝孩子的需求，和孩子划清边界，是母亲唐英花费大量时间、金钱以达到的“飞升”。11月30日电话中的拒绝，在这套理念下，也许正是一次不易的“自我成长”实践。&lt;/p&gt;
+&lt;p&gt;和母亲关系紧张、和现实生活充满斥力的张雨轩，内心有另一个充满引力的世界。据日媒报道，张雨轩一直喜欢日本电车和动漫，休息日的时候，他会经常看电车。他曾向室友讲述，来日留学前，他的梦想是当一名日本列车员。&lt;/p&gt;
+&lt;p&gt;母亲曾了解到他的渴望。据日媒披露照片，来语言学校之前，唐英曾多次带张雨轩前往日本旅行。&lt;/p&gt;
+&lt;p&gt;抓住张雨轩的这一项明显的兴趣，也许是母亲能为孩子谋划的唯一出路。因精神问题从国际学校辍学后，儿子张雨轩赴日完成大学教育的前路，清晰摆在了唐英的面前。&lt;/p&gt;
+&lt;h2&gt;边缘者&lt;/h2&gt;
+&lt;p&gt;10月，距离杀人还有不足两月的张雨轩，刚刚获得学生签证来到日本，入读玉川国际学院。&lt;/p&gt;
+&lt;p&gt;有37年历史的玉川国际学院位于台东区浅草桥。这是一所由企业开办、面向外国留学生的日语学校。&lt;/p&gt;
+&lt;p&gt;校舍并不是一个开放的校区，而是一栋相对封闭的地上建筑。半弧形玻璃外墙的8层建筑坐落在十字路口，更像中国街头常见的培训机构样貌。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/1555fb86f9c778ac523051686055682b3ff4a04a17f7fbd79a119b46d46efae6.jpg" alt="image" /&gt;&lt;/p&gt;
+&lt;p&gt;图丨12月2日，玉川国际学院门口&lt;/p&gt;
+&lt;p&gt;12月2日下午14点，事发两天后，学校大门紧闭。透过铁栏杆的缝隙向里张望，能望见学校在门口摆放的圣诞节装饰，进门左侧是一棵大圣诞树，原木色的前台上挂着麋鹿头饰、圣诞老人贴画。&lt;/p&gt;
+&lt;p&gt;门口摆放着绿植和鲜花，张贴着往年从语言学校毕业，被大学录用的学生名单，并按照被录校学校的档次阶梯式排列：除了几位东南亚人之外，几乎全是中国籍学生。&lt;/p&gt;
+&lt;p&gt;这里的课程从基础日语一直延伸到升学辅导。学生可以先学习语言，再为报考日本的大学、大学院或专门学校做准备。学校每年有四次入学机会，分别在一月、四月、七月和十月。张雨轩在十月入学的升学班，学制是一年半。&lt;/p&gt;
+&lt;p&gt;国内职高毕业、很难考上好大学的林晴，曾在2014年主动选择赴日留学，申请到玉川国际学院。这是林晴备考日本大学的第一站。她印象里，当时班上大部分中国同学都抱着升学目的。&lt;/p&gt;
+&lt;p&gt;对于日语能力尚不足、高中辍学的张雨轩而言，玉川也是他进入日本社会的跳板。但过渡期的生活也并不完全轻松。&lt;/p&gt;
+&lt;p&gt;玉川对出勤率有着严格的要求。多位玉川毕业生表示，较为严厉的班主任会限制病假以外的课程缺勤。&lt;/p&gt;
+&lt;p&gt;这种管理与留学生的在留资格密切相关。根据日本相关部门的规定，如果学生在语言学校出勤率存在问题，可能无法批准日本签证的延续。同时，日本大学在发放入学许可前，必须确认学生在语言学校期间的出勤率达到80%以上。如出勤率不达标，大学可能直接拒绝录取。&lt;/p&gt;
+&lt;p&gt;2025年，一项针对日本语言学校中国留学生的访谈研究发现，许多学生担忧在有限的时间内未能考取大学：这意味着较高的留学投入可能无法换来预期的学历，他们能否继续留在日本也成为问题。&lt;/p&gt;
+&lt;p&gt;但毕业生林晴回忆，即便在明确的考核标准下，玉川的许多学生对升学也并不积极。她当时的班上大多是中国人，由几位日本老师轮流教授日语的听力、单词和语法等课程。&lt;/p&gt;
+&lt;p&gt;她觉得教师教学水平高，班上氛围融洽。但上课时间，部分忙于兼职的同学会趴在桌子上睡觉。2018年入读东京语言学校的马飞则观察到，班上大部分学生都会在课堂上睡觉，因兼职而疲倦的只是少数，更多人是前一晚熬夜打游戏。&lt;/p&gt;
+&lt;p&gt;语言学校通常采用半日授课制，给成年的赴日留学生以自由支配的时间，满足其各自的生活所需。因此，许多渴望就读日本名校的人，会在课下前往私塾即升学补习机构，接受应试训练，有时还需要兼职维持生活开销。&lt;/p&gt;
+&lt;p&gt;半天自由支配的时间，有升学压力的林晴也选择外出游玩。林晴曾和同学们一起去过富士山、迪士尼乐园。有些活动是学校组织。在异国他乡，这种同一语言的社交圈，成了她疏解压力的出口。&lt;/p&gt;
+&lt;p&gt;目前还在玉川学院就读、即将毕业的学生王轩，也体会过类似的孤独感。他发现，在一些班里，东南亚学生越来越多。他很少与同学交流，更不想参加语校那些“无聊的活动”。&lt;/p&gt;
+&lt;p&gt;近些年来，类似张雨轩这样缺乏学习动力、封闭自己的在日语校生正变得越来越多。四年前在日本语校就读的木子，也曾关注到这一群体的精神问题。&lt;/p&gt;
+&lt;p&gt;2022年下半年，辞掉国内媒体工作的木子赴日留学。同年10月，木子选择一所位于东京核心地段的语校就读。一边上课，一边准备一年两次的留学生考试。&lt;/p&gt;
+&lt;p&gt;和26岁的木子不同，班上大部分学生都很年轻。三分之二的人都是中国人，年纪普遍在20岁左右。他们大多在国内完成高中学业后，被父母安排赴日，就读语校的目的是考上日本当地的大学。&lt;/p&gt;
+&lt;p&gt;入学不久，木子就观察到这批留学生的异样。木子认识一位18岁中国女生，高中毕业后独自来日本，在语校备考大学。初见时，她的脸、脖子都是溃烂的，喜欢穿黑色衣服、戴黑色口罩，平日独来独往，很少与人交流。&lt;/p&gt;
+&lt;p&gt;木子记得这位女生的社交主页，每一条动态都在诉说自己的痛苦，透露出一种极度的绝望感，朋友圈封面和头像都是纯黑色。她告诉木子，自己长期受心理问题困扰，来日本是想攻读心理学专业。&lt;/p&gt;
+&lt;p&gt;持续留意她的动态后，木子发现，她的痛苦很大程度来源于家庭。小时候，她在学校遭遇过校园暴力，被同学欺负过，而从小到大，父母和她经常吵架，都不理解她的感受。来到日本后，这种情况也没有得到改善。面对她内心的痛苦，父母反过来指责她“为什么每天这么想不开”。&lt;/p&gt;
+&lt;p&gt;类似的情况并不罕见。第三次升班后，木子碰到一位比自己小3岁、来语校备考研究生的中国女生。她上课时会突然站起来，跑到教室后面疯狂地跳；在外面吃饭时，也会突然和旁边的人说话。后来，她告诉木子，自己一直有多动症和焦虑症，靠吃药治疗；赴日后也去医院治疗过，病情才被控制住。&lt;/p&gt;
+&lt;p&gt;2024年4月，木子从语校毕业，进入日本一所大学读攻读社会学专业的研究生。读研期间，他结合自己经历，从社会学视角开始思考两个问题：为什么大量的中国留学生被父母送到日本学习，以及为什么他们陷入严重的心理困扰。&lt;/p&gt;
+&lt;p&gt;木子发现，这类人群可以被定义为中国教育失败的缩影。他们多出身于重视教育的中产家庭，父母会包办孩子学习。当孩子在国内学业受挫后，家长常把出国当作另寻出路，甚至带有“甩包袱”心态，却低估了问题的复杂性。这些孩子到了异国，又要同时面对考学与生活压力，因而更容易陷入心理困扰。&lt;/p&gt;
+&lt;p&gt;根据日本网在2025年的报道，自2023年以来，就读日本日语学校的国际学生比例不断提升，其中，人数最多的是中国学生。报道中，几位受访的语校教师表示，中国学生在课堂的表现是：注意力不集中，没有礼貌，有时整节课都趴在课桌上睡觉。&lt;/p&gt;
+&lt;p&gt;来语言学校的中国留学生逐渐分化为两类，一类延续国内主流教育思路，凭借疯狂刷题备战大学入学考试，是“优等生”。另一类，则是在国内从主流教育系统中，因为家庭、精神问题、亲子矛盾等各种原因跌落的“教育边缘者”。&lt;/p&gt;
+&lt;p&gt;来日本之前积累的问题，更难以在异国他乡中疗愈。他们在迷茫与封闭中逐渐陷入另一种边缘，无法和“优等生”共同学习、打成一片，也难以和日本社会建立联系。&lt;/p&gt;
+&lt;h2&gt;失乐园&lt;/h2&gt;
+&lt;p&gt;站在张雨轩和室友共居的宿舍门口，视野前方是八级向上的台阶，通往一个开放的露台。&lt;/p&gt;
+&lt;p&gt;露台四面无窗，位于这栋9层高的白色公寓顶楼边缘，面朝街道。往下俯瞰，是坚硬的水泥地。&lt;/p&gt;
+&lt;p&gt;杀人后，张雨轩供述，他原本想从公寓跳下去自杀，但因为害怕疼痛，便想借杀人后被判死刑来达到同一目的。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/df258e5e8a6377ed612e849e7f2e8c13159b74e8832e18ce170307202a625aad.jpg" alt="image" /&gt;&lt;/p&gt;
+&lt;p&gt;图丨12月2日，张雨轩公寓露台往下俯瞰的场景&lt;/p&gt;
+&lt;p&gt;最近几天，东京落日通常在四五点，很快入夜。12月2日16点，在张雨轩和母亲最后一次通话的48小时后，天色已暗。17点，远处的鸟越神社传来悠扬的报时钟声，让人心情平静。&lt;/p&gt;
+&lt;p&gt;如果不向下看，而是向四周张望，这里实则视野开阔，公寓对面是一所三层高的幼儿园，远处还能看到亮灯的晴空塔。&lt;/p&gt;
+&lt;p&gt;张雨轩住的是学校为学生安排的宿舍，在东京都台东区浅草桥附近的一栋公寓。这栋建于1983年的建筑近年翻修过。与两侧外观略显陈旧的日式住宅和商铺相比，整栋楼的白色外立面显得更加整洁，也更具现代感。整栋楼实行一梯一户，每层只有一户。&lt;/p&gt;
+&lt;p&gt;张雨轩住在九楼，一套65.8平方米的三室一厅。原本这里有3位同学一起居住，后来其中一位因为受不了张雨轩的噪音而搬走，只剩下小李。&lt;/p&gt;
+&lt;p&gt;客厅连接着三间卧室，每间卧室的面积都在10平方米左右。相较于常见的留学生单间宿舍，这样的面积和房型算是宽敞，房租也在整个街区处于中上水平。附近，旧式住宅、商铺与神社交错，带着东京传统街区特有的市井生活气息。&lt;/p&gt;
+&lt;p&gt;同行的一位语校毕业生说，在日本住在这样“宁静祥和”的街区，又在街区里住这样装修很新的公寓，看这样的景象，实际是相对奢侈的。&lt;/p&gt;
+&lt;p&gt;相较于一种对留学生独立、兼职、蜗居的想象，张雨轩的情况更接近另一种：住宿条件良好，生活便利。&lt;/p&gt;
+&lt;p&gt;但这种便利也可能为一种封闭的生活提供助力。从公寓楼出来，步行只三分钟就可以抵达玉川国际学院，步行距离加在一起不足300米。一梯一户的公寓，除了共乘电梯，无法和邻居打照面。从宿舍到学校上课的两个月，每天单程只看3分钟固定风景。&lt;/p&gt;
+&lt;p&gt;张雨轩在此接续他国内中断的升学路。小李向日媒讲述，张雨轩在语言学校的教室会听不懂老师讲课的内容，有时显得沮丧。&lt;/p&gt;
+&lt;p&gt;对于初到异国、二十岁出头的年轻人来说，语言不只是学习内容，更是与周边建立联系的工具。语言上的不自信，会使人将自我包裹起来，表现出内向和退缩，加剧社交半径的收窄。&lt;/p&gt;
+&lt;p&gt;但这条半径的一端，还有张雨轩心中的精神乐园。日本御宅文化的重要聚集地秋叶原，距离学校，步行只有七分钟。这里聚集着大量动漫、游戏和电子产品商店。过去，母亲陪张雨轩赴日旅行多次，他常常造访这里。&lt;/p&gt;
+&lt;p&gt;在试图控制母亲而失败的那天，11月30日周一，张雨轩于傍晚离开浅草桥的公寓，放弃上八级楼梯去露台跳楼的想法，也没有选择前往秋叶原告慰自己。&lt;/p&gt;
+&lt;p&gt;他选择乘坐公交车前往约3公里外的东京站。抵达东京站之后，他辗转换乘到JR总武快速线。这条线路，是刻意挑选后的结果。张雨轩供述，他知道这条线路的车站还没有安装站台屏蔽门。&lt;/p&gt;
+&lt;p&gt;他原本打算在新日本桥站下车。但由于车厢内乘客众多，过于拥挤，没有成功。他选择在下一站马喰町下车。&lt;/p&gt;
+&lt;p&gt;载他抵达这一终点的列车，很快驶离了。有关这一天的不详预感，在他以刀指向父母的那些年，早早地悬在他的家庭之上。唐英曾向精神导师倾诉：“这样的一个有暴力倾向的孩子，将来怎么在社会上立足，社会会接纳他吗？”&lt;/p&gt;
+&lt;p&gt;监控拍到张雨轩曾在站台徘徊了大约15分钟。他供述，自己一开始因为害怕，没有立刻行动。此间，他目送两三辆列车抵达又驶离。最后，他下定决心，站在了19岁的簗瀬遥身后，伸出那双想要扼住家人的手。&lt;/p&gt;
+&lt;p&gt;*文中部分受访者信息有模糊&lt;/p&gt;
+&lt;p&gt;-END-&lt;/p&gt;</content>
+    <source>
+      <title>中国数字时代 CDT 中文</title>
+      <link rel="self" href="https://chinadigitaltimes.net/chinese/feed/"/>
+      <link rel="alternate" href="https://chinadigitaltimes.net/chinese"/>
+    </source>
+  </entry>
+  <entry>
     <id>urn:uuid:fb17c9d3-8f5c-5bc6-8218-71be9dfe6fcd</id>
     <title>《酒鬼女神的酒诡》销量突破百万</title>
     <updated>2026-12-10T01:30:00.000Z</updated>
@@ -822,24 +1670,6 @@
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:9cfb4f52-f93d-5b33-b60c-db3053fb0e7d</id>
-    <title>坚定不移：索尼敲定实体光盘停产节点</title>
-    <updated>2026-12-10T01:15:00.000Z</updated>
-    <author>
-      <name>机核 GCORES</name>
-    </author>
-    <published>2026-12-10T01:15:00.000Z</published>
-    <link rel="alternate" href="https://www.gcores.com/articles/223326"/>
-    <category term="每日速览"/>
-    <content type="html">&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/cd313bbca8b6b48e1a0220dbf5d1eae3ca0c729949bede37a8e99fccc5a7615d.webp" /&gt;&lt;p&gt;据 Game File 报道，索尼互动娱乐已正式设定 PlayStation 实体游戏光盘的最终生产截止日期。据悉，发行商必须在2027年12月1日前提交光盘生产订单。除少数例外情况外，在此之后的 PlayStation 平台的新作将仅允许发行数字版。&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/da209cbf1ac5d46b575d203e6a188b530c5b591ca11b75eed5ce49bd6ac36b53.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;值得注意的是，在2027年12月1日前完成光盘订单提交的游戏仍可在2028年发售，因此2028年初市场上仍会出现部分新游戏的实体光盘。即便过了上述截止日期，索尼仍将允许开发者对现有的 PlayStation 游戏进行光盘续订。&lt;/p&gt;&lt;p&gt;取消实体光盘后，索尼将与发行商合作，继续在实体零售店销售游戏。业内人士表示，其中一种可行方案是采用盒装兑换码形式，就像《GTA6》此前的实体版销售方式一样。尽管玩家针对索尼停产实体版发起了抵制活动，但这一抗议并未影响索尼的营收表现。&lt;/p&gt;</content>
-    <source>
-      <title>机核 GCORES</title>
-      <link rel="self" href="https://www.gcores.com/rss"/>
-      <link rel="alternate" href="https://www.gcores.com"/>
-    </source>
-  </entry>
-  <entry>
     <id>urn:uuid:f5c01152-dc69-5e21-bdab-16236a5695cf</id>
     <title>2026年12月10日最新高速稳定节点，稳定4k，最高8k，免费节点，节点分享，clash节点，V2ray节点，节点订阅，免费机场，clash订阅，机场节点，小火箭节点</title>
     <updated>2026-12-10T01:02:25.000Z</updated>
@@ -857,47 +1687,6 @@
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:b8978dfe-fa82-5f2b-9c37-89eed0d1377c</id>
-    <title>《失落星船：马拉松》现已正式实装“共生”更新，免费试玩周同步开启</title>
-    <updated>2026-12-10T01:00:00.000Z</updated>
-    <author>
-      <name>机核 GCORES</name>
-    </author>
-    <published>2026-12-10T01:00:00.000Z</published>
-    <link rel="alternate" href="https://www.gcores.com/articles/223325"/>
-    <category term="每日速览"/>
-    <content type="html">&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/4a666f4483d802adda7b36320d8bd14f77d33bc2ce297e3acd11b10a5a570eba.jpg" /&gt;&lt;p&gt;《失落星船：马拉松》现已正式实装“共生”更新。官方表示，这是一次非常重要的更新，不仅引入了一系列新功能和游戏模式，还将为那些渴望探索天仓五IV危险角落的玩家，带来更加引人入胜的《失落星船：马拉松》体验。&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/d9611b7e3b1d75000062bae589e45fb3f9928865e761c208b1ece81f4a134e59.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;h2&gt;永久PvE模式：远征&lt;/h2&gt;&lt;p&gt;共生为《失落星船：马拉松》带来了迄今为止最宏大的新增内容之一：游戏首个永久PvE模式。远征是一种纯PvE合作roguelite游戏模式，玩家可在外围区域、夜间沼泽、前哨和低温档案室地图上游玩此模式。它支持单人、双人或三人组队，你将与多个团队共同面对天仓五IV的恐怖威胁。&lt;/p&gt;&lt;p&gt;每一局游戏都包含三次难度不断提升的疾行，官方称之为“连续疾行”。在此过程中，你将使用特定阵营配装（配装将随游戏深入不断升级），与团队一同探索每张地图。完成优先合约以获取材料和奖励，并留意闪刷加成，它能增强你的外壳，助你每次取得成功。&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/000c1d95f46a6e2e6f3f1db4cba19de49f3f4dbe9f20d2a404af42a57c5b761a.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;h2&gt;优化撤离&lt;/h2&gt;&lt;p&gt;马拉松的撤离就是看看你能推进多远，以及如何达成。其他疾行者是你将面临的最大挑战，与他们交战时的风险和不可预测性使撤离不同于其他马拉松的游玩形式。该模式将始终是游戏体验的核心部分，但团队希望它能变得更好。&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/b462d2b060a9ed352e76aa41e1fc58bb1b64d1145ad5bd2d1c528aeab1e7b66d.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;h2&gt;地图重生：外围区域&lt;/h2&gt;&lt;p&gt;天仓五IV非常危险。这个星球存在各种危险，有些源自马拉松号飞船，而另一些的来历则不得而知。正如你在外围区域更新版地图中所见，在这里，连真菌都能成为致命威胁。&lt;/p&gt;&lt;p&gt;这张经过改良与调整的外围区域地图，如今遍布着肆意生长的危险真菌。它们根本不在乎谁在四处探索或试图带着战利品逃离；同时，它们还引发了一种新的天气现象，充斥于空气之中。&lt;/p&gt;&lt;p&gt;不仅如此，UESC在对抗疾行者时变得愈发激进且高效。地图中新增了可供探索的地下区域，部分原有区域也发生了翻天覆地的变化。最后，还有一只巨大的虱虫，仿佛它自己就是这里的主宰。&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/716739d1d298bd66fd5a38905ca7e8f0aa749bcc585a60d15499454c3fc366de.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;h2&gt;新社交空间：间域&lt;/h2&gt;&lt;p&gt;你想待在虚拟空间里吗？在那里，即便其他玩家可能会向你开火，你依然是安全的。欢迎来到间域！《失落星船：马拉松》的社交空间应有尽有，当你是团队中第一个上线的人时，这里就是绝佳的等待区域。&lt;/p&gt;&lt;p&gt;这里有射击场，你可以试用大多数武器及其各类芯片与模组；还有竞技场，让你能与其他玩家切磋战斗，且无需担心装备损失；此外，它还提供多种途径，让你尝试那些平时较少使用的外壳，甚至还有练习平台跳跃的区域。&lt;/p&gt;&lt;p&gt;请忽略从高处俯视一切的巨型ONI，她只是在为赛博艾克米进行例行行为分析。表现自然一点就好。&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/b6a979b7ff235da772db60771e7c24b3412ad3e8aaf34151d1b76ef761f2e670.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;h2&gt;新测试PvP模式：死斗&lt;/h2&gt;&lt;p&gt;为《失落星船：马拉松》推出全新PvE游戏模式固然是一件大事，但这并不意味着团队忽略了PvP。随着共生的到来，官方将引入一种全新团队死斗测试模式。目标是在未来几个月内，根据大家的反馈与实际体验，不断对其进行完善。&lt;/p&gt;&lt;p&gt;团队死斗旨在提供一种比撤离模式节奏更快、风险更低的选择：两支队伍将以3v3的形式进行对抗，在争夺得分的同时，无需担心会丢失自己的配装。同时阿拉克尼人工智能查特还会对你的表现给予嘉奖。选择一个外壳，在与其他玩家的较量中探索它的极限吧！&lt;/p&gt;&lt;h2&gt;新疾行者，新武器&lt;/h2&gt;&lt;p&gt;毕肖是随共生一同推出的全新疾行者外壳，解答了一个非常重要的问题：如果将基础UESC外壳（比如鲁克）进行骇入与超频，使其具有威胁会如何？&lt;/p&gt;&lt;p&gt;毕肖侧重于近战伤害与机动性。你可以在蹲伏时积蓄能量，随后借力腾空，抵达更高处或在战术上压制敌人；此外，它还拥有一项战术技能，通过投掷苦无来骇入目标。接下来是天顶之刃——它的主要技能，是从手臂内抽出一把剑，可过充以释放出致命的水平攻击。如果你以为已经把毕肖逼入了绝境，那可就大错特错了：它可能还有隐藏王牌。&lt;/p&gt;&lt;p&gt;除了毕肖之外，共生还将带来两款新武器——V17火焰放射器和独行侠左轮手枪，以及10种可安装在武器上的芯片、飞刀等全新装备。&lt;/p&gt;&lt;h2&gt;公开试玩周和组队活动&lt;/h2&gt;&lt;p&gt;即日起至12月16日期间，《失落星船：马拉松》将向所有玩家开放。届时你和好友可以尝试全新远征游戏模式，探索充满危险的天仓五IV。如果你决定在发布周之后购买《失落星船：马拉松》，那么在此期间获得的所有奖励都将保留。此外，参与同期进行的组队活动，你还能与好友一同解锁丰厚的奖励。&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</content>
-    <source>
-      <title>机核 GCORES</title>
-      <link rel="self" href="https://www.gcores.com/rss"/>
-      <link rel="alternate" href="https://www.gcores.com"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:6d61ec68-50be-55c6-9bef-d878f12e1488</id>
-    <title>PlayStation亚服2026年度回顾现已开启</title>
-    <updated>2026-12-10T00:45:00.000Z</updated>
-    <author>
-      <name>机核 GCORES</name>
-    </author>
-    <published>2026-12-10T00:45:00.000Z</published>
-    <link rel="alternate" href="https://www.gcores.com/articles/223323"/>
-    <category term="每日速览"/>
-    <content type="html">&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/9b9fb297f083426d331a4172d4ca1c038bb9989058eadc9411f875bce162d739.webp" /&gt;&lt;p&gt;索尼现已开启亚服的 PlayStation 2026年度回顾，其他地区将于本周晚些时候开启。回顾内容涵盖玩家了最常游玩的游戏及游戏类型，同时统计单人和多人模式的总游玩时长。此外，回顾页面还会展示玩家最常使用的 DualSense 、PlayStation Plus游玩清单以及奖杯里程碑等数据。&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/d11d06e27b6763854d4674668809a019f6a34488e18f833139a87f47aec80ca9.webp" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;今年的年度回顾还新增了多项统计功能。玩家可以查看游戏库在过去一年中新增的游戏数量，以及部分年度热门作品的 PlayStation 社区统计数据。同时，新增的热门游戏名人堂板块支持玩家回顾自2019年以来的历年最常游玩游戏。&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/fe46f8d89c8148e69484fce2bd9f830c2a3e091befc5cda993b92a434756cd1a.webp" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;2026年度回顾的数据将持续更新，玩家可在1月8日前再次查看以获取完整的年度报告。完成回顾体验的玩家可以兑换专属的 It Happens on PS5 主题头像，并查看个人年度回顾卡片。&lt;/p&gt;&lt;p&gt;回顾链接：&lt;a href="https://wrapup.playstation.com/"&gt;点我进入&lt;/a&gt;&lt;/p&gt;</content>
-    <source>
-      <title>机核 GCORES</title>
-      <link rel="self" href="https://www.gcores.com/rss"/>
-      <link rel="alternate" href="https://www.gcores.com"/>
-    </source>
-  </entry>
-  <entry>
     <id>urn:uuid:48c70e8b-ae4b-54b9-bdf5-b04208dd89fa</id>
     <title>派早报：OpenAI 推出 Dots 专属邮箱、Meta 发布新模型等</title>
     <updated>2026-12-10T00:15:46.000Z</updated>
@@ -912,6 +1701,23 @@
       <title>少数派</title>
       <link rel="self" href="https://sspai.com/feed"/>
       <link rel="alternate" href="https://sspai.com"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:38a7660f-a0bc-5760-8225-f06c72808b91</id>
+    <title>如何看待Anthropic的CEO达里奥·阿莫代伊成为2026年《时代周刊》年度风云人物？</title>
+    <updated>2026-12-10T00:00:00.000Z</updated>
+    <author>
+      <name>新·品葱</name>
+    </author>
+    <published>2026-12-10T00:00:00.000Z</published>
+    <link rel="alternate" href="/question/78255"/>
+    <category term="每日速览"/>
+    <content type="html">如题</content>
+    <source>
+      <title>新·品葱</title>
+      <link rel="self" href="https://pincong.rocks/feed"/>
+      <link rel="alternate" href="/"/>
     </source>
   </entry>
   <entry>
@@ -954,385 +1760,13 @@
 https://www.gofundme.com/f/help-liang-jiecais-family-after-the-brutal-brooklyn-subway&lt;br /&gt;&#xD;
 我们都知道的人之常情，如果你筹款治病，你现阶段需要多少钱，你要详细说出来，然后达到筹款目标，会主动停止，而且劝大家不要再捐了，目前治病款项足够了。这个例子我相信我们又见过，在大陆。&lt;br /&gt;&#xD;
 为什么现在的筹款额多次被抬高，现在高达12.1million，估计后面还会网上提额，我就想问，被打死的人多了，中国大陆受迫害的人多了，衣食住行都有问题，怎么没见这些人捐款热情这么高？&lt;br /&gt;&#xD;
-死了一个人，就可以募捐到12.1million美元，到底是在干什么？谁将会支配这笔钱？</content>
+死了一个人，就可以募捐到12.1million美元，到底是在干什么？谁将会支配这笔钱？&lt;br /&gt;&#xD;
+&lt;br /&gt;&#xD;
+现在又降低额度到12million美元了，简直太搞笑了，搞不好里面有人在操作，后面都有钱分。</content>
     <source>
       <title>新·品葱</title>
       <link rel="self" href="https://pincong.rocks/feed"/>
       <link rel="alternate" href="/"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:cb22d802-83de-57b9-a2dd-0bfe74f58a75</id>
-    <title>EP37 AI 在用：终于有空见朋友的程序员——AI 这几年改变了他什么？· Case</title>
-    <updated>2026-12-10T00:00:00.000Z</updated>
-    <author>
-      <name>机核 GCORES</name>
-    </author>
-    <published>2026-12-10T00:00:00.000Z</published>
-    <link rel="alternate" href="https://www.gcores.com/radios/223339"/>
-    <category term="每日速览"/>
-    <content type="html">&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/c54a41b3ded6d5e775e8982c289475d3f16159252da009b7a5b58db0d5274b8d.png" /&gt;&lt;p&gt;汉洋总说 Jin 是他的天才程序员朋友——但就是只能每年春节在老家见上一面。可今年下半年，他突然多了很多空闲，终于能出门和汉洋溜达溜达了。这一切都是因为 AI，AI 到底怎样改变了他的日子？工作上越来越愿意放手，生活里反而越来越有能力折腾——相机、软件、手边的各种设备，都可以按自己的意思重新改一遍。而最有趣的是：Jin 认为，他是靠观察吃饭，而不是编程。&lt;/p&gt;&lt;p&gt;嘉宾：Jin&lt;/p&gt;&lt;p&gt;主播：汉洋、重轻&lt;/p&gt;&lt;p&gt;感谢腾讯出品的办公 AI 智能体 WorkBuddy 对“AI 在用”系列节目的支持！&lt;/p&gt;&lt;p&gt;WorkBuddy 是腾讯出品的办公 AI 智能体。你只需要说清楚要做什么任务，WorkBuddy 它会自主规划任务，读文件、查资料、用工具，最终把文档表格，或 PPT 等结果完整交付给你。WorkBuddy 内置了国内主流模型，DeepSeek、Kimi、智谱等都能自由切换，还提供丰富的专家、技能、连接器工具。现在注册就送免费积分，搜索 WorkBuddy 就可以下载。&lt;/p&gt;&lt;p&gt;相关链接：&lt;/p&gt;&lt;p&gt;&lt;a href="https://x.com/jinfizz"&gt;Jin 的个人社交网络&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://xcloom.dev/"&gt;Jin 新开发的产品&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://seas.harvard.edu/person/james-mickens"&gt;James Mickens&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://proceedings.neurips.cc/paper_files/paper/2012/file/c399862d3b9d6b76c8436e924a68c45b-Paper.pdf"&gt;AlexNet 论文&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=qyPCVqFUyDo&amp;amp;t=866s"&gt;Boris Cherny 访谈｜给 Claude 更难的任务（14:26）&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://en.wikipedia.org/wiki/3D_lookup_table"&gt;3D LUT（三维查找表）&lt;/a&gt;&lt;/p&gt;&lt;p&gt;相关图片&lt;/p&gt;&lt;p&gt;自制 iOS 智能体控制台&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/78c0ac581f5fce02c5a221d60a1e062c7c8a99202b57e3db12408e462ae05440.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;封面、时间戳和文字稿由 WorkBuddy 辅助制作生成&lt;/p&gt;&lt;p&gt;00:00:00 开场：天才程序员把工作交给了 AI
-00:02:53 连反 AI 的导师都转向了
-00:07:03 放下掌控欲，像 CTO 一样用 AI
-00:11:33 用AI的心得，每个月都在过时
-00:23:14 能打分的交给 AI，审美还得靠人
-00:29:48 有了 AI，科技还需要进步吗？
-00:35:24 硬件变成"管道"，什么都能魔改
-00:41:37 开脑洞：做一台全开放的相机
-00:51:42 Jin 的日常：用手机指挥一群 AI
-00:54:27 按 API 价格算，每月 AI 账单 8 万美元
-01:00:28 不焦虑的底气：一直在观察
-01:08:11 新时代的美德：学会偷懒
-01:11:59 工作内容变了：真材实料比文笔重要
-01:19:20 Be water my friend&lt;/p&gt;&lt;p&gt;诗梳风由汉洋和重轻主持，如需联系请致信&lt;a href="mailto:hy@funes.world"&gt;hy@funes.world&lt;/a&gt;&lt;/p&gt;</content>
-    <source>
-      <title>机核 GCORES</title>
-      <link rel="self" href="https://www.gcores.com/rss"/>
-      <link rel="alternate" href="https://www.gcores.com"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:54dd61eb-1d44-5d2b-8df7-bfa7a240e4f7</id>
-    <title>游戏帝国S3 Vol.1丨虚拟世界（上）</title>
-    <updated>2026-12-09T13:00:00.000Z</updated>
-    <author>
-      <name>机核 GCORES</name>
-    </author>
-    <published>2026-12-09T13:00:00.000Z</published>
-    <link rel="alternate" href="https://www.gcores.com/radios/221881"/>
-    <category term="每日速览"/>
-    <content type="html">&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/a6c9000217999b0c30b5d7a95d1ef02eef9c626cc1267e3b06426458424bb25c.jpg" /&gt;&lt;p&gt;本期时间轴制作：阿机Adji&lt;/p&gt;&lt;p&gt;1972 年，六名探洞者在肯塔基州的地下河里跋涉了十几个小时，忽然看见了游客步道。他们因历史性地连通了两个洞窟系统被写入历史，却不知道它们对一个新世界来说的起源意义。&lt;/p&gt;&lt;p&gt;这期《游戏帝国》，我们聊聊这些洞窟如何变成了一个可以走进去的虚拟世界，以及电子游戏的先驱们在其中看见了怎样不同的可能。&lt;/p&gt;</content>
-    <source>
-      <title>机核 GCORES</title>
-      <link rel="self" href="https://www.gcores.com/rss"/>
-      <link rel="alternate" href="https://www.gcores.com"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:6a52e084-91f3-57de-ba00-ba793c31ecaf</id>
-    <title>游戏帝国S3 Vol.0丨导读</title>
-    <updated>2026-12-09T13:00:00.000Z</updated>
-    <author>
-      <name>机核 GCORES</name>
-    </author>
-    <published>2026-12-09T13:00:00.000Z</published>
-    <link rel="alternate" href="https://www.gcores.com/radios/223235"/>
-    <category term="每日速览"/>
-    <content type="html">&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/da359c7485edc50349384d1cd6a8805be3ac5b5e17a77695b94017e48bdd0495.jpg" /&gt;&lt;p&gt;本期时间轴制作：阿机Adji&lt;/p&gt;&lt;p&gt;在这短短的几十年中，电子游戏在内容、技术、形态上都发生了翻天覆地的拓展和变化。本季《游戏帝国》会将视角从单一的公司身上移开，转而从更大的视角去看游戏产业的发展，并从一定程度上回答“电子游戏为何如是”这一问题。&lt;/p&gt;</content>
-    <source>
-      <title>机核 GCORES</title>
-      <link rel="self" href="https://www.gcores.com/rss"/>
-      <link rel="alternate" href="https://www.gcores.com"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:99d53c73-82eb-5506-b792-ddb1f4350c33</id>
-    <title>后代聊斋｜一个“冢中枯骨”的春秋大梦</title>
-    <updated>2026-12-09T11:37:24.000Z</updated>
-    <author>
-      <name>既要又要还要</name>
-    </author>
-    <published>2026-12-09T11:37:24.000Z</published>
-    <link rel="alternate" href="https://chinadigitaltimes.net/chinese/734827.html"/>
-    <category term="每日速览"/>
-    <content type="html">&lt;a href="https://chinadigitaltimes.net/chinese/734827.html"&gt;&lt;img width="564" height="240" src="https://yhqyangbin-crypto.github.io/rss-reader/media/ce7cabb6b1cf5f684b69aae9b65eefd87fd2a47c73cbb8b1375c799eed845e20.jpg" alt="" loading="lazy" /&gt;&lt;/a&gt;&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/bfb226c8c047c24ba4819d1b976c70505e2c61173286192c38de8d2d0734307a.png" alt="img" /&gt;&lt;/p&gt;
-&lt;p&gt;【冢中枯骨】38×38 纸本水墨｜河夫作品（AI变脸，原图已在微店上架，阅读原文可进店咨询收藏）&lt;/p&gt;
-&lt;p&gt;袁枚《续子不语》，有一个极讽刺的段子。&lt;/p&gt;
-&lt;p&gt;扬州汪某，借住苏州上方山某寺中。大白天，忽听见台阶下有人絮絮叨叨。他喊其他客人一起来听，也都听到了。众人怀疑有鬼来申诉冤屈，便约了寺里僧人，拿了锄头往下挖。挖到差不多五尺深，掘出一具腐朽棺木，里面有一副枯骨，除此之外别无他物，不知声自何来，于是把棺骨重新掩埋。&lt;/p&gt;
-&lt;p&gt;过一会，地下又响起喃喃私语声，像是从棺木中传出来的。众人侧耳细听，却一个字都听不清，细思极恐。有人说，西房德音禅师道行高深，能听懂鬼话，何不请他来听听？汪某和众人一同去请禅师。禅师俯身贴地听了许久，很不屑地说：“不用理它。此鬼前世身居高位，习惯了别人的阿谀奉承，死后无人吹捧，寂寞难耐，才在棺里自夸自赞。”众人大笑散去，土里的赞声也慢慢渐渐消失。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/58a8eb2f75b50636cd6b122a817fbbb139abddcc20385509e36a00c454a04c0b.png" alt="imgv" /&gt;&lt;/p&gt;
-&lt;p&gt;袁枚当过县官，有理由相信他是一个不喜欢听人阿谀奉承的人，所以讽刺起那个已成为“冢中枯骨”的大官，毫无心理障碍。&lt;/p&gt;
-&lt;div&gt;
-&lt;div&gt;&lt;div&gt;&lt;span&gt;&lt;/span&gt;CDT 档案卡&lt;/div&gt;&lt;div&gt;
-&lt;strong&gt;标题：&lt;/strong&gt;后代聊斋｜一个“冢中枯骨”的春秋大梦&lt;br /&gt;
-&lt;strong&gt;作者：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E5%90%8E%E4%BB%A3%E8%81%8A%E6%96%8B" target="_blank"&gt;余少镭&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;发表日期：&lt;/strong&gt;2026.12.9&lt;br /&gt;
-&lt;strong&gt;来源：&lt;/strong&gt;&lt;a href="https://mp.weixin.qq.com/s/aNxZinDxX7ija7_eTAvlug" target="_blank"&gt;微信公众号-后代聊斋&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;主题归类：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E7%A7%B0%E5%B8%9D" target="_blank"&gt;称帝&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;CDS收藏：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E5%85%AC%E6%B0%91%E9%A6%86" target="_blank"&gt;公民馆&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;版权说明：&lt;/strong&gt;该作品版权归原作者所有。中国数字时代仅对原作进行存档，以对抗中国的网络审查。&lt;a href="https://chinadigitaltimes.net/chinese/copyright"&gt;详细版权说明&lt;/a&gt;。
-&lt;/div&gt;&lt;/div&gt;
-&lt;/div&gt;
-&lt;p&gt;不过，说起“冢中枯骨”，就不得不提到历史上另一个姓袁的：&lt;/p&gt;
-&lt;p&gt;袁术。&lt;/p&gt;
-&lt;p&gt;《三国演义》“煮酒论英雄”那一回，曹孟德问刘玄德对天下英雄的看法，玄德首提袁术，因为他“兵粮足备”。孟德嗤之以鼻，笑曰：“&lt;strong&gt;冢中枯骨，吾早晚擒之&lt;/strong&gt;！”&lt;/p&gt;
-&lt;p&gt;不过，这是演义。正史中给袁术冠以“冢中枯骨”之名的，不是曹操，而是金句王孔融。&lt;/p&gt;
-&lt;p&gt;据《三国志·先主传》，徐州牧陶谦病重时对糜竺说：“非刘备不能安此州也。”陶谦病逝，糜竺前去请刘备来当徐州牧，刘备说我何德何能，袁术离这里不远，他可是“四世五公，海内所归”，舍他其谁。&lt;/p&gt;
-&lt;p&gt;“四世五公”指的是袁家四代人中，当过“三公”（司马、司徒、司空）的有五位，实乃众望所归。&lt;/p&gt;
-&lt;p&gt;刘备此言一出，徐州本地官员陈登即说：“公路骄豪，非治乱之主。”袁术自以为是，肆意妄为，并不是“治乱之主”的首选。&lt;/p&gt;
-&lt;p&gt;时任北海相的孔融随即补了一刀：“&lt;strong&gt;袁公路岂忧国忘家者邪？冢中枯骨，何足介意。&lt;/strong&gt;”袁术难道是会忧国忧民人吗？他只不过是冢中枯骨，不值一提。&lt;/p&gt;
-&lt;p&gt;可见袁术在汉末各路豪强中的风评，差到不能再差。&lt;/p&gt;
-&lt;p&gt;不过，“冢中枯骨”还是颇有文化含量的贬词，像我这种没文化的来评他，四个字：胸大无脑。&lt;/p&gt;
-&lt;p&gt;胸大，是说他胸怀大志。&lt;/p&gt;
-&lt;p&gt;汉末群雄蜂起，那么多人想当皇帝，但稍有脑子的都清楚，一旦称*帝，就会成为众矢之的，所以就连后来一手遮天的曹操都只敢擦边，挟天子以令诸侯。&lt;/p&gt;
-&lt;p&gt;偏偏袁术就敢。&lt;/p&gt;
-&lt;p&gt;据《后汉书》卷七十五《刘焉袁术吕布列传》载：&lt;/p&gt;
-&lt;p&gt;初，术在南阳，户口尚数十百万，而不修法度，以钞掠为资，奢恣无厌，百姓患之。又少见谶书，言“代汉者当涂高”，自云名字应之。又以袁氏出陈为舜后，以黄代赤，德运之次，遂有僭逆之谋。又闻孙坚得传国玺，遂拘坚妻夺之。&lt;/p&gt;
-&lt;p&gt;袁术当南阳太守时，全郡人口还有几十上百万，可是他不依法治郡，全靠劫掠抢夺来供自己挥霍，奢侈放纵，贪得无厌，百姓苦袁久矣。&lt;/p&gt;
-&lt;p&gt;饶是如此，他依然觊觎帝位。而给予他底气的，首先是谶纬。&lt;/p&gt;
-&lt;p&gt;谶纬是儒家玄学，可理解为政治预言，乱世之中最流行。《后汉书》说袁术年少时见过一本谶纬书，里面写着“代汉者当塗高”，他的理解是，“塗”既指泥土，也通“途”，而“袁”字上面正是“土”，“术”字也有“城邑中的道路”之义，他字“公路”，也应了“途”字，所以，代汉者不是他，还能是谁。&lt;/p&gt;
-&lt;p&gt;高，实在是高。&lt;/p&gt;
-&lt;p&gt;袁术还相信，袁姓是舜帝之后——春秋时的陈国开国之君，陈胡公妫[guī]满，是公认的舜帝后裔；陈胡公有一后代叫妫诸，字伯爰[yuán]，妫诸的孙子叫涛涂，以祖父字“伯爰”中的“爰”为氏，“爰”又写成辕、袁等，后世固定为袁姓。&lt;/p&gt;
-&lt;p&gt;总之，姓袁的天生自带帝王DNA。&lt;/p&gt;
-&lt;p&gt;不过，袁术最硬的底气，还是来自传国玉玺。&lt;/p&gt;
-&lt;p&gt;传国玉玺是当年秦始皇命李斯用蓝田玉刻制的，上有“受命于天，既寿永昌”八个字，是君权神授的象征、印信，有了它，就等于有了上天的认证。《后汉书》载，“江东猛虎”孙坚原来是认袁术为带头大哥的，十八路诸侯群殴董卓，董卓挟持献帝逃出洛阳，迁都长安。孙坚攻入洛阳，打扫战场时，从一口井里捡到传国玉玺。这事不知怎么被袁术知道了，他可不管什么兄弟不兄弟，悍然派人抓了孙坚夫人，逼孙坚交出玉玺。&lt;/p&gt;
-&lt;p&gt;有五帝血脉，有谶纬预言，有玉玺撑腰，袁术怎能不膨胀。&lt;/p&gt;
-&lt;p&gt;董卓死后，部将李傕、郭汜作乱，兴平二年(195)，献帝被李傕、郭汜赶出长安，连个安身之所都没有。袁术觉得机会来了，开始为称*帝造势。他先探部下口风：“&lt;strong&gt;今海内鼎沸，刘氏微弱，吾家四世公辅，百姓所归，欲应天顺民，于诸君何如？&lt;/strong&gt;”(《后汉书》)&lt;/p&gt;
-&lt;p&gt;姓刘的已经不行了，我家四代公卿，又是“百姓所归”，所以我准备应天命顺民心，你们意下如何。&lt;/p&gt;
-&lt;p&gt;前面“海内所归”是刘备说的，这次“百姓所归”是袁术自己说的。他也清楚，要跨出最后一步，除了天命，还需要拿民心来当遮羞布。&lt;/p&gt;
-&lt;p&gt;结果，此言一出，“众莫敢对”，大家都很无语。在沉默的大多数中，也有勇敢站出来明确表示反对的，如主簿阎象、处士张范、张承兄弟等，都直言不讳，说称*帝乃不自量力，必遭群起而攻之。&lt;/p&gt;
-&lt;p&gt;坐拥江东的孙策，是被袁术抢去传国玉玺的孙坚的儿子，当时跟袁术关系还算不错，听说袁术想称*帝，也来信好言相劝，说从古至今，这种事都是最危险的，千万别迷信谶纬，铸成大错。&lt;/p&gt;
-&lt;p&gt;孙策的书信一到，“术不纳，策遂绝之”，袁术根本不听，孙策也将他拉黑了。&lt;/p&gt;
-&lt;p&gt;过了一年多，建安二年(197)，袁术终于憋不住，让术士张炯编造符命（上天预示帝王受命的符兆），在寿春正式称*帝。&lt;/p&gt;
-&lt;p&gt;此时汉献帝还在，袁术也不敢太高调，只称“仲家帝”。仲，即排行第二，也就是说，袁术自认老二，不敢超越当今天子。反正献帝总是被各路枭雄倒腾，迟早要玩完，到那时，他袁术就名正言顺由“仲帝”升为“大帝”了。&lt;/p&gt;
-&lt;p&gt;要说二，袁术还真是二。之前孔融骂他是“冢中枯骨”，现在他自称“仲家”，却不想想，“冢”“仲”同音，而“家”字上面一点往下移，也是“冢”，简直是在帮孔融圆他的预言——那是谶纬盛行的年代，正儿八经载入《后汉书》里的，还有一首预言董卓将死的童谣：“千里草，何青青；十日卜，不得生。”用的也是拆字法。&lt;/p&gt;
-&lt;p&gt;与其说是玄学或巧合，不如说是历史规律在起作用，当袁术自称“仲家帝”时，孔融的诅咒也就开始应验了。&lt;/p&gt;
-&lt;p&gt;前面说过，《后汉书》说袁术当南阳太守时就“不修法度，以钞掠为资，奢恣无厌”，称*帝后更是骄奢淫逸，纵情声色，单是宠妾就有几百个，一个个锦衣玉食。为了保证穷奢极欲的可持续性，就必须搜刮民脂民膏，《三国志·武帝纪》说：“袁术在江淮，取给蒲蠃。民人相食，州里萧条。”&lt;/p&gt;
-&lt;p&gt;因为袁术不断搜括、榨取，搞到江淮一带人吃人，百业萧条，几成人间地狱。&lt;/p&gt;
-&lt;p&gt;而他一称*帝，原来依附各路势力纷纷离开，同时也给了各路枭雄攻打他的名义。吕布、曹操先后前来征讨，袁术一败再败，只好把宫室烧掉，四处逃窜，想投奔原部下，却被无情拒绝，众叛亲离，只好把帝号这个烫手山芋送给他本来很瞧不起的异母哥哥袁绍，袁绍也派儿子袁谭到青州接应袁术。曹操闻讯，派刘备半路拦截，袁术到不了青州，又退回寿春，结果，在距离寿春还有八十里的江亭，“因愤慨结病，欧(呕)血死”。”&lt;/p&gt;
-&lt;p&gt;《三国志·袁术传》裴松之注引《吴书》说，袁术到江亭时，又饿又渴，问厨子，说军中只剩麦皮三十斛了。当时正是盛夏，袁术想喝蜜水，厨子说没有蜜，袁术坐在床上，哀声叹气，良久，大喊一声：“袁术至于此乎！”一头栽倒床下，“呕血斗余而死”。&lt;/p&gt;
-&lt;p&gt;《三国演义》还给厨子加了句台词。当袁术说他想喝蜜水时，厨子说：“止有血水，安有蜜水！”于是，袁术“大叫一声，倒于地下，吐血斗余而死”。&lt;/p&gt;
-&lt;p&gt;那时候一斗的容量差不多十升，装水是20斤，血浓于水，而人体的血量最多占体重的8%，能吐血一斗有余的人，体重至少必须达到250斤。&lt;/p&gt;
-&lt;p&gt;可见，“仲家帝”不但二，还是个二百五。&lt;/p&gt;
-&lt;p&gt;袁术的下场，应该吓到了他哥袁绍。本来，当袁术要将帝号传给袁绍时，《后汉书》上说，“绍阴然其计”，暗地里是同意的。但袁绍毕竟没他弟那么二，他也先征求手下的意见，发现几乎人人反对，也就不敢宣称什么“百姓所归”了，虽然当时他的实力远超孟德、玄德等，也知道自己德不配位，不敢再称*帝。&lt;/p&gt;
-&lt;p&gt;有意思的是，一千七百年后，又有一个姓袁的“冢中枯骨”，也是以为自己乃“百姓所归”，“顺势而为”，称*帝后才发现，“百姓所归”其实是“众矢之的”，最后也跟袁术一样，在全国人民的反对声中郁闷死去。&lt;/p&gt;
-&lt;p&gt;历史的剧本，便总是这样被洗稿。&lt;/p&gt;
-&lt;p&gt;本文洗稿老号旧文&lt;/p&gt;</content>
-    <source>
-      <title>中国数字时代 CDT 中文</title>
-      <link rel="self" href="https://chinadigitaltimes.net/chinese/feed/"/>
-      <link rel="alternate" href="https://chinadigitaltimes.net/chinese"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:144b87a5-fddc-5ecf-87da-2d6fddb717a3</id>
-    <title>亮见｜华人厨师梁杰财死后，谷爱凌被骂上了热搜</title>
-    <updated>2026-12-09T11:35:52.000Z</updated>
-    <author>
-      <name>既要又要还要</name>
-    </author>
-    <published>2026-12-09T11:35:52.000Z</published>
-    <link rel="alternate" href="https://chinadigitaltimes.net/chinese/734823.html"/>
-    <category term="每日速览"/>
-    <content type="html">&lt;a href="https://chinadigitaltimes.net/chinese/734823.html"&gt;&lt;img width="564" height="240" src="https://yhqyangbin-crypto.github.io/rss-reader/media/26471abdf80fbf1ecba73c4e20e3ddff5295a509e2d50cfa71e7ad439ac3d736.jpg" alt="" loading="lazy" /&gt;&lt;/a&gt;&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/d095466623e9c05406965d26a2c0f4eeeae42cab880d60095881221c9e51a260.png" alt="imgv" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;文丨魏春亮&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;42岁的华人厨师梁杰财，于11月25日，在纽约地铁被几名未成年人残酷殴打，虽然经过好几天的生命维持治疗，但还是在12月4日去世了。&lt;/p&gt;
-&lt;div&gt;
-&lt;div&gt;&lt;div&gt;&lt;span&gt;&lt;/span&gt;CDT 档案卡&lt;/div&gt;&lt;div&gt;
-&lt;strong&gt;标题：&lt;/strong&gt;亮见｜华人厨师梁杰财死后，谷爱凌被骂上了热搜&lt;br /&gt;
-&lt;strong&gt;作者：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E4%BA%AE%E8%A7%81" target="_blank"&gt;魏春亮&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;发表日期：&lt;/strong&gt;2026.12.9&lt;br /&gt;
-&lt;strong&gt;来源：&lt;/strong&gt;&lt;a href="https://mp.weixin.qq.com/s/Kbtcw6LObesQ40yORwpz0w" target="_blank"&gt;微信公众号-亮见&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;主题归类：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E8%B0%B7%E7%88%B1%E5%87%8C" target="_blank"&gt;谷爱凌&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;CDS收藏：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E5%85%AC%E6%B0%91%E9%A6%86" target="_blank"&gt;公民馆&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;版权说明：&lt;/strong&gt;该作品版权归原作者所有。中国数字时代仅对原作进行存档，以对抗中国的网络审查。&lt;a href="https://chinadigitaltimes.net/chinese/copyright"&gt;详细版权说明&lt;/a&gt;。
-&lt;/div&gt;&lt;/div&gt;
-&lt;/div&gt;
-&lt;p&gt;梁杰财的惨死，在美国引起了极大轰动：&lt;/p&gt;
-&lt;p&gt;特朗普痛批袭击者是畜生，马斯克表示自己会捐款，众多中国和华裔明星捐款或发声，纽约、芝加哥、西雅图等地也已经举行或者即将举行万人游行活动、和平集会及悼念活动……&lt;/p&gt;
-&lt;p&gt;而在这场席卷美国的超级风暴中，有一个人被骂上了热搜——&lt;/p&gt;
-&lt;p&gt;谷爱凌。&lt;/p&gt;
-&lt;p&gt;事件刚爆发后，温子仁、刘思慕、温明娜、欧阳靖等华裔明星早早就开始发声、走上街头，让更多人知道这件事。&lt;/p&gt;
-&lt;p&gt;但人们很快发现，影响力更大的谷爱凌好像并没有任何动作。&lt;/p&gt;
-&lt;p&gt;有位在美国的博主“孙老奶”，连发两条视频，呼吁名人表态。而这条视频，也有网友@了谷爱凌，而且浏览记录也显示谷爱凌看了这个视频。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/b3b27343838fea7fe428412b673f497181c8ddadfb1c2d8ed00c6e20393d86f6.jpg" alt="img" /&gt;&lt;/p&gt;
-&lt;p&gt;谷爱凌不发声也就罢了，可就在已经看过“孙老奶”视频后的12月7日，谷爱凌没有发声，而是转发了5月被《纽约时报》评为最时尚人物的帖子，照片上她穿着一件美美的泡泡裙子，成为众人的焦点。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/6a97159c0786c1daff3799944956a7efaa13b7c5ecae3ad159f579a8e1f22809.jpg" alt="imgv" /&gt;&lt;/p&gt;
-&lt;p&gt;所以“孙老奶”非常失望，发了条视频说不知道谷爱凌怎么了，他不理解，在所有人都需要她发声的时刻，她还在聊什么名利场里的裙子能排到第几名。&lt;/p&gt;
-&lt;p&gt;他甚至怀疑，谷爱凌转发泡泡裙子，是不是一种挑衅。&lt;/p&gt;
-&lt;p&gt;而在昨天晚上，谷爱凌在外网和微博为梁杰财发声。&lt;/p&gt;
-&lt;p&gt;而在声明中，她特意强调不要“在面对困难时任由内部分裂加剧”，“当我们不将彼此的不同变成相互攻击的武器时，我们才最有力量”，似乎在对网友催她发声的回应。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/6541a017dfff1a5ff58ac8d32287e187addf8ce135d7390b3e768a498b578c1a.jpg" alt="imgv" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/d3a5c4117f6eba4c1d32909bfa0a7e45e534deb0dff662843bb52a35602ea22d.png" alt="imgv" /&gt;&lt;/p&gt;
-&lt;p&gt;发声的同时，谷爱凌也捐了款。公开募捐页面显示她捐出111111美元，是该募捐中单笔第二高的捐款。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/16f2e33a2a93c23d3ac6574c07686e81929fdcad8d218024c8d353628d558295.jpg" alt="img" /&gt;&lt;/p&gt;
-&lt;p&gt;但是，即使谷爱凌发声了，评论区也不是很买账。有人质疑，“你不是关心他，你只是被骂怕了”，“再不发不能赚中国人民的钱了”。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/5c29f37a7f128d5215eef8ead166542f966ca76d2db1a90055e14d480715f46b.jpg" alt="imgv" /&gt;&lt;/p&gt;
-&lt;p&gt;有意思的是，谷爱凌发声后，还跑到“孙老奶”评论区回复，解释晚发声的原因是“先留出合适的时间来哀悼、消化这场悲剧” 。&lt;/p&gt;
-&lt;p&gt;谷爱凌还正面回击，称：&lt;/p&gt;
-&lt;p&gt;“在亚裔社群遭遇悲剧的当下，你选择霸凌、骚扰、指责其他华人，往轻了说令人费解，往重了说十分恶毒”。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/6c6e87ecedf55ba9f44aebeb0dba12f49fc22d05752f16935525cc9f2763104b.jpg" alt="imgv" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/66791062bc31e0c9d2d7a44ed7189e5700228cc9853e88c5e0de86900a469336.jpg" alt="imgv" /&gt;&lt;/p&gt;
-&lt;p&gt;谷爱凌的这一系列“火力全开”的回应，引起了粉丝的极大不满。&lt;/p&gt;
-&lt;p&gt;粉丝们希望谷爱凌站出来发声，不仅仅是因为她是在美国声量最大的华裔之一，更直接的原因还在于，她在支持黑人的时候发声可是很积极的。&lt;/p&gt;
-&lt;p&gt;就比如，2020年，黑人乔治·弗洛伊德遭警察暴力致死后，美国爆发了“Black Lives Matter”运动，当时的谷爱凌不但把INS的头像和页面背景变黑以示支持，还呼吁人们采取实际行动，包括联系当地政治领导人、给参议员写信、参加和平抗议。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/1d3120ac74c0621a25cfb6196310920d0bcd54b5c128b3d4a25de44dd3279e5a.jpg" alt="img" /&gt;&lt;/p&gt;
-&lt;p&gt;为黑人发声，尚且如此卖力，而现在轮到跟她关系更加密切的中国人惨死，她先是在已经看到呼吁名人发声的视频时保持沉默，然后晒出一张美美的泡泡裙子的照片，又在众人谴责之下发了一篇为自己辩解的声援文字，发完后还和网友在评论区对线，再回怼呼吁她发声的博主是在“霸凌”……&lt;/p&gt;
-&lt;p&gt;这一系列操作，极大败坏了谷爱凌的路人缘，我看到最新的热搜，谷爱凌的视频账号已经掉粉6万多。&lt;/p&gt;
-&lt;p&gt;作为一个运动员和公众人物，谷爱凌确实没有必须关注社会议题的义务，但作为亚裔精英，她却有一定的责任为中国人的不幸发声。&lt;/p&gt;
-&lt;p&gt;谷爱凌一直以亚裔身份，积极参与国际平权与反歧视运动，也曾多次表达对少数族裔处境的关注。&lt;/p&gt;
-&lt;p&gt;这些公开表达不仅为她塑造了积极的国际公众形象，也在一定程度上提升了她的国际声誉和商业价值。&lt;/p&gt;
-&lt;p&gt;换句话说，谷爱凌如今的商业价值，或者说成功，除了滑雪冠军、奥运会冠军的身份，还包括少数族裔给她的形象加持。&lt;/p&gt;
-&lt;p&gt;既然如此，你就不能只享受权利，而不履行义务；不能只享受好处，而不愿意出力。&lt;/p&gt;
-&lt;p&gt;最起码，粉丝和网友对她的要求和质疑，不能被粗暴地定性为“霸凌”、“恶毒”和“内部分裂”。&lt;/p&gt;
-&lt;p&gt;有个网友的留言，可能代表了一部分人的心声：&lt;/p&gt;
-&lt;p&gt;挣钱的时候是亚裔，得奖的时候是亚裔，拉票的时候是亚裔，发表获奖感言的时候是亚裔，但是需要为亚裔的人身安全发声的时候应该就是白人了。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/5b9e37c0504755c8f6630eba04abac86464beb2cde44a5d6d989c1011b9587cc.jpg" alt="imgv" /&gt;&lt;/p&gt;
-&lt;p&gt;不过，作为一个长期关注国内社会议题的博主，我虽然觉得谷爱凌有为梁杰财发声的责任，但我也认为“君子论迹不论心”，不管早发声，还是晚发声，都是好样的。&lt;/p&gt;
-&lt;p&gt;我看到，除了谷爱凌，王力宏、刘亦菲、杨紫琼、王嘉尔、周杰伦、吴彦祖、林书豪等等一众明星，都为梁杰财发声或捐款了。&lt;/p&gt;
-&lt;p&gt;这些明星，多多少少都和美国有些联系，所以他们对发生在美国的自己同胞的不幸遭遇，都表现出了同情和支持。这让人欣慰，因为他们为公众人物树立了良好的榜样：&lt;/p&gt;
-&lt;p&gt;发声才会被看到，发声才能引起重视，发声而非沉默才有意义！&lt;/p&gt;
-&lt;p&gt;远方的自己同胞的哭声已经被听到，也许近处的自己同胞的哭声，也能被声量更大的明星或公众人物听到吧？今天已经有那么多明星为地铁里的梁杰财发声，也许在未来，会有更多明星为大巴车里的人发声吧？&lt;/p&gt;
-&lt;p&gt;愿中国的明星都能像上面那些发声者一样摆脱冷气，只是向上走，不必听自暴自弃者流的话。能做事的做事，能发声的发声。有一分热，发一分光。&lt;/p&gt;
-&lt;p&gt;与大家共勉。&lt;/p&gt;</content>
-    <source>
-      <title>中国数字时代 CDT 中文</title>
-      <link rel="self" href="https://chinadigitaltimes.net/chinese/feed/"/>
-      <link rel="alternate" href="https://chinadigitaltimes.net/chinese"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:fbc9fa1d-c1f8-52a8-9eab-dd28b01743ab</id>
-    <title>【CDT关注】工劳小报｜江湖再会，工劳小报即日起停止更新</title>
-    <updated>2026-12-09T11:22:27.000Z</updated>
-    <author>
-      <name>既要又要还要</name>
-    </author>
-    <published>2026-12-09T11:22:27.000Z</published>
-    <link rel="alternate" href="https://chinadigitaltimes.net/chinese/734810.html"/>
-    <category term="每日速览"/>
-    <content type="html">&lt;a href="https://chinadigitaltimes.net/chinese/734810.html"&gt;&lt;img width="564" height="240" src="https://yhqyangbin-crypto.github.io/rss-reader/media/c5f88da33b75e0160e762980798e018c50ee7b3f41a636d00bd619a6cebc3d88.jpg" alt="" loading="lazy" /&gt;&lt;/a&gt;&lt;div&gt;
-&lt;div&gt;&lt;div&gt;&lt;span&gt;&lt;/span&gt;CDT 档案卡&lt;/div&gt;&lt;div&gt;
-&lt;strong&gt;标题：&lt;/strong&gt;【CDT关注】工劳小报｜江湖再会，工劳小报即日起停止更新&lt;br /&gt;
-&lt;strong&gt;作者：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E5%B7%A5%E5%8A%B3%E5%B0%8F%E6%8A%A5" target="_blank"&gt;工劳小报&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;发表日期：&lt;/strong&gt;2026.12.8&lt;br /&gt;
-&lt;strong&gt;来源：&lt;/strong&gt;&lt;a href="https://feed.laborinfocn7.com/" target="_blank"&gt;工劳小报&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;主题归类：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E5%B7%A5%E5%8A%B3%E5%B0%8F%E6%8A%A5" target="_blank"&gt;工劳小报&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;CDS收藏：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E5%85%AC%E6%B0%91%E9%A6%86" target="_blank"&gt;公民馆&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;版权说明：&lt;/strong&gt;该作品版权归原作者所有。中国数字时代仅对原作进行存档，以对抗中国的网络审查。&lt;a href="https://chinadigitaltimes.net/chinese/copyright"&gt;详细版权说明&lt;/a&gt;。
-&lt;/div&gt;&lt;/div&gt;
-&lt;/div&gt;
-&lt;p&gt;12月8日，关注中国基层劳动者的电子报《工劳小报》发布公告《江湖再会，工劳小报即日起停止更新》，宣布停刊。《工劳小报》自2022年发布试刊，至今已走过四年，停更时距第100期“还差临门一脚”。&lt;/p&gt;
-&lt;p&gt;据&lt;a href="https://feed.laborinfocn7.com/about/" target="_blank"&gt;工劳网&lt;/a&gt;官方介绍“工劳快讯”和《工劳小报》出自同一团队：前者是收集劳工新闻的频道，后者是在频道投稿基础上编辑出版的电子报。它们先在Telegram创办了“工劳快讯：关注当代打工人”频道，接受公众投稿和备份，由志愿编辑确认后发布，长期收集整理与中国工人、劳动权益相关的新闻和社交媒体资讯。“工劳”取工人与劳动的简称，也谐音“功劳”，意在强调基层劳动者对社会运转的贡献。《工劳小报》即在这些投稿的基础上编辑而成：2022年6月12日发布试刊第0期&lt;a href="https://search.laborinfocn.com/articles/662" target="_blank"&gt;《陷在疫情里》&lt;/a&gt;，7月出版第1期&lt;a href="https://search.laborinfocn.com/articles/717" target="_blank"&gt;《老去的工人》&lt;/a&gt;，此后以邮件订阅的方式定期发出；从第65期起分为“新闻刊”和“主题专刊”，新闻刊每两周一期。内容分为“处境”“权益”“分析”三部分：反映劳动者工作和生活状况的报道，工人维权、劳动政策和法律判决的消息，以及批判性地理解劳动者处境、反思社会结构的文章，涉及工厂工地、生活服务、交通运输、白领、教育医疗等多个行业。&lt;/p&gt;
-&lt;p&gt;除了网页版和邮件订阅，工劳快讯和《工劳小报》还在多个平台同步更新，包括Telegram频道“工劳快讯：关注当代打工人”（@laborpower）、X账号“工劳快讯：关注当代打工人”（@laborpowercn）、Instagram账号“工劳小报”（@gonglaoxiaobao），以及Matters上的“工劳小报”（@editorlabor）；网页版还先后启用了多个备用域名。中国数字时代曾多次转载工劳快讯和《工劳小报》的内容（见文末列表）。&lt;/p&gt;
-&lt;p&gt;今年10月，长期整理劳工数据及学术研究的独立媒体“中国劳动趋势”宣布停刊，坦言“政治环境骇人”。《工劳小报》10月出版的第92期则报道，关注劳工事件的青年小五被刑事拘留，其盘点2025年劳动事件的文章成了指认其“寻衅滋事”的罪状（详见CDT此前文章&lt;a href="https://chinadigitaltimes.net/chinese/733707.html"&gt;《工劳小报｜青年因盘点劳动事件被刑拘，多地城管暴力驱逐摊贩》&lt;/a&gt;、&lt;a href="https://chinadigitaltimes.net/chinese/733481.html"&gt;《【CDT报告汇】中国传媒研究计划：从劳工维权者被捕到独立媒体删帖封号，中国劳工议题遭系统性噤声（外二篇）》&lt;/a&gt;）。这些案例说明，劳工议题已被划入高度敏感地带，仅仅是关注本身，都需要承担巨大风险。&lt;/p&gt;
-&lt;p&gt;该公告发布后，不少网友在评论区表达了遗憾，也有网友猜测停刊是否与外部压力有关。公告未说明是否受到了具体压力，只写道“社会空间持续收缩，政治与安全方面的压力始终存在”；与此同时，公告也强调，AI、媒体和传播方式的快速变化，在冲击Newsletter这种传统的传播形式。它们还坦言，某种程度上，“恰恰是因为国内劳工相关内容受到的严格限制，才让这样一份并不新鲜的小报有了存在的空间”。工劳小报停了，但它记录的欠薪、裁员、工伤与抗争并没有停止，这四年近百期的记录，是一份反映中国劳动者处境的重要档案。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/842995fa3bbc6cd82675fd15198de1473e81649e50113aabaeea738a41f95848.png" alt="image" /&gt;&lt;br /&gt;
-&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/cf06a28c2453f6e95fb80ef55d6cdd3c2b20bd7b469fee36e5e862fc6b32391b.png" alt="image" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;以下为《工劳小报》发布的停更&lt;a href="https://x.com/laborpowercn/status/2130324996019175502"&gt;公告全文&lt;/a&gt;：&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;【江湖再会，工劳小报即日起停止更新】&lt;/p&gt;
-&lt;p&gt;没想到有一天，终于要敲下这样的文字。从2022年发布试刊开始，到今天，工劳小报已经走过了四年。就在距离第100期还差临门一脚的时候，我们决定在此告别。&lt;/p&gt;
-&lt;p&gt;先跟各位素未谋面的读者说声抱歉。以后每两周的邮箱里，不会再有这样长长的信件来打扰大家了。那些关于劳动者的、沉痛的、负面的、被剥削的、被打压的、没什么“正能量”的消息，从此又少了一个固定出现的地方。说不定，这也是一种解脱。&lt;/p&gt;
-&lt;p&gt;毕竟，现实已经足够沉重。关心身边的人，有时都已经成为一种奢侈，更不用说去思考那些结构性的问题，去理解那些与自己处境不完全相同的劳动者正在经历什么。&lt;/p&gt;
-&lt;p&gt;但小报的结束，并不是因为这些问题消失了。恰恰相反，是因为四年过去，问题还在那里，而我们所处的时代已经发生了很大的变化。&lt;/p&gt;
-&lt;p&gt;社会空间持续收缩，政治与安全方面的压力始终存在。与此同时，AI、媒体和传播方式的快速变化，也让“小报”这种东西在2026年的今天显得有些尴尬。Newsletter、手抄报，这些诞生于数百年前的传播形式能够一路活到今天，本身都快称得上某种活化石了。&lt;/p&gt;
-&lt;p&gt;工劳小报能够继续存在四年，也并不是因为我们的形式有多新颖，内容有多独特。某种程度上，恰恰是因为国内劳工相关内容受到的严格限制，才让这样一份并不新鲜的小报有了存在的空间。&lt;/p&gt;
-&lt;p&gt;这些关注，是逼仄现实的结果；这条路，也是缺乏出路之下的出路。而今天，我们越来越觉得，真正需要寻找的，可能已经不只是另一条传播的出路。&lt;/p&gt;
-&lt;p&gt;四年过去，我们走出了疫情，却没有走进一个更加轻松的世界。&lt;/p&gt;
-&lt;p&gt;漫长的经济危机仍在发酵。失业、裁员、欠薪、超时劳动、职业伤害越来越频繁地进入普通人的生活。白领与蓝领的界限在模糊，工作的稳定感正在消失，一个个稳固的大厦逐渐崩塌，未来变得越来越难以预期。资本主义的危机愈发凸显，劳动者也越来越难以看清自己还能走向哪里。&lt;/p&gt;
-&lt;p&gt;这个时代其实已经不太缺少“问题”了。我们也不缺少告诉大家“现实很糟糕”的新闻。劳动现场每时每刻都在提醒我们现实的残酷。资本的剥削与国家的压制，有时候甚至赤裸得已经不需要谁再来揭露。&lt;/p&gt;
-&lt;p&gt;打开手机，我们每天都可以看到新的裁员、新的欠薪、新的工伤、新的失业者。&lt;/p&gt;
-&lt;p&gt;看见问题当然仍然重要。但仅仅看见，越来越不够了。&lt;/p&gt;
-&lt;p&gt;这个时代真正缺乏的，或许是对行动的想象，以及一次又一次行动的尝试。&lt;/p&gt;
-&lt;p&gt;但关于行动，我们没有多少足以拿出来宣称成功的经验，也没有一个现成的答案可以告诉大家：劳动者应该如何组织，普通人应该如何行动，我们又该如何改变眼前这一切。并且，它们也很难再用过去小报的方式去整理和分享。&lt;/p&gt;
-&lt;p&gt;不过，所谓行动，本来也未必需要从什么轰轰烈烈的大事开始。&lt;/p&gt;
-&lt;p&gt;有人遭遇欠薪、裁员，身边有人愿意陪他去仲裁。有人在工作中受伤，有人帮他寻找法律和医疗资源。有人第一次站出来维护自己的权益，身边有朋友愿意排除万难支持他。一个人遇到的困难，不再只是他自己的倒霉，而逐渐成为一群人共同面对的问题。&lt;/p&gt;
-&lt;p&gt;这些事情不会登上热搜，也未必能够改变什么宏大的东西。但人与人之间的关系，就是从这里开始改变的。也许这就是所谓的、如今有些遥远的“江湖”。&lt;/p&gt;
-&lt;p&gt;江湖并不是什么浪漫的武侠世界，也不是等待某位英雄出现的地方。&lt;/p&gt;
-&lt;p&gt;它可以只是正式体制之外，打工人与打工人之间一点一点建立起来的横向联结。没有谁天然是领袖，也没有谁生来就是大侠。有人懂一点知识，有人认识几个朋友，有人有过仲裁的经验，有人只是愿意在另一个人最无助的时候站在旁边、在另一个人挺身而出的时候无条件支持。&lt;/p&gt;
-&lt;p&gt;今天你帮我，明天我们一起去帮另一个人。从一个人到两个人，从两个人到一群人。&lt;/p&gt;
-&lt;p&gt;互助产生信任，信任让共同的行动成为可能。而一次次共同的行动，又让原本彼此陌生的人，逐渐意识到大家面对的或许并不只是各自的命运。&lt;/p&gt;
-&lt;p&gt;我们终究不能等待一个英雄，或某位大侠，从天而降拯救芸芸众生。&lt;/p&gt;
-&lt;p&gt;但普通的你我，可以彼此成为对方的侠客。&lt;/p&gt;
-&lt;p&gt;所以，工劳小报到这里结束了。&lt;/p&gt;
-&lt;p&gt;但劳动者面对的问题不会因此结束，我们之间的关系也不应该随着一封Newsletter的停更而结束。&lt;/p&gt;
-&lt;p&gt;如果过去四年，我们做的事情更多是记录、整理和传播那些发生在劳动现场的故事，那么在下一个阶段，我们更想知道的是：当我们已经看见了这些问题之后，我们还能一起做些什么？&lt;/p&gt;
-&lt;p&gt;这个问题，我们一起去尝试吧。&lt;/p&gt;
-&lt;p&gt;我们一起去认识身边的人，去互相帮助，去建立信任，去学习组织，去经历成功，也经历失败。&lt;/p&gt;
-&lt;p&gt;打工人们，互助，信任，团结起来。&lt;/p&gt;
-&lt;p&gt;我们有自己的江湖。&lt;/p&gt;
-&lt;p&gt;江湖再会！&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;中国数字时代此前转载的部分工劳快讯、工劳小报文章：&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://chinadigitaltimes.net/chinese/695598.html"&gt;《【404文库】封酒｜工劳快讯：汕尾美团骑手罢工取得阶段性胜利》&lt;/a&gt;（2023.5.5）&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://chinadigitaltimes.net/chinese/718167.html"&gt;《工劳小报｜2025五一特刊国内版：被消费的劳动节，拒绝噤声的劳动者》&lt;/a&gt;（2025.5.17）&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://chinadigitaltimes.net/chinese/719543.html"&gt;《工劳小报｜烟花易爆，工人难逃》&lt;/a&gt;（2025.7.12）&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://chinadigitaltimes.net/chinese/719894.html"&gt;《工劳小报｜“法定”工资难到手》&lt;/a&gt;（2025.7.26）&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://chinadigitaltimes.net/chinese/720015.html"&gt;《工劳小报｜医院关停，医护埋单》&lt;/a&gt;（2025.7.30）&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://chinadigitaltimes.net/chinese/720212.html"&gt;《工劳小报｜别让工钱飞》&lt;/a&gt;（2025.8.6）&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://chinadigitaltimes.net/chinese/720834.html"&gt;《工劳小报｜高温与洪水：气候危机下的劳动者》&lt;/a&gt;（2025.8.30）&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://chinadigitaltimes.net/chinese/721162.html"&gt;《工劳小报｜教育行业乱象衰退并存，社保新规加压中小企业》&lt;/a&gt;（2025.9.13）&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://chinadigitaltimes.net/chinese/721714.html"&gt;《工劳小报｜外包保洁遭地铁碰撞伤亡，新规落地外卖员需缴税》&lt;/a&gt;（2025.10.8）&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://chinadigitaltimes.net/chinese/721792.html"&gt;《工劳小报｜7省违发养老金超8千万，多地曝残障人员遭强迫劳动》&lt;/a&gt;（2025.10.12）&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://chinadigitaltimes.net/chinese/722137.html"&gt;《工劳小报｜河北建筑工人设路障讨薪，三大外卖平台拟取消超时罚款》&lt;/a&gt;（2025.10.25）&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://chinadigitaltimes.net/chinese/722839.html"&gt;《工劳小报｜国企欠薪海外劳工受害，就业艰难保险入不敷出》&lt;/a&gt;（2025.11.22）&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://chinadigitaltimes.net/chinese/724114.html"&gt;《工劳小报｜【2025劳动事件回顾】容易受伤的身体、修不好的劳动风险与压抑中的反抗》&lt;/a&gt;（2026.1.3）&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://chinadigitaltimes.net/chinese/724609.html"&gt;《工劳小报｜幸福航空员工集体讨薪，长沙外卖骑手示威反歧视》&lt;/a&gt;（2026.1.24）&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://chinadigitaltimes.net/chinese/725097.html"&gt;《工劳小报｜包钢爆炸10死84伤，程序员接连过劳死》&lt;/a&gt;（2026.2.7）&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://chinadigitaltimes.net/chinese/725371.html"&gt;《工劳小报｜42名农民工讨薪三年未果，骑手春节被迫待命》&lt;/a&gt;（2026.2.21）&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://chinadigitaltimes.net/chinese/733707.html"&gt;《工劳小报｜青年因盘点劳动事件被刑拘，多地城管暴力驱逐摊贩》&lt;/a&gt;（2026.11.8）&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://chinadigitaltimes.net/chinese/734146.html"&gt;《【重温】工劳小报｜华特集团工人连日罢工，“耻辱合影”折射教师职业困境》&lt;/a&gt;（2026.11.22）&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;以下为中国数字时代摘录的部分网友评论：&lt;/strong&gt;&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;super_hero90376：讽刺的是，停刊才换来了流量。&lt;/p&gt;
-&lt;p&gt;GuaiTie4619：你们的文章写的都很好，我也看了快三年了，谢谢你们为广大的劳动者发声和奉献。&lt;/p&gt;
-&lt;p&gt;ac86369：被铁盘上门了吗？&lt;/p&gt;
-&lt;p&gt;6JXr6udOhNjfwhB：謝謝你們，四年來辛苦了。&lt;/p&gt;
-&lt;p&gt;tianyuxiao10：不怪你们，已经做的很好了。&lt;/p&gt;
-&lt;p&gt;Chengqi_Qi：一路保重，又少了一个为劳动人民发声的平台。&lt;/p&gt;
-&lt;p&gt;anmooosll：愿有后人接力。&lt;/p&gt;
-&lt;p&gt;Tank8964_ccp150：被共惨了。&lt;/p&gt;
-&lt;p&gt;shawn_wzx：今宵多珍重！谢谢你们曾经的付出！&lt;/p&gt;
-&lt;p&gt;Cyberxinfang：四年、将近一百期，谢谢工劳小报一直替打工人记下这些故事。江湖再会！&lt;/p&gt;
-&lt;p&gt;miaoyuJF：太遗憾了！工劳小报在季风书园一直颇受欢迎，大学图书馆也来订。&lt;/p&gt;
-&lt;/blockquote&gt;</content>
-    <source>
-      <title>中国数字时代 CDT 中文</title>
-      <link rel="self" href="https://chinadigitaltimes.net/chinese/feed/"/>
-      <link rel="alternate" href="https://chinadigitaltimes.net/chinese"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:a1f41cd3-a7e1-5e80-99f1-8e7c3c77e03a</id>
-    <title>本君亲自遥遥领先｜勃列日涅夫精心包装的“苏联梦”，人民半个字都不信</title>
-    <updated>2026-12-09T10:01:31.000Z</updated>
-    <author>
-      <name>既要又要还要</name>
-    </author>
-    <published>2026-12-09T10:01:31.000Z</published>
-    <link rel="alternate" href="https://chinadigitaltimes.net/chinese/734830.html"/>
-    <category term="每日速览"/>
-    <content type="html">&lt;a href="https://chinadigitaltimes.net/chinese/734830.html"&gt;&lt;img width="564" height="240" src="https://yhqyangbin-crypto.github.io/rss-reader/media/f871bf86bb3bd6cebac35724de0e3797d58e6b6d1f60af796372c8dc65eee11a.jpg" alt="" loading="lazy" /&gt;&lt;/a&gt;&lt;p&gt;1978年，一张照片传遍苏联各大报刊：勃列日涅夫站在贝阿铁路的茫茫荒原上，身边簇拥着年轻的建设者。官方叙事里，贝阿铁路是社会主义征服蛮荒、开发西伯利亚资源的伟大丰碑，是一代苏联人理想与热血的象征。报纸、电影、小说轮番歌颂这条铁路，把它塑造成苏联时代最后一场声势浩大的建设宣传运动。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/9205f4427c2eb2c5b5f326debfa3f7be36dd4a8c4502ef633a60e21b00514fbe.png" alt="img" /&gt;&lt;br /&gt;
-&lt;/p&gt;&lt;p&gt;勃列日涅夫1978年视察斯克沃罗季诺的贝阿铁路（BAM）施工现场。横幅上写着：‘贝阿铁路——列宁共青团的骄傲’。&lt;/p&gt;
-&lt;p&gt;可这些奔赴荒原的年轻人，很多不是为了投身社会主义宏大建设，而是冲着高额补贴而来：攒一笔钱，回到城市装修公寓、买下一辆私家车。那些响彻工地的劳动热情、民族友谊的口号，在年轻一代眼里，慢慢变成了空洞、滑稽的套话。&lt;/p&gt;
-&lt;div&gt;
-&lt;div&gt;&lt;div&gt;&lt;span&gt;&lt;/span&gt;CDT 档案卡&lt;/div&gt;&lt;div&gt;
-&lt;strong&gt;标题：&lt;/strong&gt;本君亲自遥遥领先｜勃列日涅夫精心包装的“苏联梦”，人民半个字都不信&lt;br /&gt;
-&lt;strong&gt;作者：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E6%9C%AC%E5%90%9B%E4%BA%B2%E8%87%AA%E9%81%A5%E9%81%A5%E9%A2%86%E5%85%88" target="_blank"&gt;本君亲自遥遥领先&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;发表日期：&lt;/strong&gt;2026.12.9&lt;br /&gt;
-&lt;strong&gt;来源：&lt;/strong&gt;&lt;a href="https://mp.weixin.qq.com/s/qA6NLEUanB7eKDSDkK7miA" target="_blank"&gt;微信公众号-本君亲自遥遥领先&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;主题归类：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E5%8B%83%E5%88%97%E6%97%A5%E6%B6%85%E5%A4%AB" target="_blank"&gt;勃列日涅夫&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;CDS收藏：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E4%BA%BA%E7%89%A9%E9%A6%86" target="_blank"&gt;人物馆&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;版权说明：&lt;/strong&gt;该作品版权归原作者所有。中国数字时代仅对原作进行存档，以对抗中国的网络审查。&lt;a href="https://chinadigitaltimes.net/chinese/copyright"&gt;详细版权说明&lt;/a&gt;。
-&lt;/div&gt;&lt;/div&gt;
-&lt;/div&gt;
-&lt;p&gt;这条横跨西伯利亚的铁路，恰好是勃列日涅夫整个意识形态工程的缩影：他亲手打造了“发达社会主义”这一全新理论，把它写进宪法，用来替代赫鲁晓夫不切实际的共产主义承诺，试图为苏联找到一套稳定、务实的新叙事。&lt;/p&gt;
-&lt;p&gt;但这套精心设计的意识形态外壳，从诞生之初就充满矛盾：它既要对标西方发达资本主义国家，又要回避体制深层的结构性难题；它试图平衡党内斯大林主义保守派与温和自由派，最终造出一个所有人都觉得似是而非、难以落地的宏大概念。后人简单把勃列日涅夫时代贴上“重新斯大林化”的标签，事实远比这个结论复杂得多。&lt;/p&gt;
-&lt;p&gt;勃列日涅夫从来不是理论家，他是从基层一步步走上来的工程师、党务干部。在他的认知里，社会主义最好的证明，就是看得见的巨型工程、稳步提升的民生福利。&lt;/p&gt;
-&lt;p&gt;他刚上台时，甚至要求撰稿人尽量少在讲话里堆砌列宁引文，只是随着权力巩固，仪式化的理论包装必不可少，列宁语录又重新回到了他的文稿之中——这大多是助手们事后挑选、拼接进去的。&lt;/p&gt;
-&lt;p&gt;对于勃列日涅夫而言，意识形态是工具，而非信仰。他的排序十分清晰：首要目标是实现国家繁荣，理论论述只是用来支撑这套政策的配套说辞。如果需要，他会鼓励顾问灵活解读经典，创造适配现实的新提法。正是在这样的思路之下，“发达社会主义”应运而生。&lt;/p&gt;
-&lt;p&gt;它的诞生，首先是为了给赫鲁晓夫的冒进承诺“拆雷”。赫鲁晓夫曾经高调宣称，苏联将在1980年建成共产主义，这个目标完全脱离现实，给苏共埋下巨大的信任危机。勃列日涅夫用“发达社会主义”划出缓冲地带：苏联已经迈入社会主义的成熟阶段，以消费需求、集约化增长为核心特征，这是通往共产主义漫长道路上的一站。&lt;/p&gt;
-&lt;p&gt;简单来说，列宁的经典公式是“共产主义=苏维埃政权+全俄电气化”，勃列日涅夫改写了时代命题：发达社会主义，核心就是稳定的物质供给、持续改善的民生消费。他直白地提出，苏联人民争取共产主义胜利的主战场就是经济，任务是夯实共产主义的物质技术基础。&lt;/p&gt;
-&lt;p&gt;这套提法刚被抛出，就在高层理论圈引发激烈争论。意识形态保守派戈利科夫直接向勃列日涅夫进言：“发达社会主义是一个虚构、不科学的公式，和马克思主义学说并不相容。”还有人指出，指出马克思、恩格斯只划分了社会主义、共产主义两个阶段，根本不存在“发达社会主义”这一中间层级。&lt;/p&gt;
-&lt;p&gt;不过，政研室干部们还是为这套理论找到了四重政治价值：对内，教育全党认清社会主义发展的长期性，摒弃一步跨入共产主义的幻想；对外，向当时和苏共存在路线分歧的中共表明，苏联走在正确道路上；在冷战格局中，证明苏联是能够和美国、日本等发达资本主义国家对等比拼的社会主义强国；同时，确立苏联在亚非新兴社会主义国家之中的领先地位。多重现实诉求叠加，让勃列日涅夫下定决心，推动这个存在理论瑕疵的概念落地。&lt;/p&gt;
-&lt;p&gt;1972年苏联成立五十周年庆祝大会上，勃列日涅夫完整定义了发达社会主义的内涵：城乡稳固的现代化技术基础，不再是社会主义经济的初步铺垫；社会结构持续融合，阶级差异不断缩小；全民教育水平显著提升；拥有稳定的法律体系、规范立法程序，苏维埃机构发挥更大作用，也就是“发达社会主义民主”。&lt;/p&gt;
-&lt;p&gt;五年之后，1977年苏联宪法正式出台，“发达社会主义”被写入文本，这也是后世常说的勃列日涅夫宪法。它从法理层面巩固了勃列日涅夫的权力秩序：明确党对政府拥有指示权，扩大最高苏维埃主席团职权，而勃列日涅夫随后当选主席团主席。在苏联宪法谱系里，它承接1924年列宁宪法、1936年斯大林宪法，成为属于勃列日涅夫时代的标志性政治遗产。&lt;/p&gt;
-&lt;p&gt;有趣的是，这部宪法的底层构想，最早其实来自赫鲁晓夫。赫鲁晓夫时期就设想在宪法中同时写明人民主权和党的领导作用，只是方案搁置。勃列日涅夫接过框架，嵌入“发达社会主义”的核心论断，把它变成自己的政治成果。宪法里提出一个全新的历史论断：在发达社会主义条件下，形成了“苏联人民”这个新的历史性共同体，工人、农民、知识分子之间的界限不断消融，国内各民族实现平等。&lt;/p&gt;
-&lt;p&gt;从1977年5月草案公布，到10月7日最高苏维埃表决通过，四个月里，媒体、企业、党组织掀起全民大讨论。勃列日涅夫对外宣称，总计1.4亿人参与讨论，占到总人口五分之四，证明宪法是全民共同起草的成果，是社会主义民主的生动体现。但他的助手沙赫纳扎罗夫很早就提出警告：这套宣传过于宣言化，缺少普通人能够感知的现实案例支撑。理论只有专家在讨论，没有真正走进日常生活。&lt;/p&gt;
-&lt;p&gt;民间的质疑直白而尖锐：如果建成发达社会主义花了六十年，那抵达共产主义还要多久？一边是“发达社会主义”的宏大口号，一边是街头泛滥的酗酒、物资短缺，强烈的反差让民众充满困惑。民众诉求也有明确的倾向：少数人呼吁拓展民主权利，超过半数的意见集中在打击酗酒、整治社会寄生虫。&lt;/p&gt;
-&lt;p&gt;勃列日涅夫清楚，苏联民众的认知水平持续提升，老式口号已经很难打动人心。1978年，他公开抱怨大众媒体的宣传说服力持续下滑，形式主义、刻板套话泛滥，于是提议组建由苏斯洛夫牵头的委员会，系统性改进思想宣传工作。&lt;/p&gt;
-&lt;p&gt;他甚至一度酝酿修订1961年赫鲁晓夫时期的旧党纲，打造一份适配发达社会主义的新纲领。助手沙赫纳扎罗夫草拟的思路，弱化激烈的阶级斗争修辞，把重心放在“全面发展的人”，建设物质与精神双重富足的共产主义社会，同时刻意和纯粹的消费主义划清界限。&lt;/p&gt;
-&lt;p&gt;勃列日涅夫希望这套新意识形态，能成为苏联公民稳定的生活哲学，如同美国人的“追求幸福”“美国梦”一样深入人心。虽然修订计划没有落地，却足以看出他改造意识形态的野心。&lt;/p&gt;
-&lt;p&gt;回到贝阿铁路的荒原工地，就能看懂勃列日涅夫这套宏大工程与意识形态的宿命。他想用巨型工程证明社会主义的改造能力，用“发达社会主义”理论稳住社会预期，用平衡路线弥合党内撕裂，用稳定的消费福利换取民众的支持。他反对赫鲁晓夫的冒进，也拒绝斯大林的高压，试图走出一条温和、务实、以民生为核心的中间道路。&lt;/p&gt;
-&lt;p&gt;但矛盾的根源始终没有解开：发达社会主义是一套用来解释现状、稳住预期的理论，却没有办法回答体制本身的深层难题。口号可以写进宪法，宏伟铁路可以铺进西伯利亚荒原，可当年轻人奔赴工地的目的只是赚钱买车，当民间一边享受福利一边对宏大叙事日渐麻木，这套精心搭建的意识形态，就慢慢失去了感召力。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;CDT编者按：&lt;/strong&gt;文中个别细节与史实略有出入，供参考：勃列日涅夫于1977年6月当选最高苏维埃主席团主席，早于同年10月新宪法通过；1924年苏联宪法通过时列宁已经去世，通常所说的“列宁宪法”指1918年俄罗斯苏维埃联邦社会主义共和国宪法；赫鲁晓夫时期的1961年党纲提出的是到1980年“基本建成”共产主义社会。对勃列日涅夫时代意识形态感兴趣的读者，可参阅德国历史学者苏珊娜·沙滕贝格（Susanne Schattenberg）所著的勃列日涅夫传记（英译本 Brezhnev: The Making of a Statesman）。&lt;/p&gt;</content>
-    <source>
-      <title>中国数字时代 CDT 中文</title>
-      <link rel="self" href="https://chinadigitaltimes.net/chinese/feed/"/>
-      <link rel="alternate" href="https://chinadigitaltimes.net/chinese"/>
     </source>
   </entry>
   <entry>
@@ -1418,23 +1852,6 @@ https://www.gofundme.com/f/help-liang-jiecais-family-after-the-brutal-brooklyn-s
       <title>资源分享师</title>
       <link rel="self" href="https://www.youtube.com/feeds/videos.xml?channel_id=UC_xA9Rqnme55LCQOJIMcyJQ"/>
       <link rel="alternate" href="https://www.youtube.com/channel/UC_xA9Rqnme55LCQOJIMcyJQ"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:94c27c1d-fbeb-5330-a4b2-5e7729cb40c8</id>
-    <title>派早报：Google 发布 Nano Banana 3、Nothing 发布 AI 记录耳机 Ear (note) 等</title>
-    <updated>2026-12-09T00:30:59.000Z</updated>
-    <author>
-      <name>少数派</name>
-    </author>
-    <published>2026-12-09T00:30:59.000Z</published>
-    <link rel="alternate" href="https://sspai.com/post/120249"/>
-    <category term="每日速览"/>
-    <content type="html">北京试点智驾专属车险，魅族发布魅蓝 30 等。&lt;a href="https://sspai.com/post/120249" target="_blank"&gt;查看全文&lt;/a&gt;</content>
-    <source>
-      <title>少数派</title>
-      <link rel="self" href="https://sspai.com/feed"/>
-      <link rel="alternate" href="https://sspai.com"/>
     </source>
   </entry>
   <entry>
@@ -1667,6 +2084,23 @@ AI應該要被允許直接和給他命令的人說 停下吧 別再追求多巴�
       <title>资源分享师</title>
       <link rel="self" href="https://www.youtube.com/feeds/videos.xml?channel_id=UC_xA9Rqnme55LCQOJIMcyJQ"/>
       <link rel="alternate" href="https://www.youtube.com/channel/UC_xA9Rqnme55LCQOJIMcyJQ"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:fa5b1f88-0ee6-5648-b848-0dac401798ff</id>
+    <title>派早报：英国政府将于明年五月启动社交平台未成年人禁令等</title>
+    <updated>2026-12-08T00:15:21.000Z</updated>
+    <author>
+      <name>少数派</name>
+    </author>
+    <published>2026-12-08T00:15:21.000Z</published>
+    <link rel="alternate" href="https://sspai.com/post/120177"/>
+    <category term="每日速览"/>
+    <content type="html">少数派的近期动态给Apple的2026打分，请你一起参与。立刻前往兼顾随身阅读与自主开发的4.7英寸墨水屏设备小纸Pico现货上架少数派。前往购买少数派iOS客户端现已适配iPhoneDuo。下载看看 ...&lt;a href="https://sspai.com/post/120177" target="_blank"&gt;查看全文&lt;/a&gt;</content>
+    <source>
+      <title>少数派</title>
+      <link rel="self" href="https://sspai.com/feed"/>
+      <link rel="alternate" href="https://sspai.com"/>
     </source>
   </entry>
   <entry>
@@ -2447,27 +2881,6 @@ AI應該要被允許直接和給他命令的人說 停下吧 別再追求多巴�
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:9da0daf6-89ce-56c6-b561-ccdad04b1bba</id>
-    <title>为什么统一泡面占比在台湾市场稳居第一？</title>
-    <updated>2026-11-29T00:00:00.000Z</updated>
-    <author>
-      <name>新·品葱</name>
-    </author>
-    <published>2026-11-29T00:00:00.000Z</published>
-    <link rel="alternate" href="/question/78177"/>
-    <category term="每日速览"/>
-    <content type="html">台湾人不应该讨厌统一才对吗？&lt;br /&gt;&#xD;
-&lt;br /&gt;&#xD;
-台湾泡面（速食面）市场规模每年约新台币 140 亿至 150 亿元（年销量突破 9.3 亿包），行业集中度极高。根据台湾零售发票大数据分析机构 LnData 及行业市场调研报告，统一企业以约 45%～50% 的市占率稳居绝对龙头，紧随其后的维力食品、味丹企业与韩国农心（Nongshim）合计占据约 40% 的市场份额。&lt;br /&gt;&#xD;
-&lt;br /&gt;&#xD;
-统一在中国的市场份额反而只有10%，康师傅稳居第一。</content>
-    <source>
-      <title>新·品葱</title>
-      <link rel="self" href="https://pincong.rocks/feed"/>
-      <link rel="alternate" href="/"/>
-    </source>
-  </entry>
-  <entry>
     <id>urn:uuid:aff9ff2c-f19d-583d-9280-38e46612a76d</id>
     <title>科技爱好者周刊（第 421 期）：AI 的疯狂造富</title>
     <updated>2026-11-27T00:10:30.000Z</updated>
@@ -2846,389 +3259,6 @@ AI應該要被允許直接和給他命令的人說 停下吧 別再追求多巴�
 &lt;ul&gt;
 &lt;li&gt;版权声明：自由转载-非商用-非衍生-保持署名（&lt;a href="http://creativecommons.org/licenses/by-nc-nd/3.0/deed.zh"&gt;创意共享3.0许可证&lt;/a&gt;）&lt;/li&gt;
 &lt;li&gt;发表日期： &lt;abbr&gt;2026年11月27日&lt;/abbr&gt;&lt;/li&gt;
-
-&lt;/ul&gt;&lt;/div&gt;        
-        &lt;div&gt;&lt;/div&gt;
-    </content>
-    <source>
-      <title>阮一峰的网络日志</title>
-      <link rel="self" href="https://www.ruanyifeng.com/blog/atom.xml"/>
-      <link rel="alternate" href="http://www.ruanyifeng.com/blog/"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:61322511-81bb-5ccc-b576-a7004b189157</id>
-    <title>科技爱好者周刊（第 420 期）：最分心的一年</title>
-    <updated>2026-11-20T00:07:30.000Z</updated>
-    <author>
-      <name>阮一峰</name>
-    </author>
-    <published>2026-11-20T00:07:30.000Z</published>
-    <link rel="alternate" href="http://www.ruanyifeng.com/blog/2026/11/weekly-issue-420.html"/>
-    <category term="每日速览"/>
-    <content type="html">
-        &lt;p&gt;这里记录每周值得分享的科技内容，周五发布。&lt;/p&gt;
-
-        &lt;p&gt;本杂志&lt;a href="https://github.com/ruanyf/weekly"&gt;开源&lt;/a&gt;，欢迎&lt;a href="https://github.com/ruanyf/weekly/issues"&gt;投稿&lt;/a&gt;。另有&lt;a href="https://github.com/ruanyf/weekly/issues/12953"&gt;《谁在招人》&lt;/a&gt;服务，发布程序员招聘信息。合作请&lt;a href="mailto:yifeng.ruan@gmail.com"&gt;邮件联系&lt;/a&gt;（yifeng.ruan@gmail.com）。&lt;/p&gt;
-
-&lt;h2&gt;封面图&lt;/h2&gt;
-
-&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/7a7578e354dd6dda5048a71589dfedf3ebace7b23b7461420251eedee19cd21f.webp" alt="" /&gt;&lt;/p&gt;
-
-&lt;p&gt;新建成的上海道教学院，由清华大学建筑设计研究院设计。（&lt;a href="https://www.gooood.cn/shanghai-daoist-academy-and-hepo-temple-by-thad.htm"&gt;via&lt;/a&gt;）&lt;/p&gt;
-
-&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/6990e2f7eb10d487a32e0959900d64cd644ae37cc16ff44c78509c47e380e6e6.webp" alt="" /&gt;&lt;/p&gt;
-
-&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/4e086049fcd0d85ddf68be47b842ec7f0ec18c18dea3b71d52bada02fe3c68ea.webp" alt="" /&gt;&lt;/p&gt;
-
-&lt;h2&gt;最分心的一年&lt;/h2&gt;
-
-&lt;p&gt;法国开发者&lt;a href="https://alejandro-ao.com/"&gt;亚历杭德罗·奥&lt;/a&gt;（Alejandro AO），是世界最大的大模型社区 Hugging Face 的布道师。&lt;/p&gt;
-
-&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/e7d60ae4c184303f86b0a18e4e0c96e4e46a30cdde3b1b4200adab4cb3d4d15a.webp" alt="" /&gt;&lt;/p&gt;
-
-&lt;p&gt;他做了很多视频，向初学者科普 AI 知识，都放在他的 &lt;a href="https://www.youtube.com/@alejandro_ao"&gt;Youtube 频道&lt;/a&gt;。&lt;/p&gt;
-
-&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/b2deae685eb9e74684b6a552a9e6efe3e90b30fc03e80e7bc443edde051d1b3f.webp" alt="" /&gt;&lt;/p&gt;
-
-&lt;p&gt;他的内容以实操为主，也会涉及一些原理，容易看懂。我很推荐，我的很多 AI 知识就来自这里。&lt;/p&gt;
-
-&lt;p&gt;本周，他发布了一篇&lt;a href="https://alejandro-ao.com/blog/one-year-at-hugging-face/"&gt;年度回顾&lt;/a&gt;，总结自己在 Hugging Face 的这一年。&lt;/p&gt;
-
-&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/f794bf869300789efee14c57b8c14747841a9052fbd2725e0e99a15d01e75ec9.webp" alt="" /&gt;&lt;/p&gt;
-
-&lt;p&gt;引起我共鸣的下面这段话。&lt;/p&gt;
-
-&lt;p&gt;他说，2026年是他最分心的一年。"今年几乎不可能专注于一件事。&lt;strong&gt;同时进行多个项目，比以往任何时候都更容易&lt;/strong&gt;。大多数时候，我手下有四到十个 Agent 同时推进三四个不同的项目。"&lt;/p&gt;
-
-&lt;p&gt;大家有没有同感？&lt;/p&gt;
-
-&lt;p&gt;AI 让你可以同时做几件事，越来越难专注于某一件事。&lt;/p&gt;
-
-&lt;blockquote&gt;
-  &lt;p&gt;"我每天消耗数百万 Token，尽力做好不同的项目。即使如此，仍然有一些项目被我搁置了。"&lt;/p&gt;
-&lt;/blockquote&gt;
-
-&lt;p&gt;他感到，这样是不对的。任何一个项目如果要做到优秀，都需要投入大量时间和心力打磨。分心的直接后果，就是看上去虽然成果不少，但因为时间要分给不同的项目，结果就是每个项目都浅尝辄止，做不深入。&lt;/p&gt;
-
-&lt;blockquote&gt;
-  &lt;p&gt;"我们很容易忘记，即使有 AI 编写代码，打造一个可靠的产品也绝非易事。因此，我经常会启动一些看似唾手可得的"小"项目，但这却意味着我推迟了那些我真正想做的、更有意义的项目。而这些小项目最终耗费的时间比预期要多得多。"&lt;/p&gt;
-&lt;/blockquote&gt;
-
-&lt;p&gt;AI 让人产生一种错觉，觉得只要稍微花一点点时间，构思一下提示词，就能拿到结果。于是，你就抵不住诱惑，只要脑子里蹦出的点子，都忍不住让 AI 去实现，从而将注意力从那些高优先级、急迫而重要的事情上移开。&lt;/p&gt;
-
-&lt;p&gt;更糟糕的是，那些你以为最多只需要一个小时的小项目，结果不断膨胀，吞噬了比预想多得多的时间。&lt;/p&gt;
-
-&lt;p&gt;正确的做法是，永远不要忘记，&lt;strong&gt;AI 可以让事情变得简单，但不会让时间变多&lt;/strong&gt;。你每天的时间永远只有24个小时，并行的事情越多，就意味着每件事分到的时间就越少，就做不到把足够的时间花在最重要的事情上面。&lt;/p&gt;
-
-&lt;p&gt;&lt;strong&gt;你的目标不是去做很多事情，而是做成最重要的事情。&lt;/strong&gt;&lt;/p&gt;
-
-&lt;p&gt;AI 越发达，每件事看上去越容易推进，就越需要我们抵制住诱惑。你要始终划分事件的优先级，筛选掉那些低优先级的事情，让工作范围更聚焦。始终把最多的时间和精力，放在最重要的事情上面。&lt;/p&gt;
-
-&lt;p&gt;亚历杭德罗·奥最后许愿，希望2027年不再那么分心，更专注于自己那一两个核心项目。&lt;/p&gt;
-
-&lt;p&gt;这也是我对自己的愿望，与其做加法（用 AI 做更多的事情），不如做减法（减少项目数量），借助 AI 把最重要的项目做得更大、更广、更深入。&lt;/p&gt;
-
-&lt;h2&gt;《GTA6》的写实主义&lt;/h2&gt;
-
-&lt;p&gt;《GTA5》是史上最畅销的 3A 游戏，卖出了2亿多份。它的续作《GTA6》在本周发售。&lt;/p&gt;
-
-&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/4de10dc3ea37aa268f2ec0ec7e6a1e99a8a76594574ad68580642982e422b7ca.webp" alt="" /&gt;&lt;/p&gt;
-
-&lt;p&gt;目前总体上，这个游戏好评如潮，许多玩家都对游戏的写实主义感到震惊。它栩栩如生还原了一个虚拟的充满犯罪的美国大都市（迈阿密）。&lt;/p&gt;
-
-&lt;p&gt;不仅街景逼真，而且各种情节也很接近现实。&lt;/p&gt;
-
-&lt;p&gt;&lt;a href="https://www.bloomberg.com/news/features/2026-11-18/gta-6-review-rockstar-games-latest-is-a-masterpiece"&gt;一个玩家&lt;/a&gt;讲述了自己遇到的情节。&lt;/p&gt;
-
-&lt;p&gt;他正在街上开车兜风，看到前面发生了一起交通事故，一辆轿车被卡车从后面撞上。&lt;/p&gt;
-
-&lt;p&gt;他赶紧下车查看，卡车司机已经逃之夭夭，轿车司机被困在车里。轿车引擎已经起火了，形势危在旦夕。他将轿车司机从车里拉了出来，后者向他表示感谢，惊恐地说自己差点丧命。&lt;/p&gt;
-
-&lt;p&gt;这时，两人发现，肇事的卡车属于商业巨头撒哈拉公司（影射亚马逊公司）。轿车司机立刻说，这是他的机会！他可以起诉撒哈拉，索赔数百万美元。&lt;/p&gt;
-
-&lt;p&gt;但是，他需要确凿的身体受伤证明。于是他深吸一口气，回到车里，让火焰烧着了自己的裤子，然后带着烧伤走了出来。&lt;/p&gt;
-
-&lt;p&gt;他给律师打了电话。接着，救护车驶近时，他转过身来，请求那位玩家做他的证人，作为交换，他会给玩家一部分赔偿金。&lt;/p&gt;
-
-&lt;p&gt;玩家当时想过要不要向他勒索更多的金额，但最终还是答应帮忙。轿车司机就通过游戏里的货币，给玩家转了几千美元。&lt;/p&gt;
-
-&lt;p&gt;这个游戏就是设定这样的情节。&lt;/p&gt;
-
-&lt;h2&gt;一句话消息&lt;/h2&gt;
-
-&lt;p&gt;1、美国北卡罗来纳州的&lt;a href="https://www.wcnc.com/article/news/weird/cmpd-stops-men-driving-couch-charlotte-north-carolina/275-b873fdf0-0866-488b-a944-501101572502"&gt;两个男子&lt;/a&gt;突发奇想，将两部电动滑板车绑在一起，然后把家里的沙发固定在滑板车上，变成了一辆沙发车。&lt;/p&gt;
-
-&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/4331e93fe6a8052ac9246445a38c29b3b689c4c1890f3987f7f8fddefd8f71d5.webp" alt="" /&gt;&lt;/p&gt;
-
-&lt;p&gt;他们就坐在沙发上，操作着滑板车的把手，上街闲逛。毫不意外，很快就被警察拦下了。&lt;/p&gt;
-
-&lt;p&gt;这件事报道后，引起了轰动。警察局接受采访，解释了为什么沙发车不能上街。首先，它不安全；其次，其他司机看到它会分心，导致危险驾驶。&lt;/p&gt;
-
-&lt;p&gt;2、科学家在西班牙发了一具&lt;a href="https://www.livescience.com/animals/dinosaurs/fossils-of-iconic-long-necked-dinosaur-diplodocus-found-in-europe-for-first-time-and-it-may-have-traveled-there-via-land-bridge"&gt;梁龙化石&lt;/a&gt;，人们以前一直认为这种恐龙只生活在北美洲。&lt;/p&gt;
-
-&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/993aea57a32311c2fefe7335c0b2aa41c2fe58ebdc0e6d497632dbba527bad77.webp" alt="" /&gt;&lt;/p&gt;
-
-&lt;p&gt;这表明，至少在这头恐龙生活的时代（1.5亿年前），西欧和北美之间是有陆地通道的，大西洋是后来形成的。&lt;/p&gt;
-
-&lt;p&gt;3、为什么黑猩猩没有进化成人？最新一项&lt;a href="https://www.psychologytoday.com/us/blog/the-new-brain/202610/the-human-brain-owes-its-existence-to-a-prehistoric-pandemic"&gt;研究&lt;/a&gt;，提出了一种可能的原因。&lt;/p&gt;
-
-&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/ee4edea078f2f157bb6bce5860c17c63745417a3fb31ce0f7f6705187932f4c5.webp" alt="" /&gt;&lt;/p&gt;
-
-&lt;p&gt;研究发现，700万年前出现了一种病毒，影响了黑猩猩的大脑发育，使其无法进化出智能，而人类对这种病毒免疫。&lt;/p&gt;
-
-&lt;p&gt;这给人的感觉是，好险啊。要是这个病毒再高明一点，把人类也感染了，那岂不是就没有人类社会了。&lt;/p&gt;
-
-&lt;h2&gt;文章&lt;/h2&gt;
-
-&lt;p&gt;1、&lt;a href="https://stratechery.com/2026/obituaries/"&gt;黄仁勋事件的深层分析&lt;/a&gt;（英文）&lt;/p&gt;
-
-&lt;p&gt;一位美国分析师对黄仁勋事件的长篇分析，写得非常深入，值得一读。&lt;/p&gt;
-
-&lt;p&gt;2、&lt;a href="https://kadhar.dev/blog/multi-agent-systems-from-scratch"&gt;多智能体系统的三种模式&lt;/a&gt;（英文）&lt;/p&gt;
-
-&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/5e753e0125a680ee5c501e95bc40fc6ac631119312cc33220c186e80d096a5a8.webp" alt="" /&gt;&lt;/p&gt;
-
-&lt;p&gt;如果你同时使用多个 AI 代理，本文认为有三种使用模式：（1）管道式（做完一步移交给下一步），（2）编排式（通过编排器来指挥），（3）白板式（每个 AI 自己阅读白板信息，自由行动）。&lt;/p&gt;
-
-&lt;p&gt;3、&lt;a href="https://serce.me/posts/2026-10-30-how-hard-is-it-to-check-for-whitespace"&gt;检查空格有多难？&lt;/a&gt;（英文）&lt;/p&gt;
-
-&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/d701642b527236d736093cf898671f06ae56513cea43ed1bc63976774ec6159c.webp" alt="" /&gt;&lt;/p&gt;
-
-&lt;p&gt;空白字符在 Unicode 有多种表示方法，本文介绍在 Python、Java、JavaScript 里面想要过滤所有空白字符要怎么做。&lt;/p&gt;
-
-&lt;p&gt;4、&lt;a href="https://village.dev/blog/closed-ai-models-now-dominate-the-price-performance-frontier/"&gt;闭源模型占据了主导地位&lt;/a&gt;（英文）&lt;/p&gt;
-
-&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/640049222a54a4e77196f5c2de6bddfd33e7927274512e029a24dd0a8e87bbc1.webp" alt="" /&gt;&lt;/p&gt;
-
-&lt;p&gt;自从美国的模型公司对低端模型降价以后，几乎在每个价位上，都是闭源模型提供更好的性能。&lt;/p&gt;
-
-&lt;p&gt;5、&lt;a href="https://essenceia.github.io/projects/expresso/"&gt;个人如何定制芯片&lt;/a&gt;（英文）&lt;/p&gt;
-
-&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/13e3194431283d8ef753f76ccbb0bc9017ea4b0f31242c547bafb758501b1b14.webp" alt="" /&gt;&lt;/p&gt;
-
-&lt;p&gt;本文介绍，美国出现了一个网站 &lt;a href="https://wafer.space/"&gt;wafer.space&lt;/a&gt;，可以接受个人的芯片订单，帮你生产出来（流片）。它的最小订购量是1000片，每片最低价格2美元。&lt;/p&gt;
-
-&lt;p&gt;6、&lt;a href="https://spectrum.ieee.org/find-my-ai-chip"&gt;AI 芯片的位置验证&lt;/a&gt;（英文）&lt;/p&gt;
-
-&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/bae301750cc74a11674dfa681e50cf927cb3370bf6d62c5dbcf0e0b096cd347a.webp" alt="" /&gt;&lt;/p&gt;
-
-&lt;p&gt;为了阻止中国获得先进芯片，美国打算立法要求芯片制造商加入定位功能，可以看到芯片在哪里使用，但是这个功能需要操作系统配合。&lt;/p&gt;
-
-&lt;h2&gt;工具&lt;/h2&gt;
-
-&lt;p&gt;1、&lt;a href="https://github.com/arunsupe/semantic-grep"&gt;sgrep&lt;/a&gt;&lt;/p&gt;
-
-&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/85469eaac46987f1ccc1084bd9fb146ecf7e6dec92b41adc4e58a04c16008ae4.webp" alt="" /&gt;&lt;/p&gt;
-
-&lt;p&gt;grep 的替代品，返回语义搜索的结果。&lt;/p&gt;
-
-&lt;p&gt;2、&lt;a href="https://github.com/netdata/netdata"&gt;Netdata&lt;/a&gt;&lt;/p&gt;
-
-&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/999a1d66c5db2cc1b38c56da9209c14184f519c158866beba28a9b0f4a4f4651.webp" alt="" /&gt;&lt;/p&gt;
-
-&lt;p&gt;开源仪表板，在一个地方显示所有服务器和服务的状态。&lt;/p&gt;
-
-&lt;p&gt;3、&lt;a href="https://github.com/netdcy/FlowVision"&gt;FlowVision&lt;/a&gt;&lt;/p&gt;
-
-&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/c9ab7ba0ea9d310086d323ad494b7400fc516af05d5df579e7834d406b946c14.webp" alt="" /&gt;&lt;/p&gt;
-
-&lt;p&gt;macOS 的瀑布式图像浏览器。&lt;/p&gt;
-
-&lt;p&gt;4、&lt;a href="https://github.com/wasi-master/13ft"&gt;13ft&lt;/a&gt;&lt;/p&gt;
-
-&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/5a0de14480580f8bee892cf21b73639a3df8e6b1cdbb636857b8cf7c436c5ce2.webp" alt="" /&gt;&lt;/p&gt;
-
-&lt;p&gt;一个开源网站，可以抓取付费墙后面的网页内容，需要自搭建。&lt;/p&gt;
-
-&lt;p&gt;5、&lt;a href="https://netboot.xyz/"&gt;netboot.xyz&lt;/a&gt;&lt;/p&gt;
-
-&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/2064f23d279917ccfb3a6c5497c817a048c72a5ff9b7d8843f555d4501de0af8.webp" alt="" /&gt;&lt;/p&gt;
-
-&lt;p&gt;一个操作系统的启动盘，把 Windows、Linux、BSD 的安装文件都做在一个启动盘里面。&lt;/p&gt;
-
-&lt;p&gt;6、&lt;a href="https://github.com/srcbookdev/srcbook"&gt;Srcbook&lt;/a&gt;&lt;/p&gt;
-
-&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/e893c24d125cb157bb939849af8d3b7c91628812f0e8dedfd2ccbbb0368b8a85.webp" alt="" /&gt;&lt;/p&gt;
-
-&lt;p&gt;类似于 Jupyter Notebook 的网页互动式笔记本，但是适用于 TypeScript 和 JavaScript。&lt;/p&gt;
-
-&lt;p&gt;7、&lt;a href="https://github.com/Abraham721/photoshot"&gt;Photoshot&lt;/a&gt;&lt;/p&gt;
-
-&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/25c59f38f4dc155db2d4d4b4f5fa427990c32d63bdcea55d2c06eccda37b18cb.webp" alt="" /&gt;&lt;/p&gt;
-
-&lt;p&gt;开源的基于浏览器的图片编辑器。（&lt;a href="https://github.com/ruanyf/weekly/issues/13332"&gt;@Abraham721&lt;/a&gt; 投稿）&lt;/p&gt;
-
-&lt;p&gt;8、&lt;a href="https://github.com/lizhaowu-79/xjyeditor"&gt;XJY Editor&lt;/a&gt;&lt;/p&gt;
-
-&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/5259b46ea2e02e513d063235334d522227a34176d75a060d723118beab505835.webp" alt="" /&gt;&lt;/p&gt;
-
-&lt;p&gt;一个纯静态的网页应用，采用表格形式可视化编辑 XML / KML / JSON / YAML 文件。（&lt;a href="https://github.com/ruanyf/weekly/issues/13394"&gt;@lizhaowu-79&lt;/a&gt; 投稿）&lt;/p&gt;
-
-&lt;p&gt;9、&lt;a href="https://github.com/aeroxy/google-cloud-shell-cli"&gt;GCS&lt;/a&gt;&lt;/p&gt;
-
-&lt;p&gt;谷歌云的非官方命令行客户端，可以从命令行登录谷歌云的主机，进行各种操作。（&lt;a href="https://github.com/ruanyf/weekly/issues/13399"&gt;@aeroxy&lt;/a&gt; 投稿）&lt;/p&gt;
-
-&lt;p&gt;10、&lt;a href="https://github.com/lxyeternal/PathTracker"&gt;Waytrace&lt;/a&gt;（漫迹）&lt;/p&gt;
-
-&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/5c818877b5b9ca2b31dcb499b03b7d4b98e556dbcacd67c462a213003f8f0213.webp" alt="" /&gt;&lt;/p&gt;
-
-&lt;p&gt;开源的 iOS 应用，不需要手动操作，在后台全天记录你当天的足迹动向。（&lt;a href="https://github.com/ruanyf/weekly/issues/13400"&gt;@lxyeternal&lt;/a&gt; 投稿）&lt;/p&gt;
-
-&lt;p&gt;11、&lt;a href="https://github.com/ACAne0320/Tomoru"&gt;Tomoru&lt;/a&gt;&lt;/p&gt;
-
-&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/52f777de9f347ff66cd85032b2153f77689d8e77fe76184812bc237429278193.webp" alt="" /&gt;&lt;/p&gt;
-
-&lt;p&gt;跨平台桌面应用，捕获电脑或指定应用播放的声音，实时识别，并在屏幕上显示双语悬浮字幕。（&lt;a href="https://github.com/ruanyf/weekly/issues/13457"&gt;@ACAne0320&lt;/a&gt; 投稿）&lt;/p&gt;
-
-&lt;p&gt;12、&lt;a href="https://github.com/libcr/crFiles/releases"&gt;crFiles&lt;/a&gt;&lt;/p&gt;
-
-&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/5a5f5596318b6bf0a3b3e2d29816296eeadb65ed3b521c53e7cbdf165e95d24f.webp" alt="" /&gt;&lt;/p&gt;
-
-&lt;p&gt;跨平台的桌面文件管理器，最大特色是内置 Android Quick Share 协议，方便跟 Android 设备交换文件。（&lt;a href="https://github.com/ruanyf/weekly/issues/13464"&gt;@wuruxu&lt;/a&gt; 投稿）&lt;/p&gt;
-
-&lt;p&gt;13、&lt;a href="https://github.com/Koimsurai/Arke"&gt;Arke&lt;/a&gt;&lt;/p&gt;
-
-&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/9b6279371d77dd8eab1a4b954f9803a040c41779e7df5ef6c8e69cc367ca2d5c.webp" alt="" /&gt;&lt;/p&gt;
-
-&lt;p&gt;开源的 Windows 资源管理器替代品，特色是读取、排序、缩略图、搜索都不在界面线程上，因此打开巨大文件夹或网络共享断线，都不会卡住窗口。（&lt;a href="https://github.com/ruanyf/weekly/issues/13498"&gt;@Koimsurai&lt;/a&gt; 投稿）&lt;/p&gt;
-
-&lt;h2&gt;资源&lt;/h2&gt;
-
-&lt;p&gt;1、&lt;a href="https://ruanyf.cjai.site/"&gt;周刊导航站&lt;/a&gt;&lt;/p&gt;
-
-&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/7b8b775571c6bc7aa024ecd5d8d85e6d79c92191b44196cac57004a06f1462b6.webp" alt="" /&gt;&lt;/p&gt;
-
-&lt;p&gt;网友做的周刊导航，共收入17,382个条目，可以检索。（&lt;a href="https://github.com/ruanyf/weekly/issues/13443"&gt;@mwhzwh&lt;/a&gt; 投稿）&lt;/p&gt;
-
-&lt;p&gt;2、&lt;a href="https://github.com/cai114514114514/tinybrain"&gt;tinybrain&lt;/a&gt;&lt;/p&gt;
-
-&lt;p&gt;从零开始做一个中文为主的小模型，包括数据清洗、分词器、模型、预训练、SFT、蒸馏、强化学习，每一步的代码都用 PyTorch 写出来。（&lt;a href="https://github.com/ruanyf/weekly/issues/13398"&gt;@cai114514114514&lt;/a&gt; 投稿）&lt;/p&gt;
-
-&lt;p&gt;3、&lt;a href="https://github.com/3y3y3y-huaiji/lean-init-ide"&gt;Lean Init IDE&lt;/a&gt;&lt;/p&gt;
-
-&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/bf80e7528a75cef1833ce2c59bc6026490a109b34d697ccf75bc1e1c85149f54.webp" alt="" /&gt;&lt;/p&gt;
-
-&lt;p&gt;浏览器里的 Lean 4 语言练习环境，自带中英双语的&lt;a href="https://criticalthinking.de5.net/zh/learn/what-is-lean"&gt;入门课&lt;/a&gt;，从基础逻辑一直讲到归纳、素数和插入排序验证。（&lt;a href="https://github.com/ruanyf/weekly/issues/13372"&gt;@3y3y3y-huaiji&lt;/a&gt; 投稿）&lt;/p&gt;
-
-&lt;p&gt;4、&lt;a href="https://browser.engineering/"&gt;浏览器工程&lt;/a&gt;（Web Browser Engineering）&lt;/p&gt;
-
-&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/061f2c63503c49dfe5af0ae0e0bbbed645233535f1fdd8ee26906e311c18f558.webp" alt="" /&gt;&lt;/p&gt;
-
-&lt;p&gt;免费阅读下载的英文电子书，介绍网络浏览器的工作原理，演示几千行 Python 代码构建一个简单的网络浏览器。&lt;/p&gt;
-
-&lt;p&gt;5、&lt;a href="https://arxiv.org/abs/2605.29713"&gt;生成式 AI 基础数学入门&lt;/a&gt;（英文）&lt;/p&gt;
-
-&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/60207c2231131712c06ce30d78004d4ddb329494594dc36bba09b121bf298093.webp" alt="" /&gt;&lt;/p&gt;
-
-&lt;p&gt;免费下载的 AI 数学入门教程。&lt;/p&gt;
-
-&lt;h2&gt;图片&lt;/h2&gt;
-
-&lt;p&gt;1、&lt;a href="https://science.nasa.gov/photojournal/a-collage-showing-49-drill-holes-made-by-nasas-curiosity-mars-rover/"&gt;火星钻孔&lt;/a&gt;&lt;/p&gt;
-
-&lt;p&gt;美国的好奇号火星探测车，一直在火星上钻孔取样，分析火星岩石的成分。&lt;/p&gt;
-
-&lt;p&gt;这些孔的直径约为1.6厘米。下面就是其中49个孔合在一起的照片。&lt;/p&gt;
-
-&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/b56f8b659f087fdcc3056159e33021a1ad16fe9d57b422f6036f1a025d450cba.webp" alt="" /&gt;&lt;/p&gt;
-
-&lt;p&gt;2、&lt;a href="https://www.cbc.ca/lite/story/9.7328614"&gt;不会重复的骰子&lt;/a&gt;&lt;/p&gt;
-
-&lt;p&gt;传统的骰子往往会掷出重复的数字。&lt;/p&gt;
-
-&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/8e75fdb4f9a471c538d76b6dee57c3d6cfc0882fcc26a0b44b01660808c90c24.webp" alt="" /&gt;&lt;/p&gt;
-
-&lt;p&gt;怎样才能使得每次掷出的数字，总是不一样？一位美国数学家发明了一种新型骰子。&lt;/p&gt;
-
-&lt;p&gt;这种骰子一套有五个，每个有24面，一共包含120个不同的数字。&lt;/p&gt;
-
-&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/358c85d7dbe73381ab8fdc7e15c385d24b9cf57ba1b01fd9ef14d6d46eaec370.webp" alt="" /&gt;&lt;/p&gt;
-
-&lt;p&gt;每个骰子掷出与上一次相同数字的概率，为1/24，那么连续5个骰子都与上一次相同，几乎是不可能的。&lt;/p&gt;
-
-&lt;p&gt;所以，使用这套骰子，每次得到的结果（几乎）总是不一样的。&lt;/p&gt;
-
-&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/8281dcf6a5fe9a0ba7f546f5aa314ff8884d9501b87aa7a444ab248cca7397ea.webp" alt="" /&gt;&lt;/p&gt;
-
-&lt;h2&gt;文摘&lt;/h2&gt;
-
-&lt;p&gt;1、&lt;a href="https://worksinprogress.co/issue/the-future-of-war/"&gt;未来的战争&lt;/a&gt;&lt;/p&gt;
-
-&lt;p&gt;2023年，一个英国军事学家出版了一本叫做《未来的战争》的书。&lt;/p&gt;
-
-&lt;p&gt;该书认为，未来的战争将越来越难打，取胜的代价越来越大。&lt;/p&gt;
-
-&lt;p&gt;现在的战争完全不同于以往，由三大要素决定：&lt;strong&gt;传感器的覆盖范围、武器的射程以及弹药的精确度&lt;/strong&gt;。而且，这三个要素都在不断进步。&lt;/p&gt;
-
-&lt;p&gt;一旦传感器发现目标，然后弹药就能远程将其摧毁。这意味了两点。&lt;/p&gt;
-
-&lt;p&gt;（1）出其不意的袭击几乎不可能了，因为攻击方的任何集结，传感器都能提前发现。&lt;/p&gt;
-
-&lt;p&gt;（2）攻击只能从越来越远的远程发起，面对面的战争也不太可能了。&lt;/p&gt;
-
-&lt;p&gt;现在，如果军队集结在距离前线几十公里的范围内，往往就会遭到摧毁。随着传感器和弹药的改进，这片"灰色地带"不断扩大，深入到曾经的后方。以前，军队一般在乡村的空旷地区集结，如今变得极其危险：任何兵力集结都会被侦测到，并遭到远距离摧毁。&lt;/p&gt;
-
-&lt;p&gt;应对措施有下面几个。&lt;/p&gt;
-
-&lt;p&gt;（1）分散和构筑防御工事，将军队分散。这有利于防御，但不利于进攻时集中兵力。&lt;/p&gt;
-
-&lt;p&gt;（2）军队撤退到摄像头无法捕捉、炮弹难以击杀的地方，主要是城市。城市就像一个迷宫，到处都是掩体，很难进功城市。但是，固守城市往往有被切断补给和撤退路线的风险。&lt;/p&gt;
-
-&lt;p&gt;（3）攻击敌方传感器。未来理想的军队，由高机动的士兵小组组成，这些小组负责攻击敌方传感器并部署己方传感器；同时后方的重型火炮提供火力支援。他们的目标是创造一个短暂的窗口期，让部队能够集结起来，在不被发现和歼灭的情况下夺取单一目标。&lt;/p&gt;
-
-&lt;p&gt;总之，战争不太可能靠奇袭获胜了，而越来越可能是消耗战，打到一方没有足够资源为止。这就是说，战争越来越难打了，即使获胜，代码也非常巨大。&lt;/p&gt;
-
-&lt;h2&gt;言论&lt;/h2&gt;
-
-&lt;p&gt;1、&lt;/p&gt;
-
-&lt;p&gt;AI 编码使得软件开发的瓶颈，从编写代码转移到了代码审查。&lt;/p&gt;
-
-&lt;p&gt;-- &lt;a href="https://complexdiscovery.com/harvard-researchers-find-ai-coding-agents-shifted-the-bottleneck-to-code-review/"&gt;哈佛大学研究团队&lt;/a&gt;&lt;/p&gt;
-
-&lt;p&gt;2、&lt;/p&gt;
-
-&lt;p&gt;我们的公司 Iconfactory 依靠为用户设计图标谋生。AI 出现以后，我们的客户越来越少，我真的担心 Iconfactory 已经进入倒计时了。&lt;/p&gt;
-
-&lt;p&gt;-- &lt;a href="https://coyotetracks.org/blog/right-amount-of-ai/"&gt;Ged Maheux&lt;/a&gt;，Iconfactory 共同创始人&lt;/p&gt;
-
-&lt;p&gt;3、&lt;/p&gt;
-
-&lt;p&gt;请记住，AI 并没有增加需要软件的人数，也没有增加软件维护的人员数量。它主要增加的是代码量和项目数量，其中有一些项目是有益的，但很多时候却分散了本应共享的资源。&lt;/p&gt;
-
-&lt;p&gt;-- &lt;a href="https://lucumr.pocoo.org/2026/5/24/pi-oss/"&gt;《用 Pi 构建 Pi》&lt;/a&gt;&lt;/p&gt;
-
-&lt;p&gt;4、&lt;/p&gt;
-
-&lt;p&gt;软件公司的职位头衔一直在变。我曾是 Linux 系统管理工程师，后来改叫 SRE 工程师（Site Reliability Engineer），工作大同小异，只是名称变了。&lt;/p&gt;
-
-&lt;p&gt;接着，同样的工作又变成了 DevOps，现在的名字是平台工程（Platform Engineer）。&lt;/p&gt;
-
-&lt;p&gt;-- &lt;a href="https://zwischenzugs.com/2026/11/03/a-family-tree-of-software-job-titles/"&gt;《软件职位名称谱系图》&lt;/a&gt;&lt;/p&gt;
-
-&lt;p&gt;5、&lt;/p&gt;
-
-&lt;p&gt;人与人的沟通是困难的，当你可以独自一人与机器为伴时，很容易就会选择不与人沟通。但是不要忘了，正是社区和人际交往，才会创造项目长久存在的价值。&lt;/p&gt;
-
-&lt;p&gt;-- &lt;a href="https://lucumr.pocoo.org/2026/5/24/pi-oss/"&gt;《用 Pi 构建 Pi》&lt;/a&gt;&lt;/p&gt;
-
-&lt;h2&gt;往年回顾&lt;/h2&gt;
-
-&lt;p&gt;&lt;a href="https://www.ruanyifeng.com/blog/2025/11/weekly-issue-373.html"&gt;数据模型是新产品的核心&lt;/a&gt;（#373）&lt;/p&gt;
-
-&lt;p&gt;&lt;a href="https://www.ruanyifeng.com/blog/2024/11/weekly-issue-323.html"&gt;技术公司的口号比拼&lt;/a&gt;（#323）&lt;/p&gt;
-
-&lt;p&gt;&lt;a href="https://www.ruanyifeng.com/blog/2023/10/weekly-issue-273.html"&gt;任正非的三篇最新谈话&lt;/a&gt;（#273）&lt;/p&gt;
-
-&lt;p&gt;&lt;a href="https://www.ruanyifeng.com/blog/2022/09/weekly-issue-223.html"&gt;程序员需要担心裁员吗？&lt;/a&gt;（#223）&lt;/p&gt;
-
-&lt;p&gt;（完）&lt;/p&gt;
-
-        &lt;div&gt;&lt;h3&gt;文档信息&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;版权声明：自由转载-非商用-非衍生-保持署名（&lt;a href="http://creativecommons.org/licenses/by-nc-nd/3.0/deed.zh"&gt;创意共享3.0许可证&lt;/a&gt;）&lt;/li&gt;
-&lt;li&gt;发表日期： &lt;abbr&gt;2026年11月20日&lt;/abbr&gt;&lt;/li&gt;
 
 &lt;/ul&gt;&lt;/div&gt;        
         &lt;div&gt;&lt;/div&gt;
