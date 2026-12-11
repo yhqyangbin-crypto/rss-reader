@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:uuid:f5f47366-e037-5cd3-9260-d7c2b40b1270</id>
   <title>墙外中文 — Feeds</title>
-  <updated>2026-12-11T00:52:15.000Z</updated>
+  <updated>2026-12-11T12:51:47.000Z</updated>
   <author>
     <name>Feeds</name>
   </author>
@@ -11,18 +11,84 @@
   <link rel="alternate" type="text/html" href="https://yhqyangbin-crypto.github.io/rss-reader/"/>
   <subtitle>Distinct stored items belonging to 墙外中文</subtitle>
   <entry>
-    <id>urn:uuid:0be999c5-d945-53dc-97ab-14c84afc867a</id>
-    <title>出席中国大陆文联大会或被罚 吴克群：罚再多都愿意</title>
-    <updated>2026-12-11T00:52:15.000Z</updated>
+    <id>urn:uuid:0026f184-17b9-5438-8067-07f895b40271</id>
+    <title>泰國人權參議員籲落實法律　批強迫失蹤調查不力</title>
+    <updated>2026-12-11T12:51:47.000Z</updated>
+    <author>
+      <name>中央社即時新聞 國際焦點</name>
+    </author>
+    <published>2026-12-11T12:51:47.000Z</published>
+    <link rel="alternate" href="https://www.cna.com.tw/news/aopl/202612110272.aspx"/>
+    <category term="墙外中文"/>
+    <content type="html">（中央社記者李宗憲曼谷11日專電）泰國參議員安卡娜（Angkhana Neelapaijit）頭戴頭巾，舉止親切，給人和藹可親的印象，但談起強迫失蹤、少數族群權益等人權議題時，語氣堅定，字句鏗鏘有力。她接受中央社專訪，分享投入人權倡議的歷程，也談及對台灣民主自由的肯定，強調人權無國界。</content>
+    <source>
+      <title>中央社即時新聞 國際焦點</title>
+      <link rel="self" href="https://feeds.feedburner.com/rsscna/intworld"/>
+      <link rel="alternate" href="https://www.cna.com.tw/list/aopl.aspx"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:ab71aa54-d780-520b-a0b8-947ea1e0d3d9</id>
+    <title>哈里、梅根、馬克龍全遭殃 道德黑客曝光護照資料外洩事件</title>
+    <updated>2026-12-11T12:51:10.000Z</updated>
+    <author>
+      <name>BBC中文</name>
+    </author>
+    <published>2026-12-11T12:51:10.000Z</published>
+    <link rel="alternate" href="https://www.bbc.com/zhongwen/articles/c5gm3d0gx9kko/trad?at_medium=RSS&amp;at_campaign=rss"/>
+    <category term="墙外中文"/>
+    <content type="html">這名處於此次資料外洩事件核心的安全研究員表示，他揭露了六個國家出入境與移民管理系統中的漏洞，這些漏洞讓他能夠存取數百萬本護照和簽證資料。</content>
+    <source>
+      <title>BBC中文</title>
+      <link rel="self" href="https://feeds.bbci.co.uk/zhongwen/trad/rss.xml"/>
+      <link rel="alternate" href="https://www.bbc.com/zhongwen/trad"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:56cc1a74-f0b9-5aab-8543-04ad6d30de17</id>
+    <title>G20峰會下週登場　貿易、能源安全及戰爭成焦點</title>
+    <updated>2026-12-11T12:41:38.000Z</updated>
+    <author>
+      <name>中央社即時新聞 國際焦點</name>
+    </author>
+    <published>2026-12-11T12:41:38.000Z</published>
+    <link rel="alternate" href="https://www.cna.com.tw/news/aopl/202612110268.aspx"/>
+    <category term="墙外中文"/>
+    <content type="html">（中央社華盛頓11日綜合外電報導）隨著美國總統川普下週在佛羅里達州主持20國集團（G20）領袖峰會，貿易緊張、能源安全，以及伊朗與烏克蘭戰爭預料將成為峰會焦點。</content>
+    <source>
+      <title>中央社即時新聞 國際焦點</title>
+      <link rel="self" href="https://feeds.feedburner.com/rsscna/intworld"/>
+      <link rel="alternate" href="https://www.cna.com.tw/list/aopl.aspx"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:3c38bd54-253d-505e-a64f-7b2bc918979d</id>
+    <title>菲律賓副總統彈劾案倒數　最高法院裁定不介入定罪門檻</title>
+    <updated>2026-12-11T12:30:32.000Z</updated>
+    <author>
+      <name>中央社即時新聞 國際焦點</name>
+    </author>
+    <published>2026-12-11T12:30:32.000Z</published>
+    <link rel="alternate" href="https://www.cna.com.tw/news/aopl/202612110265.aspx"/>
+    <category term="墙外中文"/>
+    <content type="html">（中央社記者林行健馬尼拉11日專電）菲律賓參議院彈劾庭預定17日表決副總統薩拉．杜特蒂是否因涉嫌擁有來源不明財富遭定罪；最高法院今天公布裁決，參議院有權自行定義定罪所需的2/3票數門檻。</content>
+    <source>
+      <title>中央社即時新聞 國際焦點</title>
+      <link rel="self" href="https://feeds.feedburner.com/rsscna/intworld"/>
+      <link rel="alternate" href="https://www.cna.com.tw/list/aopl.aspx"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:2b859b79-4e33-5fcc-8de1-c64ed0c0ffdb</id>
+    <title>中国要求政策靠前发力 保持明年经济平稳运行</title>
+    <updated>2026-12-11T12:14:26.000Z</updated>
     <author>
       <name>联合早报</name>
     </author>
-    <published>2026-12-11T00:52:15.000Z</published>
-    <link rel="alternate" href="https://www.zaobao.com.sg/news/china/story20261211-10137928"/>
+    <published>2026-12-11T12:14:26.000Z</published>
+    <link rel="alternate" href="https://www.zaobao.com.sg/news/china/story20261211-10142124"/>
     <category term="墙外中文"/>
-    <content type="html">&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/aa0293c07f8791a88a2877e9a2b11fac2f1a3f8e8296d9c4ceb0c8267787f3d3.webp" /&gt;&lt;figcaption&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;div&gt;&lt;div&gt;&lt;p&gt;台湾艺人吴克群、明道出席中国大陆文联十二大，或因违反台湾《两岸条例》面临罚款。吴克群回应表示，表示若能让两岸同胞变得更好，“罚再多我都愿意”。&lt;/p&gt;&lt;p&gt;中国文学艺术界联合会第十二次全国代表大会、中国作家协会第十一次全国代表大会本周二（12月8日）在北京开幕，中共政治局七常委出席，中共总书记习近平发表讲话。&lt;/p&gt;&lt;p&gt;综合台湾《上报》《镜周刊》等报道，共有18名台湾文艺工作者、五名台湾作家以“正式代表”身分出席，艺人吴克群、明道在会后接受中国大陆媒体访问，画面曝光后引发热议。&lt;/p&gt;&lt;p&gt;台湾大陆委员会会副主委梁文杰星期四（10日）说，已公告一批中国大陆党政军机关，禁止台湾民众前往任职或担任其成员，其中就包括中国文学艺术界联合会及中国作家协会。&lt;/p&gt;&lt;p&gt;公开资料显示，中国文联和作协都是正部级的人民团体，归口中共中央宣传部管理。&lt;/p&gt;
-    
-  &lt;p&gt;梁文杰指出，吴克群和明道若违反《两岸人民关系条例》规定，依法可处10万元（新台币，约3926新元）以上、50万元以下罚锾。不过，目前仍须厘清两人所谓“正式代表”的实际身分，再另行处置。&lt;/p&gt;&lt;p&gt;吴克群同日通过经纪人回应表示，若能让两岸同胞变得更好，看见彼此善意与爱，“罚再多我都愿意”。&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;</content>
+    <content type="html">&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/0461a18fe8e04a997ac531dbd357457f93783ef947757d38e4ff37c2634dbd5a.webp" /&gt;&lt;figcaption&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;div&gt;&lt;div&gt;&lt;p&gt;中国国务院星期五（12月11日）召开会议，要求有关部门强化大局意识，推动政策靠前发力，保持明年经济平稳运行。&lt;/p&gt;&lt;p&gt;据新华社报道，中国国务院总理李强当天主持召开国务院常务会议，对贯彻落实中央经济工作会议决策部署作出安排，听取要素市场化配置综合改革试点进展情况汇报，审议通过《国务院关于修改和废止部分行政法规的决定（草案）》。&lt;/p&gt;&lt;p&gt;会议指出，要对发展环境中的新情况新变化做到心中有数，对经济运行中的风险挑战保持清醒认识，进一步增强责任感、紧迫感，不折不扣抓好贯彻落实，确保各项工作符合党中央决策意图。&lt;/p&gt;&lt;p&gt;会议提到，国务院各部门要准确把握经济工作中的重大问题，结合自身职责，找准工作切口，围绕突出矛盾、卡点堵点谋划政策举措，把中共中央部署转化为本领域具体工作清单。&lt;/p&gt;&lt;p&gt;会议说，要强化大局意识，加强跨领域政策和事项的统筹协调，牵头部门切实担起主体责任，相关部门积极配合，协同攻坚抓出工作实效；要靠前发力保持明年经济平稳运行，对已经明确的举措抓紧推动实施，能往前赶的尽量往前赶，做好各项政策跨年度衔接，扎实有力推进各项工作，以实际行动为发展大局多作贡献。&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;</content>
     <source>
       <title>联合早报 中港台即时</title>
       <link rel="self" href="https://plink.anyfeeder.com/zaobao/realtime/china"/>
@@ -30,22 +96,961 @@
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:5758e783-461b-5484-94c2-00c16d39bf5e</id>
-    <title>普京：习近平作风务实 与他交往是工作最重要的一部分</title>
-    <updated>2026-12-11T00:39:11.000Z</updated>
+    <id>urn:uuid:65afa40e-fd05-5b14-8dc0-93a1cc044e41</id>
+    <title>美伊戰爭加劇燃料短缺　伊朗再放國定假日節能</title>
+    <updated>2026-12-11T11:45:03.000Z</updated>
+    <author>
+      <name>中央社即時新聞 國際焦點</name>
+    </author>
+    <published>2026-12-11T11:45:03.000Z</published>
+    <link rel="alternate" href="https://www.cna.com.tw/news/aopl/202612110252.aspx"/>
+    <category term="墙外中文"/>
+    <content type="html">（中央社德黑蘭11日綜合外電報導）在美伊戰爭加劇燃料短缺之際，伊朗今天宣布將本週六（12日）訂為國定假日，以遏止流感疫情並節省燃料。在伊朗，週六是一週的首個工作日。</content>
+    <source>
+      <title>中央社即時新聞 國際焦點</title>
+      <link rel="self" href="https://feeds.feedburner.com/rsscna/intworld"/>
+      <link rel="alternate" href="https://www.cna.com.tw/list/aopl.aspx"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:3a31ef15-e4f7-5883-9239-a20ed62fa21b</id>
+    <title>德國百年車站陷鴿患難題  鴿糞堆積半世紀壓彎天花板</title>
+    <updated>2026-12-11T11:40:59.000Z</updated>
+    <author>
+      <name>中央社即時新聞 國際焦點</name>
+    </author>
+    <published>2026-12-11T11:40:59.000Z</published>
+    <link rel="alternate" href="https://www.cna.com.tw/news/aopl/202612110250.aspx"/>
+    <category term="墙外中文"/>
+    <content type="html">（中央社記者林尚縈柏林11日專電）剛迎來啟用120週年的德國漢堡中央車站，近日因數十年累積的鴿糞太重，導致一處天花板下沉，德國鐵路公司緊急拆除以防坍塌。這起事件引發網友揶揄，揭露德國城市長期難解的鴿患治理難題。</content>
+    <source>
+      <title>中央社即時新聞 國際焦點</title>
+      <link rel="self" href="https://feeds.feedburner.com/rsscna/intworld"/>
+      <link rel="alternate" href="https://www.cna.com.tw/list/aopl.aspx"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:cc30ff25-5a59-59cb-85c3-0379c3f1b1bc</id>
+    <title>中央經濟工作會議定調2027：就業躍升為最大關切</title>
+    <updated>2026-12-11T11:19:33.000Z</updated>
+    <author>
+      <name>BBC中文</name>
+    </author>
+    <published>2026-12-11T11:19:33.000Z</published>
+    <link rel="alternate" href="https://www.bbc.com/zhongwen/articles/ckdd1lq9953ro/trad?at_medium=RSS&amp;at_campaign=rss"/>
+    <category term="墙外中文"/>
+    <content type="html">亞洲協會在發給BBC中文的分析中預計，2027年中國增長目標將定在4.5%左右；北京將維持大體支持性的財政和貨幣立場，但財政赤字不會大幅擴張。</content>
+    <source>
+      <title>BBC中文</title>
+      <link rel="self" href="https://feeds.bbci.co.uk/zhongwen/trad/rss.xml"/>
+      <link rel="alternate" href="https://www.bbc.com/zhongwen/trad"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:52d25bbb-fb2f-5209-b12d-764d7f345501</id>
+    <title>OpenAI在中国大陆设立首家子公司</title>
+    <updated>2026-12-11T11:19:08.000Z</updated>
     <author>
       <name>联合早报</name>
     </author>
-    <published>2026-12-11T00:39:11.000Z</published>
-    <link rel="alternate" href="https://www.zaobao.com.sg/news/china/story20261211-10137884"/>
+    <published>2026-12-11T11:19:08.000Z</published>
+    <link rel="alternate" href="https://www.zaobao.com.sg/news/china/story20261211-10141840"/>
     <category term="墙外中文"/>
-    <content type="html">&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/2f428508456ce15ab042a5c6d31e83ac75a2e25199b5ce092a4d84353ff5a8fd.webp" /&gt;&lt;figcaption&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;div&gt;&lt;div&gt;&lt;p&gt;俄罗斯总统普京星期四（12月10日）说，中国国家主席习近平务实的工作作风体现在国际舞台和国内治理的方方面面，与习近平交往是俄国工作中最重要的一部分，“我们之间的关系友好、互信”。&lt;/p&gt;&lt;p&gt;据新华社报道，普京星期四在俄罗斯首都莫斯科出席“年度盘点”活动，回答记者提问时充分肯定元首外交对俄中关系引领作用，并高度评价俄中合作成果。&lt;/p&gt;&lt;p&gt;普京说，与习近平的交往是“我们工作中最重要的一部分”，“我们之间的关系友好、互信”。他强调，习近平务实的工作作风体现在国际舞台和国内治理的方方面面，中国经济发展成果同样证明了这一点。中国经济增长速度常年位居世界前列。&lt;/p&gt;&lt;p&gt;普京指出，发展对华关系是俄罗斯外交政策的重点方向之一。两国在能源、太空、基础设施、高科技、汽车制造、航空等领域开展了广泛合作。&lt;/p&gt;&lt;p&gt;他举例说，2000年时，俄中双边贸易额只有80亿美元（103亿7900万新元），而今年有望达到2900亿美元，“这充分体现两国经贸合作规模，以及其对双方的重要意义”。此外，两国不仅在经贸领域，还在体育、文化和青年等人文领域展开密切交流。&lt;/p&gt;
-    
-  &lt;p&gt;普京指出，俄中互免签证推动两国互访游客数量大幅增加，也必将在未来进一步拉近两国人民距离，持续推动俄中两国发展。&lt;/p&gt;&lt;p&gt;对于中俄美元首11月19日在中国深圳举行的历史性会晤，普京表示俄罗斯赞赏中国主办这场会晤。&lt;/p&gt;&lt;p&gt;普京说，这种会晤形式从未有过，所讨论议题对维护世界稳定具有重要意义。此次会晤通过的宣言表明，俄罗斯、中国和美国有能力达成共识。他强调，世界大国的领导人通过对话增进互信，并就重要领域协作达成一致，“这当然是好事”。&lt;/p&gt;&lt;p&gt;中俄美三国元首11月19日在深圳举行会晤，围绕“维护世界和平，促进大国关系战略稳定”主题进行讨论。会后，三方发表《中俄美元首和平宣言》。&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;</content>
+    <content type="html">&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/79d951cf206cf3519438afad783a35eb563e968ddf4a85c993a63c8f46f882eb.webp" /&gt;&lt;figcaption&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;div&gt;&lt;div&gt;&lt;p&gt;美国人工智能（AI）巨头OpenAI在上海设立了首家中国大陆子公司。OpenAI发言人说，新公司将为供应链运营提供支持。&lt;/p&gt;&lt;p&gt;据路透社报道，这家子公司名为奥链（上海）供应链管理有限公司，于10月12日在上海自贸区注册，经营范围包括软件开发、工业设计，以及电子产品和机械设备销售。&lt;/p&gt;&lt;p&gt;OpenAI正进军消费电子领域，而这一行业的供应链高度集中在中国。OpenAI去年斥资65亿美元，收购了苹果前设计主管艾夫（Jony Ive）创办的一家硬件初创公司。&lt;/p&gt;&lt;p&gt;美国科技媒体The Information引述知情人士报道，OpenAI已委托中国电子制造商立讯精密组装一款可放入口袋的AI设备，并与苹果的另一家中国供应商歌尔股份洽谈零部件供应。&lt;/p&gt;&lt;p&gt;在中国布局硬件供应链之际，OpenAI仍未向中国大陆和香港用户开放旗下AI模型和ChatGPT。OpenAI也曾指责深度求索（DeepSeek）等中国AI开发商试图通过“蒸馏”技术复制OpenAI模型的能力。&lt;/p&gt;&lt;p&gt;今年，OpenAI还支持美国收紧晶片出口管制，并支持立法制裁非法提取美国AI模型能力的外国个人和实体。&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;</content>
     <source>
       <title>联合早报 中港台即时</title>
       <link rel="self" href="https://plink.anyfeeder.com/zaobao/realtime/china"/>
       <link rel="alternate" href="https://www.zaobao.com/realtime/china"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:7fc5c53a-1aae-54c0-ad08-a856f4f587b7</id>
+    <title>世界氣象組織：當前聖嬰現象創紀錄　將延續至2027年</title>
+    <updated>2026-12-11T11:01:39.000Z</updated>
+    <author>
+      <name>中央社即時新聞 國際焦點</name>
+    </author>
+    <published>2026-12-11T11:01:39.000Z</published>
+    <link rel="alternate" href="https://www.cna.com.tw/news/aopl/202612110241.aspx"/>
+    <category term="墙外中文"/>
+    <content type="html">（中央社日內瓦10日綜合外電報導）聯合國世界氣象組織（WMO）今天表示，當前聖嬰現象（El Nino）是有紀錄以來最強的一次，預料將持續至2027年相當長一段時間。</content>
+    <source>
+      <title>中央社即時新聞 國際焦點</title>
+      <link rel="self" href="https://feeds.feedburner.com/rsscna/intworld"/>
+      <link rel="alternate" href="https://www.cna.com.tw/list/aopl.aspx"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:6ef0d7b7-e090-5c0b-891d-f48888fbbbd8</id>
+    <title>外媒：美國務卿盧比歐擬明年初辭職　備戰2028總統選舉</title>
+    <updated>2026-12-11T10:38:26.000Z</updated>
+    <author>
+      <name>中央社即時新聞 國際焦點</name>
+    </author>
+    <published>2026-12-11T10:38:26.000Z</published>
+    <link rel="alternate" href="https://www.cna.com.tw/news/aopl/202612110235.aspx"/>
+    <category term="墙外中文"/>
+    <content type="html">（中央社華盛頓11日綜合外電報導）美國國務卿盧比歐公開稱不打算離開川普總統政府的職務，不過，美國廣播公司新聞網（ABC News）引述知情人士報導，盧比歐可能於2027年頭幾個月辭職，備戰2028年總統大選。</content>
+    <source>
+      <title>中央社即時新聞 國際焦點</title>
+      <link rel="self" href="https://feeds.feedburner.com/rsscna/intworld"/>
+      <link rel="alternate" href="https://www.cna.com.tw/list/aopl.aspx"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:db8cb8c9-4c98-5add-8541-d25e369b596c</id>
+    <title>万科债券持有人否决三年展期方案 同意给予30个工作日宽限期</title>
+    <updated>2026-12-11T10:20:15.000Z</updated>
+    <author>
+      <name>联合早报</name>
+    </author>
+    <published>2026-12-11T10:20:15.000Z</published>
+    <link rel="alternate" href="https://www.zaobao.com.sg/news/china/story20261211-10141503"/>
+    <category term="墙外中文"/>
+    <content type="html">&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/0a81c787c0d32e6162065fa3b724a5eca216d45414f0f1cd02d9d873a54c4347.webp" /&gt;&lt;figcaption&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;div&gt;&lt;div&gt;&lt;p&gt;中国房地产开发商万科的一笔境内债券将在下星期二（12月15日）到期。债券持有人否决了万科将大部分本金展期三年的方案，但同意给予偿付宽限期。&lt;/p&gt;&lt;p&gt;据路透社报道，星期五（12月11日）披露的一份文件显示，这笔债券尚有12亿元人民币（2.3亿新元）本金未偿。这是万科第二次寻求为这笔债券展期。&lt;/p&gt;&lt;p&gt;按此次提出的方案，万科拟在到期日偿还5%的本金，其余本金展期三年。过去12个月，万科已获准将到期境内债券的六成本金展期一年。&lt;/p&gt;&lt;p&gt;债券持有人在本周早些时候的表决中通过了另一项议案，同意给予万科30个工作日的偿付宽限期。&lt;/p&gt;&lt;p&gt;一年前，万科也曾因一笔12月15日到期的债券陷入类似僵局。为避免违约，万科多次提出更有利于债券持有人的展期条件，债券持有人经过多轮表决才与万科达成协议。&lt;/p&gt;
+    
+  &lt;p&gt;路透社此前报道，万科也在寻求以相同条件为另一笔12月28日到期的境内债券展期。&lt;/p&gt;&lt;p&gt;中国房地产危机持续多年，众多房企相继违约，其中不乏大型开发商。背负逾500亿美元（647亿新元）债务的万科，是少数仍在设法避免违约的大型房企之一。&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;</content>
+    <source>
+      <title>联合早报 中港台即时</title>
+      <link rel="self" href="https://plink.anyfeeder.com/zaobao/realtime/china"/>
+      <link rel="alternate" href="https://www.zaobao.com/realtime/china"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:bb905646-4c0f-53ab-a24b-d00abf80b7e8</id>
+    <title>Muse登陸台灣香港：AI代理能做什麼？風險怎麼防？</title>
+    <updated>2026-12-11T10:07:58.000Z</updated>
+    <author>
+      <name>BBC中文</name>
+    </author>
+    <published>2026-12-11T10:07:58.000Z</published>
+    <link rel="alternate" href="https://www.bbc.com/zhongwen/articles/cq702yd3896yo/trad?at_medium=RSS&amp;at_campaign=rss"/>
+    <category term="墙外中文"/>
+    <content type="html">人工智能代理能協助用戶「辦事」，但科技專家警告，免費的應用背後有代價，大量個資或會被科技公司利用。「你覺得Meta和Muse會做慈善嗎？大家要醒一醒，不要只顧著使用，你使用會貢獻很多資料。」</content>
+    <source>
+      <title>BBC中文</title>
+      <link rel="self" href="https://feeds.bbci.co.uk/zhongwen/trad/rss.xml"/>
+      <link rel="alternate" href="https://www.bbc.com/zhongwen/trad"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:1f062538-1dbe-54d4-8997-dc4488f92ac9</id>
+    <title>德前副總理談訪中遭監控　下榻飯店床邊驚見20年前私照</title>
+    <updated>2026-12-11T10:07:06.000Z</updated>
+    <author>
+      <name>中央社即時新聞 國際焦點</name>
+    </author>
+    <published>2026-12-11T10:07:06.000Z</published>
+    <link rel="alternate" href="https://www.cna.com.tw/news/aopl/202612110226.aspx"/>
+    <category term="墙外中文"/>
+    <content type="html">（中央社台北11日綜合外電報導）德國前副總理兼經濟與氣候保護部長哈柏克近日接受專訪，談及任內訪問中國期間，曾在下榻飯店房間的床邊發現一張20年前的私人照片，以及美方曾在俄羅斯入侵烏克蘭前提出警告。</content>
+    <source>
+      <title>中央社即時新聞 國際焦點</title>
+      <link rel="self" href="https://feeds.feedburner.com/rsscna/intworld"/>
+      <link rel="alternate" href="https://www.cna.com.tw/list/aopl.aspx"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:b8c0440a-cf06-51f3-b0e6-2b5c3731a944</id>
+    <title>美國海軍成立第9艦隊　統籌搭載核武潛艦部隊</title>
+    <updated>2026-12-11T09:59:57.000Z</updated>
+    <author>
+      <name>中央社即時新聞 國際焦點</name>
+    </author>
+    <published>2026-12-11T09:59:57.000Z</published>
+    <link rel="alternate" href="https://www.cna.com.tw/news/aopl/202612110222.aspx"/>
+    <category term="墙外中文"/>
+    <content type="html">（中央社華盛頓11日綜合外電報導）美國海軍近日宣布成立第9艦隊，以強化對彈道飛彈潛艦的指揮與管制，這些潛艦攜帶美國逾7成已部署核武；新艦隊將統籌14艘配備核彈頭飛彈的潛艦，以及有「末日飛機」之稱的E-6B水星飛機。</content>
+    <source>
+      <title>中央社即時新聞 國際焦點</title>
+      <link rel="self" href="https://feeds.feedburner.com/rsscna/intworld"/>
+      <link rel="alternate" href="https://www.cna.com.tw/list/aopl.aspx"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:39474ed3-800e-53c4-ba60-390cbe10c53f</id>
+    <title>美联储加息后香港多家银行调高利率 或影响楼市复苏</title>
+    <updated>2026-12-11T09:53:00.000Z</updated>
+    <author>
+      <name>戴庆成</name>
+    </author>
+    <published>2026-12-11T09:53:00.000Z</published>
+    <link rel="alternate" href="https://www.zaobao.com.sg/news/china/story20261211-10136407"/>
+    <category term="墙外中文"/>
+    <content type="html">&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/0ce54fa981b222b4d51f0c7bfdb1cd311f006bd40def7a3be796cf6dec6b487b.webp" /&gt;&lt;figcaption&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;div&gt;&lt;div&gt;&lt;p&gt;美国联邦储备局宣布加息25个基点后，香港多家银行相继调高最优惠贷款利率12.5个基点，为三年多来首度加息。&lt;/p&gt;&lt;p&gt;有房地产业界人士担忧，加息可能让部分潜在买家暂缓进场，为香港楼市复苏增添变数。不过，香港金融管理局认为，香港经济增长势头强劲，有望抵消加息带来的负面影响。&lt;/p&gt;&lt;p&gt;美联储在香港时间星期四（12月10日）凌晨&lt;a href="https://www.zaobao.com.sg/news/world/story20261210-10131547?ref=article-inline" target="_blank"&gt;公布今年最后一次议息会议结果&lt;/a&gt;，宣布加息25个基点，将联邦基金利率目标区间上调至4%至4.25%。 &lt;/p&gt;&lt;p&gt;在联系汇率制度下，香港金融管理局星期四上午随即宣布，将贴现窗基本利率（基准利率）上调25个基点至4.5%，即时生效。汇丰银行、中银香港和渣打银行等主要银行随后相继宣布，上调最优惠贷款利率12.5个基点。&lt;/p&gt;&lt;p&gt;香港银行加息，最直接受到影响的是供楼人士。经络按揭转介公司估算，若以贷款额500万港元、还款期30年计算，实际按揭利率从3.25%升至3.375%后，每月房贷将从2万1760港元（3600新元）增至2万2105港元，增幅为345港元或约1.6%，一年额外支出逾4000港元。申请上述按揭所需的每月收入，也从4万3520港元增至4万4210港元。&lt;/p&gt;
+    
+  &lt;p&gt;奥雅纳董事、东亚区资产管理负责人王兆麒预期，美国明年上半年或再加息两次。香港银行持续加息，将加重业主的还贷负担，也会削弱市场购买力，促使部分原本打算购房的市民转为租房。&lt;/p&gt;&lt;p&gt;他预计，未来数月香港一手楼盘销量将更取决于定价，部分发展商或须减价促销，明年上半年楼市甚至可能出现楼价和成交量同步下跌的局面。&lt;/p&gt;&lt;p&gt;不过，香港艾德金融经济师邵志尧则认为，此次美国和香港银行加息对楼市的影响不大。&lt;/p&gt;&lt;p&gt;他接受《联合早报》采访时解释，近年不少中国大陆人士移居香港，带动住宅租赁需求增加，租金持续上升，对香港楼价形成一定支撑，预计明年香港楼市整体表现平稳，即使有波动，也不至于大幅下跌。&lt;/p&gt;&lt;p&gt;经济方面，邵志尧指出，此次加息无疑会推高各行各业的借贷成本，但相信对香港整体经济的影响有限。他说：“香港近期多项经济数据表现亮眼，包括进出口和零售业均录得增长，预计明年经济仍会保持平稳向上的势头。”&lt;/p&gt;&lt;p&gt;香港金管局总裁余伟文星期四也说，利率只是影响香港经济和楼市的其中一项因素。香港经济目前具备较强的增长动力，港府早前已上调今年经济增长预测，出口、本地投资和消费均有良好表现，若相关势头能延续至明年，将有助抵消利率上升带来的影响。&lt;/p&gt;&lt;p&gt;香港总商会星期四公布最新经济预测，估计香港今年经济增长4.9%，明年则放缓至3%。&lt;/p&gt;&lt;p&gt;总商会总裁杨伟添说，加息对不少行业有一定影响，企业在分配资源和评估投资效益时也会更加谨慎，但相关影响不会立刻全面浮现。&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;</content>
+    <source>
+      <title>联合早报 中港台即时</title>
+      <link rel="self" href="https://plink.anyfeeder.com/zaobao/realtime/china"/>
+      <link rel="alternate" href="https://www.zaobao.com/realtime/china"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:7b91d74b-4385-50f2-8932-bb3afa514654</id>
+    <title>泰國空污問題嚴峻　曼谷及40府PM2.5超標</title>
+    <updated>2026-12-11T09:52:47.000Z</updated>
+    <author>
+      <name>中央社即時新聞 國際焦點</name>
+    </author>
+    <published>2026-12-11T09:52:47.000Z</published>
+    <link rel="alternate" href="https://www.cna.com.tw/news/aopl/202612110217.aspx"/>
+    <category term="墙外中文"/>
+    <content type="html">（中央社記者李宗憲曼谷11日專電）泰國多地今天空污嚴重，首都曼谷及40個府的細懸浮微粒（PM2.5）濃度超標，部分地區達危害健康的紅色警戒。曼谷上午在全球主要城市空氣污染排名第9。</content>
+    <source>
+      <title>中央社即時新聞 國際焦點</title>
+      <link rel="self" href="https://feeds.feedburner.com/rsscna/intworld"/>
+      <link rel="alternate" href="https://www.cna.com.tw/list/aopl.aspx"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:b3810745-9e5c-5b7b-a8e7-a56728c9e359</id>
+    <title>以色列換總理牽動伊朗戰局　國際油價重挫近5%</title>
+    <updated>2026-12-11T09:52:45.000Z</updated>
+    <author>
+      <name>中央社即時新聞 國際焦點</name>
+    </author>
+    <published>2026-12-11T09:52:45.000Z</published>
+    <link rel="alternate" href="https://www.cna.com.tw/news/aopl/202612110216.aspx"/>
+    <category term="墙外中文"/>
+    <content type="html">（中央社倫敦11日綜合外電報導）全球油價今天大幅下跌，市場日益擔憂人工智慧（AI）股票修正可能拖累整體經濟；此外，在艾森科特取代尼坦雅胡出任以色列總理後，投資人重新評估伊朗戰爭升級的風險。</content>
+    <source>
+      <title>中央社即時新聞 國際焦點</title>
+      <link rel="self" href="https://feeds.feedburner.com/rsscna/intworld"/>
+      <link rel="alternate" href="https://www.cna.com.tw/list/aopl.aspx"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:1f93adb0-7a7b-5f52-8cc3-09d528c6afd1</id>
+    <title>赖清德宣布“智慧国家行动方案” 十年带动千亿美元投资主权AI</title>
+    <updated>2026-12-11T09:26:50.000Z</updated>
+    <author>
+      <name>联合早报</name>
+    </author>
+    <published>2026-12-11T09:26:50.000Z</published>
+    <link rel="alternate" href="https://www.zaobao.com.sg/news/china/story20261211-10141142"/>
+    <category term="墙外中文"/>
+    <content type="html">&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/c639b0621de19cd62cf0447debb2c785b2ef8c867282f821d4af3ec02458a896.webp" /&gt;&lt;figcaption&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;div&gt;&lt;div&gt;&lt;p&gt;台湾总统赖清德宣布“智慧国家行动方案”，将从主权人工智能（AI）基础建设、核心关键技术及产业转型升级三大方向着手，在未来10年带动1000亿美元（1295亿新元）投资。&lt;/p&gt;&lt;p&gt;台湾总统府网站消息，赖清德星期五（12月11日）上午出席台南沙仑“智慧创新算力中心”动土典礼时宣布推出上述方案，通过建设主权AI基础设施、强化核心关键技术及促进产业转型升级三大支柱，让台湾成为全球创新应用的重要枢纽。&lt;/p&gt;&lt;p&gt;赖清德致词时进一步说明，上述方案包含三大支柱：第一是建构主权AI基础建设。台湾政府规划未来10年内，通过公私协力带动1000亿美元投资，建置至少2吉瓦（GW）规模的先进算力基础设施；并同步发展主权AI模型与应用平台，完善资料治理，也兼顾能源供应、资通安全及营运韧性，来提升台湾自主发展AI的能力。&lt;/p&gt;&lt;p&gt;第二是强化核心关键技术。台湾将以半导体为基础，结合公私部门与国际合作，全力布局无人载具、机器人、量子、太空、生医以及先进制造等领域，厚植研发实力，强化科技自主能力。&lt;/p&gt;&lt;p&gt;第三则是促进产业转型升级，落实 AI服务应用。赖清德说，要从企业与民众的实际需求出发，协助中小微企业运用AI，也推动医疗、交通及公共服务的智慧化，打造全民智慧生活圈。&lt;/p&gt;
+    
+  &lt;p&gt;赖清德称，通过上述行动方案，要让台湾具备自主开发关键技术、提供完整智慧系统的能力，回应产业升级与民众生活的需要。&lt;/p&gt;&lt;p&gt;赖清德在致辞中也提到，为迎接AI时代，台湾行政院推出“AI新十大建设”，主要包括培育人才、打造算力中心、完善资料治理，以及促进台湾均衡发展。他预计在2040年之前，将培训至少50万名AI创新应用人才，协助至少百万家中小微企业数码升级转型。&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;</content>
+    <source>
+      <title>联合早报 中港台即时</title>
+      <link rel="self" href="https://plink.anyfeeder.com/zaobao/realtime/china"/>
+      <link rel="alternate" href="https://www.zaobao.com/realtime/china"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:9d9b3504-7682-59e5-8bed-4b0d8bab672b</id>
+    <title>應美國引渡要求　厄瓜多逮捕涉訓練共軍前飛官</title>
+    <updated>2026-12-11T09:26:17.000Z</updated>
+    <author>
+      <name>中央社即時新聞 國際焦點</name>
+    </author>
+    <published>2026-12-11T09:26:17.000Z</published>
+    <link rel="alternate" href="https://www.cna.com.tw/news/aopl/202612110204.aspx"/>
+    <category term="墙外中文"/>
+    <content type="html">（中央社華盛頓10日綜合外電報導）美國司法部今天表示，前厄瓜多空軍飛官庫恩卡（Augusto Borys Reyes Cuenca）因未經授權，向中國軍方飛行員提供戰鬥訓練，已經遭到逮捕。</content>
+    <source>
+      <title>中央社即時新聞 國際焦點</title>
+      <link rel="self" href="https://feeds.feedburner.com/rsscna/intworld"/>
+      <link rel="alternate" href="https://www.cna.com.tw/list/aopl.aspx"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:88c78009-7134-56b6-827b-5315eb39f1c1</id>
+    <title>日本爆紅獼猴寶寶Panchi病逝　抱著紅毛猩猩玩偶成絕響</title>
+    <updated>2026-12-11T09:14:39.000Z</updated>
+    <author>
+      <name>中央社即時新聞 國際焦點</name>
+    </author>
+    <published>2026-12-11T09:14:39.000Z</published>
+    <link rel="alternate" href="https://www.cna.com.tw/news/aopl/202612110186.aspx"/>
+    <category term="墙外中文"/>
+    <content type="html">（中央社台北11日電）日本千葉縣市川市動植物園今天宣布，因抱著橘色紅毛猩猩玩偶走紅的日本獼猴寶寶Panchi君（パンチ）今天12時10分在園內動物醫院死亡，年僅1歲。市川市長田中甲表示，園方曾在治療期間驗出疑似大腸纖毛蟲症，死因仍在調查中。</content>
+    <source>
+      <title>中央社即時新聞 國際焦點</title>
+      <link rel="self" href="https://feeds.feedburner.com/rsscna/intworld"/>
+      <link rel="alternate" href="https://www.cna.com.tw/list/aopl.aspx"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:ae469e31-a1b9-5781-a8bb-5da498089774</id>
+    <title>「在街上不要說中文」：東京推人落軌案後，在日華人夾在悲傷與敵意之間</title>
+    <updated>2026-12-11T09:01:26.000Z</updated>
+    <author>
+      <name>BBC中文</name>
+    </author>
+    <published>2026-12-11T09:01:26.000Z</published>
+    <link rel="alternate" href="https://www.bbc.com/zhongwen/articles/cvy0e62kd857o/trad?at_medium=RSS&amp;at_campaign=rss"/>
+    <category term="墙外中文"/>
+    <content type="html">案發後，前往悼念的人群中有中國留學生和在日華人，但他們也成為網絡謾罵的目標，有人甚至不敢在外說中文。</content>
+    <source>
+      <title>BBC中文</title>
+      <link rel="self" href="https://feeds.bbci.co.uk/zhongwen/trad/rss.xml"/>
+      <link rel="alternate" href="https://www.bbc.com/zhongwen/trad"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:0d743081-3443-555c-992d-2ac927b95853</id>
+    <title>路透：遭控涉諜中國機構　資助歐美多地敏感技術研究</title>
+    <updated>2026-12-11T08:41:24.000Z</updated>
+    <author>
+      <name>中央社即時新聞 國際焦點</name>
+    </author>
+    <published>2026-12-11T08:41:24.000Z</published>
+    <link rel="alternate" href="https://www.cna.com.tw/news/aopl/202612110179.aspx"/>
+    <category term="墙外中文"/>
+    <content type="html">（中央社布魯塞爾11日綜合外電報導）路透社檢視學術資料庫後發現，中國通用技術研究院資助歐洲、北美及其他地區的研究人員，進行密碼學與匿蹤等敏感技術的研究；英國今年稍早曾指控該研究院，協助北京提升諜報能力。</content>
+    <source>
+      <title>中央社即時新聞 國際焦點</title>
+      <link rel="self" href="https://feeds.feedburner.com/rsscna/intworld"/>
+      <link rel="alternate" href="https://www.cna.com.tw/list/aopl.aspx"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:e863e7d0-5878-59e0-8b02-a22472992b5a</id>
+    <title>英國10月經濟意外零成長　AI熱潮助力恐消退</title>
+    <updated>2026-12-11T08:33:15.000Z</updated>
+    <author>
+      <name>中央社即時新聞 國際焦點</name>
+    </author>
+    <published>2026-12-11T08:33:15.000Z</published>
+    <link rel="alternate" href="https://www.cna.com.tw/news/aopl/202612110175.aspx"/>
+    <category term="墙外中文"/>
+    <content type="html">（中央社倫敦11日綜合外電報導）英國今天公布的官方數據顯示，英國10月經濟意外零成長，表現不如分析師預期的0.1%成長率，也不如9月的0.2%增幅。</content>
+    <source>
+      <title>中央社即時新聞 國際焦點</title>
+      <link rel="self" href="https://feeds.feedburner.com/rsscna/intworld"/>
+      <link rel="alternate" href="https://www.cna.com.tw/list/aopl.aspx"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:2e42d00f-8fdb-5067-8cae-c6f13ffe93ff</id>
+    <title>习特四会前中美再举行国防部工作会晤</title>
+    <updated>2026-12-11T08:30:29.000Z</updated>
+    <author>
+      <name>联合早报</name>
+    </author>
+    <published>2026-12-11T08:30:29.000Z</published>
+    <link rel="alternate" href="https://www.zaobao.com.sg/news/china/story20261211-10140721"/>
+    <category term="墙外中文"/>
+    <content type="html">&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/bea0e6cfe29033e55b0566feb26f5f8f510b32eee7f800055b3838e23b1526f4.png" /&gt;&lt;figcaption&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;div&gt;&lt;div&gt;&lt;p&gt;中美两国元首预计在迈阿密二十国集团（G20）峰会会晤前，中美再次举行国防部工作会晤。&lt;/p&gt;&lt;p&gt;中国国防部在官网公布，第20次中美国防部工作会晤星期四至五（12月10日至11日）在北京举行，中央军委国际军事合作办公室领导与美国防部助理国防部长帮办共同主持此次会晤。&lt;/p&gt;&lt;p&gt;据中国国防部介绍，双方就落实两国元首重要共识、保持中美两军关系稳定发展、下阶段两军交往及共同关心的问题深入交换意见。&lt;/p&gt;&lt;p&gt;中美上一次举行国防部工作会晤（又称“防务政策协调会谈”）是在去年12月。&lt;/p&gt;&lt;p&gt;中国国家主席习近平将从星期天（13日）起赴美国迈阿密，出席二十国集团领导人峰会。&lt;/p&gt;
+    
+  &lt;p&gt;峰会将从下星期一至星期二（14日至15日）举行，习近平与美国总统特朗普届时将在场边进行今年的第四次会晤，预计将讨论延长明年1月10日到期的贸易休战协议。&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;</content>
+    <source>
+      <title>联合早报 中港台即时</title>
+      <link rel="self" href="https://plink.anyfeeder.com/zaobao/realtime/china"/>
+      <link rel="alternate" href="https://www.zaobao.com/realtime/china"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:5df9f4f1-dbed-5fa9-8e3d-c3d8a0882972</id>
+    <title>【图集】路易威登全球最大旗舰店落户香港 本周六开业</title>
+    <updated>2026-12-11T08:26:00.000Z</updated>
+    <author>
+      <name>联合早报</name>
+    </author>
+    <published>2026-12-11T08:26:00.000Z</published>
+    <link rel="alternate" href="https://www.zaobao.com.sg/news/china/story20261210-10135461"/>
+    <category term="墙外中文"/>
+    <content type="html">&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/0c503de8bc3518bfc97d2a597ca6f72a94458a46f829cffd7156d2daf993a9fe.webp" /&gt;&lt;figcaption&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;div&gt;&lt;div&gt;&lt;p&gt;法国奢侈品牌路易威登（Louis Vuitton）将在香港一家高端商场开设一间面积达4万平方英尺（约3700平方米）的全球最大旗舰店，希望借此提振中国消费者的购买需求。&lt;/p&gt;&lt;p&gt;彭博社星期四（12月10日）报道，这家名为“LV The Place Hong Kong”的双层旗舰店位于尖沙咀K11 MUSEA商场，该商场由郑氏家族旗下的新世界发展持有。&lt;/p&gt;&lt;figure&gt;
+              &lt;div&gt;
+                &lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/715f7a77ef55ffcb7eade4be077ca9d39860e1b1983d8ffe5714a747d9dfa381.webp" title="12月10日，路易威登香港巨型旗舰店开业前，店内已陈列服装和手袋。（彭博社）" alt="12月10日，路易威登香港巨型旗舰店开业前，店内已陈列服装和手袋。（彭博社）" width="2000" height="1334" /&gt;
+                
+              &lt;/div&gt;
+              &lt;figcaption&gt;12月10日，路易威登香港巨型旗舰店开业前，店内已陈列服装和手袋。（彭博社）&lt;/figcaption&gt;
+            &lt;/figure&gt;&lt;p&gt;据介绍，店内设有回顾路易威登品牌历史的常设展览，以及咖啡座和巧克力店，为顾客提供超越传统奢侈品购物的体验。旗舰店将于星期六（12日）正式向公众开放。&lt;/p&gt;&lt;figure&gt;
+              &lt;div&gt;
+                &lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/4951963da9534895fe1e5a3ec53d0d97185bece202eaebc46b35b1b53a389eba.webp" title="路易威登旗舰店星期四（12月10日）在试营业期间揭幕“Visionary Journeys”展览，品牌董事长兼首席执行官（Pietro Beccari）赴港出席揭幕活动。品牌也在周四晚举行红毯活动，门店则于周六（12日）正式向公众开放。（彭博社）" alt="路易威登旗舰店星期四（12月10日）在试营业期间揭幕“Visionary Journeys”展览，品牌董事长兼首席执行官（Pietro Beccari）赴港出席揭幕活动。品牌也在周四晚举行红毯活动，门店则于周六（12日）正式向公众开放。（彭博社）" width="2000" height="1334" /&gt;
+                
+              &lt;/div&gt;
+              &lt;figcaption&gt;路易威登旗舰店星期四（12月10日）在试营业期间揭幕“Visionary Journeys”展览，品牌董事长兼首席执行官（Pietro Beccari）赴港出席揭幕活动。品牌也在周四晚举行红毯活动，门店则于周六（12日）正式向公众开放。（彭博社）&lt;/figcaption&gt;
+            &lt;/figure&gt;&lt;figure&gt;
+              &lt;div&gt;
+                &lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/4047470f18ddae853fbe19e12a27e6fc83e9221c4c9f838f8edce399a83e22eb.webp" title="星期四门店开业前，店内“Visionary Journeys”展览陈列的路易威登旅行包和旅行箱。（彭博社）" alt="星期四门店开业前，店内“Visionary Journeys”展览陈列的路易威登旅行包和旅行箱。（彭博社）" width="2000" height="1334" /&gt;
+                
+              &lt;/div&gt;
+              &lt;figcaption&gt;星期四门店开业前，店内“Visionary Journeys”展览陈列的路易威登旅行包和旅行箱。（彭博社）&lt;/figcaption&gt;
+            &lt;/figure&gt;&lt;figure&gt;
+              &lt;div&gt;
+                &lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/7de5e9e2e2574abc14b27c5fa2f3998da9ae57906e67ef8593710b7cabfb40ae.webp" title="路易威登在香港的全球最大旗舰店内也设有咖啡座。（彭博社）" alt="路易威登在香港的全球最大旗舰店内也设有咖啡座。（彭博社）" width="2000" height="1334" /&gt;
+                
+              &lt;/div&gt;
+              &lt;figcaption&gt;路易威登在香港的全球最大旗舰店内也设有咖啡座。（彭博社）&lt;/figcaption&gt;
+            &lt;/figure&gt;&lt;p&gt;报道指出，面对中国奢侈品市场整体放缓，这家旗舰店是路易威登母公司路威酩轩（LVMH）押注体验式零售的一项重要举措。受经济低迷和股市大跌影响，富裕消费者花钱更趋谨慎，促使奢侈品牌推出咖啡馆、展览等其他体验项目。&lt;/p&gt;&lt;figure&gt;
+              &lt;div&gt;
+                &lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/270a174920a5577ee01a37fde0b904b596778e8be1067ef04e97a5830515bf21.webp" title="路易威登香港巨型门店内设有的巧克力专卖店。（彭博社）" alt="路易威登香港巨型门店内设有的巧克力专卖店。（彭博社）" width="2000" height="1334" /&gt;
+                
+              &lt;/div&gt;
+              &lt;figcaption&gt;路易威登香港巨型门店内设有的巧克力专卖店。（彭博社）&lt;/figcaption&gt;
+            &lt;/figure&gt;&lt;figure&gt;
+              &lt;div&gt;
+                &lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/9878fb5cc02b61d447f863f1939aa8f35340e9114f5d65e50ceb21723e45d696.webp" title="星期四（12月10日）路易威登巨型门店开业前，店内专设的巧克力专卖店柜台内陈列品牌巧克力。（彭博社）" alt="星期四（12月10日）路易威登巨型门店开业前，店内专设的巧克力专卖店柜台内陈列品牌巧克力。（彭博社）" width="2000" height="1334" /&gt;
+                
+              &lt;/div&gt;
+              &lt;figcaption&gt;星期四（12月10日）路易威登巨型门店开业前，店内专设的巧克力专卖店柜台内陈列品牌巧克力。（彭博社）&lt;/figcaption&gt;
+            &lt;/figure&gt;&lt;p&gt;路易威登上季度在中国的销售额大幅下滑，拖累LVMH业绩低于预期。销售不及预期之际，品牌管理层也出现调整。知情人士此前透露，路易威登计划与中国区负责人迪西科（Daniel DiCicco）结束合作。&lt;/p&gt;
+    
+  &lt;p&gt;LVMH也已宣布，路易威登副总裁贝特朗（Damien Bertrand）将从明年1月1日起升任总裁，接替贝卡里（Pietro Beccari）。贝卡里则将继续担任品牌董事长。&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;</content>
+    <source>
+      <title>联合早报 中港台即时</title>
+      <link rel="self" href="https://plink.anyfeeder.com/zaobao/realtime/china"/>
+      <link rel="alternate" href="https://www.zaobao.com/realtime/china"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:1d2fb926-0ad6-5de7-8e82-22e7506f3e8b</id>
+    <title>日本在北海道部署远程导弹 北京批以防卫为名行军事扩张之实</title>
+    <updated>2026-12-11T08:23:08.000Z</updated>
+    <author>
+      <name>联合早报</name>
+    </author>
+    <published>2026-12-11T08:23:08.000Z</published>
+    <link rel="alternate" href="https://www.zaobao.com.sg/news/china/story20261211-10140677"/>
+    <category term="墙外中文"/>
+    <content type="html">&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/bea0e6cfe29033e55b0566feb26f5f8f510b32eee7f800055b3838e23b1526f4.png" /&gt;&lt;figcaption&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;div&gt;&lt;div&gt;&lt;p&gt;日本国防部星期五（12月11日）正式将远程导弹“25式高速滑翔弹”部署在北海道上富良野。中国外交部同日批评日本以“防卫”为名行军事扩张之实，再次暴露了日本“再军事化”的动向，敦促东京立即停止加剧地区紧张和军事对立、威胁地区和平稳定的行为。&lt;/p&gt;&lt;p&gt;据日本共同社报道，“25式高速滑翔弹”星期五部署北海道上富良野驻屯地后，当地由此成为日本国内第二处部署该型远程导弹的地点。&lt;/p&gt;&lt;p&gt;据悉，该型导弹为陆基发射型导弹，射程可达数百公里，能以超音速飞行，难以被拦截。日本国防部此前称，该型导弹可用于紧急情况下攻击敌方基地等目标，行使“反击能力”。共同社披露，日本还在推进相关改进工作，拟将导弹射程延长至约2000公里。&lt;/p&gt;&lt;p&gt;今年3月，日本已在静冈县富士驻屯地部署“25式高速滑翔弹”，并计划于本财年内在宫崎县虾野驻屯地也部署该型导弹。&lt;/p&gt;&lt;p&gt;共同社称，日本当前正不断推进远程导弹部署工作。除“25式高速滑翔弹”外，“25式地对舰导弹”今年3月被部署在熊本县健军驻屯地，2026财年内该驻屯地还将追加该型导弹部署，2027财年静冈县富士驻屯地也将对其进行部署。&lt;/p&gt;&lt;p&gt;此外，日本海上自卫队宙斯盾舰“鸟海号”已具备发射“战斧”巡航导弹的能力，航空自卫队也将为F-2战斗机配备相应导弹。&lt;/p&gt;&lt;p&gt;日本自卫队最新导弹部署在国内外面临部分反对声浪。有日本民间团体本月5日在北海道上富良野町举行抗议活动，向陆上自卫队相关负责人递交请愿书，要求取消在当地部署远程导弹的计划。&lt;/p&gt;&lt;p&gt;俄罗斯外交部星期三（9日）称，日本在北海道部署导弹系统的计划具有蓄意敌对性质，对俄罗斯安全构成直接严重威胁，并对地区稳定造成实质损害。&lt;/p&gt;&lt;p&gt;中国外交部发言人毛宁星期五在例行记者会回应称，日本在有关地区部署远程进攻性武器，明显超出了“专守防卫”的范畴，是以“防卫”为名行军事扩张之实，再次暴露了日本“再军事化”的动向，中方对此高度关切。&lt;/p&gt;&lt;p&gt;毛宁说：“我们敦促日方深刻汲取历史教训，立即停止加剧地区紧张和军事对立、威胁地区和平稳定的行为。”&lt;/p&gt;&lt;p&gt;另一方面，来临的星期天（13日）是南京大屠杀死难者国家公祭日。&lt;/p&gt;&lt;p&gt;毛宁星期五说：“南京大屠杀是日本军国主义犯下的严重反人类罪行。铁证如山，不容抵赖。任何否认历史、美化侵略的行径，都是在挑战人类良知、践踏国际正义，中国人民不会答应，国际社会也不会答应。”&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;</content>
+    <source>
+      <title>联合早报 中港台即时</title>
+      <link rel="self" href="https://plink.anyfeeder.com/zaobao/realtime/china"/>
+      <link rel="alternate" href="https://www.zaobao.com/realtime/china"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:5c594163-5924-5a17-bca5-c3ac8fc8182f</id>
+    <title>資料中心持續發展　德州2032年電力需求估增2倍</title>
+    <updated>2026-12-11T08:08:56.000Z</updated>
+    <author>
+      <name>中央社即時新聞 國際焦點</name>
+    </author>
+    <published>2026-12-11T08:08:56.000Z</published>
+    <link rel="alternate" href="https://www.cna.com.tw/news/aopl/202612110166.aspx"/>
+    <category term="墙外中文"/>
+    <content type="html">（中央社德州10日綜合外電報導）美國德州電力可靠度委員會（ERCOT）今天表示，隨著資料中心持續發展，德州電力需求到2032年可能增加2倍。德州是美國最大的能源生產州，也是資料中心成長最快的地區之一。</content>
+    <source>
+      <title>中央社即時新聞 國際焦點</title>
+      <link rel="self" href="https://feeds.feedburner.com/rsscna/intworld"/>
+      <link rel="alternate" href="https://www.cna.com.tw/list/aopl.aspx"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:78a5eb8e-a296-5c9c-ad3f-232f0adbe892</id>
+    <title>中国一研究院被指与国安部关系密切 所资助研究涉及20多国</title>
+    <updated>2026-12-11T07:57:04.000Z</updated>
+    <author>
+      <name>联合早报</name>
+    </author>
+    <published>2026-12-11T07:57:04.000Z</published>
+    <link rel="alternate" href="https://www.zaobao.com.sg/news/china/story20261211-10140478"/>
+    <category term="墙外中文"/>
+    <content type="html">&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/bea0e6cfe29033e55b0566feb26f5f8f510b32eee7f800055b3838e23b1526f4.png" /&gt;&lt;figcaption&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;div&gt;&lt;div&gt;&lt;p&gt;路透社调查发现，一家被英国指称协助中国提升间谍活动能力的中国研究院，所支持的科研项目涉及20多个国家的学者；相关研究涵盖密码学、隐身技术等领域。&lt;/p&gt;&lt;p&gt;英国国内安全机构军情五处（MI5）9月发布间谍活动警报，指中国通用技术研究院（CGTRI）与中国国家安全部“关系非常密切”。该院也使用China Academy of General Technology（CAGT）作为英文名称。&lt;/p&gt;&lt;p&gt;军情五处说，逾100名与英国有关联的学者参与了中国国安部通过该院资助的项目。军情五处称，该院资助科研的“主要目的”是提升中国国安部利用技术开展间谍活动的能力。警报没有点名相关人员或机构，也未说明该院还在哪些国家开展活动。&lt;/p&gt;&lt;p&gt;中国外交部称，军情五处的指控“毫无根据，完全具有误导性”。北京此前曾指责西方国家试图刺探中国的科研成果。&lt;/p&gt;&lt;p&gt;路透社查阅科睿唯安的Web of Science、爱思唯尔的ScienceDirect等学术数据库和公开资料，发现2016年以来发表的逾260篇国际合作论文获该院支持，其中超过90个项目有美国高校学者参与。该院资助国际科研的规模此前未见报道。&lt;/p&gt;
+    
+  &lt;p&gt;路透社查出的项目包括该院学者参与的研究、研究人员获该院资助的项目，以及由该院与中国国家自然科学基金委员会（NSFC）于2015年共同设立的基金资助的研究。所有项目团队都有中国高校学者参与，其中约60个项目有西安电子科技大学的学者参与。该校是中国在科技和网络安全领域的主要研究机构之一。&lt;/p&gt;&lt;p&gt;相关项目也涉及瑞典、葡萄牙、意大利、捷克、荷兰、希腊、比利时和挪威等欧洲国家，以及澳大利亚、新西兰、加拿大、日本、沙特阿拉伯、卡塔尔和哈萨克斯坦等。&lt;/p&gt;&lt;p&gt;英国非营利组织UK China Transparency（UKCT）列出15所英国大学，认为它们应评估与该院的联系，其中包括剑桥大学、伦敦大学学院（UCL）和萨里大学。该组织的客户包括一个英国政府部门。&lt;/p&gt;&lt;p&gt;在英国以外，加拿大卡尔顿大学、澳洲悉尼科技大学（UTS）和迪肯大学，以及美国天普大学、佛罗里达大学、爱达荷大学等，各有至少四个项目与该院有关。&lt;/p&gt;&lt;p&gt;天普大学、伦敦大学学院、卡尔顿大学、迪肯大学和悉尼科技大学等校说，校方遵守所在国的国家安全指引和相关规定。部分高校也提到了军情五处的警报。&lt;/p&gt;&lt;p&gt;萨里大学和悉尼科技大学说，相关研究若获该院资助，款项也是拨给其他机构的论文合著者。卡尔顿大学说，校方未掌握有任何相关项目仍在进行，并已将英方警报告知曾参与相关合作研究的人员。天普大学说，该校学者和研究项目均未获得与该院有关的资金，校方也没有正在开展或计划开展的相关项目。其他高校没有回应或拒绝置评。&lt;/p&gt;&lt;p&gt;美国国务院发言人说，美国政府与国内科研机构合作，防范“不道德和非法的技术及知识转移”。&lt;/p&gt;&lt;p&gt;路透社查出的项目涉及量子计算、密码学、加密技术、具备隐私保护功能的数据库、神经网络、生物识别、隐身技术和智能数据存储。专家说，提供资助可让该院在研究过程中了解哪些方向值得深入、哪些方法行不通，以及论文通常不会披露的其他细节。&lt;/p&gt;&lt;p&gt;澳大利亚战略政策研究所（ASPI）中国问题分析员魏格伍（Geoff Wade）说，该院似乎负责协调获取科研成果和设备，并活跃于人工智能安全、隐蔽通信和语音数据识别等可用于情报工作的领域。&lt;/p&gt;&lt;p&gt;一名欧洲安全机构官员说，该机构已向大学和学者通报中国试图通过该院等渠道获取技术诀窍的情况，并提醒他们留意英方警报。&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;</content>
+    <source>
+      <title>联合早报 中港台即时</title>
+      <link rel="self" href="https://plink.anyfeeder.com/zaobao/realtime/china"/>
+      <link rel="alternate" href="https://www.zaobao.com/realtime/china"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:02ff7756-f4d9-524b-8f8c-62f9f30b1aa6</id>
+    <title>中国外交部祝贺以色列新政府 愿共推两国创新全面伙伴关系</title>
+    <updated>2026-12-11T07:44:41.000Z</updated>
+    <author>
+      <name>联合早报</name>
+    </author>
+    <published>2026-12-11T07:44:41.000Z</published>
+    <link rel="alternate" href="https://www.zaobao.com.sg/news/china/story20261211-10140349"/>
+    <category term="墙外中文"/>
+    <content type="html">&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/8a329bc0c026192d154d2da9514cd9ce459402f06152419d2eb3924a352e6039.webp" /&gt;&lt;figcaption&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;div&gt;&lt;div&gt;&lt;p&gt;以色列议会星期四（12月10日）批准艾森科特出任总理，结束内坦亚胡的执政。中国外交部星期五（11日）表示祝贺，愿同以色列共同推动两国创新全面伙伴关系健康稳定发展。&lt;/p&gt;&lt;p&gt;66岁的艾森科特（Gadi Eisenkot）是摩洛哥移民后代，也是以色列首名非阿什肯纳兹犹太人总理。他在10月27日选举结果出炉后，组成涵盖左翼至右翼、世俗派和极端正统派的联合政府，并获得阿拉伯裔以色列议员支持。&lt;/p&gt;&lt;p&gt;艾森科特星期四在议会发表演说时承诺弥合国内分歧，并改善以色列因加沙战争和约旦河西岸定居者暴力而受损的国际形象。他说，以色列需要新领导层，结束2023年10月7日哈马斯袭击带来的分裂，开启历史新篇章。&lt;/p&gt;&lt;p&gt;在内阁人事安排上，资深鹰派人物利伯曼（Avigdor Lieberman）出任国防部长，自由派政治人物戈兰（Yair Golan）负责国内安全，拉皮德（Yair Lapid）则再次担任外交部长。&lt;/p&gt;&lt;p&gt;内坦亚胡（Benjamin Netanyahu）转任反对派领袖，誓言推翻新政府。过去四年，他与极右翼政党联合执政，任内以色列因加沙战争及西岸定居者暴力，受到国际社会越来越多批评。&lt;/p&gt;
+    
+  &lt;p&gt;艾森科特说，新政府将努力恢复以色列的国际地位，特别是改善与欧洲盟友和美国的关系。他也承诺阻止伊朗取得核能力，并指出加沙战争尚未结束。&lt;/p&gt;&lt;p&gt;中国外交部发言人毛宁星期五在例行记者会上答问时说，北京对以色列新政府表示祝贺，愿同以色列方面一道，共同推动两国创新全面伙伴关系健康稳定发展。&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;</content>
+    <source>
+      <title>联合早报 中港台即时</title>
+      <link rel="self" href="https://plink.anyfeeder.com/zaobao/realtime/china"/>
+      <link rel="alternate" href="https://www.zaobao.com/realtime/china"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:6003ee0b-6280-5421-b4e8-6c81f9d9548a</id>
+    <title>中英两军举行防务战略磋商 同意拓展防务交流合作</title>
+    <updated>2026-12-11T07:41:33.000Z</updated>
+    <author>
+      <name>联合早报</name>
+    </author>
+    <published>2026-12-11T07:41:33.000Z</published>
+    <link rel="alternate" href="https://www.zaobao.com.sg/news/china/story20261211-10140192"/>
+    <category term="墙外中文"/>
+    <content type="html">&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/bea0e6cfe29033e55b0566feb26f5f8f510b32eee7f800055b3838e23b1526f4.png" /&gt;&lt;figcaption&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;div&gt;&lt;div&gt;&lt;p&gt;中国国防部称，中英两军一致同意继续在防务领域加强战略沟通、增进了解互信、拓展交流合作。&lt;/p&gt;&lt;p&gt;据中国国防部官网消息，中英两军星期五（12月11日）在华举行防务战略磋商，双方就两国两军关系、国际和地区安全形势及其他共同关心的问题深入交换意见。&lt;/p&gt;&lt;p&gt;此前，中国国防部长董军11月访问英国并与英国国防大臣斯特里廷会谈。董军当时表示，双方将共同落实两国领导人重要共识，推动两军关系持续健康稳定发展。这是中国防长时隔26年再次访英。&lt;/p&gt;&lt;p&gt;中英两军举行防务战略磋商之际，正值美国迈阿密G20峰会召开前夕，欧洲多国政要本周也接连访华。德国、波兰和法国官员先后与中国领导层就经贸关系及俄乌战争等议题展开磋商。&lt;/p&gt;
+    
+  &lt;/div&gt;&lt;/div&gt;</content>
+    <source>
+      <title>联合早报 中港台即时</title>
+      <link rel="self" href="https://plink.anyfeeder.com/zaobao/realtime/china"/>
+      <link rel="alternate" href="https://www.zaobao.com/realtime/china"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:c8caf386-ed25-53df-8b15-1cc1671a51fe</id>
+    <title>奧斯威辛倖存者吉內特·科林卡逝世   終年101歲</title>
+    <updated>2026-12-11T07:32:21.000Z</updated>
+    <author>
+      <name>BBC中文</name>
+    </author>
+    <published>2026-12-11T07:32:21.000Z</published>
+    <link rel="alternate" href="https://www.bbc.com/zhongwen/articles/c51k9yyzg7yjo/trad?at_medium=RSS&amp;at_campaign=rss"/>
+    <category term="墙外中文"/>
+    <content type="html">她將人生後半段投入向年輕一代講述大屠殺歷史。</content>
+    <source>
+      <title>BBC中文</title>
+      <link rel="self" href="https://feeds.bbci.co.uk/zhongwen/trad/rss.xml"/>
+      <link rel="alternate" href="https://www.bbc.com/zhongwen/trad"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:deb533ec-9279-5fd8-acee-cae7e43e2955</id>
+    <title>习特四会前中国恢复美高粱采购</title>
+    <updated>2026-12-11T07:31:32.000Z</updated>
+    <author>
+      <name>联合早报</name>
+    </author>
+    <published>2026-12-11T07:31:32.000Z</published>
+    <link rel="alternate" href="https://www.zaobao.com.sg/news/china/story20261211-10140198"/>
+    <category term="墙外中文"/>
+    <content type="html">&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/901d1968e366586d09f30e59679ba2e20b6aa9b3ada49b42020dfd8b3966d260.webp" /&gt;&lt;figcaption&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;div&gt;&lt;div&gt;&lt;p&gt;中美两国元首预计在迈阿密二十国集团（G20）峰会会晤前，中国据报在本周预订了美国高粱货源，结束了长达数月的采购沉寂期。&lt;/p&gt;&lt;p&gt;彭博社引述要求不具名的知情交易员报道，中国央企中粮集团已预订至少两批美国高粱，并将在未来几个月内装运。中粮集团尚未回复彭博社的电邮置评请求，彭博社也拨打中粮的北京总部电话，但无人接听。&lt;/p&gt;&lt;p&gt;交易员们说，针对农产品的关税依然生效，所以中美元首预计在G20峰会举行会谈前，中国预订美国高粱货源，被视为善意姿态。&lt;/p&gt;&lt;p&gt;自2025年重返白宫以来，美国总统特朗普针对多个贸易伙伴加征了新关税，并与中国开打又一场关税战。双方今年9月在中国国家主席习近平访美期间达成协议，将特朗普与习近平在去年10月达成的贸易休战期限延长两个月至明年1月。&lt;/p&gt;&lt;p&gt;作为协议的一部分，北京同意增加采购美国大豆及其他农产品，并暂停对稀土的出口限制。华盛顿则称，短暂延长贸易休战有利于美国监督中国对协议条款的履行情况。&lt;/p&gt;
+    
+  &lt;p&gt;特朗普在星期四（12月10日）说，美国将延长与中国的贸易休战。他在白宫说：“我们将延长（休战协议），是的，我们会做得更好。他们（中国）将购买更多的大豆和其他商品。”&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;</content>
+    <source>
+      <title>联合早报 中港台即时</title>
+      <link rel="self" href="https://plink.anyfeeder.com/zaobao/realtime/china"/>
+      <link rel="alternate" href="https://www.zaobao.com/realtime/china"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:733ba32d-3ad9-56dc-a7d7-1afb73ba0aed</id>
+    <title>日本北海道部署長程飛彈　恐加劇與莫斯科緊張情勢</title>
+    <updated>2026-12-11T07:25:32.000Z</updated>
+    <author>
+      <name>中央社即時新聞 國際焦點</name>
+    </author>
+    <published>2026-12-11T07:25:32.000Z</published>
+    <link rel="alternate" href="https://www.cna.com.tw/news/aopl/202612110155.aspx"/>
+    <category term="墙外中文"/>
+    <content type="html">（中央社東京11日綜合外電報導）日本防衛省表示，日本今天在鄰近俄羅斯的北部島嶼北海道部署長程飛彈，此舉恐進一步加劇與莫斯科之間的緊張關係。</content>
+    <source>
+      <title>中央社即時新聞 國際焦點</title>
+      <link rel="self" href="https://feeds.feedburner.com/rsscna/intworld"/>
+      <link rel="alternate" href="https://www.cna.com.tw/list/aopl.aspx"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:096d2800-7151-5f53-92a2-1933a410927f</id>
+    <title>习近平将赴美国迈阿密出席G20领导人峰会</title>
+    <updated>2026-12-11T07:16:34.000Z</updated>
+    <author>
+      <name>联合早报</name>
+    </author>
+    <published>2026-12-11T07:16:34.000Z</published>
+    <link rel="alternate" href="https://www.zaobao.com.sg/news/china/story20261211-10140129"/>
+    <category term="墙外中文"/>
+    <content type="html">&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/3a560bac0125c95f214c19c041aca6629260ed6c8250af1381fca14569c02627.webp" /&gt;&lt;figcaption&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;div&gt;&lt;div&gt;&lt;p&gt;中国官方宣布，中国国家主席习近平将于星期天（12月13日）赴美国佛罗里达州迈阿密，出席二十国集团（G20）领导人第二十一次峰会。&lt;/p&gt;&lt;p&gt;据新华社客户端报道，习近平应美国总统特朗普邀请赴美，行程为期四天，将持续至12月16日。&lt;/p&gt;&lt;p&gt;此次G20峰会定于下星期一至星期二（12月14日至15日）举行。习近平与特朗普届时将在峰会场边举行今年第四次会晤，预计将讨论延长明年1月10日到期的贸易休战协议。　　&lt;/p&gt;
+    
+  &lt;/div&gt;&lt;/div&gt;</content>
+    <source>
+      <title>联合早报 中港台即时</title>
+      <link rel="self" href="https://plink.anyfeeder.com/zaobao/realtime/china"/>
+      <link rel="alternate" href="https://www.zaobao.com/realtime/china"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:93c24096-d1c4-5941-b90a-f40f4e72da99</id>
+    <title>韩情报首长提名人反驳“亲华倾向”质疑</title>
+    <updated>2026-12-11T07:11:03.000Z</updated>
+    <author>
+      <name>联合早报</name>
+    </author>
+    <published>2026-12-11T07:11:03.000Z</published>
+    <link rel="alternate" href="https://www.zaobao.com.sg/news/china/story20261211-10140090"/>
+    <category term="墙外中文"/>
+    <content type="html">&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/bea0e6cfe29033e55b0566feb26f5f8f510b32eee7f800055b3838e23b1526f4.png" /&gt;&lt;figcaption&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;div&gt;&lt;div&gt;&lt;p&gt;韩国国家情报院院长被提名人康锦实回应在野党对其“亲华倾向”的质疑时重申，她此前任中国地方政府特别顾问一职是无薪荣誉职，主要负责招商引资。她也强调，除中国外，她也与美国进行了不少交流。&lt;/p&gt;&lt;p&gt;韩联社报道，康锦实星期五（12月11日）在国会情报委员会人事听证会上作出上述表述。&lt;/p&gt;&lt;p&gt;她曾于2013年7月受聘为中国黑龙江省齐齐哈尔市政府特别顾问，2014年9月受聘为吉林省延边朝鲜族自治州经济特别顾问。&lt;/p&gt;&lt;p&gt;康锦实解释说，自己受聘为中国地方政府特别顾问的两年，恰好是不少韩国律所和企业积极进军中国的时期。特别顾问是无薪名誉职务，主要负责开展招商引资活动。&lt;/p&gt;&lt;p&gt;康锦实还介绍，她曾在美国设立、支持朝鲜战争战后重建工作的“亚洲基金会”担任理事长达10年。近期，她也通过所在律所与美国战略咨询公司“亚洲集团”进行交流。&lt;/p&gt;
+    
+  &lt;p&gt;她解释说，自己作为律师开展各种全球性活动，并非仅涉及中国。&lt;/p&gt;&lt;p&gt;康锦实在上月底首次回应“亲华倾向”争议时曾说，针对国情院院长被提名人提出缺乏事实依据的无端质疑，可能对国家安全造成严重负面影响。&lt;/p&gt;&lt;p&gt;韩国总统李在明上月底宣布改组外交与国家安全团队，并提名前法务部长康锦实出任国家情报院院长。若获任命，康锦实将成为韩国首名女性情报首长。&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;</content>
+    <source>
+      <title>联合早报 中港台即时</title>
+      <link rel="self" href="https://plink.anyfeeder.com/zaobao/realtime/china"/>
+      <link rel="alternate" href="https://www.zaobao.com/realtime/china"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:8c3c0570-9449-5998-b06b-98527ab68fba</id>
+    <title>新雲端業者Nscale資金吃緊　西維吉尼亞州資料中心停工</title>
+    <updated>2026-12-11T07:10:17.000Z</updated>
+    <author>
+      <name>中央社即時新聞 國際焦點</name>
+    </author>
+    <published>2026-12-11T07:10:17.000Z</published>
+    <link rel="alternate" href="https://www.cna.com.tw/news/aopl/202612110148.aspx"/>
+    <category term="墙外中文"/>
+    <content type="html">（中央社墨西哥市10日綜合外電報導）輝達投資的Nscale正暫停興建位於美國西維吉尼亞州的一座重要資料中心，這座設施原定為AI巨頭Anthropic供應算力，此舉凸顯不斷升高的融資壓力，正擠壓規模較小的AI雲端服務供應商。</content>
+    <source>
+      <title>中央社即時新聞 國際焦點</title>
+      <link rel="self" href="https://feeds.feedburner.com/rsscna/intworld"/>
+      <link rel="alternate" href="https://www.cna.com.tw/list/aopl.aspx"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:0b6819a5-215d-5c72-99cd-5f79845a3fcd</id>
+    <title>尽管受天气干扰 中国今年粮食产量仍创新高</title>
+    <updated>2026-12-11T06:57:21.000Z</updated>
+    <author>
+      <name>联合早报</name>
+    </author>
+    <published>2026-12-11T06:57:21.000Z</published>
+    <link rel="alternate" href="https://www.zaobao.com.sg/news/china/story20261211-10139983"/>
+    <category term="墙外中文"/>
+    <content type="html">&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/8768b768d61523b416d3d9e970c78152af895f2a14cc0da05bc4fde03b15465b.webp" /&gt;&lt;figcaption&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;div&gt;&lt;div&gt;&lt;p&gt;中国国家统计局星期五（12月11日），中国今年的粮食总产量创下新高，比2025年增长1%，达到7亿2235万公吨，因北京在提升粮食安全的工作中优先考虑增加产量。&lt;/p&gt;&lt;p&gt;国家统计局农村司司长魏锋华解读，尽管今年局部地区遭遇高温干旱、台风和强降雨天气，对粮食生产造成一定影响，但全国大部农区光温水匹配良好，气象条件总体利于粮食作物生长发育和产量形成。&lt;/p&gt;&lt;p&gt;数据还显示，每公顷田地的平均粮食产量也达到历史新高，全国粮食单位面积产量每公顷达6.04吨，同比增长0.9%。&lt;/p&gt;&lt;p&gt;官方将粮产增长归功于通过优良品种、合理密植、先进机械，以及更高效的水肥利用，来提升粮食和油料作物的品质与产量。&lt;/p&gt;&lt;p&gt;路透社指出，中国依然高度依赖从巴西和美国进口农产品（尤其是大豆）来满足国内需求。近年来，作为粮食安全战略的一部分，中国加大了对农业机械和种子技术的投资。&lt;/p&gt;
+    
+  &lt;p&gt;受播种面积减少4.9%，以及平均单产下降1.0%拖累，中国今年豆类产量（主要为大豆）总计2254万吨，同比下降5.8%，&lt;/p&gt;&lt;p&gt;今年玉米产量再次跃升至3亿零990万吨，比前一年的历史纪录3亿零120万吨增长2.9%。这得益于播种面积增加2.5%和平均单产提高0.4%。&lt;/p&gt;&lt;p&gt;稻谷产量微增0.1%，达到2亿零930万吨；小麦产量也微增0.1%，达到1亿4020万吨。&lt;/p&gt;&lt;p&gt;全国粮食播种面积为1亿1960万公顷，比上年增长0.2%。&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;</content>
+    <source>
+      <title>联合早报 中港台即时</title>
+      <link rel="self" href="https://plink.anyfeeder.com/zaobao/realtime/china"/>
+      <link rel="alternate" href="https://www.zaobao.com/realtime/china"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:5465f48a-71b5-5cdb-9da7-726615596e7a</id>
+    <title>艾森科特成為以色列新總理 將如何改變這個國家？</title>
+    <updated>2026-12-11T06:50:50.000Z</updated>
+    <author>
+      <name>BBC中文</name>
+    </author>
+    <published>2026-12-11T06:50:50.000Z</published>
+    <link rel="alternate" href="https://www.bbc.com/zhongwen/articles/cwp83ldeym1xo/trad?at_medium=RSS&amp;at_campaign=rss"/>
+    <category term="墙外中文"/>
+    <content type="html">這位前軍方首長率領以色列史上最多元化的執政聯盟，將內塔尼亞胡趕下台。</content>
+    <source>
+      <title>BBC中文</title>
+      <link rel="self" href="https://feeds.bbci.co.uk/zhongwen/trad/rss.xml"/>
+      <link rel="alternate" href="https://www.bbc.com/zhongwen/trad"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:bc877caa-fdb5-5fc1-936b-67b4c69f5f4c</id>
+    <title>華裔廚師梁傑財遇襲身亡案  市府律師要求延後審理15歲少女</title>
+    <updated>2026-12-11T06:35:54.000Z</updated>
+    <author>
+      <name>中央社即時新聞 國際焦點</name>
+    </author>
+    <published>2026-12-11T06:35:54.000Z</published>
+    <link rel="alternate" href="https://www.cna.com.tw/news/aopl/202612110137.aspx"/>
+    <category term="墙外中文"/>
+    <content type="html">（中央社紐約11日綜合外電報導）中國移民廚師梁傑財日前在紐約地鐵遭數名青少年攻擊後不治身亡。紐約市府律師10日在布魯克林家事法庭要求，將15歲少女傑克森的案件延後約2週審理，以利蒐集更多證據。</content>
+    <source>
+      <title>中央社即時新聞 國際焦點</title>
+      <link rel="self" href="https://feeds.feedburner.com/rsscna/intworld"/>
+      <link rel="alternate" href="https://www.cna.com.tw/list/aopl.aspx"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:56c316db-d535-53ee-9b8a-29b32eb3cc1c</id>
+    <title>川普獲頒FBI榮譽特別探員頭銜　英媒大酸：34項重罪非阻礙</title>
+    <updated>2026-12-11T06:31:45.000Z</updated>
+    <author>
+      <name>中央社即時新聞 國際焦點</name>
+    </author>
+    <published>2026-12-11T06:31:45.000Z</published>
+    <link rel="alternate" href="https://www.cna.com.tw/news/aopl/202612110133.aspx"/>
+    <category term="墙外中文"/>
+    <content type="html">（中央社華盛頓10日綜合外電報導）美國聯邦調查局（FBI）局長巴特爾（Kash Patel）今天授予總統川普「榮譽特別探員」頭銜。儘管FBI招募規定不得有重罪前科，但川普背負34項重罪定罪紀錄，並未成為阻礙。</content>
+    <source>
+      <title>中央社即時新聞 國際焦點</title>
+      <link rel="self" href="https://feeds.feedburner.com/rsscna/intworld"/>
+      <link rel="alternate" href="https://www.cna.com.tw/list/aopl.aspx"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:60151b0f-4159-5458-8c50-0dedd6e82dcf</id>
+    <title>特朗普稱曾就梁傑財案致電習近平 市長曼達尼就回應遲緩致歉</title>
+    <updated>2026-12-11T06:30:47.000Z</updated>
+    <author>
+      <name>BBC中文</name>
+    </author>
+    <published>2026-12-11T06:30:47.000Z</published>
+    <link rel="alternate" href="https://www.bbc.com/zhongwen/articles/cmz7458q9z0qo/trad?at_medium=RSS&amp;at_campaign=rss"/>
+    <category term="墙外中文"/>
+    <content type="html">據與會人士表示，紐約市長曼達尼承認自己對中國籍廚師梁傑財遭毆打致死一案的回應過慢。</content>
+    <source>
+      <title>BBC中文</title>
+      <link rel="self" href="https://feeds.bbci.co.uk/zhongwen/trad/rss.xml"/>
+      <link rel="alternate" href="https://www.bbc.com/zhongwen/trad"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:d1a48d46-c866-5e0c-8412-4ffe04f90d8a</id>
+    <title>紐約地鐵有多少罪案？</title>
+    <updated>2026-12-11T06:09:00.000Z</updated>
+    <author>
+      <name>BBC中文</name>
+    </author>
+    <published>2026-12-11T06:09:00.000Z</published>
+    <link rel="alternate" href="https://www.bbc.com/zhongwen/articles/cmdx1dggpe92o/trad?at_medium=RSS&amp;at_campaign=rss"/>
+    <category term="墙外中文"/>
+    <content type="html">中國移民梁傑財在紐約地鐵遇襲身亡，讓外界再次關注當地公共交通系統的治安問題。資料顯示，當地公共交通系統內的謀殺案同比增加了一倍多，今年截止目前共有10宗。</content>
+    <source>
+      <title>BBC中文</title>
+      <link rel="self" href="https://feeds.bbci.co.uk/zhongwen/trad/rss.xml"/>
+      <link rel="alternate" href="https://www.bbc.com/zhongwen/trad"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:a2bd029a-3e99-5b8a-a7ae-00e0a31807a6</id>
+    <title>吉利有望跻身首批进军加拿大中国车企 拟明年开售电动SUV</title>
+    <updated>2026-12-11T05:37:11.000Z</updated>
+    <author>
+      <name>联合早报</name>
+    </author>
+    <published>2026-12-11T05:37:11.000Z</published>
+    <link rel="alternate" href="https://www.zaobao.com.sg/news/china/story20261211-10139532"/>
+    <category term="墙外中文"/>
+    <content type="html">&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/dd175110d293f3391031ffb3e44648c3754a2add5e5b9c56ccbda74775c090ca.webp" /&gt;&lt;figcaption&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;div&gt;&lt;div&gt;&lt;p&gt;中国吉利汽车计划明年开始在加拿大销售电动运动型多用途车（SUV）E5，有望成为首批进入美国北部邻国市场的中国汽车制造商之一。&lt;/p&gt;&lt;p&gt;据彭博社报道，吉利汽车星期四（12月10日）宣布，最新款紧凑型E5 SUV将于2027年初在加拿大各地上市。这家旗下拥有极氪等电动车品牌的公司，尚未公布该车型的具体配置和售价。&lt;/p&gt;&lt;p&gt;加拿大与中国今年1月达成协议，允许一定数量的中国电动车，以大幅降低的关税税率进入加拿大市场。此后，吉利等多家中国汽车品牌开始积极进军这个利润丰厚的市场。&lt;/p&gt;&lt;p&gt;奇瑞汽车计划2027年在加拿大推出Jaecoo ET电动SUV，该车型配备防结冰门把手。今年早些时候，奇瑞曾邀请约20名加拿大汽车经销商代表前往北京参加车展，以推动在加拿大建立销售网络。&lt;/p&gt;&lt;p&gt;面对中国国内激烈的价格竞争，中国汽车制造商正积极向全球市场扩张。由于美国实施高额关税和限制措施，中国车企实际上被排除在美国市场之外。&lt;/p&gt;
+    
+  &lt;p&gt;美国众议院星期三（9日）通过一项法案，拟在未来15年内禁止在美国进口、销售或制造中国汽车。&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;</content>
+    <source>
+      <title>联合早报 中港台即时</title>
+      <link rel="self" href="https://plink.anyfeeder.com/zaobao/realtime/china"/>
+      <link rel="alternate" href="https://www.zaobao.com/realtime/china"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:8dc33684-8990-5349-a691-d3e78042a9a9</id>
+    <title>浙江宁波一厂房起火 三死33伤</title>
+    <updated>2026-12-11T05:13:00.000Z</updated>
+    <author>
+      <name>联合早报</name>
+    </author>
+    <published>2026-12-11T05:13:00.000Z</published>
+    <link rel="alternate" href="https://www.zaobao.com.sg/news/china/story20261211-10139415"/>
+    <category term="墙外中文"/>
+    <content type="html">&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/bea0e6cfe29033e55b0566feb26f5f8f510b32eee7f800055b3838e23b1526f4.png" /&gt;&lt;figcaption&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;div&gt;&lt;div&gt;&lt;p&gt;中国浙江省宁波市两家企业的厂房发生火灾，造成三人死亡、33人受伤。企业涉事人员已被控制。&lt;/p&gt;&lt;p&gt;综合新华社、央视新闻等报道，宁波北仑区大碶街道宁波德业科技有限公司一车间和宁波睿诺包装材料有限公司，于星期四（12月10日）下午2时52分起火。&lt;/p&gt;&lt;p&gt;火灾现场为单层大跨度钢结构厂房，堆放珍珠棉等大量易燃可燃材料，燃烧蔓延快、处置难度大。&lt;/p&gt;&lt;p&gt;经全力扑救，火情于星期五（11日）凌晨3时39分扑灭。截至目前，火灾造成三人死亡、33人受伤，伤者正在医院接受救治。&lt;/p&gt;&lt;p&gt;起火原因正在进一步调查核实中，相关企业涉事人员已被控制。北仑区已立即组织开展安全生产专项排查整治。&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;</content>
+    <source>
+      <title>联合早报 中港台即时</title>
+      <link rel="self" href="https://plink.anyfeeder.com/zaobao/realtime/china"/>
+      <link rel="alternate" href="https://www.zaobao.com/realtime/china"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:d92629a4-e15d-5e6a-9bbe-e2fa11e44256</id>
+    <title>法外长提议对欧中贸易关系进行实质性再平衡</title>
+    <updated>2026-12-11T05:07:00.000Z</updated>
+    <author>
+      <name>联合早报</name>
+    </author>
+    <published>2026-12-11T05:07:00.000Z</published>
+    <link rel="alternate" href="https://www.zaobao.com.sg/news/china/story20261211-10138893"/>
+    <category term="墙外中文"/>
+    <content type="html">&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/8098ef8f9455f015bde7a027458d479c801b687b7681890b18a78afddc740140.webp" /&gt;&lt;figcaption&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;div&gt;&lt;div&gt;&lt;p&gt;正在中国访问的法国外长巴罗，在星期五（12月11日）提议对欧盟与中国之间的贸易关系，进行实质性再平衡。 &lt;/p&gt;&lt;p&gt;据法新社报道，巴罗与中共中央对外联络部部长刘海星会面时说：“我们绝不能松懈努力，以实现欧中关系的实质性再平衡。” &lt;/p&gt;&lt;p&gt;报道称，在中国商品大量进口的影响下，欧盟对华贸易逆差去年扩大至每天约10亿欧元（13亿新元），而这对欧洲的产业和就业产生重大影响。&lt;/p&gt;&lt;p&gt;此外，巴罗敦促中国，协助避免俄乌战争升级。他也说，法中两国有着共同目标，即确保人工智能处于可控状态。&lt;/p&gt;&lt;p&gt;巴罗星期四（10日）与中国外长王毅会面说，作为联合国安理会常任理事国，中法两国有责任齐心协力，为和平做出贡献，并恢复有效的多边主义。 &lt;/p&gt;
+    
+  &lt;p&gt;王毅则强调，中国愿同法国一道，坚守多边主义，协同应对全球性挑战，也为中欧关系发展发挥积极作用。&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;</content>
+    <source>
+      <title>联合早报 中港台即时</title>
+      <link rel="self" href="https://plink.anyfeeder.com/zaobao/realtime/china"/>
+      <link rel="alternate" href="https://www.zaobao.com/realtime/china"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:d968adbb-fb41-50de-837f-5ef0038611fb</id>
+    <title>美国称中国先进武器发展对美及地区稳定构成新挑战</title>
+    <updated>2026-12-11T04:56:22.000Z</updated>
+    <author>
+      <name>联合早报</name>
+    </author>
+    <published>2026-12-11T04:56:22.000Z</published>
+    <link rel="alternate" href="https://www.zaobao.com.sg/news/china/story20261211-10139335"/>
+    <category term="墙外中文"/>
+    <content type="html">&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/c4575d2f47f0c3ea1410dbd0f55a8f91dce47ce1f10a7609e274db399bcac7a1.webp" /&gt;&lt;figcaption&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;div&gt;&lt;div&gt;&lt;p&gt;多名美国空军军官本周参观中国珠海航展后，美国太平洋司令部星期五称，中国发展先进武器系统，对美国国家安全和地区稳定“构成不断演变的挑战”。 &lt;/p&gt;&lt;p&gt;路透社（12月11日）报道，美国太平洋司令部在回应路透社有关珠海航展的询问时作出上述表态，反映华盛顿正密切关注中国日益增强的军事实力。&lt;/p&gt;&lt;p&gt;美国太平洋司令部在声明中表示，美国无意寻求对抗，而是希望实现一种“体面的和平”，即保持战略稳定、相互尊重，并维持有利的力量平衡。 &lt;/p&gt;&lt;p&gt;声明说，虽然珠海航展展出的新型军事能力，体现出中国军事现代化的快速推进，美军的重点仍是“通过保持日常战备和实施拒止威慑，维持有利的力量平衡”。 &lt;/p&gt;&lt;p&gt;报道引述防务分析人士表示，珠海航展未出现突破性的新型飞机设计，显示华盛顿可能仍保持军事优势。但中国持续扩充军备，也让美国更难制定应对台海及南中国海潜在冲突的应对方案。&lt;/p&gt;
+    
+  &lt;p&gt;为期四天的珠海航展专业展期星期四（10日）结束，期间展出升级版反潜飞机、新型无人机武器、人形机器兵，以及人工智能驱动的军事系统。&lt;/p&gt;&lt;p&gt;美国空军准将、美国空军国际事务部门区域事务主管塔德·克拉克（Tad Clark），及其他几名身穿制服的美国空军军官到场观摩。&lt;/p&gt;&lt;p&gt;中国官媒《环球时报》英文版星期二（8日）报道，克拉克此行是自2014年以来首次有美军军官参加珠海航展。&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;</content>
+    <source>
+      <title>联合早报 中港台即时</title>
+      <link rel="self" href="https://plink.anyfeeder.com/zaobao/realtime/china"/>
+      <link rel="alternate" href="https://www.zaobao.com/realtime/china"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:b248f893-5669-5502-b16a-0ec0bec5265f</id>
+    <title>梁杰财纽约遇害 广东七旬母亲不知情村民小心隐瞒</title>
+    <updated>2026-12-11T04:37:00.000Z</updated>
+    <author>
+      <name>联合早报</name>
+    </author>
+    <published>2026-12-11T04:37:00.000Z</published>
+    <link rel="alternate" href="https://www.zaobao.com.sg/news/china/story20261211-10138667"/>
+    <category term="墙外中文"/>
+    <content type="html">&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/733461b736eb5ab65cb44c42eca0b322219f424beacada9cd850e9d34cbf8af3.webp" /&gt;&lt;figcaption&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;div&gt;&lt;div&gt;&lt;p&gt;华裔厨师梁杰财在美国纽约遭围殴致死，远在老家中国广东恩平的七旬母亲尚不知情，村民和村干部正小心隐瞒，并安排亲戚照料。&lt;/p&gt;&lt;p&gt;据中国红星新闻报道，梁杰财的老家位于恩平市圣堂镇的一个村子里。梁杰财和很多村里人一样，十几岁就离开了家乡，前往委内瑞拉打工。&lt;/p&gt;&lt;p&gt;村民说，梁杰财兄弟姐妹三人，哥哥姐姐先到的委内瑞拉。梁杰财2022年从委内瑞拉辗转到了美国，在纽约布鲁克林的一家粤菜馆做厨师，直到不幸遇害。梁杰财的妻子在外地，11岁的儿子则留在恩平市里上学。&lt;/p&gt;&lt;p&gt;当地村干部星期四（12月10日）告诉记者，截至目前梁杰财75岁的老母亲还不知道他的死讯。为怕老人想不开，村里已经安顿好了老人的生活，安排亲戚照料陪护。&lt;/p&gt;&lt;p&gt;村干部说，目前等家属把美国的事情处理完后，再由他们一步步告诉老人。报道称，村里也已经准备了应急方案，包括救护车和医生等。&lt;/p&gt;
+    
+  &lt;p&gt;有村民说，梁杰财以前回村常帮母亲种菜养鸡，梁杰财母亲这几天嘴里还念叨着“家里买的一批仔鹅养不大，到时我杰财回来要说我了”。他们听了，只能把泪水忍住，咽进喉咙不敢出声。此外，有村民称，前几天还看到梁母坐在村里的榕树头等儿子回家。&lt;/p&gt;&lt;p&gt;梁杰财11月25日在纽约地铁站被三名少年围殴，经九天抢救仍不治身亡。此事引发当地亚裔社区对事件是否涉及仇恨犯罪，以及针对亚裔的暴力事件是否受到足够重视的讨论。&lt;/p&gt;&lt;p&gt;出事当晚，梁杰财回家坐的是开往康尼岛的D线地铁。一名在美华人告诉红星新闻，这是纽约市布鲁克林地区华人华侨每天上下班的线路之一，另外一条线路是7号线，通往华人更加集中生活的法拉盛地区。“一般生活在这两个区，不需要懂英文。但在美国，只要一入夜，很少人外出，地铁上人也不多。这就是当晚梁杰财的处境。”&lt;/p&gt;&lt;p&gt;报道称，梁杰财遇袭身亡后，表弟吴继明为他发起募捐，并持续为梁杰财的事件发声，争取社会关注度。截至星期四，募款平台页面显示，筹款金额已超过1000万美元（1298万新元），最新募款目标为1210万美元。此次募款旨在帮助梁杰财的妻子、11岁儿子和母亲等亲属赴美奔丧，并为家庭提供生活支持。&lt;/p&gt;&lt;p&gt;美国总统特朗普称，与中国国家主席习近平通话，讨论安排梁杰财的家属赴美参加葬礼。&lt;/p&gt;&lt;p&gt;吴继明也说，他在美国生活了17年，“如果你英语不够好、听不懂，街上的人甚至会无缘无故找你麻烦。我不想恨他们，因为一旦我恨他们，可能会带来更多问题。我只希望我们下一代的处境能够更好。”&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;</content>
+    <source>
+      <title>联合早报 中港台即时</title>
+      <link rel="self" href="https://plink.anyfeeder.com/zaobao/realtime/china"/>
+      <link rel="alternate" href="https://www.zaobao.com/realtime/china"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:c172a4ac-494f-5291-8871-6e4f2d9ede67</id>
+    <title>英伟达丑闻搅动国际局势，欧洲重新调整与中美关系</title>
+    <updated>2026-12-11T04:33:02.000Z</updated>
+    <author>
+      <name>PATRICIA COHEN</name>
+    </author>
+    <published>2026-12-11T04:33:02.000Z</published>
+    <link rel="alternate" href="https://cn.nytimes.com/business/20261211/nvidia-europe-asml-us/?utm_source=RSS"/>
+    <category term="墙外中文"/>
+    <content type="html">欧洲多年来一直夹在美中争夺经济与技术霸权的激烈竞争中间。随着英伟达间谍丑闻加剧各方猜疑，欧洲不得不在自身经济利益与国家安全利益的冲突中寻求平衡。&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/9f1cab4630f1a498f934d598a76b7845ba2b1c987165c2f368e40ba948b0811d.jpg" alt="随着英伟达间谍丑闻加剧各方的猜疑，欧洲正在重新调整与北京和华盛顿的关系。 Stephanie Lecocq/Reuters" /&gt;&lt;/p&gt;                    &lt;p&gt;Stephanie Lecocq/Reuters&lt;/p&gt;                    &lt;p&gt;随着英伟达间谍丑闻加剧各方的猜疑，欧洲正在重新调整与北京和华盛顿的关系。&lt;/p&gt;</content>
+    <source>
+      <title>纽约时报中文网 国际纵览</title>
+      <link rel="self" href="http://cn.nytimes.com/rss.html"/>
+      <link rel="alternate" href="https://cn.nytimes.com"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:22d486fe-8c2d-5ce4-a2a8-9c5a91fe7ef8</id>
+    <title>拉美国家首次进入中国债市融资 巴西发行45亿美元熊猫债</title>
+    <updated>2026-12-11T04:14:19.000Z</updated>
+    <author>
+      <name>联合早报</name>
+    </author>
+    <published>2026-12-11T04:14:19.000Z</published>
+    <link rel="alternate" href="https://www.zaobao.com.sg/news/china/story20261211-10139092"/>
+    <category term="墙外中文"/>
+    <content type="html">&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/8192270b451c438d42ccf07e7d461d42634978edc5d8834394e418ea7df66efc.webp" /&gt;&lt;figcaption&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;div&gt;&lt;div&gt;&lt;p&gt;巴西本周发行45亿元人民币（8亿7500万新元）熊猫债，成为首个进入中国境内债市融资的拉美国家，也将为投机级主权债发行提供新的定价参考。&lt;/p&gt;&lt;p&gt;此次债券发行也是巴西总统卢拉连任以来，这个拉美国家首次重返国际债务市场，推动了该国政府实现融资渠道多元化的努力。&lt;/p&gt;&lt;p&gt;据彭博社报道，巴西财政部星期四（12月10日）在一份声明中通报，该国发行了39亿元人民币的三年期熊猫债，以及6亿元人民币的五年期债券。两期债券均按面值定价，较国开债基准的利差分别为123个基点和156个基点。&lt;/p&gt;&lt;p&gt;早前公布的三年期和五年期申购利率，区间分别为1.98%至2.78%和2.33%至3.13%。&lt;/p&gt;&lt;p&gt;巴西此次推出的为无担保债券，发行直接依赖其自身主权信用。虽然中国境内评级机构联合资信给予该国AAA评级，但其国际主权评级仍处于投机级，这为投资者如何给此类熊猫债定价提供了观察窗口。&lt;/p&gt;
+    
+  &lt;p&gt;之前的投机级主权发行人通常借助外部增信。埃及、巴基斯坦发行熊猫债均获得了多边开发银行支持。&lt;/p&gt;&lt;p&gt;据此前公告，此次发行募集资金净额将以人民币形式汇出境外，并兑换为美元，用于偿还巴西尚未清偿的联邦公共债务。&lt;/p&gt;&lt;p&gt;中国多年来是巴西最大贸易伙伴，大宗商品是双边贸易的重要支柱，两国也正在推进本币结算、金融市场互联互通。巴西纸浆生产商书赞桉诺早在2024年就成为首家发行熊猫债的拉美企业，该国铁矿石巨头淡水河谷也在为最快今年发行熊猫债做准备。&lt;/p&gt;&lt;p&gt;随着美元融资成本变高，人民币正凭借其较低的利率吸引国际发行人。展望明年，熊猫债热潮仍有望延续。&lt;/p&gt;&lt;p&gt;天风证券本周发布研报预计，2027年熊猫债供给保持高位、利差低位震荡，新的主权国家和外资金融机构有望继续入市。随着到期规模回落，净融资额预计延续为正。&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;</content>
+    <source>
+      <title>联合早报 中港台即时</title>
+      <link rel="self" href="https://plink.anyfeeder.com/zaobao/realtime/china"/>
+      <link rel="alternate" href="https://www.zaobao.com/realtime/china"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:8e200e80-0b07-580b-a695-3ec38b1999ed</id>
+    <title>《黑悟空》后 中国游戏《影之刃零》再夺TGA最佳动作游戏</title>
+    <updated>2026-12-11T04:10:16.000Z</updated>
+    <author>
+      <name>联合早报</name>
+    </author>
+    <published>2026-12-11T04:10:16.000Z</published>
+    <link rel="alternate" href="https://www.zaobao.com.sg/news/china/story20261211-10139083"/>
+    <category term="墙外中文"/>
+    <content type="html">&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/5c22a4cd22044e9eddef63f2acc39979932c0f38b49510101ed998de5fd966d2.webp" /&gt;&lt;figcaption&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;div&gt;&lt;div&gt;&lt;p&gt;中国武侠动作游戏《影之刃零》获TGA“最佳动作游戏”奖，成为继2024年《黑神话：悟空》之后，第二款获得该奖项的中国国产游戏。&lt;/p&gt;&lt;p&gt;《新京报》报道，有“游戏界奥斯卡”之称的TGA（The Game Awards，游戏大奖）2026年颁奖典礼星期五（12月11日）在美国洛杉矶举行，《影之刃零》击败《鬼武者：剑之道》《战争机器：事变日》等国际头部动作游戏，斩获最佳动作游戏奖。&lt;/p&gt;&lt;p&gt;游戏制作人梁其伟与动作设计、导演羊柳星期五到场领奖。&lt;/p&gt;&lt;p&gt;此前，《影之刃零》共入围年度最佳游戏、最佳游戏指导、最佳艺术指导、最佳配乐与音乐、最佳动作游戏五项提名，是本届TGA中表现最突出的中国国产游戏作品。&lt;/p&gt;&lt;p&gt;中国国产游戏首次获得TGA最佳动作游戏奖是在2024年。当年，风靡全球的《黑神话：悟空》一举夺得年度最佳动作游戏和玩家之声两项大奖，实现中国国产游戏的重大突破。&lt;/p&gt;
+    
+  &lt;p&gt;《影之刃零》由中国游戏开发商灵游坊（S-Game）研发，于10月29日正式发售，是一款融合中国武侠与蒸汽朋克元素的暗黑武侠动作游戏，发售72小时内，全球销量突破400万份。&lt;/p&gt;&lt;p&gt;《新京报》报道称，《影之刃零》拿下最佳动作游戏奖项，标志着中国国产动作游戏的品质已连续获得全球顶级行业奖项认可，正从“首次突围”稳步迈向“稳定跻身全球第一梯队”的新阶段。&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;</content>
+    <source>
+      <title>联合早报 中港台即时</title>
+      <link rel="self" href="https://plink.anyfeeder.com/zaobao/realtime/china"/>
+      <link rel="alternate" href="https://www.zaobao.com/realtime/china"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:9aba96af-2024-5eeb-8d7e-ff14aeb90d28</id>
+    <title>梁杰财之死让未成年人司法量刑问题成为焦点</title>
+    <updated>2026-12-11T03:44:28.000Z</updated>
+    <author>
+      <name>MILES G. COHEN,NATE SCHWEBER</name>
+    </author>
+    <published>2026-12-11T03:44:28.000Z</published>
+    <link rel="alternate" href="https://cn.nytimes.com/usa/20261211/subway-attack-liang-jiecai-family-court/?utm_source=RSS"/>
+    <category term="墙外中文"/>
+    <content type="html">本案中两名年龄较小的袭击者将在家庭法院受审。一些政界人士和因梁杰财遇害而感到愤怒的人呼吁重新审视纽约州法律，他们认为现行法律在追究青少年责任方面力度不足。&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/3a5a8d1b38bbaff77d70f876a53eabcf9c3e683733c236ab44baea5222dfc0cc.jpg" alt="两名年龄较小的青少年将因对梁杰财实施致命袭击一案，在家庭法院面临指控。 Angela Weiss/Agence France-Presse — Getty Images" /&gt;&lt;/p&gt;                    &lt;p&gt;Angela Weiss/Agence France-Presse — Getty Images&lt;/p&gt;                    &lt;p&gt;两名年龄较小的青少年将因对梁杰财实施致命袭击一案，在家庭法院面临指控。&lt;/p&gt;</content>
+    <source>
+      <title>纽约时报中文网 国际纵览</title>
+      <link rel="self" href="http://cn.nytimes.com/rss.html"/>
+      <link rel="alternate" href="https://cn.nytimes.com"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:79334d8b-dfe1-5975-b1ba-990df94095a2</id>
+    <title>前美国士兵合谋向中国出售情报 被判监70个月</title>
+    <updated>2026-12-11T03:27:26.000Z</updated>
+    <author>
+      <name>联合早报</name>
+    </author>
+    <published>2026-12-11T03:27:26.000Z</published>
+    <link rel="alternate" href="https://www.zaobao.com.sg/news/china/story20261211-10138783"/>
+    <category term="墙外中文"/>
+    <content type="html">&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/bea0e6cfe29033e55b0566feb26f5f8f510b32eee7f800055b3838e23b1526f4.png" /&gt;&lt;figcaption&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;div&gt;&lt;div&gt;&lt;p&gt;一名华裔前美国士兵因合谋向与中国有关联的买家出售敏感军事信息，被判处70个月监禁。&lt;/p&gt;&lt;p&gt;法新社星期五（12月11日）引述美国司法部报道，41岁的段若宇（音译，Ruoyu Duan）于9月就合谋收集和传递国防信息的指控认罪。&lt;/p&gt;&lt;p&gt;美国俄勒冈州联邦检察官布拉德福德（Scott Bradford）称，段若宇利用其退役军人身份招募现役士兵，并协助将国防信息转交给与中国有关联的人员。&lt;/p&gt;&lt;p&gt;法庭文件显示，2021年至2025年间，段若宇合谋获取情报报告、训练材料，以及火炮系统和军车的技术手册。&lt;/p&gt;&lt;p&gt;据称，段若宇招募了两名美国陆军现役士兵，协助获取这些信息。其中一名士兵赵健（音译，Jian Zhao）已就传递敏感军事信息认罪，定于明年3月接受宣判，最高可被判处10年监禁。&lt;/p&gt;
+    
+  &lt;/div&gt;&lt;/div&gt;</content>
+    <source>
+      <title>联合早报 中港台即时</title>
+      <link rel="self" href="https://plink.anyfeeder.com/zaobao/realtime/china"/>
+      <link rel="alternate" href="https://www.zaobao.com/realtime/china"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:97b86ae9-a0e7-5634-93c0-e1fa3401b02b</id>
+    <title>家人称美国地震学家陈友麟在中国被秘密审判</title>
+    <updated>2026-12-11T03:19:27.000Z</updated>
+    <author>
+      <name>TIFFANY MAY</name>
+    </author>
+    <published>2026-12-11T03:19:27.000Z</published>
+    <link rel="alternate" href="https://cn.nytimes.com/world/20261211/china-trump-north-korea-seismologist-trial/?utm_source=RSS"/>
+    <category term="墙外中文"/>
+    <content type="html">陈友麟曾在美国政府资助下开展有关朝鲜核试验的研究，2024年在中国被拘押，当局指控他从事间谍活动。其妻子表示，中国于10月对其案件进行了闭门审理。&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/7abfc6acd23a4a35b512c5e909024d6325c9105973d82a814076a2a00f2e3176.jpg" alt="陈友麟与妻子荣玉仿，照片拍摄日期不详。陈友麟曾在美国政府资助下开展有关朝鲜核试验的研究，2024年在中国被拘押。 Yufang Rong, via Reuters" /&gt;&lt;/p&gt;                    &lt;p&gt;Yufang Rong, via Reuters&lt;/p&gt;                    &lt;p&gt;陈友麟与妻子荣玉仿，照片拍摄日期不详。陈友麟曾在美国政府资助下开展有关朝鲜核试验的研究，2024年在中国被拘押。&lt;/p&gt;</content>
+    <source>
+      <title>纽约时报中文网 国际纵览</title>
+      <link rel="self" href="http://cn.nytimes.com/rss.html"/>
+      <link rel="alternate" href="https://cn.nytimes.com"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:2134ec93-afd4-5c7d-820a-0ae7c6db07e8</id>
+    <title>荷兰寻求欧洲共同反对美拟议法案 忧阿斯麦对华销售受限</title>
+    <updated>2026-12-11T03:00:47.000Z</updated>
+    <author>
+      <name>联合早报</name>
+    </author>
+    <published>2026-12-11T03:00:47.000Z</published>
+    <link rel="alternate" href="https://www.zaobao.com.sg/news/china/story20261211-10138589"/>
+    <category term="墙外中文"/>
+    <content type="html">&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/bea0e6cfe29033e55b0566feb26f5f8f510b32eee7f800055b3838e23b1526f4.png" /&gt;&lt;figcaption&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;div&gt;&lt;div&gt;&lt;p&gt;中美科技战持续升级，荷兰试图争取欧洲盟友支持，共同反对美国预计将在未来几天通过的一项法案。该法案可能进一步限制荷兰半导体设备巨头阿斯麦对华销售。&lt;/p&gt;&lt;p&gt;据彭博社星期四（12月10日）报道，荷兰财政海宁（Eelco Heinen）在布鲁塞尔告诉记者说：“我的同事目前正在美国解释我们的立场”，“我也会在欧盟理事会和欧元集团提出这个问题，以争取欧洲各国支持反对这项法案。”&lt;/p&gt;&lt;p&gt;美国国会未来几天预计将通过《硬件技术控制多边协同法案》（MATCH法案）。该法案已被纳入众议院和参议院最终版本的国防政策法案。这项每年都必须通过的法案本周早些时候公布，旨在确定美国政府的国防政策及相关授权。&lt;/p&gt;&lt;p&gt;荷兰则希望保护阿斯麦（ASML）。这家晶片制造设备生产商是荷兰的龙头企业，也是欧洲市值最高的公司，但荷兰能否获得其他欧洲国家的支持仍不确定。&lt;/p&gt;&lt;p&gt;如果欧盟决定采取报复措施，可以动用多种工具。但这些措施都可能导致局势大幅升级，甚至引发跨大西洋贸易战。&lt;/p&gt;&lt;p&gt;荷兰首相耶滕（Rob Jetten）在海牙发表讲话时警告，如果美国国会通过这项法案，欧洲不应贸然采取贸易报复措施。他认为，局势升级可能引发针对科技行业的制裁“军备竞赛”，损害欧洲和美国企业及消费者的利益。&lt;/p&gt;&lt;p&gt;耶滕并主张通过谈判解决争端。他说，越来越多的欧洲国家意识到，拟议中的《MATCH法案》可能影响整个欧盟的企业，而不仅仅是阿斯麦。&lt;/p&gt;&lt;p&gt;耶滕星期四对荷兰议会说：“大家都逐渐意识到，这项法案的措辞如此宽泛，几乎可能适用于欧盟的任何一家企业。”&lt;/p&gt;&lt;p&gt;他补充说，欧洲领导人也正直接向美国总统特朗普提出这一问题，但拒绝透露具体有哪些领导人。&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;</content>
+    <source>
+      <title>联合早报 中港台即时</title>
+      <link rel="self" href="https://plink.anyfeeder.com/zaobao/realtime/china"/>
+      <link rel="alternate" href="https://www.zaobao.com/realtime/china"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:76caafdb-9632-52c7-af52-396167317a7d</id>
+    <title>黄仁勋称将重塑英伟达海外业务，以防范走私</title>
+    <updated>2026-12-11T02:54:24.000Z</updated>
+    <author>
+      <name>DAVID McCABE,TRIPP MICKLE</name>
+    </author>
+    <published>2026-12-11T02:54:24.000Z</published>
+    <link rel="alternate" href="https://cn.nytimes.com/technology/20261211/nvidia-ceo-jensen-huang-hearing/?utm_source=RSS"/>
+    <category term="墙外中文"/>
+    <content type="html">这将是英伟达的一次重大转变。黄仁勋表示，英伟达将不再把芯片卖断给海外中间商，而是只允许中间商组装超级计算机，再由英伟达对外出租，以掌控其芯片的最终去向。&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/ecb2b69cbba6751530675fc847db569c8dfe1a4756dbc92ff473baebf4d13f7f.jpg" alt="周四，英伟达首席执行官黄仁勋抵达国会山。 Kenny Holston/The New York Times" /&gt;&lt;/p&gt;                    &lt;p&gt;Kenny Holston/The New York Times&lt;/p&gt;                    &lt;p&gt;周四，英伟达首席执行官黄仁勋抵达国会山。&lt;/p&gt;</content>
+    <source>
+      <title>纽约时报中文网 国际纵览</title>
+      <link rel="self" href="http://cn.nytimes.com/rss.html"/>
+      <link rel="alternate" href="https://cn.nytimes.com"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:55209a8f-9a12-5ab7-a08f-5f5bae48dfbb</id>
+    <title>在英伟达丑闻中，站在对立面的万斯与鲁比奥</title>
+    <updated>2026-12-11T02:07:42.000Z</updated>
+    <author>
+      <name>LUKE BROADWATER</name>
+    </author>
+    <published>2026-12-11T02:07:42.000Z</published>
+    <link rel="alternate" href="https://cn.nytimes.com/usa/20261211/rubio-vance-nvidia/?utm_source=RSS"/>
+    <category term="墙外中文"/>
+    <content type="html">两人被视为2028年共和党总统候选人的主要竞争者。他们为同一位总统效力，但在伊朗战争、人工智能的崛起等重大议题上存在分歧。黄仁勋事件更让他们站在了对立面。&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/766eb5c7e2e1a979aa332ffb6ecdc7e56d7200db3dc52207a2fcfe0cc458f217.jpg" alt="副总统万斯带有孤立主义倾向，而国务卿鲁比奥则更像是共和党传统派系中的一名鹰派人物。 Gabriela Bhaskar and Haiyun Jiang/The New York Times" /&gt;&lt;/p&gt;                    &lt;p&gt;Gabriela Bhaskar and Haiyun Jiang/The New York Times&lt;/p&gt;                    &lt;p&gt;副总统万斯带有孤立主义倾向，而国务卿鲁比奥则更像是共和党传统派系中的一名鹰派人物。&lt;/p&gt;</content>
+    <source>
+      <title>纽约时报中文网 国际纵览</title>
+      <link rel="self" href="http://cn.nytimes.com/rss.html"/>
+      <link rel="alternate" href="https://cn.nytimes.com"/>
     </source>
   </entry>
   <entry>
@@ -100,91 +1105,6 @@
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:c65bb875-2d9c-57bd-bcc8-6541ef643a7e</id>
-    <title>王毅：愿同法国坚守多边主义 也为中欧关系发展发挥积极作用</title>
-    <updated>2026-12-10T23:50:46.000Z</updated>
-    <author>
-      <name>联合早报</name>
-    </author>
-    <published>2026-12-10T23:50:46.000Z</published>
-    <link rel="alternate" href="https://www.zaobao.com.sg/news/china/story20261211-10137793"/>
-    <category term="墙外中文"/>
-    <content type="html">&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/bea0e6cfe29033e55b0566feb26f5f8f510b32eee7f800055b3838e23b1526f4.png" /&gt;&lt;figcaption&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;div&gt;&lt;div&gt;&lt;p&gt;中国外长王毅星期三（12月10日）与到访的法国外长巴罗会面时强调，中国愿同法国一道，坚守多边主义，协同应对全球性挑战，也为中欧关系发展发挥积极作用。巴罗则说，作为联合国安理会常任理事国，中法两国有责任齐心协力，为和平做出贡献，并恢复有效的多边主义。 &lt;/p&gt;&lt;p&gt;中国外交部官网公布，王毅在北京同法国巴罗举行会谈时说，当前世界局势动荡加剧，各种危机此起彼伏，全球治理面临严峻挑战，国际社会对大国之间加强协作抱有更高期待。&lt;/p&gt;&lt;p&gt;王毅也说，中法都是联合国安理会常任理事国和独立自主大国。中方愿同法方一道，把握好中法全面战略伙伴关系的大方向，巩固政治互信，促进开放合作，坚守多边主义，协同应对全球性挑战，为中法关系不断注入新的动力，也为中欧关系发展发挥积极作用。&lt;/p&gt;&lt;p&gt;他也称，中国对法政策保持连续性稳定性，始终从战略高度和长远角度看待和推进中法关系，同中国保持良好关系也符合法国的根本和长远利益。中方愿继续同法方一道，密切各层级对话，促进航空航天、贸易投资、金融等领域务实合作，进一步加强人文交流。&lt;/p&gt;&lt;p&gt;王毅说，中国坚定推进高水平对外开放，愿进口更多法国优质产品，支持有意愿、有实力的中国企业赴法投资兴业，欢迎法国企业继续积极参与进博会、服贸会等平台，希望法方为中国企业提供公平、稳定、可预期的营商环境。&lt;/p&gt;&lt;p&gt;中国方面此前也接待了德国外长瓦德富尔和波兰总理图斯克。法新社报道，欧洲国家对华关系方面，中国日益增大的贸易顺差和俄乌战争是主要关切。 &lt;/p&gt;&lt;/div&gt;&lt;/div&gt;</content>
-    <source>
-      <title>联合早报 中港台即时</title>
-      <link rel="self" href="https://plink.anyfeeder.com/zaobao/realtime/china"/>
-      <link rel="alternate" href="https://www.zaobao.com/realtime/china"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:7d74a9a9-9969-5c8a-be35-d2063c4c1504</id>
-    <title>美國防授權法案闖關失敗　1.15兆美元軍事計畫受阻</title>
-    <updated>2026-12-10T22:55:27.000Z</updated>
-    <author>
-      <name>中央社即時新聞 國際焦點</name>
-    </author>
-    <published>2026-12-10T22:55:27.000Z</published>
-    <link rel="alternate" href="https://www.cna.com.tw/news/aopl/202612110018.aspx"/>
-    <category term="墙外中文"/>
-    <content type="html">（中央社華盛頓10日綜合外電報導）美國聯邦眾議院今天否決一項總額達1.15兆美元的大規模軍事政策法案。民主黨議員要求對總統川普的伊朗戰爭設下限制，加上部分共和黨議員倒戈加入反對行列，導致法案在關鍵程序性表決中遭到否決。</content>
-    <source>
-      <title>中央社即時新聞 國際焦點</title>
-      <link rel="self" href="https://feeds.feedburner.com/rsscna/intworld"/>
-      <link rel="alternate" href="https://www.cna.com.tw/list/aopl.aspx"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:2594779b-ac14-5beb-b014-77090ea34795</id>
-    <title>黃仁勳婚外情疑涉共諜案　美議員批反情報工作重大失敗</title>
-    <updated>2026-12-10T22:54:25.000Z</updated>
-    <author>
-      <name>中央社即時新聞 國際焦點</name>
-    </author>
-    <published>2026-12-10T22:54:25.000Z</published>
-    <link rel="alternate" href="https://www.cna.com.tw/news/aopl/202612110017.aspx"/>
-    <category term="墙外中文"/>
-    <content type="html">（中央社華盛頓10日綜合外電報導）美國聯邦眾議院情報委員會民主黨首席議員海姆斯今天表示，輝達（Nvidia）執行長黃仁勳與一名疑似與中國情報機關有關聯的女子有婚外情，是反情報工作的重大失敗。</content>
-    <source>
-      <title>中央社即時新聞 國際焦點</title>
-      <link rel="self" href="https://feeds.feedburner.com/rsscna/intworld"/>
-      <link rel="alternate" href="https://www.cna.com.tw/list/aopl.aspx"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:c11c43a4-ed31-5dd1-b41e-508dbf2e5ef1</id>
-    <title>普丁年度記者會甫結束　澤倫斯基控俄軍彈襲烏克蘭</title>
-    <updated>2026-12-10T22:28:23.000Z</updated>
-    <author>
-      <name>中央社即時新聞 國際焦點</name>
-    </author>
-    <published>2026-12-10T22:28:23.000Z</published>
-    <link rel="alternate" href="https://www.cna.com.tw/news/aopl/202612110016.aspx"/>
-    <category term="墙外中文"/>
-    <content type="html">（中央社基輔10日綜合外電報導）烏克蘭總統澤倫斯基今天表示，在俄羅斯總統普丁（Vladimir Putin）的年度記者會結束數小時後，俄軍以16枚彈道飛彈攻擊烏國首都基輔與第聶伯羅市，並襲擊烏克蘭其他城市。</content>
-    <source>
-      <title>中央社即時新聞 國際焦點</title>
-      <link rel="self" href="https://feeds.feedburner.com/rsscna/intworld"/>
-      <link rel="alternate" href="https://www.cna.com.tw/list/aopl.aspx"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:77aa8988-e7fb-5251-96b8-4dc3fdc2dcab</id>
-    <title>前參謀總長艾森科特任以色列總理　尼坦雅胡時代終結</title>
-    <updated>2026-12-10T21:24:17.000Z</updated>
-    <author>
-      <name>中央社即時新聞 國際焦點</name>
-    </author>
-    <published>2026-12-10T21:24:17.000Z</published>
-    <link rel="alternate" href="https://www.cna.com.tw/news/aopl/202612110014.aspx"/>
-    <category term="墙外中文"/>
-    <content type="html">（中央社耶路撒冷10日綜合外電報導）以色列前參謀總長艾森科特今天在國會信任投票中勝出，取代尼坦雅胡出任總理，終結這位政壇老將的掌權局面；但他所領導的少數政府基礎脆弱，在國內外都面臨艱鉅挑戰。</content>
-    <source>
-      <title>中央社即時新聞 國際焦點</title>
-      <link rel="self" href="https://feeds.feedburner.com/rsscna/intworld"/>
-      <link rel="alternate" href="https://www.cna.com.tw/list/aopl.aspx"/>
-    </source>
-  </entry>
-  <entry>
     <id>urn:uuid:5db99e5e-bae7-583d-b02b-d07013cdc914</id>
     <title>纪念国际人权日 美国众议院举办人权展会</title>
     <updated>2026-12-10T21:06:05.000Z</updated>
@@ -199,91 +1119,6 @@
       <title>美国之音中文 新闻</title>
       <link rel="self" href="https://www.voachinese.com/rss/?count=50&amp;zoneid=1739"/>
       <link rel="alternate" href="https://www.voachinese.com/z/1739"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:611c1279-236a-5f04-8348-67c777bf3e4c</id>
-    <title>韩咏红：黄仁勋的麻烦越滚越大</title>
-    <updated>2026-12-10T21:00:00.000Z</updated>
-    <author>
-      <name>韩咏红</name>
-    </author>
-    <published>2026-12-10T21:00:00.000Z</published>
-    <link rel="alternate" href="https://www.zaobao.com.sg/news/china/story20261211-10137224"/>
-    <category term="墙外中文"/>
-    <content type="html">&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/3cca3d8c8e74d032764627d0c6d8ac1dd3c205d7b0285048792f294d2678d28b.webp" /&gt;&lt;figcaption&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;div&gt;&lt;div&gt;&lt;p&gt;英伟达晶片（中国称“芯片”）涉嫌被违法转运往中国的悬案越滚越大，同时英伟达首席执行官黄仁勋的麻烦持续加剧。&lt;/p&gt;&lt;p&gt;美国司法部当地时间星期二（12月8日）公布追加起诉书，指控52岁的中国籍商人邵树伟，通过总部设在新加坡的云计算服务公司超速国际（Megaspeed），将总值25亿美元（约32亿新元）、装有英伟达高端晶片的服务器转运至中国，违反美国出口管制法律。&lt;/p&gt;&lt;p&gt;邵树伟是同案增列的第四名被告，也是第一个被起诉的中国籍人员。爬梳相关资料，可见这起涉及25亿美元晶片的大案早在今年3月就曝光，只不过当时还没有牵扯到黄仁勋婚外情与间谍疑云这些吸睛元素，没引起现在这般街谈巷议。&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;</content>
-    <source>
-      <title>联合早报 中港台即时</title>
-      <link rel="self" href="https://plink.anyfeeder.com/zaobao/realtime/china"/>
-      <link rel="alternate" href="https://www.zaobao.com/realtime/china"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:f26c164a-3b20-5a23-8fd2-603135bfdc6c</id>
-    <title>中國廚師紐約遇害　川普下令尋求未成年暴行以成人身分起訴</title>
-    <updated>2026-12-10T20:50:13.000Z</updated>
-    <author>
-      <name>中央社即時新聞 國際焦點</name>
-    </author>
-    <published>2026-12-10T20:50:13.000Z</published>
-    <link rel="alternate" href="https://www.cna.com.tw/news/aopl/202612110012.aspx"/>
-    <category term="墙外中文"/>
-    <content type="html">（中央社記者侯姿瑩華盛頓10日專電）中國移民廚師梁傑財日前在紐約地鐵遭青少年攻擊後不治身亡。美國總統川普今天簽署一項行政命令，目的在於和各州州長及州議員合作打擊暴力犯罪，推動多項立法改革，包括將犯下嚴重暴力罪行的未成年以成年人身分起訴。</content>
-    <source>
-      <title>中央社即時新聞 國際焦點</title>
-      <link rel="self" href="https://feeds.feedburner.com/rsscna/intworld"/>
-      <link rel="alternate" href="https://www.cna.com.tw/list/aopl.aspx"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:6ef16dde-a202-57e6-87b1-0b6c92a52793</id>
-    <title>以色列國會通過艾森科特內閣</title>
-    <updated>2026-12-10T20:35:10.000Z</updated>
-    <author>
-      <name>中央社即時新聞 國際焦點</name>
-    </author>
-    <published>2026-12-10T20:35:10.000Z</published>
-    <link rel="alternate" href="https://www.cna.com.tw/news/aopl/202612110011.aspx"/>
-    <category term="墙外中文"/>
-    <content type="html">（中央社耶路撒冷10日綜合外電報導）以色列國會今天表決通過前將領艾森科特（Gadi Eisenkot）領導的政府，他將接替長期執政的尼坦雅胡（Benjamin Netanyahu），出任以色列下一任總理。</content>
-    <source>
-      <title>中央社即時新聞 國際焦點</title>
-      <link rel="self" href="https://feeds.feedburner.com/rsscna/intworld"/>
-      <link rel="alternate" href="https://www.cna.com.tw/list/aopl.aspx"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:4715389e-77cc-5ab2-afe8-fc8a5f39239b</id>
-    <title>黃仁勳再赴美國會　擬就出軌坦承判斷失當、提計畫防堵中國獲晶片</title>
-    <updated>2026-12-10T19:50:07.000Z</updated>
-    <author>
-      <name>中央社即時新聞 國際焦點</name>
-    </author>
-    <published>2026-12-10T19:50:07.000Z</published>
-    <link rel="alternate" href="https://www.cna.com.tw/news/aopl/202612110010.aspx"/>
-    <category term="墙外中文"/>
-    <content type="html">（中央社華盛頓10日綜合外電報導）輝達執行長黃仁勳今天出席聯邦眾議院情報委員會閉門聽證會，根據預先備妥的證詞，黃仁勳計劃向國會議員表示，他與一名中國女商人發生婚外情，在安全問題上判斷失當。</content>
-    <source>
-      <title>中央社即時新聞 國際焦點</title>
-      <link rel="self" href="https://feeds.feedburner.com/rsscna/intworld"/>
-      <link rel="alternate" href="https://www.cna.com.tw/list/aopl.aspx"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:ab18a2bc-95ec-571f-bc24-f674bca34f25</id>
-    <title>IMF：伊朗經濟受戰爭重創　海運石油出口歸零</title>
-    <updated>2026-12-10T19:39:05.000Z</updated>
-    <author>
-      <name>中央社即時新聞 國際焦點</name>
-    </author>
-    <published>2026-12-10T19:39:05.000Z</published>
-    <link rel="alternate" href="https://www.cna.com.tw/news/aopl/202612110009.aspx"/>
-    <category term="墙外中文"/>
-    <content type="html">（中央社華盛頓10日綜合外電報導）國際貨幣基金（IMF）今天表示，美國與以色列對伊朗發動的戰爭，已對伊朗經濟造成「沉重打擊」。在美國海軍封鎖下，伊朗目前已無石油經海運出口。</content>
-    <source>
-      <title>中央社即時新聞 國際焦點</title>
-      <link rel="self" href="https://feeds.feedburner.com/rsscna/intworld"/>
-      <link rel="alternate" href="https://www.cna.com.tw/list/aopl.aspx"/>
     </source>
   </entry>
   <entry>
@@ -304,23 +1139,6 @@
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:a4689ac0-6756-5cd5-845d-670e9f8be66c</id>
-    <title>10天3次尖銳質詢　黃仁勳再赴眾院閉門聽證會</title>
-    <updated>2026-12-10T18:58:02.000Z</updated>
-    <author>
-      <name>中央社即時新聞 國際焦點</name>
-    </author>
-    <published>2026-12-10T18:58:02.000Z</published>
-    <link rel="alternate" href="https://www.cna.com.tw/news/aopl/202612110008.aspx"/>
-    <category term="墙外中文"/>
-    <content type="html">（中央社記者廖漢原華盛頓10日專電）輝達執行長黃仁勳今天出席聯邦眾議院情報委員會閉門聽證會，這是他在10天內，第3度前往國會說明輝達晶片流向、國安疑慮與內部管控等問題，兩黨議員將繼續提出尖銳質問。</content>
-    <source>
-      <title>中央社即時新聞 國際焦點</title>
-      <link rel="self" href="https://feeds.feedburner.com/rsscna/intworld"/>
-      <link rel="alternate" href="https://www.cna.com.tw/list/aopl.aspx"/>
-    </source>
-  </entry>
-  <entry>
     <id>urn:uuid:329d8134-64d2-5dbe-8ea3-4b5055c6c9fb</id>
     <title>中央司令部：美国的海上封锁切断了伊朗350亿美元的石油收入</title>
     <updated>2026-12-10T18:52:05.000Z</updated>
@@ -338,54 +1156,37 @@
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:d2a6b836-aabb-5be1-8cb3-9cede796e108</id>
-    <title>對聯準會升息表失望　川普仍挺華許稱不願與理事會衝突</title>
-    <updated>2026-12-10T18:36:00.000Z</updated>
+    <id>urn:uuid:926f9539-41ab-5b2d-9df0-acdf86524e96</id>
+    <title>美国联邦执法部门搜查神韵艺术团纽约总部</title>
+    <updated>2026-12-10T18:13:16.000Z</updated>
     <author>
-      <name>中央社即時新聞 國際焦點</name>
+      <name>MICHAEL ROTHFELD,NICOLE HONG,LUIS FERRÉ-SADURNÍ,WILLIAM K. RASHBAUM,HAMED ALEAZIZ</name>
     </author>
-    <published>2026-12-10T18:36:00.000Z</published>
-    <link rel="alternate" href="https://www.cna.com.tw/news/aopl/202612110007.aspx"/>
+    <published>2026-12-10T18:13:16.000Z</published>
+    <link rel="alternate" href="https://cn.nytimes.com/usa/20261211/shen-yun-investigation-federal-raid/?utm_source=RSS"/>
     <category term="墙外中文"/>
-    <content type="html">（中央社華盛頓10日綜合外電報導）美國總統川普今天批評聯準會（Fed）升息，直言「失望」，但同時為他親自任命的聯準會主席華許緩頰，稱華許「不想跟理事會正面衝突」。</content>
+    <content type="html">这是针对该团体持续数年的刑事调查的一次重大升级。知情人士表示，国土安全部特工搜查了神韵位于纽约州的总部园区龙泉寺。当局还搜查了多名法轮功相关人士的住所。&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/8e537d2923f6b38d90bd72a9946975fd3cb02abde7cb84a6e08c0d2143391565.jpg" alt="著名舞蹈团体神韵艺术团位于纽约州北部的总部遭到联邦当局搜查。 Julie Jacobson/Associated Press" /&gt;&lt;/p&gt;                    &lt;p&gt;Julie Jacobson/Associated Press&lt;/p&gt;                    &lt;p&gt;著名舞蹈团体神韵艺术团位于纽约州北部的总部遭到联邦当局搜查。&lt;/p&gt;</content>
     <source>
-      <title>中央社即時新聞 國際焦點</title>
-      <link rel="self" href="https://feeds.feedburner.com/rsscna/intworld"/>
-      <link rel="alternate" href="https://www.cna.com.tw/list/aopl.aspx"/>
+      <title>纽约时报中文网 国际纵览</title>
+      <link rel="self" href="http://cn.nytimes.com/rss.html"/>
+      <link rel="alternate" href="https://cn.nytimes.com"/>
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:af7592be-a111-54f4-8ade-79a9e0a814bf</id>
-    <title>中國移民廚師紐約遇害　川普稱曾與習近平談及此案</title>
-    <updated>2026-12-10T18:31:58.000Z</updated>
+    <id>urn:uuid:278358e0-839d-5001-9a49-869bb61fdcd2</id>
+    <title>在美铁列车上偶遇拜登</title>
+    <updated>2026-12-10T18:11:25.000Z</updated>
     <author>
-      <name>中央社即時新聞 國際焦點</name>
+      <name>SHAWN McCREESH</name>
     </author>
-    <published>2026-12-10T18:31:58.000Z</published>
-    <link rel="alternate" href="https://www.cna.com.tw/news/aopl/202612110006.aspx"/>
+    <published>2026-12-10T18:11:25.000Z</published>
+    <link rel="alternate" href="https://cn.nytimes.com/usa/20261211/biden-amtrak-train/?utm_source=RSS"/>
     <category term="墙外中文"/>
-    <content type="html">（中央社華盛頓10日綜合外電報導）42歲中國移民廚師梁傑財（Liang Jiecai）日前在紐約地鐵遭青少年攻擊後不治，美國總統川普（Donald Trump）今天表示，他曾與中國國家主席習近平談到這樁案件。</content>
+    <content type="html">在一列开往华盛顿的美铁列车上，时报一名驻白宫记者与前总统拜登偶遇。他们聊到特朗普、哈里斯，以及民主党的未来，但这次偶然而随性的谈话很快被特勤局特工打断。&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/60bb801c66d13eeeec71f0653f114f3919d6c877687519010abc5601b163fe4e.jpg" alt="周四，美铁列车上的乔·拜登。 Shawn McCreesh/The New York Times" /&gt;&lt;/p&gt;                    &lt;p&gt;Shawn McCreesh/The New York Times&lt;/p&gt;                    &lt;p&gt;周四，美铁列车上的乔·拜登。&lt;/p&gt;</content>
     <source>
-      <title>中央社即時新聞 國際焦點</title>
-      <link rel="self" href="https://feeds.feedburner.com/rsscna/intworld"/>
-      <link rel="alternate" href="https://www.cna.com.tw/list/aopl.aspx"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:28aed6fa-612c-5b18-b05f-e7d82f4f8bdc</id>
-    <title>澤倫斯基示警：俄擬在飛地加里寧格勒部署逾4萬兵力</title>
-    <updated>2026-12-10T17:27:53.000Z</updated>
-    <author>
-      <name>中央社即時新聞 國際焦點</name>
-    </author>
-    <published>2026-12-10T17:27:53.000Z</published>
-    <link rel="alternate" href="https://www.cna.com.tw/news/aopl/202612110004.aspx"/>
-    <category term="墙外中文"/>
-    <content type="html">（中央社基輔10日綜合外電報導）烏克蘭總統澤倫斯基今天引述烏國情報指出，俄羅斯計劃在加里寧格勒部署超過4萬名兵力。這塊夾在北約成員國之間與波羅的海沿岸的飛地，周邊局勢正日益緊張。</content>
-    <source>
-      <title>中央社即時新聞 國際焦點</title>
-      <link rel="self" href="https://feeds.feedburner.com/rsscna/intworld"/>
-      <link rel="alternate" href="https://www.cna.com.tw/list/aopl.aspx"/>
+      <title>纽约时报中文网 国际纵览</title>
+      <link rel="self" href="http://cn.nytimes.com/rss.html"/>
+      <link rel="alternate" href="https://cn.nytimes.com"/>
     </source>
   </entry>
   <entry>
@@ -423,37 +1224,54 @@
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:efdc6953-dd40-5389-be15-895c21e659f1</id>
-    <title>阿莫戴獲選2026風雲人物　時代雜誌：開創新型態智慧</title>
-    <updated>2026-12-10T15:57:41.000Z</updated>
+    <id>urn:uuid:2df798d5-413f-51ed-b446-e4803e4007e6</id>
+    <title>走進賽夏族心靈宇宙──在paSta'ay十年大祭與矮靈的約定</title>
+    <updated>2026-12-10T16:00:00.000Z</updated>
     <author>
-      <name>中央社即時新聞 國際焦點</name>
+      <name>報導者</name>
     </author>
-    <published>2026-12-10T15:57:41.000Z</published>
-    <link rel="alternate" href="https://www.cna.com.tw/news/aopl/202612100366.aspx"/>
+    <published>2026-12-10T16:00:00.000Z</published>
+    <link rel="alternate" href="https://www.twreporter.org/a/2026-back-to-the-ritual-site-with-songs-of-pastaay-2"/>
     <category term="墙外中文"/>
-    <content type="html">（中央社紐約10日綜合外電報導）美國「時代雜誌」（TIME）今天稍早公布2026年年度風雲人物為AI公司Anthropic執行長阿莫戴，並形容他開創新型態智慧，且其決策將形塑未來AI使用方式及安全防護措施。</content>
+    <content type="html">記者隨著《矮人祭之歌》數位修復版放映，走進位於新竹縣五峰鄉原拍攝地的賽夏矮靈祭場。恰逢十年大祭，我們從祭典的準備期、河邊會議、練歌現場、祭場，最後隨著族人抵達溪邊完成河邊送靈儀式，感受到矮人與賽夏人的約定，百年來根深蒂固。</content>
     <source>
-      <title>中央社即時新聞 國際焦點</title>
-      <link rel="self" href="https://feeds.feedburner.com/rsscna/intworld"/>
-      <link rel="alternate" href="https://www.cna.com.tw/list/aopl.aspx"/>
+      <title>報導者</title>
+      <link rel="self" href="https://www.twreporter.org/a/rss2.xml"/>
+      <link rel="alternate" href="https://www.twreporter.org/"/>
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:3552a292-8556-56d6-8db1-432ff58e95df</id>
-    <title>川習下週再度會晤　川普：將延長美中貿易休戰</title>
-    <updated>2026-12-10T15:49:38.000Z</updated>
+    <id>urn:uuid:ca83b8e6-fc71-5086-b6b9-270a2e13e463</id>
+    <title>【投書】「我們不想只是僥倖活下來」：東京馬喰町站事件後，夾縫中的在日中國女性行動者們</title>
+    <updated>2026-12-10T16:00:00.000Z</updated>
     <author>
-      <name>中央社即時新聞 國際焦點</name>
+      <name>報導者</name>
     </author>
-    <published>2026-12-10T15:49:38.000Z</published>
-    <link rel="alternate" href="https://www.cna.com.tw/news/aopl/202612100365.aspx"/>
+    <published>2026-12-10T16:00:00.000Z</published>
+    <link rel="alternate" href="https://www.twreporter.org/a/opinion-chinese-female-activists-in-japan-speak-out-after-tokyo-bakurocho-station-tragedy"/>
     <category term="墙外中文"/>
-    <content type="html">（中央社記者侯姿瑩華盛頓10日專電）美中領導人預計下週再度會晤，美國總統川普今天表示，將延長美中預計明年1月到期的貿易休戰協議，他還聲稱，中國將向美國採購更多黃豆等商品。</content>
+    <content type="html">在外界用標籤區分她們的時刻，這群身處夾縫的女性選擇持續行動與社會對話，觸及更多邊緣的群體，並試著改變處境。如同新宿車站前的女孩們手上舉著的標語：「不是『剛好沒被盯上』，也不是『僥倖活下來』，我想活在『不會被殺害是理所當然』的社會裡 」。</content>
     <source>
-      <title>中央社即時新聞 國際焦點</title>
-      <link rel="self" href="https://feeds.feedburner.com/rsscna/intworld"/>
-      <link rel="alternate" href="https://www.cna.com.tw/list/aopl.aspx"/>
+      <title>報導者</title>
+      <link rel="self" href="https://www.twreporter.org/a/rss2.xml"/>
+      <link rel="alternate" href="https://www.twreporter.org/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:e974dc02-8ee6-54a9-afcf-9af469b6426b</id>
+    <title>40年後重返記錄現場──隨《矮人祭之歌》唱進賽夏文化</title>
+    <updated>2026-12-10T16:00:00.000Z</updated>
+    <author>
+      <name>報導者</name>
+    </author>
+    <published>2026-12-10T16:00:00.000Z</published>
+    <link rel="alternate" href="https://www.twreporter.org/a/2026-back-to-the-ritual-site-with-songs-of-pastaay-1"/>
+    <category term="墙外中文"/>
+    <content type="html">今年適逢賽夏族矮靈祭十年大祭，影視聽中心帶著數位修復版的《矮人祭之歌》，回到當年拍攝地放映。40年後，群山環繞的祭場依然是北賽夏群的集會中心，看完紀錄片的耆老也激動地說：「40年後，我們還是唱一樣的歌、跳一樣的舞。」</content>
+    <source>
+      <title>報導者</title>
+      <link rel="self" href="https://www.twreporter.org/a/rss2.xml"/>
+      <link rel="alternate" href="https://www.twreporter.org/"/>
     </source>
   </entry>
   <entry>
@@ -474,23 +1292,6 @@
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:e6ef8c1a-1a84-59aa-8061-fd46907b5f90</id>
-    <title>新加坡樟宜機場遭駭　170萬旅客護照資料外洩</title>
-    <updated>2026-12-10T15:06:31.000Z</updated>
-    <author>
-      <name>中央社即時新聞 國際焦點</name>
-    </author>
-    <published>2026-12-10T15:06:31.000Z</published>
-    <link rel="alternate" href="https://www.cna.com.tw/news/aopl/202612100362.aspx"/>
-    <category term="墙外中文"/>
-    <content type="html">（中央社記者吳昇鴻新加坡10日專電）新加坡樟宜機場集團今天表示，一個雲端平台承載支援系統的運算環境遭未經授權存取，約170萬名旅客的護照資料遭竊。新加坡民航局強調，機場關鍵系統及航班未受影響，已指示航空業提高警惕，加強系統監控與防護。</content>
-    <source>
-      <title>中央社即時新聞 國際焦點</title>
-      <link rel="self" href="https://feeds.feedburner.com/rsscna/intworld"/>
-      <link rel="alternate" href="https://www.cna.com.tw/list/aopl.aspx"/>
-    </source>
-  </entry>
-  <entry>
     <id>urn:uuid:3eaf2537-fc06-51e8-8a68-d8164b759b56</id>
     <title>中國「鐵飯碗」背後：BBC調查央國企招聘陷阱的幕後操盤人</title>
     <updated>2026-12-10T15:02:01.000Z</updated>
@@ -505,93 +1306,6 @@
       <title>BBC中文</title>
       <link rel="self" href="https://feeds.bbci.co.uk/zhongwen/trad/rss.xml"/>
       <link rel="alternate" href="https://www.bbc.com/zhongwen/trad"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:d6ec0c2b-fc9f-5687-8323-42a7388d5f67</id>
-    <title>“习特四会”登场前 特朗普称美中将延长贸易休战</title>
-    <updated>2026-12-10T15:01:04.000Z</updated>
-    <author>
-      <name>联合早报</name>
-    </author>
-    <published>2026-12-10T15:01:04.000Z</published>
-    <link rel="alternate" href="https://www.zaobao.com.sg/news/china/story20261210-10137101"/>
-    <category term="墙外中文"/>
-    <content type="html">&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/bea0e6cfe29033e55b0566feb26f5f8f510b32eee7f800055b3838e23b1526f4.png" /&gt;&lt;figcaption&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;div&gt;&lt;div&gt;&lt;p&gt;中美元首迈阿密会晤（“习特四会”）下周登场前，美国总统特朗普星期四（12月10日）说，美国将延长与中国的贸易休战。&lt;/p&gt;&lt;p&gt;特朗普与中国国家主席习近平将在美国佛罗里达州举行的二十国集团（G20）峰会上，进行今年的第四次元首会晤，预计将讨论延长明年1月10日到期的贸易休战协议。&lt;/p&gt;&lt;p&gt;据路透社报道，当被问及休战协议时，特朗普星期四回应说：“我们会延长的，是的。”&lt;/p&gt;&lt;p&gt;全球两大经济体之间的摩擦一直在加剧，因美国限制出口由英伟达及其他供应商制造的先进人工智能（AI）晶片，并指中国工业产能出现过剩。&lt;/p&gt;&lt;p&gt;特朗普本月早些时候提议的关税上调仍在贸易休战范围之内，但美国保留了进一步加征的余地。这不仅为迈阿密会晤提高筹码，也增加了中国明年经济表现面临的风险。&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;</content>
-    <source>
-      <title>联合早报 中港台即时</title>
-      <link rel="self" href="https://plink.anyfeeder.com/zaobao/realtime/china"/>
-      <link rel="alternate" href="https://www.zaobao.com/realtime/china"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:a3eb4813-def8-5a4e-9f68-65f5374fcf22</id>
-    <title>美國初次申領失業就濟人數增至19.3萬人</title>
-    <updated>2026-12-10T14:09:17.000Z</updated>
-    <author>
-      <name>中央社即時新聞 國際焦點</name>
-    </author>
-    <published>2026-12-10T14:09:17.000Z</published>
-    <link rel="alternate" href="https://www.cna.com.tw/news/aopl/202612100357.aspx"/>
-    <category term="墙外中文"/>
-    <content type="html">（中央社華盛頓10日綜合外電報導）美國上週申領失業救濟金人數增加，但裁員情況仍不普遍，大多數美國勞工的工作仍有保障。</content>
-    <source>
-      <title>中央社即時新聞 國際焦點</title>
-      <link rel="self" href="https://feeds.feedburner.com/rsscna/intworld"/>
-      <link rel="alternate" href="https://www.cna.com.tw/list/aopl.aspx"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:94e652a5-e957-5967-aaf1-b032be286f0c</id>
-    <title>時代雜誌2026風雲人物　Anthropic執行長阿莫戴獲選</title>
-    <updated>2026-12-10T14:09:15.000Z</updated>
-    <author>
-      <name>中央社即時新聞 國際焦點</name>
-    </author>
-    <published>2026-12-10T14:09:15.000Z</published>
-    <link rel="alternate" href="https://www.cna.com.tw/news/aopl/202612100356.aspx"/>
-    <category term="墙外中文"/>
-    <content type="html">（中央社紐約10日綜合外電報導）美國「時代雜誌」（TIME）今天公布2026年年度風雲人物，由人工智慧（AI）公司Anthropic執行長阿莫戴（Dario Amodei）獲得殊榮。</content>
-    <source>
-      <title>中央社即時新聞 國際焦點</title>
-      <link rel="self" href="https://feeds.feedburner.com/rsscna/intworld"/>
-      <link rel="alternate" href="https://www.cna.com.tw/list/aopl.aspx"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:fe14353d-3908-5de7-9faa-f857f10bd37f</id>
-    <title>美國11月CPI年增3.7%、月減0.1%　均符合市場預期</title>
-    <updated>2026-12-10T14:01:09.000Z</updated>
-    <author>
-      <name>中央社即時新聞 國際焦點</name>
-    </author>
-    <published>2026-12-10T14:01:09.000Z</published>
-    <link rel="alternate" href="https://www.cna.com.tw/news/aopl/202612100353.aspx"/>
-    <category term="墙外中文"/>
-    <content type="html">（中央社華盛頓10日綜合外電報導）美國政府今天公布的數據顯示，11月消費者物價指數（CPI）年比攀升3.7%、月減0.1%，均符合市場預期，能源成本下滑稍微減輕持續存在的通膨壓力。</content>
-    <source>
-      <title>中央社即時新聞 國際焦點</title>
-      <link rel="self" href="https://feeds.feedburner.com/rsscna/intworld"/>
-      <link rel="alternate" href="https://www.cna.com.tw/list/aopl.aspx"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:e99e39f4-4323-5c2d-b1f9-180abc07780a</id>
-    <title>G20前夕美众院通过法案拟禁中国汽车至2042年</title>
-    <updated>2026-12-10T13:20:44.000Z</updated>
-    <author>
-      <name>缪宗翰</name>
-    </author>
-    <published>2026-12-10T13:20:44.000Z</published>
-    <link rel="alternate" href="https://www.zaobao.com.sg/news/china/story20261210-10136154"/>
-    <category term="墙外中文"/>
-    <content type="html">&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/f24870e78107e222e109dcf7e139032867d10a87afd5cb82fcaae1690318f5b0.webp" /&gt;&lt;figcaption&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;div&gt;&lt;div&gt;&lt;p&gt;二十国集团（G20）迈阿密峰会前夕，美国众议院通过法案，拟至少禁止进口、销售或生产中国汽车至2042年。受访学者认为，此举反映美国跨党派对华强硬议程正走向制度化，而法案在G20峰会前夕通过，也将增加中美经贸科技议题的谈判压力。&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.zaobao.com.sg/news/china/story20261210-10133614?ref=article-inline" target="_blank"&gt;美国将于12月14日至15日在迈阿密举行G20峰会，中美元首预计将进行年内第四次会晤&lt;/a&gt;。但在峰会前夕，美国众议院星期三（12月9日）以口头表决方式通过上述&lt;a href="https://www.zaobao.com.sg/news/china/story20261210-10132035?ref=article-inline" target="_blank"&gt;法案&lt;/a&gt;。法案获得跨党派支持，但能否于本届国会休会前在参议院通过仍不确定。 &lt;/p&gt;&lt;p&gt;拜登政府去年初实施的规定，已实际上阻止多数中国车企在美国销售或生产乘用车，理由是联网汽车可能传送驾驶者敏感数据。&lt;/p&gt;&lt;p&gt;此次众议院通过的法案，拟禁止中国汽车进口、销售和生产至少15年，并限制相关车联网软硬件进入美国；美国商务部可基于国家安全理由延长禁令。&lt;/p&gt;&lt;p&gt;对此，中国外交部发言人毛宁星期四（12月10日）回应说，保护主义措施损害美国消费者利益，将经贸问题政治化、泛安全化无助于美国产业发展，只会破坏全球产供链稳定。&lt;/p&gt;
-    
-  &lt;p&gt;据彭博社和路透社报道，这项法案在美国也引发争议。支持者称，中国车企可能扩大美国市场份额，冲击当地产业和就业，并带来安全风险；批评者则认为，法案将挡住价格较低、技术先进的中国电动车，减少消费者选择。&lt;/p&gt;&lt;p&gt;中国人民大学国际事务研究所所长王义桅接受《联合早报》采访时分析，美国对华共识集中在竞争、去风险和技术设防，并非全面脱钩；参议院阻力、车企和科技企业的成本考量仍构成制衡。&lt;/p&gt;&lt;p&gt;他认为：“这不是鹰派完全压倒一切，而是安全化叙事下的跨党派利益联盟。”&lt;/p&gt;&lt;p&gt;台湾政治大学外交学系教授黄奎博受访时则推断，部分下个月即将离任的对华鹰派议员可能希望借此留下政治纪录、累积政治资本；“但这对国际自由贸易规则又是一次严重的打击”。&lt;/p&gt;&lt;p&gt;黄奎博说，禁令期限拉长，将中国汽车业面对的风险从短期推向中长期，相关问题可能成为中美元首会谈议题。若法案在参众两院都通过，特朗普仍可否决，但他届时是否有足够政治资本挑战国会共同通过的法案，尚难判断。&lt;/p&gt;&lt;p&gt;另外，&lt;a href="https://www.zaobao.com.sg/news/china/story20261210-10131835?ref=article-inline" target="_blank"&gt;美国国会还拟借2027财年《国防授权法案》，收紧中国获取先进人工智能（AI）晶片和半导体设备的渠道&lt;/a&gt;，分别涉及限制英伟达Blackwell等先进AI晶片对华出口至少18个月、要求出口晶片具备追踪机制等，以及扩大半导体制造设备管制，并推动荷兰、日本等盟友同步限制对华出口。相关条款仍待国会审议，尚未生效。 &lt;/p&gt;&lt;p&gt;王义桅认为，汽车与晶片措施显示美国正把对华产业竞争制度化，也把压力延伸至全球供应链和规则制定。&lt;/p&gt;&lt;p&gt;他判断，美国国会在G20前通过法案，是抢先设定谈判议程；但峰会不是必然会走向对抗，中美仍有避免关系失控、在全球议题上有限协调的需要。“峰会维持高层沟通的护栏，但双边结构性摩擦继续外溢。”&lt;/p&gt;&lt;p&gt;台湾中兴大学国际政治研究所教授谭伟恩受访时则提醒，荷兰官方已明确拒绝美国关于收紧对华晶片管制的意见。“这显示当美国试图将国内的对华安全共识，透过‘次级制裁’或‘长臂管辖’强加于全球供应链时，在G20这样的多边场合中，欧洲与日韩等科技盟友与美国之间的利益摩擦会浮上台面。”&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;</content>
-    <source>
-      <title>联合早报 中港台即时</title>
-      <link rel="self" href="https://plink.anyfeeder.com/zaobao/realtime/china"/>
-      <link rel="alternate" href="https://www.zaobao.com/realtime/china"/>
     </source>
   </entry>
   <entry>
@@ -612,110 +1326,6 @@
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:20f5fb35-214b-5472-a15f-d74845b94769</id>
-    <title>张忠谋不认同“矽盾”论 怀疑北京高层也不这么看</title>
-    <updated>2026-12-10T13:02:38.000Z</updated>
-    <author>
-      <name>吕爱丽</name>
-    </author>
-    <published>2026-12-10T13:02:38.000Z</published>
-    <link rel="alternate" href="https://www.zaobao.com.sg/news/china/story20261210-10136068"/>
-    <category term="墙外中文"/>
-    <content type="html">&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/8116d12421f821e3c31bdcfd0d7b60c2171865542e550e8b1cd9843ef317c22b.webp" /&gt;&lt;figcaption&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;div&gt;&lt;div&gt;&lt;p&gt;全球晶圆代工巨头台积电被不少人视为保护台湾免受中国大陆侵犯的“矽盾”，&lt;a href="https://www.zaobao.com.sg/news/china/story20261210-10132584?ref=article-inline" target="_blank"&gt;但台积电创办人张忠谋不这么认为&lt;/a&gt;，甚至怀疑中国大陆高层是否也有这样的想法。 &lt;/p&gt;&lt;p&gt;张忠谋在《哈佛商业评论》（Harvard Business Review）播客节目HBR IdeaCast星期二（12月8日）播出的专访中，提出上述看法。&lt;/p&gt;&lt;p&gt;主持人提到，不少美国人将台积电视为台湾的一颗明珠，认为这个宝贵资产能保护台湾免受中国大陆入侵。张忠谋回应说，台湾也有很多人抱持相同看法，但“我不这么认为，我也怀疑中国大陆高层是否这么想”。&lt;/p&gt;&lt;p&gt;民进党立法院党团干事长庄瑞雄星期四（10日）回应台媒询问时说，他理解张忠谋的意思是，台湾不能将自身安全完全寄托在单一企业身上。台积电虽是台湾在国际战略上的重要筹码，但仅凭台积电并不足以保障台湾安全。&lt;/p&gt;&lt;p&gt;科技记者艾迪森（Craig Addison）于2000年提出“矽盾”（Silicon Shield）概念，认为台湾在全球科技供应链中占据关键地位，中国大陆一旦对台动武，将严重冲击全球科技业，从而对北京形成威慑，也促使美国等国家基于自身经济利益维护台海稳定。英国《经济学人》2023年提出类似论述，但指出随着中美科技竞争加剧及台积电扩大海外布局，这面“矽盾”的一部分正逐渐移往海外。&lt;/p&gt;&lt;p&gt;台积电于2020年5月、美国总统特朗普首个任期内，宣布斥资120亿美元（约155亿新元）在美国亚利桑那州兴建先进制程晶圆厂，迄今承诺在美投资总额已达2650亿美元。&lt;/p&gt;&lt;p&gt;对于台积电将更多产能转至海外，张忠谋认为，从某种程度上说，这对台湾也是件好事，因为台湾正面临电力短缺等问题。不过，他强调，台积电的核心业务仍留在台湾。&lt;/p&gt;&lt;p&gt;针对张忠谋有关台湾缺电的说法，&lt;a href="https://www.zaobao.com.sg/news/china/story20261210-10134305?ref=article-inline" target="_blank"&gt;台湾经济部回应称&lt;/a&gt;，台积电每两个月与相关政府部门开会，定期更新投资需求。台积电在台设厂规模仍是全球最大，经济部也未曾听闻台积电反映台湾无法满足其水电及土地需求。 &lt;/p&gt;&lt;p&gt;经济部指出，台积电在台湾已有19座先进制程（五纳米以下）晶圆厂及封装厂投入运作，另有13座正在兴建中。&lt;/p&gt;&lt;p&gt;台湾去年5月关闭最后一部核电机组，正式迈入“非核家园”。但随着人工智能（AI）及半导体产业快速发展，电力需求持续增长，台湾能否维持稳定供电备受关注。&lt;/p&gt;&lt;p&gt;“非核家园”是民进党长期坚持并列入党纲的核心理念，被视为该党的政治“神主牌”。不过，台湾总统赖清德今年3月曾公开说，经济部经审慎评估后，认为第二和第三核能发电厂具备重启条件。&lt;/p&gt;&lt;p&gt;国民党立法院党团提出的废除“非核家园”公投案，&lt;a href="https://www.zaobao.com.sg/news/china/story20261128-10073515?ref=article-inline" target="_blank"&gt;11月28日以743万张同意票获得通过&lt;/a&gt;。 &lt;/p&gt;&lt;p&gt;为回应公投结果，台湾行政院会星期四通过《环境基本法》及《气候变迁因应法》修正草案，删除有关非核家园的文字，改以温室气体净零排放为目标，并将“核安无虞、核废有解、社会共识”三项核电重启原则纳入法律条文。两项修正草案将送交立法院审议。&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;</content>
-    <source>
-      <title>联合早报 中港台即时</title>
-      <link rel="self" href="https://plink.anyfeeder.com/zaobao/realtime/china"/>
-      <link rel="alternate" href="https://www.zaobao.com/realtime/china"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:773dfa35-c20d-5bed-80e2-54983d3d6ecc</id>
-    <title>俄烏戰火近5年　普丁開年終記者會未提終戰時間表</title>
-    <updated>2026-12-10T12:56:36.000Z</updated>
-    <author>
-      <name>中央社即時新聞 國際焦點</name>
-    </author>
-    <published>2026-12-10T12:56:36.000Z</published>
-    <link rel="alternate" href="https://www.cna.com.tw/news/aopl/202612100340.aspx"/>
-    <category term="墙外中文"/>
-    <content type="html">（中央社莫斯科10日綜合外電報導）俄羅斯總統普丁（Vladimir Putin）今天在首都莫斯科召開年終記者會，期間他拒絕提出結束俄烏戰爭的時間表。</content>
-    <source>
-      <title>中央社即時新聞 國際焦點</title>
-      <link rel="self" href="https://feeds.feedburner.com/rsscna/intworld"/>
-      <link rel="alternate" href="https://www.cna.com.tw/list/aopl.aspx"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:de596db7-475d-5261-912b-0fef317f3cca</id>
-    <title>中国“入世”25周年 商务部回应贸易顺差与补贴质疑</title>
-    <updated>2026-12-10T12:40:22.000Z</updated>
-    <author>
-      <name>沈泽玮</name>
-    </author>
-    <published>2026-12-10T12:40:22.000Z</published>
-    <link rel="alternate" href="https://www.zaobao.com.sg/news/china/story20261210-10135976"/>
-    <category term="墙外中文"/>
-    <content type="html">&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/5ab14de58e288f01bbe09abffbe96512de90953a226bb2444448c4b9b59cee8e.webp" /&gt;&lt;figcaption&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;div&gt;&lt;div&gt;&lt;p&gt;中国迎来加入世界贸易组织25周年之际，面对欧美国家对中国巨额贸易顺差、产业补贴及“产能过剩”等批评，中国国际贸易谈判代表兼商务部副部长李成钢回应说，中国入世以来大幅提高对外开放水平，为贸易伙伴带来巨大市场机遇，已成为世界经济的“重要稳定器和动力源”。&lt;/p&gt;&lt;p&gt;在历经15年谈判后，中国于2001年12月11日正式成为世贸组织（WTO）第143个成员。25年后的今天，在欧美对华贸易摩擦持续的背景下，部分美国政界人士及学者甚至将当年支持中国入世称为“战略错误”。&lt;/p&gt;&lt;p&gt;在星期四（12月10日）中国国务院新闻办举行的一场发布会上，针对《经济学人》有关中国每年高达1万亿美元（1.29万亿新元）的贸易顺差给全球贸易体系带来压力的提问，李成钢从经济体量、贸易结构与企业主体等多方面回应。&lt;/p&gt;&lt;p&gt;他说，中国货物贸易顺差虽然绝对值大，但放在庞大的经济体量中看，顺差占国内生产总值（GDP）的比重并不突出；同时，衡量贸易平衡不能只看货物贸易，中国在服务贸易及知识产权等领域均存在较大逆差。此外，中国货物贸易顺差中相当一部分来自在华外资企业，相关收益由中外企业共同分享，是“中国领名、世界受益”。&lt;/p&gt;&lt;p&gt;李成钢还将贸易失衡与部分国家的出口管制联系起来。他不点名批评，“一些国家”以国家安全为由限制高价值产品对华出口，客观上制约了中国进口，而数据显示，今年前11个月中国进口增长24.6%，高于出口18.1%的增速。&lt;/p&gt;&lt;p&gt;他以人工智能和能源贸易为例指出，半导体、服务器等商品贸易不仅带动中国出口，也推动其他国家和地区扩大出口；面对霍尔木兹海峡危机引发的能源供应短缺，中国并未参与恐慌性采购，反而主动压减石油进口、增加化工原料出口以缓解全球供应紧张。&lt;/p&gt;&lt;p&gt;李成钢强调，中国不刻意追求顺差，愿意扩大进口，并称“与其更多地关注贸易赤字，不如更多地关注信任赤字”，若有关国家不滥用、泛化国家安全概念，中国的进口规模会更大。&lt;/p&gt;&lt;p&gt;在回答《联合早报》有关欧美批评中国产业补贴与产能过剩的问题时，李成钢说，WTO规则承认补贴是成员发展经济的政策工具之一，同时对可能造成贸易扭曲的补贴设有纪律约束。&lt;/p&gt;&lt;p&gt;他强调，中国产业的竞争力源自完整产业链、超大规模市场、创新生态及企业自身努力，而非单纯依靠政府补贴，“这种竞争力不是靠补贴补出来的，而是基于中国市场的比较优势干出来的”。&lt;/p&gt;&lt;p&gt;他还说，中国目前正加强补贴政策规范管理和WTO合规评估，并建立地方财政补贴负面清单管理机制。&lt;/p&gt;&lt;p&gt;针对部分国际机构有关中国补贴的报告，李成钢质疑那些概念界定、数据来源与测算方法不够科学，易误导国际社会。&lt;/p&gt;&lt;p&gt;他表示，中国愿在WTO框架下加强产业政策对话并接受监督，但反对带有偏见的无端指责，以及个别国家借此采取单边保护主义措施。&lt;/p&gt;&lt;p&gt;回顾25年历程，李成钢用“在游泳中学会了游泳”形容中国融入世界市场的过程，并强调维护多边贸易体制从来不是中国的权宜之计，而是长期战略选择。&lt;/p&gt;&lt;p&gt;他列举数据说，25年来，中国经济总量增长11倍多，从世界第六上升到第二位；入世以来中国货物进口增长逾九倍，连续17年稳居全球第二大进口市场；近年来对世界经济增长的年均贡献率保持在30%左右，已成为160多个国家和地区的主要贸易伙伴，以及近80个国家和地区的第一大出口目的地。 &lt;/p&gt;&lt;p&gt;针对发展中国家的关切，李成钢提到，在WTO引领下达成的《投资便利化协定》旨在帮助发展中国家更好融入全球产业链与价值链，目前相关纳入WTO法律框架的程序仍在推进。&lt;/p&gt;&lt;p&gt;他说，中国产业发展带给发展中国家的“是托举不是挤压，是赋能不是损害”，并表示面向未来，中国愿与世界一道，“共同守护开放的大海，让经济全球化的航船行稳致远”。&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;</content>
-    <source>
-      <title>联合早报 中港台即时</title>
-      <link rel="self" href="https://plink.anyfeeder.com/zaobao/realtime/china"/>
-      <link rel="alternate" href="https://www.zaobao.com/realtime/china"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:c18ba50d-77e8-5031-aedf-12d83a0e3826</id>
-    <title>聯合國：緬甸罌粟種植面積創20年新高</title>
-    <updated>2026-12-10T12:18:12.000Z</updated>
-    <author>
-      <name>中央社即時新聞 國際焦點</name>
-    </author>
-    <published>2026-12-10T12:18:12.000Z</published>
-    <link rel="alternate" href="https://www.cna.com.tw/news/aopl/202612100329.aspx"/>
-    <category term="墙外中文"/>
-    <content type="html">（中央社仰光10日綜合外電報導）聯合國（UN）今天表示，飽受戰亂所苦的緬甸，2026年罌粟栽種面積較前一年增加9%，創下20年以來最大種植規模。</content>
-    <source>
-      <title>中央社即時新聞 國際焦點</title>
-      <link rel="self" href="https://feeds.feedburner.com/rsscna/intworld"/>
-      <link rel="alternate" href="https://www.cna.com.tw/list/aopl.aspx"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:4ea489e2-a392-55e5-a3c2-9a662bc4d2b3</id>
-    <title>山东一地供暖延误致逾10万人挨冻 官员称“不可抗力”被批凉民心</title>
-    <updated>2026-12-10T12:00:07.000Z</updated>
-    <author>
-      <name>联合早报</name>
-    </author>
-    <published>2026-12-10T12:00:07.000Z</published>
-    <link rel="alternate" href="https://www.zaobao.com.sg/news/china/story20261210-10135272"/>
-    <category term="墙外中文"/>
-    <content type="html">&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/1da9f6d84e14f3be64ebad40f0aaa4eb04dbaae86e01d676699b40ad4af50f6e.webp" /&gt;&lt;figcaption&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;div&gt;&lt;div&gt;&lt;p&gt;（北京综合讯）中国山东一地今年冬天的暖气供应，因新旧供暖企业衔接问题延误逾20天，导致10多万人挨冻。当地官员受访时的一句“不可抗力”，被媒体批评“凉了民心”。&lt;/p&gt;&lt;p&gt;中国中央电视台星期二（12月8日）的《焦点访谈》节目报道，山东省聊城市阳谷县的常规集中供暖时间是11月15日，但今年却一再延迟，有老人甚至裹着棉袄在家挨冻。当地直到星期一（12月7日）才开始供暖。&lt;/p&gt;&lt;p&gt;据报道，阳谷县为响应煤炭行业转型升级要求，推动原来的小煤电机组关停退出，规划新热源并建设新电厂，但原定的10月底投产运营在实际推进中生变。&lt;/p&gt;&lt;p&gt;新供暖企业3月告知投产时间改为12月底后，阳谷有关部门还是在4月就关停老厂，以完成关停小煤电企业的任务，结果导致供暖衔接出现漏洞。&lt;/p&gt;&lt;p&gt;面对“新厂相关进度综合研判是否过于乐观”等质疑，阳谷县发展和改革局局长张兴仓给出“这属于不可抗力”的回答，引发争议。&lt;/p&gt;
-    
-  &lt;p&gt;《新京报》星期三（12月9日）的评论文章称，10多万人供暖被延误，一句“不可抗力”凉了民心，背后并非“不可抗力”，更多还是决策脱离实际导致。“在新热源项目尚未建设完成和调试成功的背景下，当地依旧关停了一家已经运行了数十年的企业，决策草率和鲁莽程度可见一斑。”&lt;/p&gt;&lt;p&gt;山东省星期三已就此成立联合调查组，官方称将督促阳谷县抓好保暖保供后续整改工作，查清事实和原因，严肃追责问责。聊城官方也召开保暖保供专题会议，要求深刻汲取教训，确保民众安心温暖过冬。&lt;/p&gt;&lt;p&gt;央视网指出，类似的情况已经不是第一次发生，中国此前推动&lt;a href="https://www.zaobao.com.sg/news/china/story20260105-8056090?ref=article-inline" target="_blank"&gt;“燃煤改天然气”工程&lt;/a&gt;的过程中，部分地区也一度出现供暖困难。“考核转型成效，不能只看新建了多大规模的热源，更要遵循木桶原理，看最薄弱的环节，看群众家里暖不暖。” &lt;/p&gt;&lt;/div&gt;&lt;/div&gt;</content>
-    <source>
-      <title>联合早报 中港台即时</title>
-      <link rel="self" href="https://plink.anyfeeder.com/zaobao/realtime/china"/>
-      <link rel="alternate" href="https://www.zaobao.com/realtime/china"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:3c492d8a-fe04-5624-a12e-e31b8ed12832</id>
-    <title>中央经济工作会议：明年把扩大内需和就业优先摆在突出位置</title>
-    <updated>2026-12-10T10:28:39.000Z</updated>
-    <author>
-      <name>联合早报</name>
-    </author>
-    <published>2026-12-10T10:28:39.000Z</published>
-    <link rel="alternate" href="https://www.zaobao.com.sg/news/china/story20261210-10135791"/>
-    <category term="墙外中文"/>
-    <content type="html">&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/bea0e6cfe29033e55b0566feb26f5f8f510b32eee7f800055b3838e23b1526f4.png" /&gt;&lt;figcaption&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;div&gt;&lt;div&gt;&lt;p&gt;中国高层本周召开为期两天的中央经济工作会议，部署明年经济工作，要求坚持稳中求进工作总基调，把实施扩大内需战略和就业优先战略摆在突出位置，实施积极有为的宏观政策，主动适应引领新一轮科技革命和产业变革，加力稳就业、稳企业、稳市场、稳预期。&lt;/p&gt;&lt;p&gt;据新华社报道，中央经济工作会议星期三至星期四（12月9日至10日）在北京举行，中共政治局七常委悉数出席。中共总书记习近平在讲话中总结2026年经济工作，分析当前经济形势，部署2027年经济工作。&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;</content>
-    <source>
-      <title>联合早报 中港台即时</title>
-      <link rel="self" href="https://plink.anyfeeder.com/zaobao/realtime/china"/>
-      <link rel="alternate" href="https://www.zaobao.com/realtime/china"/>
-    </source>
-  </entry>
-  <entry>
     <id>urn:uuid:52cf357f-dc7c-5dcd-84b3-c15e5eaa340b</id>
     <title>「洗過頭」了嗎？來揭開洗澡迷思真相</title>
     <updated>2026-12-10T10:09:52.000Z</updated>
@@ -730,23 +1340,6 @@
       <title>BBC中文</title>
       <link rel="self" href="https://feeds.bbci.co.uk/zhongwen/trad/rss.xml"/>
       <link rel="alternate" href="https://www.bbc.com/zhongwen/trad"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:7831c53e-9aff-57ed-b528-c2dc2ee9e53f</id>
-    <title>下午察：当中国孩子上下学都要见到警察</title>
-    <updated>2026-12-10T10:06:02.000Z</updated>
-    <author>
-      <name>察客</name>
-    </author>
-    <published>2026-12-10T10:06:02.000Z</published>
-    <link rel="alternate" href="https://www.zaobao.com.sg/news/china/story20261210-10134077"/>
-    <category term="墙外中文"/>
-    <content type="html">&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/b8848c7fadf4eae5ee302c7f55029b2119450feac82715b724150c5c6abbbad7.webp" /&gt;&lt;figcaption&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;div&gt;&lt;div&gt;&lt;p&gt;送孩子上学，要看到警察；接孩子放学，也要看到警察；光有警察还不够，还要看到警车和警灯——这将成为今后中国中小学及幼儿园门口的日常景象。&lt;/p&gt;&lt;p&gt;中共中央办公厅、国务院办公厅12月2日印发《关于深入推进基础教育高质量发展的意见》，提出加强校园及周边安全治理，维护中小学和幼儿园办学安全。&lt;/p&gt;&lt;p&gt;中国教育部副总督学、基础教育司司长田祖荫12月4日在发布会上进一步说明，将指导各地以农村小规模学校、寄宿制学校和民办学校为重点，推进“四个100%”建设，即专职保安员配备、校园封闭化管理、公安机关“护学岗”设置，以及一键式报警和视频监控系统配置均达到100%。&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;</content>
-    <source>
-      <title>联合早报 中港台即时</title>
-      <link rel="self" href="https://plink.anyfeeder.com/zaobao/realtime/china"/>
-      <link rel="alternate" href="https://www.zaobao.com/realtime/china"/>
     </source>
   </entry>
   <entry>
@@ -781,249 +1374,6 @@
       <title>BBC中文</title>
       <link rel="self" href="https://feeds.bbci.co.uk/zhongwen/trad/rss.xml"/>
       <link rel="alternate" href="https://www.bbc.com/zhongwen/trad"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:5df9f4f1-dbed-5fa9-8e3d-c3d8a0882972</id>
-    <title>路易威登全球最大旗舰店落户香港 寻求提振中国销售</title>
-    <updated>2026-12-10T09:35:50.000Z</updated>
-    <author>
-      <name>联合早报</name>
-    </author>
-    <published>2026-12-10T09:35:50.000Z</published>
-    <link rel="alternate" href="https://www.zaobao.com.sg/news/china/story20261210-10135461"/>
-    <category term="墙外中文"/>
-    <content type="html">&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/0c503de8bc3518bfc97d2a597ca6f72a94458a46f829cffd7156d2daf993a9fe.webp" /&gt;&lt;figcaption&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;div&gt;&lt;div&gt;&lt;p&gt;法国奢侈品牌路易威登（Louis Vuitton）将在香港一家高端商场开设一间面积达4万平方英尺（约3700平方米）的全球最大旗舰店，希望借此提振中国消费者的购买需求。&lt;/p&gt;&lt;p&gt;彭博社星期四（12月10日）报道，这家名为“LV The Place Hong Kong”的双层旗舰店位于尖沙咀K11 MUSEA商场，该商场由郑氏家族旗下的新世界发展持有。&lt;/p&gt;&lt;p&gt;据介绍，店内设有回顾路易威登品牌历史的常设展览，以及咖啡馆和巧克力店，为顾客提供超越传统奢侈品购物的体验。旗舰店将于星期六（12日）正式向公众开放。&lt;/p&gt;&lt;p&gt;报道指出，面对中国奢侈品市场整体放缓，这家旗舰店是路易威登母公司路威酩轩（LVMH）押注体验式零售的一项重要举措。受经济低迷和股市大跌影响，富裕消费者花钱更趋谨慎，促使奢侈品牌推出咖啡馆、展览等其他体验项目。&lt;/p&gt;&lt;p&gt;路易威登上季度在中国的销售额大幅下滑，拖累LVMH业绩低于预期。销售不及预期之际，品牌管理层也出现调整。知情人士此前透露，路易威登计划与中国区负责人迪西科（Daniel DiCicco）结束合作。&lt;/p&gt;
-    
-  &lt;p&gt;LVMH也已宣布，路易威登副总裁贝特朗（Damien Bertrand）将从明年1月1日起升任总裁，接替贝卡里（Pietro Beccari）。贝卡里则将继续担任品牌董事长。&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;</content>
-    <source>
-      <title>联合早报 中港台即时</title>
-      <link rel="self" href="https://plink.anyfeeder.com/zaobao/realtime/china"/>
-      <link rel="alternate" href="https://www.zaobao.com/realtime/china"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:0a4381d6-6859-53d8-b008-199689ac9d26</id>
-    <title>李成钢：与其关注贸易赤字 不如关注信任赤字</title>
-    <updated>2026-12-10T09:20:22.000Z</updated>
-    <author>
-      <name>联合早报</name>
-    </author>
-    <published>2026-12-10T09:20:22.000Z</published>
-    <link rel="alternate" href="https://www.zaobao.com.sg/news/china/story20261210-10135319"/>
-    <category term="墙外中文"/>
-    <content type="html">&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/f75311f547c23fc04b00e996e47652726b9a65ab65e815b0ef751e3a5aa03c4c.webp" /&gt;&lt;figcaption&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;div&gt;&lt;div&gt;&lt;p&gt;中国加入世界贸易组织25周年前夕，中国国际贸易谈判代表兼商务部副部长李成钢回应中国货物贸易顺差问题时呼吁有关国家不要泛化国家安全概念，并强调与其关注“贸易赤字”，不如更多关注“信任赤字”。&lt;/p&gt;&lt;p&gt;综合人民财讯和新华社报道，中国国务院新闻办公室星期四（12月10日）举行新闻发布会，介绍中国加入世贸组织25年来的相关情况。&lt;/p&gt;&lt;p&gt;针对中国货物贸易顺差问题，李成钢说，中国愿意扩大进口，希望有关国家能够与中国相向而行，共同实现更高水平的贸易平衡。&lt;/p&gt;&lt;p&gt;他强调：“与其更多关注‘贸易赤字’，不如更多关注‘信任赤字’。”如果有关国家不滥用、泛用国家安全概念，而是实施合理的安全相关出口管理，中国的进口规模会更大。&lt;/p&gt;&lt;p&gt;针对国际社会对中国产业补贴的质疑，李成钢也反驳中国产业竞争力依靠政府补贴的说法，强调世贸组织规则允许成员运用补贴作为发展经济的产业政策，补贴不是“原罪”。&lt;/p&gt;
-    
-  &lt;p&gt;他说，中国不少产业近年来在国际市场上逐步形成竞争力，得益于完备的产业链、超大规模市场、良好的创新生态，以及企业家的勤奋努力。&lt;/p&gt;&lt;p&gt;李成钢说：“这种竞争力不是靠补贴补出来的，而是基于中国市场比较优势干出来的。”&lt;/p&gt;&lt;p&gt;他也质疑个别国际机构今年发布的产业补贴研究报告，指这些报告采用的补贴定义与世贸组织不同，数据来源及测算方法也不尽科学，容易引发国际社会对中国产业补贴的误解和焦虑。&lt;/p&gt;&lt;p&gt;李成钢强调，作为世贸组织重要成员，中国愿与各方就产业补贴问题加强沟通，并接受其他成员的贸易政策监督，但反对带有偏见的无端指责，尤其是个别国家以补贴及所谓“产能过剩”为由，采取单边措施和贸易保护措施，打压发展中成员的发展空间。&lt;/p&gt;&lt;p&gt;中国官方在发布会上披露，中国加入世贸组织25年来，货物进口增长九倍多，连续17年成为全球第二大进口市场。&lt;/p&gt;&lt;p&gt;中国关税总水平也从15.3%降至7.3%，低于加入世贸组织时承诺的9.8%；服务贸易实际开放近120个分部门，金融及制造业领域的外资准入限制也已全部清零。&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;</content>
-    <source>
-      <title>联合早报 中港台即时</title>
-      <link rel="self" href="https://plink.anyfeeder.com/zaobao/realtime/china"/>
-      <link rel="alternate" href="https://www.zaobao.com/realtime/china"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:d9a5bdcb-98b3-5d63-a586-8f35d3ccb5e4</id>
-    <title>世界最大直径高铁盾构机“领航号”贯通穿越长江隧道</title>
-    <updated>2026-12-10T09:06:29.000Z</updated>
-    <author>
-      <name>联合早报</name>
-    </author>
-    <published>2026-12-10T09:06:29.000Z</published>
-    <link rel="alternate" href="https://www.zaobao.com.sg/news/china/story20261210-10135197"/>
-    <category term="墙外中文"/>
-    <content type="html">&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/bea0e6cfe29033e55b0566feb26f5f8f510b32eee7f800055b3838e23b1526f4.png" /&gt;&lt;figcaption&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;div&gt;&lt;div&gt;&lt;p&gt;世界最大直径高铁盾构机“领航号”星期四（12月10日）从江苏太仓崇太长江隧道1号接收井破壁而出，标志着沪渝蓉高铁崇太长江隧道实现全隧贯通。&lt;/p&gt;&lt;p&gt;据新华社报道，沪渝蓉高铁是中国“八纵八横”高速铁路网沿江通道主干线路之一。其中，位于长江入海口的崇太长江隧道，是沪渝蓉高铁沪宁段的控制性“咽喉”工程，连接上海崇明与江苏太仓，全长14.25公里，其中盾构段长13.2公里。&lt;/p&gt;&lt;p&gt;该工程是目前中国建设标准最高、施工难度最大的高铁越江隧道工程之一，由上海国铁建管公司建设，中铁隧道局施工。&lt;/p&gt;&lt;p&gt;用于贯通穿越长江隧道的“领航号”盾构机，由中国自主研发，全长148米、总重约4000吨，刀盘直径15.4米，是目前世界最大直径高铁盾构机。自2024年4月29日从上海崇明始发，这台15米级超大直径高铁盾构机，至此实现了独头掘进13.2公里的突破。&lt;/p&gt;&lt;p&gt;在崇太长江隧道项目中，智能掘进系统赋予盾构机“自主决策”能力，实现了关键数据实时采集、风险隐患智能预警，隧道线形控制精度稳定保持在毫米级。&lt;/p&gt;&lt;p&gt;中铁隧道局崇太长江隧道项目总工程师李斌介绍，凭借成套技术体系的支撑，该工程建设取得15米级超大直径盾构机单日最高掘进28米、单月最高掘进758米等突破，并且最大限度降低江底土层变形和对水生态的影响，守护长江和崇明岛生态环境。&lt;/p&gt;&lt;p&gt;中铁隧道局首席专家、隧道掘进机及智能运维全国重点实验室主任洪开荣指出，崇太长江隧道工程建设直面五大挑战：一是掘进距离“超长”，盾构机独头掘进13.2公里；二是盾构机直径“超大”，“领航号”盾构机刀盘直径15.4米，为当前全球最大直径高铁盾构机。&lt;/p&gt;&lt;p&gt;三是行车速度“超快”，高铁列车长江水下通行不减速，具备时速350公里的运营条件；四是承受水压“超高”，最大水压达0.9兆帕（megapascal）；五是江底埋深“超深”，隧道江底最大埋深达89米。&lt;/p&gt;&lt;p&gt;崇太长江隧道建成运营后，将结束中国第三大岛崇明岛不通高铁的历史，有望实现高铁穿越长江不减速。&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;</content>
-    <source>
-      <title>联合早报 中港台即时</title>
-      <link rel="self" href="https://plink.anyfeeder.com/zaobao/realtime/china"/>
-      <link rel="alternate" href="https://www.zaobao.com/realtime/china"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:04c2106b-e5da-5d44-b040-b25227c43c2b</id>
-    <title>港记协调查：受访公众对新闻自由评分创新低</title>
-    <updated>2026-12-10T09:01:41.000Z</updated>
-    <author>
-      <name>联合早报</name>
-    </author>
-    <published>2026-12-10T09:01:41.000Z</published>
-    <link rel="alternate" href="https://www.zaobao.com.sg/news/china/story20261210-10135162"/>
-    <category term="墙外中文"/>
-    <content type="html">&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/69d7c691a769ead6c94ffa697032dfdd136d2151b634c0b7c8d58d3b39d0566a.webp" /&gt;&lt;figcaption&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;div&gt;&lt;div&gt;&lt;p&gt;香港特区记者协会公布的一项调查显示，受访香港公众对新闻自由的评分创逾10年新低。&lt;/p&gt;&lt;p&gt;香港《明报》报道，暂停一年后，香港记协星期四（12月10日）恢复公布新闻指数年度调查结果。受访公众对新闻自由评分的平均分为40.2分，较上一次的2023年评分跌2分，是2013年启动调查以来的最低分。&lt;/p&gt;&lt;p&gt;调查中10个有关新闻自由的细项评分均下跌，1分代表自由度最低、10分代表最高，其中“批评香港政府”跌幅最大，由3.8分跌至3.3分；“记者编辑自我审查”由3.9分跌至3.6分；“新闻工作者收滋扰、威胁或暴力伤害”由4.7分跌至4.4分。&lt;/p&gt;&lt;p&gt;记协主席郑嘉如称，此次公众对整体新闻自由度评分跌2分，可能由于调查暂停一年令跌幅较明显，以及过去一年发生宏福苑致命火灾等重大新闻，市民较留意新闻及机构运作。&lt;/p&gt;&lt;p&gt;调查还显示，受访新闻工作者对新闻自由度的平均评分为28.1分，较上年下降0.8分，仍为近五年第二高。其中记者、编辑自我审查、取得资讯容易度的评分有改善，不过，传媒老板或管理层干预、记者人身安全方面评分则跌幅较大。&lt;/p&gt;
-    
-  &lt;p&gt;在10个细项评分中，“记者编辑自我审查”、“取得资讯的困难程度”评分按年上升，前者由1.8分升至2.2分，后者由2.7分升至2.9分。&lt;/p&gt;&lt;p&gt;相反，“记者人身安全”、“批评香港政府”的细项跌幅较大，前者由4.6分跌至3.7分；后者则由2.8分跌至2分。&lt;/p&gt;&lt;p&gt;记协委托香港民意研究所在9月8日至14日电话访问506名香港市民，以及199名新闻工作者。&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;</content>
-    <source>
-      <title>联合早报 中港台即时</title>
-      <link rel="self" href="https://plink.anyfeeder.com/zaobao/realtime/china"/>
-      <link rel="alternate" href="https://www.zaobao.com/realtime/china"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:0e975452-fc2a-5651-b5d1-90cd71e7bfd4</id>
-    <title>宇树王兴兴：具身智能“GPT时刻”已接近临界点</title>
-    <updated>2026-12-10T08:59:23.000Z</updated>
-    <author>
-      <name>联合早报</name>
-    </author>
-    <published>2026-12-10T08:59:23.000Z</published>
-    <link rel="alternate" href="https://www.zaobao.com.sg/news/china/story20261210-10135139"/>
-    <category term="墙外中文"/>
-    <content type="html">&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/b73ba398e88e57b4af6c9b58b3395bd9cc63693c998e4daff94f4a554f4af27b.webp" /&gt;&lt;figcaption&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;div&gt;&lt;div&gt;&lt;p&gt;中国机器人企业宇树科技创始人、董事长兼首席执行官王兴兴说，随着全球头部人工智能（AI）大模型企业加速布局机器人领域，具身智能的“GPT时刻”已接近临界点，明年有望迎来新的突破。&lt;/p&gt;&lt;p&gt;综合澎湃新闻和21世纪经济网报道，王兴兴星期四（12月10日）在国际人工智能开放创新会议上说，海外多家头部大模型企业正以近乎疯狂的力度投入机器人领域，不仅亲自研发机器人，也同步采集大量数据，中国大模型企业也在紧随其后，“大概率明年会有很多惊喜给大家”。&lt;/p&gt;&lt;p&gt;王兴兴今年8月曾预计，具身智能最快两至三年、最慢五至10年迎来“GPT时刻”，但10月已将这一突破性节点的最早预期时间提前至明年。&lt;/p&gt;&lt;p&gt;所谓具身智能的“GPT时刻”，一般指机器人智能水平取得类似生成式人工智能的突破，使其通用性和实际应用能力显著提升。&lt;/p&gt;&lt;p&gt;不过，他也指出，要真正实现机器人的规模化普及，进一步提高社会生产力，关键仍在于降低成本和使用门槛。&lt;/p&gt;
-    
-  &lt;p&gt;王兴兴也对太空算力的发展前景表示乐观，认为太空算力的价值不仅在于扩大算力供给，也在于拓展人类文明的边界。&lt;/p&gt;&lt;p&gt;他设想，即便人类短期内难以亲身进入深空，未来也可能通过发射搭载算力的航天器，将人类文明的活动范围拓展至太阳系乃至银河系之外，从而在某种意义上迈向“星际文明”。&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;</content>
-    <source>
-      <title>联合早报 中港台即时</title>
-      <link rel="self" href="https://plink.anyfeeder.com/zaobao/realtime/china"/>
-      <link rel="alternate" href="https://www.zaobao.com/realtime/china"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:d79db511-1102-5ce6-94bd-bc31f88dc550</id>
-    <title>彭丽媛身穿军装出席中国文联全国代表大会</title>
-    <updated>2026-12-10T08:33:43.000Z</updated>
-    <author>
-      <name>联合早报</name>
-    </author>
-    <published>2026-12-10T08:33:43.000Z</published>
-    <link rel="alternate" href="https://www.zaobao.com.sg/news/china/story20261210-10134206"/>
-    <category term="墙外中文"/>
-    <content type="html">&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/ce1657624124538af401ea16cd3c0ed2fb05682668b676f4ac1cbb1b0479d229.webp" /&gt;&lt;figcaption&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;div&gt;&lt;div&gt;&lt;p&gt;中国国家主席习近平的夫人彭丽媛罕见身穿军装，以中国文学艺术界联合会（中国文联）副主席身份出席文联全国代表大会开幕式。彭丽媛的肩章显示她拥有少将军衔，臂章显示她隶属中央军委政治工作部。&lt;/p&gt;&lt;p&gt;据央视新闻报道，中国文联第十二次全国代表大会、作家协会第十一次全国代表大会星期二（12月8日）在北京人民大会堂开幕，习近平出席大会并发表讲话。&lt;/p&gt;&lt;p&gt;央视《新闻联播》画面显示，身穿军装的彭丽媛坐在习近平右后方第二排，在习近平讲话时做笔记。她的臂章所显示的中央军委政治工作部，负责军队思想政治教育和干部人事任免等工作。&lt;/p&gt;&lt;p&gt;香港《南华早报》指出，彭丽媛这次身穿的军装，与她2021年12月出席上一届中国文联全国代表大会时所穿的军装几乎相同。 &lt;/p&gt;&lt;p&gt;报道称，彭丽媛担任中国文联副主席已逾15年，文联全国代表大会是她须身穿军装出席的固定活动。 &lt;/p&gt;
-    
-  &lt;p&gt;2024年5月，中国社交媒体流传一张彭丽媛身穿军装、在多名军队人员陪同下进行调研的照片，所附图说称：“中央军委干部考评委员会专职委员彭丽媛来校调研高层次人才队伍建设。”&lt;/p&gt;&lt;p&gt;不过，中国官媒没有报道这次调研，照片的真实性及拍摄时间也未获证实。&lt;/p&gt;&lt;p&gt;现年64岁的彭丽媛出生于山东省菏泽市郓城县，是中国著名军旅歌唱家，曾任解放军总政治部歌舞团团长、解放军艺术学院院长，并连续担任第八届至第十一届全国政协委员。&lt;/p&gt;&lt;p&gt;2017年中国军队改革期间，解放军艺术学院并入国防大学，组建为国防大学军事文化学院，彭丽媛随后卸任院长。她此后在军中的具体职务，未见官方明确披露。&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;</content>
-    <source>
-      <title>联合早报 中港台即时</title>
-      <link rel="self" href="https://plink.anyfeeder.com/zaobao/realtime/china"/>
-      <link rel="alternate" href="https://www.zaobao.com/realtime/china"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:3eab3d8e-f22d-525f-b425-64d00e24318f</id>
-    <title>宇树科技王兴兴当选浙江省科协副主席</title>
-    <updated>2026-12-10T08:33:00.000Z</updated>
-    <author>
-      <name>联合早报</name>
-    </author>
-    <published>2026-12-10T08:33:00.000Z</published>
-    <link rel="alternate" href="https://www.zaobao.com.sg/news/china/story20261210-10134854"/>
-    <category term="墙外中文"/>
-    <content type="html">&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/f36b04758bdde09311f712eee18c05d07d2af186aaf3311900e4ea90bb2cafec.webp" /&gt;&lt;figcaption&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;div&gt;&lt;div&gt;&lt;p&gt;中国人形机器人制造商宇树科技董事长、首席执行官王兴兴本周当选浙江省科学技术协会副主席。宇树科技的总部设在浙江杭州。&lt;/p&gt;&lt;p&gt;浙江省科学技术协会旗下“科学+”微信公众号公布，浙江省科学技术协会代表大会星期二（12月8日）在杭州召开，星期三（9日）闭幕。会议选举产生浙江省科协新一届委员会委员170名，蔡秀军当选为省科协新一届主席。&lt;/p&gt;&lt;p&gt;“科学+”星期四（10日）发布的浙江省科协委员会委员名单显示，王兴兴等15人当选副主席。澎湃新闻报道，15名副主席大多来自高校、科研机构，36岁的王兴兴是唯一任职于科技企业的副主席。&lt;/p&gt;&lt;p&gt;浙江省科协是由省级学会、协会、研究会、促进会，设区市科协，省属企业科协，高校科协组成的人民团体。浙江省科协每五年召开一次全省代表大会。&lt;/p&gt;&lt;p&gt;中共浙江省委书记、省人大常委会主任王浩在会议上说，全省广大科技工作者是浙江创新发展的主力军，是推动创新浙江建设全面成势的中坚力量。&lt;/p&gt;&lt;p&gt;王浩也说，希望全省广大科技工作者积极投身、更好助力打造人工智能创新发展高地，抢抓机遇全面参与“人工智能+”行动，助力国家人工智能应用中试基地建设，推动人工智能创新成果加速转化，让人工智能成为创新浙江的最鲜明标识、最核心支撑。&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;</content>
-    <source>
-      <title>联合早报 中港台即时</title>
-      <link rel="self" href="https://plink.anyfeeder.com/zaobao/realtime/china"/>
-      <link rel="alternate" href="https://www.zaobao.com/realtime/china"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:abb31984-d3cd-5f2b-802d-ff9d918e3ceb</id>
-    <title>美拟禁中国车 中方批经贸问题政治化破坏全球产供链稳定</title>
-    <updated>2026-12-10T08:19:42.000Z</updated>
-    <author>
-      <name>联合早报</name>
-    </author>
-    <published>2026-12-10T08:19:42.000Z</published>
-    <link rel="alternate" href="https://www.zaobao.com.sg/news/china/story20261210-10134832"/>
-    <category term="墙外中文"/>
-    <content type="html">&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/1645f95886c54048b4a456047e2e5a65cc6de2df71e60810dd167d30d7b9e5c0.webp" /&gt;&lt;figcaption&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;div&gt;&lt;div&gt;&lt;p&gt;美国众议院通过一项法案，拟禁止中国汽车在美国进口、销售或生产至少15年，中国外交部批评，将经贸问题政治化只会破坏全球产供链的稳定。&lt;/p&gt;&lt;p&gt;美国众议院星期三（12月9日）以口头表决方式一致通过一项法案，拟对中国汽车实施至少持续至2042年的禁令，并授权美国商务部基于国家安全理由无限期延长禁令。不过，法案在参议院仍面临阻力，能否最终成法尚不明朗。&lt;/p&gt;&lt;p&gt;中国外交部发言人毛宁星期四（12月10日）在例行记者会上回应时称，这种保护主义措施损害的是美国消费者的利益。&lt;/p&gt;&lt;p&gt;毛宁说，将经贸问题政治化、泛安全化，也无助于美国产业的发展，只会破坏全球产供链的稳定。&lt;/p&gt;&lt;p&gt;中国汽车工业协会星期四发布的数据显示，今年中国汽车出口量大幅增长，1月至11月出口量首次突破1000万辆，其中新能源汽车出口量过半。&lt;/p&gt;
-    
-  &lt;/div&gt;&lt;/div&gt;</content>
-    <source>
-      <title>联合早报 中港台即时</title>
-      <link rel="self" href="https://plink.anyfeeder.com/zaobao/realtime/china"/>
-      <link rel="alternate" href="https://www.zaobao.com/realtime/china"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:52d74f25-77df-56ea-bf21-5c1a136a3d21</id>
-    <title>卖过内衣又进军AI 被美国起诉的中国商人邵树伟什么来头？</title>
-    <updated>2026-12-10T08:00:06.000Z</updated>
-    <author>
-      <name>联合早报</name>
-    </author>
-    <published>2026-12-10T08:00:06.000Z</published>
-    <link rel="alternate" href="https://www.zaobao.com.sg/news/china/story20261210-10133617"/>
-    <category term="墙外中文"/>
-    <content type="html">&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/4063e240ad6cab81f7964e2ca2cf82f5af4e6d1dbdab141cf4b5c439faf6d41d.webp" /&gt;&lt;figcaption&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;div&gt;&lt;div&gt;&lt;p&gt;中国商人邵树伟星期二（12月8日）被美国司法部起诉，被指涉嫌合谋将搭载英伟达先进人工智能（AI）晶片的服务器非法转运至中国，成为围绕英伟达和超速国际（Megaspeed）风波中浮现的新人物。&lt;/p&gt;&lt;p&gt;尽管被美国列为在逃人员，&lt;a href="https://www.zaobao.com.sg/finance/world/story20261210-10132504?ref=article-inline" target="_blank"&gt;邵树伟星期四（10日）仍如常主持旗下公司业绩发布会&lt;/a&gt;。这名卷入跨国刑事案件的中国商人，究竟是什么来头？ &lt;/p&gt;&lt;p&gt;彭博社引述知情人士及企业登记资料报道，1974年出生的邵树伟是上市公司江苏利通电子的董事长。 &lt;/p&gt;&lt;p&gt;江苏利通电子今年5月发布的董事会换届公告显示，邵树伟是中国国籍，无其他国家或地区居留权，中专学历。&lt;/p&gt;&lt;p&gt;他在2017年和2022年曾两度当选江苏省宜兴市人大代表。&lt;/p&gt;
-    
-  &lt;p&gt;根据中国企业信息平台天眼查，邵树伟的职业生涯始于一家电池公司，之后曾涉足海南的一家投资公司、江苏的一家劳务外包公司，也在山东经营过内衣生意。中国各地与他有关联的企业有20多家，其中超过半数已倒闭。&lt;/p&gt;&lt;p&gt;据利通电子今年4月发布的2025年年报，1998年7月以来，邵树伟历任利通有限（利通电子前身）总经理、董事长，2016年12月至2024年10月任利通电子董事长、总经理，2024年10月起任利通电子董事长至今。&lt;/p&gt;&lt;p&gt;邵树伟目前也是江苏利通电子的法定代表人，持有公司超过三分之一的股份，价值约12亿美元（约15.5亿新元）。&lt;/p&gt;&lt;p&gt;据利通电子官网介绍，这家公司1991年创立，2018年在上交所主板上市，主要从事显示器零部件制造。不过，让它受到密集审视的是这家公司近年来涉足的跨界生意。&lt;/p&gt;&lt;p&gt;2023年，利通电子进军AI算力领域，牵手世纪华通合资运营算力项目。利通电子也因此跻身今年A股市场备受关注的算力牛股，年内曾创下最大超八倍的涨幅，市值一度突破800亿元人民币（约154.8亿新元），如今回落至230亿元人民币左右。&lt;/p&gt;&lt;p&gt;利通电子也在年报中披露，公司与英伟达建立了战略合作关系，并在中国和东南亚提供相当于数千块英伟达顶级图形处理器（GPU）的算力。&lt;/p&gt;&lt;p&gt;利通电子另一项受到关注的跨界，是收购有央企背景的军工配套工厂。&lt;/p&gt;&lt;p&gt;美国司法部在起诉书中指，利通电子与中国军方有关联，控股一家为中国雷达和导弹系统生产零部件的公司。&lt;/p&gt;&lt;p&gt;利通电子年报显示，邵树伟目前兼任金宁微波董事长。&lt;/p&gt;&lt;p&gt;《证券时报》2023年报道，利通电子在2021年收购金宁微波。收购公告显示，金宁微波是研制和生产以微波铁氧体材料和器件为主的军民品专业化公司，一直为中国雷达、导弹、卫星通信等系统提供配套产品。公司在被收购前是南京中电熊猫控股（持股57.53%）的中国国有企业。&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;</content>
-    <source>
-      <title>联合早报 中港台即时</title>
-      <link rel="self" href="https://plink.anyfeeder.com/zaobao/realtime/china"/>
-      <link rel="alternate" href="https://www.zaobao.com/realtime/china"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:cd500d50-b83d-5454-ab07-e1a46938653a</id>
-    <title>台积电11月营收同比增63.5% 首11个月突破5万亿新台币</title>
-    <updated>2026-12-10T07:49:12.000Z</updated>
-    <author>
-      <name>联合早报</name>
-    </author>
-    <published>2026-12-10T07:49:12.000Z</published>
-    <link rel="alternate" href="https://www.zaobao.com.sg/news/china/story20261210-10134516"/>
-    <category term="墙外中文"/>
-    <content type="html">&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/982892266aede639593b8fb6e346e8a7238b3b9c2fe625d8eff1f21127b753a2.webp" /&gt;&lt;figcaption&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;div&gt;&lt;div&gt;&lt;p&gt;受人工智能（AI）及高性能运算需求强劲带动，台湾晶圆代工巨头台积电11月营收同比大增63.5%，创历来单月次高纪录，今年首11个月累计营收也首次突破5万亿元（新台币，下同，1955亿新元）。&lt;/p&gt;&lt;p&gt;综合台湾《联合报》和ETtoday新闻云报道，台积电星期四（12月10日）公布的数据显示，公司11月合并营收达5619亿700万元，环比减少4.3%，同比增长63.5%，仅次于今年10月创下的历史最高纪录。&lt;/p&gt;&lt;p&gt;台积电今年首11个月累计合并营收达5万475亿2400万元，同比增长45.3%，创历史同期新高。&lt;/p&gt;&lt;p&gt;随着全球大型云端服务供应商持续投入AI数据中心建设，市场对先进制程及先进封装的需求依然强劲。除了英伟达、超微（AMD）等企业的AI晶片，定制化特殊应用晶片（ASIC）的需求也同步升温，成为推动台积电营收增长的重要动力。&lt;/p&gt;&lt;p&gt;台积电董事长魏哲家上星期五（12月4日）出席美国亚利桑那州厂第五期扩建工程动土典礼时透露，公司目前仍没有多余产能可分配给主要客户，反映市场需求依然强劲。&lt;/p&gt;
-    
-  &lt;p&gt;台积电此前预计，今年第四季营收将介于523亿美元至543亿美元（676亿新元至702亿新元），全年以美元计价的营收将同比增长约44%。&lt;/p&gt;&lt;p&gt;魏哲家此前在法人说明会上指出，AI相关需求依然强劲，先进制程客户的需求未见放缓，但考虑到零部件价格上涨及宏观经济不确定性对消费市场的影响，公司对2027年的营运规划仍持审慎态度。&lt;/p&gt;&lt;p&gt;随着台积电持续扩充三纳米制程及先进封装产能，以及二纳米制程逐步扩大生产规模，市场关注焦点将转向公司明年的营收增长幅度及资本支出规模。&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;</content>
-    <source>
-      <title>联合早报 中港台即时</title>
-      <link rel="self" href="https://plink.anyfeeder.com/zaobao/realtime/china"/>
-      <link rel="alternate" href="https://www.zaobao.com/realtime/china"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:52bb6e5d-5c83-56ae-a1f9-f50ce1101063</id>
-    <title>习近平致电祝贺佛得角总统内韦斯连任</title>
-    <updated>2026-12-10T07:40:50.000Z</updated>
-    <author>
-      <name>联合早报</name>
-    </author>
-    <published>2026-12-10T07:40:50.000Z</published>
-    <link rel="alternate" href="https://www.zaobao.com.sg/news/china/story20261210-10134405"/>
-    <category term="墙外中文"/>
-    <content type="html">&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/65fd5412d126c55058e25d2f883bb09fc0700c971f0cb5fbbbb87e874ddf3286.webp" /&gt;&lt;figcaption&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;div&gt;&lt;div&gt;&lt;p&gt;中国国家主席习近平星期二（12月8日）致电西非岛国佛得角总统内韦斯，祝贺他当选连任。习近平强调，两国建交50年来，在涉及彼此核心利益和重大关切问题上相互支持，愿同内韦斯一道努力，引领双边战略伙伴关系不断走深走实。&lt;/p&gt;&lt;p&gt;据新华社报道，内韦斯（José Maria Neves）上月15日晚宣布在当天举行的总统选举中获胜，赢得连任。&lt;/p&gt;&lt;p&gt;佛得角（Cape Verde）官方选举结果查询平台公布的数据显示，截至当地时间上月15日22时零5分，全国96.8%的投票站已完成计票，内韦斯得票率为63.8%，其主要竞争对手、前司法部长罗莎（Joana Rosa）得票率为31.6%。&lt;/p&gt;&lt;p&gt;内韦斯当晚在佛得角国家电视台现场直播的新闻发布会上表示，在第二个总统任期内，他将继续致力于维护民主和法治、促进政治稳定，推动绿色、包容性经济增长，改善民众收入和生活水平。&lt;/p&gt;&lt;p&gt;根据佛得角选举法，总统由选民直选产生，获逾半数选票的候选人赢得选举。总统任期五年，可连任一次。&lt;/p&gt;
-    
-  &lt;p&gt;内韦斯现年66岁，2001年至2016年担任佛得角总理。2021年10月，他在总统选举中获胜，并于同年11月就任。&lt;/p&gt;&lt;p&gt;习近平星期二致电内韦斯，祝贺他当选连任佛得角总统。&lt;/p&gt;&lt;p&gt;习近平指出，中国同佛得角传统友好。建交50年来，双方始终相互尊重、平等相待，在涉及彼此核心利益和重大关切问题上相互支持，各领域务实合作成果丰硕。&lt;/p&gt;&lt;p&gt;习近平表示，自己高度重视中国和佛得角关系发展，愿同内韦斯一道努力，引领双边战略伙伴关系不断走深走实，更好造福两国人民。&lt;/p&gt;&lt;p&gt;在2026年世界杯上，佛得角表现惊艳，接连逼平传统强队西班牙与乌拉圭，随后在32强赛中以2比3惜败卫冕冠军阿根廷，顽强的表现赢得全球瞩目。&lt;/p&gt;&lt;p&gt;世界杯期间，佛得角曾公开表达对中国的感谢，引发中国球迷热烈讨论，佛得角足协也随之表达了希望安排球队访华与中国国足进行友谊赛的意愿。&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;</content>
-    <source>
-      <title>联合早报 中港台即时</title>
-      <link rel="self" href="https://plink.anyfeeder.com/zaobao/realtime/china"/>
-      <link rel="alternate" href="https://www.zaobao.com/realtime/china"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:f6d386f3-4284-54f5-94fa-abce42e00563</id>
-    <title>台经济部：未听闻台积电表示台湾无法供给水电等问题</title>
-    <updated>2026-12-10T07:31:28.000Z</updated>
-    <author>
-      <name>联合早报</name>
-    </author>
-    <published>2026-12-10T07:31:28.000Z</published>
-    <link rel="alternate" href="https://www.zaobao.com.sg/news/china/story20261210-10134305"/>
-    <category term="墙外中文"/>
-    <content type="html">&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/6aceee005ab3bc10e1d06515b2fa254d733f4356449197cd0607dfb7bad9ba33.webp" /&gt;&lt;figcaption&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;div&gt;&lt;div&gt;&lt;p&gt;台积电创办人张忠谋在博客节目上说，公司扩大美国等地的布局，在某种程度上对台湾而言是好事，因为台湾面临电力短缺挑战。台湾经济部对此称，未听闻台积电表示台湾无法供给水电等问题。&lt;/p&gt;&lt;p&gt;张忠谋在《哈佛商业评论》（Harvard Business Review）官网星期二（12月8日）播出的播客节目《HBR IdeaCast》上说，台积电扩大在美国、日本和德国的布局，“在某种程度上对台湾而言是好事，因台湾面临电力短缺等问题”，但公司还是会将运营核心留在台湾。 &lt;/p&gt;&lt;p&gt;据台湾中央广播电台报道，台湾经济部星期四（10日）回应时说，台积电赴美投资是在美陆贸易战经济形势下，因应美国客户需求以及该公司全球布局的策略，关于这一点，台积电已多次对外说明。&lt;/p&gt;&lt;p&gt;经济部称，台积电在台设厂规模为全球最大，也未有听闻台积电表示台湾无法供给水、电、土地等问题。台积电也和国科会、经济部及相关政府部门机关每两个月召开会议，定期更新台积电需求，台积电更多次宣示会持续深耕台湾，且保持台湾为最先进、最重要的高阶生产基地。&lt;/p&gt;&lt;p&gt;经济部次长赖建信也在星期四于记者会上说，依目前盘点结果，经济部评估至2035年前的供电规划可满足民生、半导体及人工智能（AI）供应链的需求。&lt;/p&gt;
-    
-  &lt;p&gt;台湾电力公司则在官网新闻稿中说，台电作为台湾境内半导体AI供应链的基础，会持续努力加速布建电力设备并维持电力稳定供应，全力支持台积电及相关供应链在台湾深耕发展所需的电力及供电品质。&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;</content>
-    <source>
-      <title>联合早报 中港台即时</title>
-      <link rel="self" href="https://plink.anyfeeder.com/zaobao/realtime/china"/>
-      <link rel="alternate" href="https://www.zaobao.com/realtime/china"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:9517a634-c767-5ab3-befa-56af61fb62f0</id>
-    <title>中国空军首度公开运-20野战起降画面 验证复杂环境投送能力</title>
-    <updated>2026-12-10T06:26:37.000Z</updated>
-    <author>
-      <name>联合早报</name>
-    </author>
-    <published>2026-12-10T06:26:37.000Z</published>
-    <link rel="alternate" href="https://www.zaobao.com.sg/news/china/story20261210-10133762"/>
-    <category term="墙外中文"/>
-    <content type="html">&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/e262e4b0b7a0e076aa81091af678e8124c611a13f98305c8ce57a4293550d6d7.webp" /&gt;&lt;figcaption&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;div&gt;&lt;div&gt;&lt;p&gt;中国空军首次公开国产大型运输机运-20在土质简易跑道起降的试飞画面，展示这款解放军现役最大的运输机具备野战起降能力，有助于减少中国战略空运力量对高标准机场的依赖，提高空军在复杂环境下执行运输任务的灵活性。&lt;/p&gt;&lt;p&gt;综合《新京报》和香港《南华早报》报道，中国空军星期二（12月8日）发布长约八分钟的试飞员群体宣传片《无名航迹》，首次公开多型战机高风险试飞课目的影像。央视军事星期三（9日）也发布相关视频。&lt;/p&gt;&lt;p&gt;画面显示，一架运-20运输机在未铺设混凝土或沥青的土质跑道上滑跑，机轮卷起大片尘土后升空。宣传片也展示了运-20在简易跑道着陆的画面。视频也罕见展示了解放军最大型运输机的维护保障工作。&lt;/p&gt;&lt;p&gt;这次公开的高风险试飞课目还包括溅水跑道滑行试验、自然结冰试验、复杂状态改出试验，以及运油-20A空中加油试验等。其中，复杂状态改出试验旨在验证飞机进入异常飞行状态后，飞行员能否使飞机安全恢复正常飞行。&lt;/p&gt;&lt;p&gt;运-20于2013年1月首飞，2016年7月正式列装中国空军。尽管此前已有航空科研论文提及运-20具备在土质及砂石跑道起降的能力，但中国官方鲜少公开相关试飞画面。&lt;/p&gt;
-    
-  &lt;p&gt;大型运输机具备简易跑道起降能力，意味着军机执行运输任务时可减少对现代化大型机场的依赖，扩大人员、装备及物资运输的覆盖范围。&lt;/p&gt;&lt;p&gt;中国空军此次公开试飞画面，正值珠海航展举行之际。中国空军在航展上展示了搭载国产发动机的运-20B运输机及运油-20空中加油机，并开放运-20B机舱供公众参观，吸引不少军事爱好者及外国军事代表。社交媒体流传的照片显示，美国代表团本周也曾进入机舱参观。&lt;/p&gt;&lt;p&gt;运-20B搭载中国自主研发的涡扇-20发动机，于2020年11月首飞，去年9月在北京举行的阅兵式上首次公开亮相。&lt;/p&gt;&lt;p&gt;中国官方尚未公布运-20系列飞机的具体列装数量，但《南华早报》引述多名军事观察人士估计，运-20系列飞机的数量已超过100架，目前仍在持续生产。&lt;/p&gt;&lt;p&gt;《无名航迹》也公开了歼-10、歼-20及轰-6等多型战机的试飞画面。宣传片称，自1952年以来，中国空军试飞部队已完成200多种型号、逾2万2000架飞机的试飞任务。&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;</content>
-    <source>
-      <title>联合早报 中港台即时</title>
-      <link rel="self" href="https://plink.anyfeeder.com/zaobao/realtime/china"/>
-      <link rel="alternate" href="https://www.zaobao.com/realtime/china"/>
     </source>
   </entry>
   <entry>
@@ -1095,23 +1445,6 @@
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:cca728c6-3ae2-5dc7-bb26-dc6b965ca519</id>
-    <title>Nvidia將黃仁勳年薪降至1美元 涉中國間諜醜聞恐面臨巨額罰款</title>
-    <updated>2026-12-10T03:04:00.000Z</updated>
-    <author>
-      <name>BBC中文</name>
-    </author>
-    <published>2026-12-10T03:04:00.000Z</published>
-    <link rel="alternate" href="https://www.bbc.com/zhongwen/articles/c63rgyl7w73eo/trad?at_medium=RSS&amp;at_campaign=rss"/>
-    <category term="墙外中文"/>
-    <content type="html">黃仁勳的行為已引發多項針對 Nvidia 業務運作的調查。</content>
-    <source>
-      <title>BBC中文</title>
-      <link rel="self" href="https://feeds.bbci.co.uk/zhongwen/trad/rss.xml"/>
-      <link rel="alternate" href="https://www.bbc.com/zhongwen/trad"/>
-    </source>
-  </entry>
-  <entry>
     <id>urn:uuid:c7ca3799-08c7-5f90-a48c-32011278d246</id>
     <title>美国众议院通过法案，禁止中国汽车在美国销售</title>
     <updated>2026-12-10T02:19:22.000Z</updated>
@@ -1143,23 +1476,6 @@
       <title>纽约时报中文网 国际纵览</title>
       <link rel="self" href="http://cn.nytimes.com/rss.html"/>
       <link rel="alternate" href="https://cn.nytimes.com"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:7f3974c9-fa97-5152-8eee-ec34fa9a32df</id>
-    <title>我才14歲，被控強姦我的男人怎能成功辯稱我是自願的？</title>
-    <updated>2026-12-10T01:19:10.000Z</updated>
-    <author>
-      <name>BBC中文</name>
-    </author>
-    <published>2026-12-10T01:19:10.000Z</published>
-    <link rel="alternate" href="https://www.bbc.com/zhongwen/articles/c8qlqp9wv0yro/trad?at_medium=RSS&amp;at_campaign=rss"/>
-    <category term="墙外中文"/>
-    <content type="html">薩蒂表示，當法庭允許一名30多歲的男子辯稱她同意進行性接觸時，法律辜負了她。而政府如今表示，相關法律即將改變。</content>
-    <source>
-      <title>BBC中文</title>
-      <link rel="self" href="https://feeds.bbci.co.uk/zhongwen/trad/rss.xml"/>
-      <link rel="alternate" href="https://www.bbc.com/zhongwen/trad"/>
     </source>
   </entry>
   <entry>
@@ -1452,57 +1768,6 @@
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:1a485272-e10c-5f35-81f5-57f76fe0c3dd</id>
-    <title>波兰总理访华，向北京强调俄罗斯威胁</title>
-    <updated>2026-12-09T03:10:07.000Z</updated>
-    <author>
-      <name>KEITH BRADSHER,ANDREW HIGGINS</name>
-    </author>
-    <published>2026-12-09T03:10:07.000Z</published>
-    <link rel="alternate" href="https://cn.nytimes.com/world/20261209/tusk-poland-china-russia-ukraine/?utm_source=RSS"/>
-    <category term="墙外中文"/>
-    <content type="html">图斯克强调俄罗斯对整个欧洲存在安全威胁，希望改变北京在乌克兰战争和贸易问题上的立场，但似乎并未取得明显进展。不过，他表示习近平重申了反对使用核武器的立场。&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/233851e36894d6dfaee57a7a1fe816b5824724ef79f714ed549df7b076c4e5a9.jpg" alt="周二，波兰总理唐纳德·图斯克、波兰财政和经济部长安杰伊·多曼斯基在北京出席记者会。 Pool photo by Adek Berry" /&gt;&lt;/p&gt;                    &lt;p&gt;Pool photo by Adek Berry&lt;/p&gt;                    &lt;p&gt;周二，波兰总理唐纳德·图斯克、波兰财政和经济部长安杰伊·多曼斯基在北京出席记者会。&lt;/p&gt;</content>
-    <source>
-      <title>纽约时报中文网 国际纵览</title>
-      <link rel="self" href="http://cn.nytimes.com/rss.html"/>
-      <link rel="alternate" href="https://cn.nytimes.com"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:bed06393-0de1-5974-889f-a5e10a16ba6d</id>
-    <title>情报显示Megaspeed多名高管与中国国安部有联系</title>
-    <updated>2026-12-09T01:58:12.000Z</updated>
-    <author>
-      <name>JONATHAN SWAN,JULIAN E. BARNES,MAGGIE HABERMAN</name>
-    </author>
-    <published>2026-12-09T01:58:12.000Z</published>
-    <link rel="alternate" href="https://cn.nytimes.com/business/20261209/nvidia-megaspeed-huang-china-mss/?utm_source=RSS"/>
-    <category term="墙外中文"/>
-    <content type="html">官员没有透露这些高管的身份，但情报表明这家公司与中国情报机构的关系比之前所知的更密切。情报人员正在调查，该公司的成立是否就是为了获取尖端芯片供中国企业使用。&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/9ba6b6c82cc214e0baf392c6f96e0aab3e2ca07ba9363c99dc399c7934467376.jpg" alt="近年来，Megaspeed购买了大量英伟达先进芯片，主要用于在东南亚建设数据中心。 Taryn Ng/Agence France-Presse — Getty Images" /&gt;&lt;/p&gt;                    &lt;p&gt;Taryn Ng/Agence France-Presse — Getty Images&lt;/p&gt;                    &lt;p&gt;近年来，Megaspeed购买了大量英伟达先进芯片，主要用于在东南亚建设数据中心。&lt;/p&gt;</content>
-    <source>
-      <title>纽约时报中文网 国际纵览</title>
-      <link rel="self" href="http://cn.nytimes.com/rss.html"/>
-      <link rel="alternate" href="https://cn.nytimes.com"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:03a1f78b-4bc5-5dc1-85f1-21cb0c067c81</id>
-    <title>检方指控Megaspeed参与将英伟达芯片转移至中国</title>
-    <updated>2026-12-09T01:44:14.000Z</updated>
-    <author>
-      <name>DEVLIN BARRETT</name>
-    </author>
-    <published>2026-12-09T01:44:14.000Z</published>
-    <link rel="alternate" href="https://cn.nytimes.com/usa/20261209/megaspeed-nvidia-ai-chips-servers-china/?utm_source=RSS"/>
-    <category term="墙外中文"/>
-    <content type="html">这是联邦检察官首次明确点名Megaspeed公司参与这一行动。一名代表该公司行事的中国电子公司高管被指控违反美国出口管制法，协助将装有英伟达芯片的服务器运往中国。&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/6839e7718a543896d49202d640a9b1eca81d9ea8ade17273d5462345d042308d.jpg" alt="Megaspeed位于新加坡的办公室，摄于上月。 Taryn Ng/Agence France-Presse — Getty Images" /&gt;&lt;/p&gt;                    &lt;p&gt;Taryn Ng/Agence France-Presse — Getty Images&lt;/p&gt;                    &lt;p&gt;Megaspeed位于新加坡的办公室，摄于上月。&lt;/p&gt;</content>
-    <source>
-      <title>纽约时报中文网 国际纵览</title>
-      <link rel="self" href="http://cn.nytimes.com/rss.html"/>
-      <link rel="alternate" href="https://cn.nytimes.com"/>
-    </source>
-  </entry>
-  <entry>
     <id>urn:uuid:c7fc1f81-a2f6-5b50-9faf-e456d5232460</id>
     <title>美國 NASA 新太空望遠鏡首批圖像曝光</title>
     <updated>2026-12-09T00:20:18.000Z</updated>
@@ -1534,40 +1799,6 @@
       <title>BBC中文</title>
       <link rel="self" href="https://feeds.bbci.co.uk/zhongwen/trad/rss.xml"/>
       <link rel="alternate" href="https://www.bbc.com/zhongwen/trad"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:3c682252-ee3f-52db-9cbc-7e27025bba35</id>
-    <title>一名澳大利亚公民因涉嫌为中国收集情报被捕</title>
-    <updated>2026-12-09T00:19:27.000Z</updated>
-    <author>
-      <name>VICTORIA KIM</name>
-    </author>
-    <published>2026-12-09T00:19:27.000Z</published>
-    <link rel="alternate" href="https://cn.nytimes.com/asia-pacific/20261209/australia-china-spy-arrest/?utm_source=RSS"/>
-    <category term="墙外中文"/>
-    <content type="html">澳大利亚当局称这名男子“主动安排”与中国国家安全部一名成员接触，并称他涉嫌雇佣一名私家侦探，收集有关香港民主活动人士、宗教领袖和澳大利亚政府官员的信息。&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/183bc9d8645d6ede4dbaea6dc5b0f6a462801474073047e463b466090780c9a8.jpg" alt="澳大利亚当局表示，一名本国公民“主动安排”与中国国家安全部一名成员接触。 Pool photo by Kelly Barnes" /&gt;&lt;/p&gt;                    &lt;p&gt;Pool photo by Kelly Barnes&lt;/p&gt;                    &lt;p&gt;澳大利亚当局表示，一名本国公民“主动安排”与中国国家安全部一名成员接触。&lt;/p&gt;</content>
-    <source>
-      <title>纽约时报中文网 国际纵览</title>
-      <link rel="self" href="http://cn.nytimes.com/rss.html"/>
-      <link rel="alternate" href="https://cn.nytimes.com"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:26b19afa-8981-53bb-9472-a3aff09a59ce</id>
-    <title>纽约与东京两起致命袭击事件，北京反应截然不同</title>
-    <updated>2026-12-08T23:59:00.000Z</updated>
-    <author>
-      <name>DAVID PIERSON,BERRY WANG</name>
-    </author>
-    <published>2026-12-08T23:59:00.000Z</published>
-    <link rel="alternate" href="https://cn.nytimes.com/china/20261209/china-subway-train-attacks/?utm_source=RSS"/>
-    <category term="墙外中文"/>
-    <content type="html">两起事件均涉及旅居海外的中国公民。在纽约事件中，北京强调美国社会存在的危险与偏见；而在东京一案中，中国则对反日情绪是否助长暴力的说法予以警惕与回避。&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/cc662fca55556b0866acc04503643471e54ef8e9ef8ec167f0f3d2fa90eed2ac.jpg" alt="周一，新泽西州李堡举行烛光悼念活动，悼念在布鲁克林地铁遇袭身亡的中国移民厨师梁杰财。 Kena Betancur/Agence France-Presse — Getty Images" /&gt;&lt;/p&gt;                    &lt;p&gt;Kena Betancur/Agence France-Presse — Getty Images&lt;/p&gt;                    &lt;p&gt;周一，新泽西州李堡举行烛光悼念活动，悼念在布鲁克林地铁遇袭身亡的中国移民厨师梁杰财。&lt;/p&gt;</content>
-    <source>
-      <title>纽约时报中文网 国际纵览</title>
-      <link rel="self" href="http://cn.nytimes.com/rss.html"/>
-      <link rel="alternate" href="https://cn.nytimes.com"/>
     </source>
   </entry>
   <entry>
@@ -1826,23 +2057,6 @@
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:08055ef2-8130-58c7-b60d-86b12a45976f</id>
-    <title>家長陪孩子閱讀，為何能提升下一代的人生機遇？</title>
-    <updated>2026-12-08T06:56:11.000Z</updated>
-    <author>
-      <name>BBC中文</name>
-    </author>
-    <published>2026-12-08T06:56:11.000Z</published>
-    <link rel="alternate" href="https://www.bbc.com/zhongwen/articles/cm4gnxgnew04o/trad?at_medium=RSS&amp;at_campaign=rss"/>
-    <category term="墙外中文"/>
-    <content type="html">兒童發展專家說，年輕父母與孩子一起閱讀，不但能培養自己的技能和信心，也能為孩子的人生建立良好的起點。</content>
-    <source>
-      <title>BBC中文</title>
-      <link rel="self" href="https://feeds.bbci.co.uk/zhongwen/trad/rss.xml"/>
-      <link rel="alternate" href="https://www.bbc.com/zhongwen/trad"/>
-    </source>
-  </entry>
-  <entry>
     <id>urn:uuid:dba18526-dd16-51ba-a725-ab6ecf4a0e47</id>
     <title>「洋流」掀「造神」爭議：台灣選民和學者怎麼看？</title>
     <updated>2026-12-08T06:22:00.000Z</updated>
@@ -1928,23 +2142,6 @@
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:26fb93c6-7cfb-5e5d-8427-87ddebf4d333</id>
-    <title>华裔厨师被殴致死案：亚裔要求伸张正义，凶手被控谋杀</title>
-    <updated>2026-12-07T17:57:41.000Z</updated>
-    <author>
-      <name>MILES G. COHEN,NATE SCHWEBER</name>
-    </author>
-    <published>2026-12-07T17:57:41.000Z</published>
-    <link rel="alternate" href="https://cn.nytimes.com/usa/20261208/subway-attack-chef-brooklyn-murder-charge/?utm_source=RSS"/>
-    <category term="墙外中文"/>
-    <content type="html">检方表示，除非有证据表明案件涉及反亚裔歧视，否则检方不会提起仇恨犯罪指控。这起命案促使纽约政界人士呼吁伸张正义、保护移民；亚裔群体走上街头，为梁杰财发声。&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/3e6e4bf1f4a6dc06e8f7cb3a912499aabbb0f068f7adecf8b9a5cb4219c9e3b0.jpg" alt="周六的一场游行中，许多亚裔美国人抗议梁杰财的遇害。 Ryan Murphy/Getty Images" /&gt;&lt;/p&gt;                    &lt;p&gt;Ryan Murphy/Getty Images&lt;/p&gt;                    &lt;p&gt;周六的一场游行中，许多亚裔美国人抗议梁杰财的遇害。&lt;/p&gt;</content>
-    <source>
-      <title>纽约时报中文网 国际纵览</title>
-      <link rel="self" href="http://cn.nytimes.com/rss.html"/>
-      <link rel="alternate" href="https://cn.nytimes.com"/>
-    </source>
-  </entry>
-  <entry>
     <id>urn:uuid:15c179d6-e6e8-5330-be71-205e44a9e8b9</id>
     <title>中情局局长：普京不太可能在春季之前寻求与乌克兰达成和平协议</title>
     <updated>2026-12-07T17:53:31.000Z</updated>
@@ -1959,23 +2156,6 @@
       <title>美国之音中文 新闻</title>
       <link rel="self" href="https://www.voachinese.com/rss/?count=50&amp;zoneid=1739"/>
       <link rel="alternate" href="https://www.voachinese.com/z/1739"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:4b2596ac-aa4b-587a-9904-4456673373fc</id>
-    <title>芯片之争日益激烈，特朗普参观台积电菲尼克斯工厂</title>
-    <updated>2026-12-07T17:29:14.000Z</updated>
-    <author>
-      <name>DON CLARK</name>
-    </author>
-    <published>2026-12-07T17:29:14.000Z</published>
-    <link rel="alternate" href="https://cn.nytimes.com/technology/20261208/taiwan-tsmc-ai-chips-arizona-trump/?utm_source=RSS"/>
-    <category term="墙外中文"/>
-    <content type="html">台积电为英伟达等代工芯片，尖端芯片制造业务大部分集中在台湾，但美国生产基地有望帮助实现供应链多元化。随着美中围绕芯片的地缘竞争加剧，台积电再次成为关注焦点。&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/d0156467371f08e50ae39275a90daae7969b2bb66c013362c5693069b7b07299.jpg" alt="2025年，英伟达首席执行官黄仁勋在台积电位于菲尼克斯的生产基地发表讲话后，为台积电员工签名。 Loren Elliott for The New York Times" /&gt;&lt;/p&gt;                    &lt;p&gt;Loren Elliott for The New York Times&lt;/p&gt;                    &lt;p&gt;2025年，英伟达首席执行官黄仁勋在台积电位于菲尼克斯的生产基地发表讲话后，为台积电员工签名。&lt;/p&gt;</content>
-    <source>
-      <title>纽约时报中文网 国际纵览</title>
-      <link rel="self" href="http://cn.nytimes.com/rss.html"/>
-      <link rel="alternate" href="https://cn.nytimes.com"/>
     </source>
   </entry>
   <entry>
@@ -2129,23 +2309,6 @@
       <title>報導者</title>
       <link rel="self" href="https://www.twreporter.org/a/rss2.xml"/>
       <link rel="alternate" href="https://www.twreporter.org/"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:46804cf4-537b-5aa7-990c-b475326bfee1</id>
-    <title>日本獨自用餐的藝術  為何值得一個人細細品味？</title>
-    <updated>2026-12-06T08:38:09.000Z</updated>
-    <author>
-      <name>BBC中文</name>
-    </author>
-    <published>2026-12-06T08:38:09.000Z</published>
-    <link rel="alternate" href="https://www.bbc.com/zhongwen/articles/c6j9m8xl782yo/trad?at_medium=RSS&amp;at_campaign=rss"/>
-    <category term="墙外中文"/>
-    <content type="html">日本獨自用餐的文化「一人樣」正流行：從一蘭拉麵隔間到壽司吧台，獨自用餐不再尷尬反而是種享受。此外，隨著單人家庭攀升，餐廳逐漸成擁抱獨處的樂園。</content>
-    <source>
-      <title>BBC中文</title>
-      <link rel="self" href="https://feeds.bbci.co.uk/zhongwen/trad/rss.xml"/>
-      <link rel="alternate" href="https://www.bbc.com/zhongwen/trad"/>
     </source>
   </entry>
   <entry>
@@ -2387,57 +2550,6 @@
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:bcbb5ea7-9be0-572a-8eb8-82f21fbe3154</id>
-    <title>今年厄爾尼諾現象史上最強，全球氣溫推至歷史新高</title>
-    <updated>2026-12-04T09:57:17.000Z</updated>
-    <author>
-      <name>BBC中文</name>
-    </author>
-    <published>2026-12-04T09:57:17.000Z</published>
-    <link rel="alternate" href="https://www.bbc.com/zhongwen/articles/crwy48g1ng9no/trad?at_medium=RSS&amp;at_campaign=rss"/>
-    <category term="墙外中文"/>
-    <content type="html">聯合國氣象及氣候機構表示，今年的厄爾尼諾現象是1950年有紀錄以來最強的一次。</content>
-    <source>
-      <title>BBC中文</title>
-      <link rel="self" href="https://feeds.bbci.co.uk/zhongwen/trad/rss.xml"/>
-      <link rel="alternate" href="https://www.bbc.com/zhongwen/trad"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:8df37af1-5570-5bd2-85a7-156d28485436</id>
-    <title>香港蔡天鳳「烹屍命案」：前夫家三名被告謀殺罪成，判囚終生</title>
-    <updated>2026-12-04T04:24:57.000Z</updated>
-    <author>
-      <name>BBC中文</name>
-    </author>
-    <published>2026-12-04T04:24:57.000Z</published>
-    <link rel="alternate" href="https://www.bbc.com/zhongwen/articles/crd61xx27y1wo/trad?at_medium=RSS&amp;at_campaign=rss"/>
-    <category term="墙外中文"/>
-    <content type="html">案件引起香港及海外社會廣泛關注，控辯雙方對於蔡天鳳如何被殺，在法庭上出現三個互相矛盾的版本。</content>
-    <source>
-      <title>BBC中文</title>
-      <link rel="self" href="https://feeds.bbci.co.uk/zhongwen/trad/rss.xml"/>
-      <link rel="alternate" href="https://www.bbc.com/zhongwen/trad"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:a4660c69-939c-51a1-88ad-1a29163e9cc1</id>
-    <title>不只「一孕傻三年」：懷孕重塑母親大腦，影響延續至產後多年</title>
-    <updated>2026-12-04T03:33:32.000Z</updated>
-    <author>
-      <name>BBC中文</name>
-    </author>
-    <published>2026-12-04T03:33:32.000Z</published>
-    <link rel="alternate" href="https://www.bbc.com/zhongwen/articles/cm20vzqlg18yo/trad?at_medium=RSS&amp;at_campaign=rss"/>
-    <category term="墙外中文"/>
-    <content type="html">研究發現懷孕會重塑女性的大腦，這些變化可持續至產後多年，並可能有助母親與孩子建立情感連結。所謂的「一孕傻三年」，或許正是大腦為適應育兒而作出的調整。</content>
-    <source>
-      <title>BBC中文</title>
-      <link rel="self" href="https://feeds.bbci.co.uk/zhongwen/trad/rss.xml"/>
-      <link rel="alternate" href="https://www.bbc.com/zhongwen/trad"/>
-    </source>
-  </entry>
-  <entry>
     <id>urn:uuid:5492f54b-43f0-5784-b329-9fd669395fe2</id>
     <title>美军将领：在特朗普和平计划框架下，预计首批国际维和部队将于两个月内进驻加沙</title>
     <updated>2026-12-03T22:30:24.000Z</updated>
@@ -2659,23 +2771,6 @@
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:502692b6-380e-5619-b978-c0b391d323df</id>
-    <title>徐有辰／百場長征20年：陳柏良的里程碑，映照出台灣足球的荒蕪</title>
-    <updated>2026-12-01T16:00:00.000Z</updated>
-    <author>
-      <name>報導者</name>
-    </author>
-    <published>2026-12-01T16:00:00.000Z</published>
-    <link rel="alternate" href="https://www.twreporter.org/a/opinion-chen-po-liang-20-years-100-caps"/>
-    <category term="墙外中文"/>
-    <content type="html">全球上億足球人口，至今完成國際賽100場的球員，也僅有703位。費時20年又8個月，「台灣隊長」陳柏良在2026年11月完成這項里程碑，多少血汗換來的榮譽背後，卻是台灣足球史的艱辛和殘破。我們還要繼續這樣對待下一位可能達成紀錄者嗎？</content>
-    <source>
-      <title>報導者</title>
-      <link rel="self" href="https://www.twreporter.org/a/rss2.xml"/>
-      <link rel="alternate" href="https://www.twreporter.org/"/>
-    </source>
-  </entry>
-  <entry>
     <id>urn:uuid:c5015fee-c485-5cfd-8784-43f3117326c4</id>
     <title>朝鮮烤肉店熱潮：戰爭與網絡犯罪帶來大量資金推波助瀾</title>
     <updated>2026-12-01T00:07:55.000Z</updated>
@@ -2690,40 +2785,6 @@
       <title>BBC中文</title>
       <link rel="self" href="https://feeds.bbci.co.uk/zhongwen/trad/rss.xml"/>
       <link rel="alternate" href="https://www.bbc.com/zhongwen/trad"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:0741a08f-7290-52a1-aaf1-8c7d1a1c330e</id>
-    <title>小笠原欣幸：國民黨2028將面臨政黨路線、總統候選人提名與藍白合三大難題</title>
-    <updated>2026-11-28T16:00:00.000Z</updated>
-    <author>
-      <name>報導者</name>
-    </author>
-    <published>2026-11-28T16:00:00.000Z</published>
-    <link rel="alternate" href="https://www.twreporter.org/a/2026-local-elections-ogasawara-yoshiyuki-view"/>
-    <category term="墙外中文"/>
-    <content type="html">日本學者小笠原欣幸認為，蔣萬安陣營充分認知，拉到多少民眾黨的票將是連任關鍵，從結果來看也驗證民眾黨仍有一定支持度。「但這也是國民黨的矛盾與困境」，未來藍白合的影響力是否維持、在其他縣市是否也加分，是國民黨必須思考的問題。</content>
-    <source>
-      <title>報導者</title>
-      <link rel="self" href="https://www.twreporter.org/a/rss2.xml"/>
-      <link rel="alternate" href="https://www.twreporter.org/"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:fb5049d5-225d-57ad-9f59-fe1cd60542e1</id>
-    <title>18張圖表，帶你看2026九合一大選關鍵結果</title>
-    <updated>2026-11-28T16:00:00.000Z</updated>
-    <author>
-      <name>報導者</name>
-    </author>
-    <published>2026-11-28T16:00:00.000Z</published>
-    <link rel="alternate" href="https://www.twreporter.org/a/data-reporter-2026-local-elections-result-charts"/>
-    <category term="墙外中文"/>
-    <content type="html">你家附近都投誰？《報導者》盤點中選會數據，為讀者呈現2026選舉各政黨版圖位移的結果，以及備受矚目的台北、新北和台中各行政區、村里投票意向。</content>
-    <source>
-      <title>報導者</title>
-      <link rel="self" href="https://www.twreporter.org/a/rss2.xml"/>
-      <link rel="alternate" href="https://www.twreporter.org/"/>
     </source>
   </entry>
   <entry>
@@ -2754,23 +2815,6 @@
     <link rel="alternate" href="https://www.bbc.com/zhongwen/articles/cqvg261dkxp7o/trad?at_medium=RSS&amp;at_campaign=rss"/>
     <category term="墙外中文"/>
     <content type="html">這場香港數十年以最致命災難奪去168條性命，1984戶失去家園。一年來，災民一邊重建新生活，一邊等待調查報告、申請法律援助，一邊向年幼孩子解釋死亡，一切遠遠未及完結。BBC中文紀錄多位難屬如何走過災後一年。</content>
-    <source>
-      <title>BBC中文</title>
-      <link rel="self" href="https://feeds.bbci.co.uk/zhongwen/trad/rss.xml"/>
-      <link rel="alternate" href="https://www.bbc.com/zhongwen/trad"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:c33e27f3-7b7c-5da4-b64e-15b16d238345</id>
-    <title>中美俄「三巨頭」坐在了一起，世界正滑向大國共管嗎？</title>
-    <updated>2026-11-19T00:11:57.000Z</updated>
-    <author>
-      <name>BBC中文</name>
-    </author>
-    <published>2026-11-19T00:11:57.000Z</published>
-    <link rel="alternate" href="https://www.bbc.com/zhongwen/articles/cvglr9r243x6o/trad?at_medium=RSS&amp;at_campaign=rss"/>
-    <category term="墙外中文"/>
-    <content type="html">「他們能坐下來，就說明這個世界還沒有到第一次或第二次世界大戰那個狀況。」香港科技大學榮休教授丁學良對BBC說。</content>
     <source>
       <title>BBC中文</title>
       <link rel="self" href="https://feeds.bbci.co.uk/zhongwen/trad/rss.xml"/>
