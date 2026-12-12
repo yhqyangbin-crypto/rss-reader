@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:uuid:af33ed77-a8ec-5202-96df-f3e6cff2c40a</id>
   <title>每日速览 — Feeds</title>
-  <updated>2026-12-11T13:24:27.580Z</updated>
+  <updated>2026-12-12T01:20:00.733Z</updated>
   <author>
     <name>Feeds</name>
   </author>
@@ -11,30 +11,13 @@
   <link rel="alternate" type="text/html" href="https://yhqyangbin-crypto.github.io/rss-reader/"/>
   <subtitle>Distinct stored items belonging to 每日速览</subtitle>
   <entry>
-    <id>urn:uuid:0e024274-59c4-5ac5-a4c5-4d44e8c01869</id>
-    <title>编个丈夫</title>
-    <updated>2026-12-11T13:24:27.580Z</updated>
-    <author>
-      <name>豆瓣电影 一周口碑榜</name>
-    </author>
-    <published>2026-12-11T13:24:27.580Z</published>
-    <link rel="alternate" href="https://movie.douban.com/subject/36618556/"/>
-    <category term="每日速览"/>
-    <content type="html">&lt;p&gt;标题：编个丈夫&lt;/p&gt;&lt;p&gt;评分：7.4分&lt;/p&gt;&lt;p&gt;标签：2026 / 美国 英国 / 剧情 爱情 奇幻 / 埃莉诺·威尔逊 亚历克斯·休斯顿·费希尔 / 奥利维娅·科尔曼 亚历山大·斯卡斯加德&lt;/p&gt;&lt;p&gt;影片信息：海边小镇上的一个打渔女委托篮匠大师用柳条编了一个丈夫，这段离经叛道的爱情在保守的小镇里引起了怒火、嫉妒和轩然大波。&lt;/p&gt;&lt;p&gt;&lt;img src="https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2937802985.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2934527879.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2934527190.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2937802967.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2934591718.webp" /&gt;&lt;/p&gt;</content>
-    <source>
-      <title>豆瓣电影 一周口碑榜</title>
-      <link rel="self" href="https://rsshub.rssforever.com/douban/movie/weekly"/>
-      <link rel="alternate" href="https://m.douban.com/subject_collection/movie_weekly_best"/>
-    </source>
-  </entry>
-  <entry>
     <id>urn:uuid:3fa8edfd-bdb3-52e6-a606-b16c09261f63</id>
     <title>地母</title>
-    <updated>2026-12-11T13:24:27.580Z</updated>
+    <updated>2026-12-12T01:20:00.733Z</updated>
     <author>
       <name>豆瓣电影 一周口碑榜</name>
     </author>
-    <published>2026-12-11T13:24:27.580Z</published>
+    <published>2026-12-12T01:20:00.733Z</published>
     <link rel="alternate" href="https://movie.douban.com/subject/37039108/"/>
     <category term="每日速览"/>
     <content type="html">&lt;p&gt;标题：地母&lt;/p&gt;&lt;p&gt;评分：7.1分&lt;/p&gt;&lt;p&gt;标签：2025 / 马来西亚 中国香港 沙特阿拉伯 中国台湾 意大利 / 剧情 / 张吉安 / 范冰冰 许恩怡&lt;/p&gt;&lt;p&gt;影片信息：90年代末，政局波动。马来西亚北部村落，农妇凤音熬过丧夫之痛，她与儿女过着极简的日子。随着土著田地权益纠纷加剧，村里异象环生，此时丈夫死因迷雾再度趋近凤音。&lt;/p&gt;&lt;p&gt;&lt;img src="https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2925709618.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2925836367.webp" /&gt;&lt;img src="https://img9.doubanio.com/view/photo/m/public/p2926562426.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2925746227.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2925746228.webp" /&gt;&lt;/p&gt;</content>
@@ -45,30 +28,13 @@
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:a305c0ce-d878-513d-912d-5401c69d379e</id>
-    <title>蚊子杯：最后一役</title>
-    <updated>2026-12-11T13:24:27.580Z</updated>
-    <author>
-      <name>豆瓣电影 一周口碑榜</name>
-    </author>
-    <published>2026-12-11T13:24:27.580Z</published>
-    <link rel="alternate" href="https://movie.douban.com/subject/37305697/"/>
-    <category term="每日速览"/>
-    <content type="html">&lt;p&gt;标题：蚊子杯：最后一役&lt;/p&gt;&lt;p&gt;评分：7.3分&lt;/p&gt;&lt;p&gt;标签：2026 / 美国 / 剧情 历史 战争 / 彼得·博格 / 尼古拉斯·加利齐纳 比尔·斯卡斯加德&lt;/p&gt;&lt;p&gt;影片信息：珍珠港事件后，四名大学橄榄球明星加入了海军陆战队。在出征冲绳之前，他们与传奇球员们共同参加了一场历史性的比赛——对许多人来说，这是他们最后一场比赛。&lt;/p&gt;&lt;p&gt;&lt;img src="https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2935699033.webp" /&gt;&lt;img src="https://img2.doubanio.com/view/photo/m/public/p2935296521.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2935296567.webp" /&gt;&lt;img src="https://img9.doubanio.com/view/photo/m/public/p2935296566.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2935296563.webp" /&gt;&lt;/p&gt;</content>
-    <source>
-      <title>豆瓣电影 一周口碑榜</title>
-      <link rel="self" href="https://rsshub.rssforever.com/douban/movie/weekly"/>
-      <link rel="alternate" href="https://m.douban.com/subject_collection/movie_weekly_best"/>
-    </source>
-  </entry>
-  <entry>
     <id>urn:uuid:d30da7f4-aeeb-5b07-80f8-b9ac24a3fbeb</id>
     <title>疯了！我女友是女性主义者</title>
-    <updated>2026-12-11T13:24:27.580Z</updated>
+    <updated>2026-12-12T01:20:00.733Z</updated>
     <author>
       <name>豆瓣电影 一周口碑榜</name>
     </author>
-    <published>2026-12-11T13:24:27.580Z</published>
+    <published>2026-12-12T01:20:00.733Z</published>
     <link rel="alternate" href="https://movie.douban.com/subject/37824195/"/>
     <category term="每日速览"/>
     <content type="html">&lt;p&gt;标题：疯了！我女友是女性主义者&lt;/p&gt;&lt;p&gt;评分：6.8分&lt;/p&gt;&lt;p&gt;标签：2026 / 日本 / 剧情 / 小林启一 / 永野芽郁 木户大圣&lt;/p&gt;&lt;p&gt;影片信息：七年后，他的前女友以一名毫不妥协的女权主义者身份回归，在既不妥协“爱情”也不妥协“权利”的情况下，与他展开了正面交锋。&lt;/p&gt;&lt;p&gt;&lt;img src="https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2937986758.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2937986719.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2937799598.webp" /&gt;&lt;img src="https://img9.doubanio.com/view/photo/m/public/p2937799595.webp" /&gt;&lt;img src="https://img9.doubanio.com/view/photo/m/public/p2937455895.webp" /&gt;&lt;/p&gt;</content>
@@ -79,13 +45,30 @@
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:5e1fcbf7-b5b8-5dbe-bd4f-0473650dbaf1</id>
-    <title>故土</title>
-    <updated>2026-12-11T13:24:27.579Z</updated>
+    <id>urn:uuid:0e024274-59c4-5ac5-a4c5-4d44e8c01869</id>
+    <title>编个丈夫</title>
+    <updated>2026-12-12T01:20:00.732Z</updated>
     <author>
       <name>豆瓣电影 一周口碑榜</name>
     </author>
-    <published>2026-12-11T13:24:27.579Z</published>
+    <published>2026-12-12T01:20:00.732Z</published>
+    <link rel="alternate" href="https://movie.douban.com/subject/36618556/"/>
+    <category term="每日速览"/>
+    <content type="html">&lt;p&gt;标题：编个丈夫&lt;/p&gt;&lt;p&gt;评分：7.4分&lt;/p&gt;&lt;p&gt;标签：2026 / 美国 英国 / 剧情 爱情 奇幻 / 埃莉诺·威尔逊 亚历克斯·休斯顿·费希尔 / 奥利维娅·科尔曼 亚历山大·斯卡斯加德&lt;/p&gt;&lt;p&gt;影片信息：海边小镇上的一个打渔女委托篮匠大师用柳条编了一个丈夫，这段离经叛道的爱情在保守的小镇里引起了怒火、嫉妒和轩然大波。&lt;/p&gt;&lt;p&gt;&lt;img src="https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2937802985.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2934527879.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2934527190.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2937802967.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2934591718.webp" /&gt;&lt;/p&gt;</content>
+    <source>
+      <title>豆瓣电影 一周口碑榜</title>
+      <link rel="self" href="https://rsshub.rssforever.com/douban/movie/weekly"/>
+      <link rel="alternate" href="https://m.douban.com/subject_collection/movie_weekly_best"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:5e1fcbf7-b5b8-5dbe-bd4f-0473650dbaf1</id>
+    <title>故土</title>
+    <updated>2026-12-12T01:20:00.732Z</updated>
+    <author>
+      <name>豆瓣电影 一周口碑榜</name>
+    </author>
+    <published>2026-12-12T01:20:00.732Z</published>
     <link rel="alternate" href="https://movie.douban.com/subject/37487816/"/>
     <category term="每日速览"/>
     <content type="html">&lt;p&gt;标题：故土&lt;/p&gt;&lt;p&gt;评分：7.6分&lt;/p&gt;&lt;p&gt;标签：2026 / 波兰 德国 意大利 法国 / 剧情 传记 / 帕维乌·帕夫利科夫斯基 / 桑德拉·惠勒 汉斯·齐施勒&lt;/p&gt;&lt;p&gt;影片信息：1949年夏天，正值冷战高峰期，父女俩驾驶着一辆黑色别克车，从美国控制的法兰克福出发，穿越满目疮痍的德国，前往苏联控制的魏玛。&lt;/p&gt;&lt;p&gt;&lt;img src="https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2935691855.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2932424333.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2931896249.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2935678492.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2935678489.webp" /&gt;&lt;/p&gt;</content>
@@ -98,11 +81,11 @@
   <entry>
     <id>urn:uuid:796f4eed-0f28-5eb7-b0c4-feefd6753e54</id>
     <title>泥面人</title>
-    <updated>2026-12-11T13:24:27.579Z</updated>
+    <updated>2026-12-12T01:20:00.732Z</updated>
     <author>
       <name>豆瓣电影 一周口碑榜</name>
     </author>
-    <published>2026-12-11T13:24:27.579Z</published>
+    <published>2026-12-12T01:20:00.732Z</published>
     <link rel="alternate" href="https://movie.douban.com/subject/37154591/"/>
     <category term="每日速览"/>
     <content type="html">&lt;p&gt;标题：泥面人&lt;/p&gt;&lt;p&gt;评分：7.6分&lt;/p&gt;&lt;p&gt;标签：2026 / 美国 / 科幻 惊悚 恐怖 犯罪 / 詹姆斯·瓦特金斯 / 汤姆·里斯·哈里斯 娜奥米·阿基&lt;/p&gt;&lt;p&gt;影片信息：随着科学野心剥夺了他的身份与人性，好莱坞新星马特·哈根逐渐沦为一个充满复仇之念的恐怖怪物。&lt;/p&gt;&lt;p&gt;&lt;img src="https://img2.doubanio.com/view/photo/m_ratio_poster/public/p2937582871.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2934285127.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2934329237.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2936917438.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2936647618.webp" /&gt;&lt;/p&gt;</content>
@@ -113,13 +96,47 @@
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:f95b2b19-49b6-59c4-8aa5-e1936e7a5dfb</id>
-    <title>古宅老友记：巴顿庄园鬼上身</title>
-    <updated>2026-12-11T13:24:27.579Z</updated>
+    <id>urn:uuid:a305c0ce-d878-513d-912d-5401c69d379e</id>
+    <title>蚊子杯：最后一役</title>
+    <updated>2026-12-12T01:20:00.732Z</updated>
     <author>
       <name>豆瓣电影 一周口碑榜</name>
     </author>
-    <published>2026-12-11T13:24:27.579Z</published>
+    <published>2026-12-12T01:20:00.732Z</published>
+    <link rel="alternate" href="https://movie.douban.com/subject/37305697/"/>
+    <category term="每日速览"/>
+    <content type="html">&lt;p&gt;标题：蚊子杯：最后一役&lt;/p&gt;&lt;p&gt;评分：7.3分&lt;/p&gt;&lt;p&gt;标签：2026 / 美国 / 剧情 历史 战争 / 彼得·博格 / 尼古拉斯·加利齐纳 比尔·斯卡斯加德&lt;/p&gt;&lt;p&gt;影片信息：珍珠港事件后，四名大学橄榄球明星加入了海军陆战队。在出征冲绳之前，他们与传奇球员们共同参加了一场历史性的比赛——对许多人来说，这是他们最后一场比赛。&lt;/p&gt;&lt;p&gt;&lt;img src="https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2935699033.webp" /&gt;&lt;img src="https://img2.doubanio.com/view/photo/m/public/p2935296521.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2935296567.webp" /&gt;&lt;img src="https://img9.doubanio.com/view/photo/m/public/p2935296566.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2935296563.webp" /&gt;&lt;/p&gt;</content>
+    <source>
+      <title>豆瓣电影 一周口碑榜</title>
+      <link rel="self" href="https://rsshub.rssforever.com/douban/movie/weekly"/>
+      <link rel="alternate" href="https://m.douban.com/subject_collection/movie_weekly_best"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:724ebf5e-4eab-5342-a831-263b9622ad27</id>
+    <title>峡湾</title>
+    <updated>2026-12-12T01:20:00.731Z</updated>
+    <author>
+      <name>豆瓣电影 一周口碑榜</name>
+    </author>
+    <published>2026-12-12T01:20:00.731Z</published>
+    <link rel="alternate" href="https://movie.douban.com/subject/37168181/"/>
+    <category term="每日速览"/>
+    <content type="html">&lt;p&gt;标题：峡湾&lt;/p&gt;&lt;p&gt;评分：8.0分&lt;/p&gt;&lt;p&gt;标签：2026 / 罗马尼亚 法国 挪威 丹麦 芬兰 瑞典 / 剧情 惊悚 / 克里斯蒂安·蒙吉 / 塞巴斯蒂安·斯坦 雷娜特·赖因斯夫&lt;/p&gt;&lt;p&gt;影片信息：故事聚焦于格奥尔基一家，讲述这家人从罗马尼亚搬迁至挪威一座偏远小村庄后，本与邻居相处融洽，却意外陷入一桩令人不安的指控。&lt;/p&gt;&lt;p&gt;&lt;img src="https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2935830446.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2931864223.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2931864227.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2935830530.webp" /&gt;&lt;img src="https://img2.doubanio.com/view/photo/m/public/p2935830531.webp" /&gt;&lt;/p&gt;</content>
+    <source>
+      <title>豆瓣电影 一周口碑榜</title>
+      <link rel="self" href="https://rsshub.rssforever.com/douban/movie/weekly"/>
+      <link rel="alternate" href="https://m.douban.com/subject_collection/movie_weekly_best"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:f95b2b19-49b6-59c4-8aa5-e1936e7a5dfb</id>
+    <title>古宅老友记：巴顿庄园鬼上身</title>
+    <updated>2026-12-12T01:20:00.731Z</updated>
+    <author>
+      <name>豆瓣电影 一周口碑榜</name>
+    </author>
+    <published>2026-12-12T01:20:00.731Z</published>
     <link rel="alternate" href="https://movie.douban.com/subject/37199698/"/>
     <category term="每日速览"/>
     <content type="html">&lt;p&gt;标题：古宅老友记：巴顿庄园鬼上身&lt;/p&gt;&lt;p&gt;评分：8.7分&lt;/p&gt;&lt;p&gt;标签：2026 / 英国 / 喜剧 奇幻 / 西蒙·海琳德 / 夏洛特·里奇 基尔·史密斯·拜诺&lt;/p&gt;&lt;p&gt;影片信息：巴顿庄园的一众鬼魂本和人类主人过着平静的闹鬼日常，一场意外的附身事件彻底打破平静，鬼魂们陷入身份错乱的窘境，还引来了外界对庄园超自然现象的关注。&lt;/p&gt;&lt;p&gt;&lt;img src="https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2935822327.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2933493143.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2930800257.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2935845243.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2935858859.webp" /&gt;&lt;/p&gt;</content>
@@ -132,31 +149,14 @@
   <entry>
     <id>urn:uuid:2d5f0f94-4b27-5e2c-a672-897dd5a23874</id>
     <title>附带伤亡</title>
-    <updated>2026-12-11T13:24:27.578Z</updated>
+    <updated>2026-12-12T01:20:00.730Z</updated>
     <author>
       <name>豆瓣电影 一周口碑榜</name>
     </author>
-    <published>2026-12-11T13:24:27.578Z</published>
+    <published>2026-12-12T01:20:00.730Z</published>
     <link rel="alternate" href="https://movie.douban.com/subject/38617828/"/>
     <category term="每日速览"/>
-    <content type="html">&lt;p&gt;标题：附带伤亡&lt;/p&gt;&lt;p&gt;评分：8.5分&lt;/p&gt;&lt;p&gt;标签：2026 / 英国 美国 / 纪录片 / 尤瓦尔·亚伯拉罕 拉谢尔·瑟尔 / 尤瓦尔·亚伯拉罕&lt;/p&gt;&lt;p&gt;影片信息：影片通过内部人士的匿名证词，展示以军AI作战体系如何预先计算平民伤亡，并将生命视作可承受的“附带伤害”。杀戮被简化为屏幕上的远程操作，战争的人性温度由此被剥离。&lt;/p&gt;&lt;p&gt;&lt;img src="https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2936133407.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2935259862.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2937169007.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2937361919.webp" /&gt;&lt;img src="https://img2.doubanio.com/view/photo/m/public/p2937361881.webp" /&gt;&lt;/p&gt;</content>
-    <source>
-      <title>豆瓣电影 一周口碑榜</title>
-      <link rel="self" href="https://rsshub.rssforever.com/douban/movie/weekly"/>
-      <link rel="alternate" href="https://m.douban.com/subject_collection/movie_weekly_best"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:724ebf5e-4eab-5342-a831-263b9622ad27</id>
-    <title>峡湾</title>
-    <updated>2026-12-11T13:24:27.578Z</updated>
-    <author>
-      <name>豆瓣电影 一周口碑榜</name>
-    </author>
-    <published>2026-12-11T13:24:27.578Z</published>
-    <link rel="alternate" href="https://movie.douban.com/subject/37168181/"/>
-    <category term="每日速览"/>
-    <content type="html">&lt;p&gt;标题：峡湾&lt;/p&gt;&lt;p&gt;评分：8.0分&lt;/p&gt;&lt;p&gt;标签：2026 / 罗马尼亚 法国 挪威 丹麦 芬兰 瑞典 / 剧情 惊悚 / 克里斯蒂安·蒙吉 / 塞巴斯蒂安·斯坦 雷娜特·赖因斯夫&lt;/p&gt;&lt;p&gt;影片信息：故事聚焦于格奥尔基一家，讲述这家人从罗马尼亚搬迁至挪威一座偏远小村庄后，本与邻居相处融洽，却意外陷入一桩令人不安的指控。&lt;/p&gt;&lt;p&gt;&lt;img src="https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2935830446.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2931864223.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2931864227.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2935830530.webp" /&gt;&lt;img src="https://img2.doubanio.com/view/photo/m/public/p2935830531.webp" /&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;p&gt;标题：附带伤亡&lt;/p&gt;&lt;p&gt;评分：8.4分&lt;/p&gt;&lt;p&gt;标签：2026 / 英国 美国 / 纪录片 / 尤瓦尔·亚伯拉罕 拉谢尔·瑟尔 / 尤瓦尔·亚伯拉罕&lt;/p&gt;&lt;p&gt;影片信息：影片通过内部人士的匿名证词，展示以军AI作战体系如何预先计算平民伤亡，并将生命视作可承受的“附带伤害”。杀戮被简化为屏幕上的远程操作，战争的人性温度由此被剥离。&lt;/p&gt;&lt;p&gt;&lt;img src="https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2936133407.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2935259862.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2937169007.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2937361919.webp" /&gt;&lt;img src="https://img2.doubanio.com/view/photo/m/public/p2937361881.webp" /&gt;&lt;/p&gt;</content>
     <source>
       <title>豆瓣电影 一周口碑榜</title>
       <link rel="self" href="https://rsshub.rssforever.com/douban/movie/weekly"/>
@@ -166,11 +166,11 @@
   <entry>
     <id>urn:uuid:7bb4006b-5bc6-506f-8cec-f2569c1ad60d</id>
     <title>一切如你所见</title>
-    <updated>2026-12-11T13:24:27.574Z</updated>
+    <updated>2026-12-12T01:20:00.726Z</updated>
     <author>
       <name>豆瓣电影 一周口碑榜</name>
     </author>
-    <published>2026-12-11T13:24:27.574Z</published>
+    <published>2026-12-12T01:20:00.726Z</published>
     <link rel="alternate" href="https://movie.douban.com/subject/38643086/"/>
     <category term="每日速览"/>
     <content type="html">&lt;p&gt;标题：一切如你所见&lt;/p&gt;&lt;p&gt;评分：8.5分&lt;/p&gt;&lt;p&gt;标签：2026 / 美国 / 纪录片 犯罪 / 内森·菲尔德 兰斯·奥本海姆 / 伊丽莎白·霍姆斯 内森·菲尔德&lt;/p&gt;&lt;p&gt;影片信息：距离入狱服刑还有34天，血液检测公司Theranos创始人伊丽莎白·霍姆斯邀请摄制组走进自己的生活，允许他们记录她的一举一动。&lt;/p&gt;&lt;p&gt;&lt;img src="https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2936729175.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2936880563.webp" /&gt;&lt;img src="https://img9.doubanio.com/view/photo/m/public/p2937018644.webp" /&gt;&lt;img src="https://img9.doubanio.com/view/photo/m/public/p2936880564.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2936729177.webp" /&gt;&lt;/p&gt;</content>
@@ -178,6 +178,202 @@
       <title>豆瓣电影 一周口碑榜</title>
       <link rel="self" href="https://rsshub.rssforever.com/douban/movie/weekly"/>
       <link rel="alternate" href="https://m.douban.com/subject_collection/movie_weekly_best"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:ee556734-cf6b-57ab-aa72-b94a4bce6656</id>
+    <title>历史押韵｜暂停一年后，协和4+4又开始招生了</title>
+    <updated>2026-12-11T17:43:51.000Z</updated>
+    <author>
+      <name>unknown</name>
+    </author>
+    <published>2026-12-11T17:43:51.000Z</published>
+    <link rel="alternate" href="https://chinadigitaltimes.net/chinese/734903.html"/>
+    <category term="每日速览"/>
+    <content type="html">&lt;a href="https://chinadigitaltimes.net/chinese/734903.html"&gt;&lt;img width="564" height="240" src="https://yhqyangbin-crypto.github.io/rss-reader/media/0dbf04e4f6bfb4cb966b00999299e1733698e32a53f43968f344515cd64c61c6.jpg" alt="" /&gt;&lt;/a&gt;&lt;div&gt;
+&lt;div&gt;&lt;div&gt;&lt;span&gt;&lt;/span&gt;CDT 档案卡&lt;/div&gt;&lt;div&gt;
+&lt;strong&gt;标题：&lt;/strong&gt;历史押韵｜暂停一年后，协和4+4又开始招生了&lt;br /&gt;
+&lt;strong&gt;作者：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E5%8E%86%E5%8F%B2%E6%8A%BC%E9%9F%B5" target="_blank"&gt;徐鹏1&lt;/a&gt;&lt;br /&gt;
+&lt;strong&gt;发表日期：&lt;/strong&gt;2026.12.11&lt;br /&gt;
+&lt;strong&gt;来源：&lt;/strong&gt;&lt;a href="https://mp.weixin.qq.com/s/VEw1NvMmRQDyNQW8NujUlg" target="_blank"&gt;微信公众号-历史押韵&lt;/a&gt;&lt;br /&gt;
+&lt;strong&gt;主题归类：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E5%8D%8F%E5%92%8C4+4" target="_blank"&gt;协和4+4&lt;/a&gt;&lt;br /&gt;
+&lt;strong&gt;CDS收藏：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E5%85%AC%E6%B0%91%E9%A6%86" target="_blank"&gt;公民馆&lt;/a&gt;&lt;br /&gt;
+&lt;strong&gt;版权说明：&lt;/strong&gt;该作品版权归原作者所有。中国数字时代仅对原作进行存档，以对抗中国的网络审查。&lt;a href="https://chinadigitaltimes.net/chinese/copyright"&gt;详细版权说明&lt;/a&gt;。
+&lt;/div&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;p&gt;还记得协和4+4吗？去年中日友好医院的医生肖某被妻子实名举报婚内出轨，本来出轨的事也不是新鲜事，但出轨的对象是协和4+4培养的医生董某莹。&lt;/p&gt;
+&lt;p&gt;出轨的事就是一个引线，点燃了协和4+4的舆论炸弹。&lt;/p&gt;
+&lt;p&gt;因为网友发现了她的求学路径有点匪夷所思。&lt;/p&gt;
+&lt;p&gt;本科就读于北京科技大学经济学专业。&lt;/p&gt;
+&lt;p&gt;后进入北京协和医学院4+4项目。&lt;/p&gt;
+&lt;p&gt;经过四年医学培养，获得临床医学博士学位。&lt;/p&gt;
+&lt;p&gt;进入医院接受住院医师规范化培训。&lt;/p&gt;
+&lt;p&gt;然后在规培的时候出现很多低级失误，完全没达到一个医生的专业水平。&lt;br /&gt;
+公众最大的疑问是：&lt;/p&gt;
+&lt;p&gt;一个本科读经济学的人，经过四年医学学习，为什么就能获得临床医学博士学位，进而成为医生？&lt;/p&gt;
+&lt;p&gt;网友就深挖了4+4的名单，很多人都跑到各大医院就业了，本科有各种奇葩专业，然后经过协和4+4这么一培养，就是医学博士了。&lt;/p&gt;
+&lt;p&gt;传统医学生至少要学八年才能博士毕业，他们四年就可以，4年能学到多少医学知识？&lt;/p&gt;
+&lt;p&gt;后来官方的调查，也只是局限于董某莹，其他人就略过了。&lt;/p&gt;
+&lt;p&gt;而最终调查结论就是：&lt;/p&gt;
+&lt;p&gt;1，入学资格造假董某莹有很多科课程，比如大学物理，有机化学，无机化学，都是伪造，她根本就不符合报名资格。&lt;/p&gt;
+&lt;p&gt;2，学术论文有很大问题&lt;br /&gt;
+她的学术论文被发现存在抄袭。&lt;/p&gt;
+&lt;p&gt;3，科研论文问题4，学位和医师资格证被撤销。&lt;br /&gt;
+帮她造假的人，包括她姑姑，也就是党内严重警告，留党查看的处分。&lt;/p&gt;
+&lt;p&gt;最后董某莹也因为在加拿大生孩子去了，就没回来，最后这事闹这么大，也就如此收场。&lt;/p&gt;
+&lt;p&gt;后面把协和的校长换了人，但没给处分。&lt;/p&gt;
+&lt;p&gt;本以为闹了这么大的事，4+4项目就该消停了，至少等几年吧，结果只整改了一年，协和就迫不及待的要重启4+4项目了。真的有那么急迫吗？还是那些少爷小姐的青春等不起。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/fb073244b05aca2d8d885b31cd8917264d554a9a38efa7cb4d2b1b61538e325a.jpg" alt="imgv" /&gt;&lt;/p&gt;
+&lt;p&gt;这次重启虽然说有明显收缩，人数少了，生源的学校也窄了，英语成绩要求也高了。&lt;/p&gt;
+&lt;p&gt;可这些人不能通过其他方式成为一名医生吗？非要走这条路？现在医学院毕业这么多优秀毕业生，是非招4+4不可吗？&lt;/p&gt;
+&lt;p&gt;而且当时闹得这么大，很多病人都怕遇到4+4毕业的医生，很多医生都站出来澄清自己不是协和4+4毕业的。搞得看病还得检查毕业证。&lt;/p&gt;
+&lt;p&gt;这足以说明，4+4已经不是什么好东西了，口碑已经烂了。&lt;/p&gt;
+&lt;p&gt;为什么这样还要强行上，都不换个马甲，改成4+3+1，4+2+2啥的？&lt;/p&gt;
+&lt;p&gt;第一年试试水，人数比较少，后面或许还可以扩招。&lt;/p&gt;
+&lt;p&gt;但很多人还是有点担心，担心这成为少爷小姐们的恩科。&lt;/p&gt;
+&lt;p&gt;就像董某莹一样，明明就不具有当一名医生的能力，却被家族势力硬捧成一名医生。&lt;/p&gt;
+&lt;p&gt;最后受伤的还不是普通的病人。哦不对，协和的博士，可不会来普通的小地方医院，一般都是大医院。很多还是给领导看病的。&lt;/p&gt;
+&lt;p&gt;他们难道就不担心，以前射出的子弹，多年后正中自己的眉心。&lt;/p&gt;</content>
+    <source>
+      <title>中国数字时代 CDT 中文</title>
+      <link rel="self" href="https://chinadigitaltimes.net/chinese/feed/"/>
+      <link rel="alternate" href="https://chinadigitaltimes.net/chinese"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:b74356f5-5816-5556-9066-a1dce75f9bb8</id>
+    <title>那些原本是废话的常识｜历代铁饭碗都是缓刑判决书，多数人的认知无法预见世界翻脸</title>
+    <updated>2026-12-11T17:43:31.000Z</updated>
+    <author>
+      <name>unknown</name>
+    </author>
+    <published>2026-12-11T17:43:31.000Z</published>
+    <link rel="alternate" href="https://chinadigitaltimes.net/chinese/734900.html"/>
+    <category term="每日速览"/>
+    <content type="html">&lt;a href="https://chinadigitaltimes.net/chinese/734900.html"&gt;&lt;img width="564" height="240" src="https://yhqyangbin-crypto.github.io/rss-reader/media/3e788827f6e8425de1edfdba7cc9274709d82142bc63bcb5960f7f05f4b67d75.jpg" alt="" loading="lazy" /&gt;&lt;/a&gt;&lt;div&gt;
+&lt;div&gt;&lt;div&gt;&lt;span&gt;&lt;/span&gt;CDT 档案卡&lt;/div&gt;&lt;div&gt;
+&lt;strong&gt;标题：&lt;/strong&gt;那些原本是废话的常识｜历代铁饭碗都是缓刑判决书，多数人的认知无法预见世界翻脸&lt;br /&gt;
+&lt;strong&gt;作者：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E9%82%A3%E4%BA%9B%E5%8E%9F%E6%9C%AC%E6%98%AF%E5%BA%9F%E8%AF%9D%E7%9A%84%E5%B8%B8%E8%AF%86" target="_blank"&gt;叶克飞&lt;/a&gt;&lt;br /&gt;
+&lt;strong&gt;发表日期：&lt;/strong&gt;2026.12.9&lt;br /&gt;
+&lt;strong&gt;来源：&lt;/strong&gt;&lt;a href="https://mp.weixin.qq.com/s/Fwetir-9KZCCfm8kJJnNWA" target="_blank"&gt;微信公众号-那些原本是废话的常识&lt;/a&gt;&lt;br /&gt;
+&lt;strong&gt;主题归类：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E9%93%81%E9%A5%AD%E7%A2%97" target="_blank"&gt;铁饭碗&lt;/a&gt;&lt;br /&gt;
+&lt;strong&gt;CDS收藏：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E5%85%AC%E6%B0%91%E9%A6%86" target="_blank"&gt;公民馆&lt;/a&gt;&lt;br /&gt;
+&lt;strong&gt;版权说明：&lt;/strong&gt;该作品版权归原作者所有。中国数字时代仅对原作进行存档，以对抗中国的网络审查。&lt;a href="https://chinadigitaltimes.net/chinese/copyright"&gt;详细版权说明&lt;/a&gt;。
+&lt;/div&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;p&gt;如今说起铁饭碗，很多人都将之等同于“有编制”。其实以中国人对“稳定”的极度迷恋，“铁饭碗”的含义相当广泛，不同时代有各种各样的铁饭碗，“编制”只是相对最铁也最长期的一种。&lt;/p&gt;
+&lt;p&gt;“一铺养三代”，就是无数人曾经认定的铁饭碗。&lt;/p&gt;
+&lt;p&gt;我闲暇时喜欢在老城里晃悠，看不同时代的建筑与或热闹或冷清的街区。有些街区曾是城市核心，集中了城市主要商业和那个时代的顶流住宅区，有过一铺难求的辉煌。三十年前，拥有一个这样的街边铺位，靠租金养活一家人确实无压力，如果商铺够大，收益更是丰厚，确实容易让人产生“一铺养三代”的迷思。&lt;/p&gt;
+&lt;p&gt;以前看香港名人的富贵经和八卦新闻，总离不开“买铺”，新闻里总会来一句“眼光好”，从物业升值到租金收益，复利厚度惊人。但后来就明白，其实未必是“眼光好”，而是“赶上了好时候”。在香港早年经济腾飞期，只要挣的钱不拿去花天酒地肆意挥霍，老老实实买房买铺，都是铁定会赚的投资。珠三角这种地方也一样，经济起步早，商业氛围好，早年购入中心地段铺位都是稳赚。&lt;/p&gt;
+&lt;p&gt;可现在呢？有些街区，铺位成排成排贴着“旺铺招租”，不少已经超过一年。早年曾听人说自己的铺位租给了四大行之一做网点，“旱涝保收，一世无忧，惠及子孙”，一脸自豪，他能想到银行网点也会不断裁撤的今天吗？我这两年晃悠时见过好几个银行网点裁撤后的铺位，都处于长期招租状态。&lt;/p&gt;
+&lt;p&gt;“一铺养三代”这个资产信仰的底层支撑其实不是商铺本身，而是信息不对称。&lt;/p&gt;
+&lt;p&gt;二三十年前，别说租铺的稳定性了，连一个烟酒店都活得很滋润。名酒价格不透明，一瓶高端白酒转手能赚几百上千，逢年过节碰上企事业单位团购，一单就能覆盖半年房租。一张烟草证私下炒卖屡禁不绝，是因为它是稀缺资源。但电商和即时零售让烟酒店大量倒闭。名酒价格全网公开，靠信息差赚差价的模式彻底失灵，库存时间暴涨，团购也随着经济下行、地方债务压力和公务接待收紧而断崖式下跌。&lt;/p&gt;
+&lt;p&gt;所有沉迷于“一铺养三代”叙事的人，不是没有看到电商，但他们的认知框架将电商归类为“补充渠道”，而不是“定价权转移”。信息不对称时代的资产，本质上是在对“别人不知道”收费，但现在不一样了。一个烟酒店老板起早贪黑二十年积累的客户关系和选品经验，在“半小时送达、全网比价”面前，完全不堪一击。&lt;/p&gt;
+&lt;p&gt;昨天看到又一个关于惠州海景房的热搜，有人50多万的海景房跌到10万出头，这种跌幅在惠州很是常见。高峰期每平方一万至一万五的房价，如今三四千是主流，甚至有些急着出手的，挂出每平方一千多元的价格。&lt;/p&gt;
+&lt;p&gt;其实挂了也没用，仅仅惠州惠东县滨海文旅盘的去化周期就超过50个月，意思是哪怕完全不建新房子，光卖存货也要卖个四年多，这还是预估的去化周期，实际时间很可能更长。这些海景房原本就不是当地人需求，七成以上买家来自深圳和广州，求的是短线升值，预期转冷就集体挂牌，但已经没有了接盘人。&lt;/p&gt;
+&lt;p&gt;人的认知很重要，当年在高位冲入海景房的人，显然只看到了“深圳后花园”“海景稀缺”“度假刚需”，却没看到供应量、入住率、租金回报、人口净流入等数据，更重要的是，他们没有看到趋势。&lt;/p&gt;
+&lt;p&gt;“一铺养三代”和“房价永远涨”，都是将眼前趋势当成永恒。但只要对历史和世界有所了解，能看清经济规律和经济现实，就会明白这种思维的愚蠢。&lt;/p&gt;
+&lt;p&gt;日本房价曾经持续上涨几十年，一个1960年代踏入社会的日本青年，整个职业生涯都在接收“房价永远涨”的认知信号，无数人坚信“只有土地是安心并且有利的”。泡沫破裂后，一代人在上升周期中形成的信仰灰飞烟灭。&lt;/p&gt;
+&lt;p&gt;一个持续数十年的周期，确实会在两代人的经验里嵌入一个“规律”。这个规律在周期持续时不断被正反馈强化。周期之所以能杀死人，恰恰因为它先用二三十年的“正确”将人养肥，然后在最后时刻集体收割。&lt;/p&gt;
+&lt;p&gt;将周期的某一阶段或者某一种表达形式当成永恒规律，是人在认知层面最简单却也最致命的“捷径”。&lt;/p&gt;
+&lt;p&gt;这段时间有篇文章流传很广，说很多中国县城的最大产业就是“发工资”。以贵州大方县为例，2022年全年税收4.14亿元，接受上级转移支付42.28亿元，是税收十倍以上。同时2023年仅支付财政供养人员工资一项的预算就达到26.3亿元，全县财政供养总人数超过4.4万，常住人口约60万，每14个人里有一个“吃财政饭”。&lt;/p&gt;
+&lt;p&gt;任何一个有正常认知的人都会明白，当一个县城给体制内人员发工资的开销达到财政收入的六倍以上时，它已经看不到未来了。能够勉强维持，是因为转移支付，依靠的是广东浙江江苏上海等经济发达地区的供养。它的运转逻辑不是“挣钱花”而是“要钱花”，但它的要钱对象——东南沿海地区，税收基础也正在经历土地财政收缩、产业外迁和人口结构变化的挤压。&lt;/p&gt;
+&lt;p&gt;大方县不是孤例，而是一个结构性事实里相对极端的样本，还有很多县城未必有大方县这么触目惊心，但无非“五十步笑百步”。那些在今天依然把“进入体制”当作人生最优解、认为可以“旱涝保收干四十年直至退休拿高额退休金”的人，认知依然是滞后的。&lt;/p&gt;
+&lt;p&gt;这种认知的基础是此前三十年的高速发展期和退休红利期，样板是当下的体制内退休人员，但财政结构的改变却超出了他们的认知。&lt;/p&gt;
+&lt;p&gt;“绝对稳定”这个认知本身，就是将特定历史阶段的结构性红利误认为永恒。就像1980年代的日本青年将“房价永远涨”当成真理，同时代的中国国企职工将铁饭碗当成天经地义，1990年代的商铺持有者将一铺养三代当成物理定律。每一代人都觉得自己面对的是“常态”，每一代人最终都在为自己的“常态”买单。&lt;/p&gt;
+&lt;p&gt;1947年出生的比较文学专家张隆溪，1981年在北京大学取得硕士学位，1989年在哈佛大学取得博士学位，此后先后任教于加州大学河滨分校与香港城市大学，2009年当选瑞典皇家文学、历史和考古学院外籍院士，2013年当选欧洲科学院外籍院士，2016年至2019年任国际比较文学协会主席。文革期间，他在四川南部插队，白天种田，晚上偷偷看英文书。当时同学都觉得他看莎士比亚完全无用，而且此举在当时有极大政治风险。&lt;/p&gt;
+&lt;p&gt;张隆溪后来回忆，当时没有任何实用层面的打算，因为做梦都没想到自己未来会用英文在国外教书做研究。支持他的是一种朴素的拒绝，因为他不能接受用“封资修”三个字否定世界上所有文化，他认为这个事情不会持久，社会终究会回到正常的轨道。&lt;/p&gt;
+&lt;p&gt;所以绝大多数人在狂热中共享同一个认知牢笼时，他选择成本极低但方向相反的事：每天读一点被宣布为无用而且有风险的英文。后来高考恢复，外语能力从“危险”变成“稀缺”，也成了他穿越时代的船票，这就是认知的力量。&lt;/p&gt;
+&lt;p&gt;认知不是孤立的天赋，它嵌在人性的缺陷、制度的惯性和文化的路径里。&lt;/p&gt;
+&lt;p&gt;从人性角度来说，人对短期反馈的敏感度，系统性地高于对长期结构的敏感度。日本青年不是没有能力理解人口老龄化和杠杆极限，但房价连续二三十年上涨的短期反馈，每一年都在告诉他“你的怀疑是错的”。猪农不是不知道规模化养殖在改变供给曲线，但上一轮暴跌后暴涨的反馈太强烈了。周期之所以能反复收割同一批人，因为它先奖励错误认知，将错误认知变成信仰。&lt;/p&gt;
+&lt;p&gt;从历史规律来看，帝国衰败和制度失效，总是先以数据形式出现，再以叙事形式出现在人们的意识里，中间隔着一段致命的时间差。能够读懂数据的人，才是认知走在前面的人，但绝大多数人习惯继续按照旧逻辑进行人生决策。&lt;/p&gt;
+&lt;p&gt;路径依赖是认知的“舒适区”，也是最危险的。科举时代，范进这类人从二十岁考到五十多岁，将大半生耗在一条单一上升通道里。这套制度的残酷不在于它难，而是在于它让所有参与者相信只有这一条路值得走，从而消解横向迁移的想象力和可能性。考公考编的认知机制也很相似，当一个社会将某条通道定义为“正途”，大量最优秀的头脑会被配置到对这条通道的过度竞争中，而通道本身是否还承载得起这么多人的预期，就很难说了。&lt;/p&gt;
+&lt;p&gt;经济层面同样如此，任何依赖“下一个相信同样故事的人”来维持价格的资产，本质上都是流动性幻觉。惠州海景房、高峰期的一铺难求，当年的荷兰郁金香都是如此，价格上涨不依赖现金流，依赖的是预期自我实现，找的是下一个接盘的人。在乐观周期里，这看起来像投资，在预期转向时立刻会变成流动性陷阱。&lt;/p&gt;
+&lt;p&gt;将人生寄望于各种各样的铁饭碗，在我看来都是缓刑判决书，人真正要依靠的是自己。一个在文革期间偷偷学英语的人，看起来确实没有“投资回报率”，甚至很危险，会被无数老人斥为愚蠢，担心他“走上邪路”，但这种行为恰恰是高认知的体现。它印证了一点：不管外部世界告诉你什么有用、什么没用、什么安全、什么危险，你千万别把自己的内在判断力交出去。&lt;/p&gt;</content>
+    <source>
+      <title>中国数字时代 CDT 中文</title>
+      <link rel="self" href="https://chinadigitaltimes.net/chinese/feed/"/>
+      <link rel="alternate" href="https://chinadigitaltimes.net/chinese"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:780f2b8a-2ad6-5411-a4b3-e3ba6a85f964</id>
+    <title>在纽约看决赛、逛中央公园、吃披萨 | 英雄联盟 S16 决赛游记</title>
+    <updated>2026-12-11T15:00:00.000Z</updated>
+    <author>
+      <name>机核 GCORES</name>
+    </author>
+    <published>2026-12-11T15:00:00.000Z</published>
+    <link rel="alternate" href="https://www.gcores.com/radios/223157"/>
+    <category term="每日速览"/>
+    <content type="html">&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/040a2015b3feebf2ffa6c9eeaf58bdd9322081c8d783b4a5f7ef55523a7a9c86.jpg" /&gt;&lt;p&gt;本期时间轴制作：老斧子&lt;/p&gt;&lt;p&gt;上个月，我代表机核网前往纽约，现场观看了《英雄联盟》S16全球总决赛的决赛。赛场之外，我也在这座城市有了不少新鲜的体验和见闻。所以今天就拉上四十二和萝卜从出发那天讲起，一起聊聊我的纽约六天五夜之旅。&lt;/p&gt;</content>
+    <source>
+      <title>机核 GCORES</title>
+      <link rel="self" href="https://www.gcores.com/rss"/>
+      <link rel="alternate" href="https://www.gcores.com"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:abbb74fe-70ef-5df8-91f8-9aae2c081ebb</id>
+    <title>《装甲核心》新作《ARMORED CORE PRISONER’S VIGIL》公布，2027年发售</title>
+    <updated>2026-12-11T14:30:00.000Z</updated>
+    <author>
+      <name>机核 GCORES</name>
+    </author>
+    <published>2026-12-11T14:30:00.000Z</published>
+    <link rel="alternate" href="https://www.gcores.com/articles/223392"/>
+    <category term="每日速览"/>
+    <content type="html">&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/0811a5908becbaa98258dfb5fc6f605dfbc600f895b5764294ee9c425b3055c1.jpg" /&gt;&lt;p&gt;代南梦宫娱乐宣布，与FromSoftware共同开发的全新动作游戏《ARMORED CORE PRISONER’S VIGIL》（中文名称待定）将于2027年上市。&lt;/p&gt;&lt;p&gt;《ARMORED CORE PRISONER’S VIGIL》首支宣传视频：&lt;/p&gt;&lt;div&gt;
+&lt;figure&gt;&lt;p&gt;&amp;lt;内嵌内容，请前往机核查看&amp;gt;&lt;/p&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;&lt;span&gt;《ARMORED CORE PRISONER’S VIGIL》游戏简介&lt;/span&gt;&lt;/p&gt;&lt;div&gt;
+&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/4d3d50f4d4621562ceb028899a305d39e0d46e8db3a1ab6d62e5bf845e3f5488.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;本作为可以自由替换零件，打造出自己理想中的机器人、完成各式各样任务的机器人动作游戏《机战佣兵》系列最新作。&lt;/p&gt;&lt;p&gt;各式各样的特色零件，让机体组装有更多丰富的选择，并新增满足各种游玩风格的新要素，完成更进一步的进化。机器人所独有的魄力十足的三维立体机动动作，与在崭新舞台展开的宏大故事相互交融，带来沉浸感十足的正统SF体验。&lt;/p&gt;&lt;p&gt;作为本作进化起点的《机战佣兵™VI 境界天火™》于2023年8月上市，为活用万代南梦宫娱乐及FromSoftware至今透过共同合作开发所拥有的知识及经验，在重新审视《机战佣兵》系列的核心概念后，所带来的崭新动作游戏。不仅获得系列粉丝的青睐，更收获众多首度游玩本系列的玩家的好评，全球累积销量已突破400万套。&lt;/p&gt;&lt;p&gt;为了提供全球众多玩家可以不断游玩的优质内容，结合FromSoftware的开发能力，以及万代南梦宫娱乐于全球所拥有的企划及行销能力，敬请期待由两间公司合作，倾注全力开发而成的《ARMORED CORE PRISONER’S VIGIL》。&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</content>
+    <source>
+      <title>机核 GCORES</title>
+      <link rel="self" href="https://www.gcores.com/rss"/>
+      <link rel="alternate" href="https://www.gcores.com"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:08029e19-bc52-555b-ad4c-ec7b84ac6bca</id>
+    <title>《女神异闻录》系列30周年纪念视频亮相“The Game Awards 2026”</title>
+    <updated>2026-12-11T13:55:05.000Z</updated>
+    <author>
+      <name>机核 GCORES</name>
+    </author>
+    <published>2026-12-11T13:55:05.000Z</published>
+    <link rel="alternate" href="https://www.gcores.com/articles/223444"/>
+    <category term="每日速览"/>
+    <content type="html">&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/0ba5d8e895f9852e50f62277cfc227e5e419e0737e09cfc38bf903bf90bf5bd9.webp" /&gt;&lt;p&gt;世嘉宣布，全球累计销量突破3000万份的ATLUS作品“女神异闻录”系列于“The Game Awards 2026”发布了特别视频。于美国洛杉矶举办的全球顶级游戏盛典 The Game Awards 2026 上，伴随管弦乐队的现场演奏，现场播放了“女神异闻录”系列30周年纪念特别视频。&lt;/p&gt;&lt;div&gt;
+&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/0aa20253fe2a44c6d00ebe396c9ba855ab1c92d184da3296e10ac59dcdb62563.png" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
+&lt;figure&gt;&lt;p&gt;&amp;lt;内嵌内容，请前往机核查看&amp;gt;&lt;/p&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
+&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/6165961a68ef2d30f2fca74a6c13b6cce857b46c45beffba03ae60d1e40f4ca6.png" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
+&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/0365d6e2ce3d595bdfe4428d2af9b7a62f26283dfd9605df1dc31199470eaf40.png" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;&lt;/p&gt;</content>
+    <source>
+      <title>机核 GCORES</title>
+      <link rel="self" href="https://www.gcores.com/rss"/>
+      <link rel="alternate" href="https://www.gcores.com"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:9dab28f3-cc28-50fc-89b1-bf26b6bbc107</id>
+    <title>《黎明杀机》WePlay 上海站圆满收官，留下令人难忘的中国之旅</title>
+    <updated>2026-12-11T13:49:55.000Z</updated>
+    <author>
+      <name>机核 GCORES</name>
+    </author>
+    <published>2026-12-11T13:49:55.000Z</published>
+    <link rel="alternate" href="https://www.gcores.com/articles/223443"/>
+    <category term="每日速览"/>
+    <content type="html">&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/90e384067b0b36d316fdf1253c55a9b2d57d5741a209353f0ad816a190422ebc.webp" /&gt;&lt;p&gt;阔别近十年后，《黎明杀机》重返中国，留下了一段令人难忘的旅程。在 11 月 21 日至 22 日举办的 WePlay 上海站上，Behaviour Interactive 团队与玩家共度了精彩的两天：他们与粉丝交流、分享游戏新消息，也亲身感受到了中国玩家对《黎明杀机》始终如一的热爱与热情。&lt;/p&gt;&lt;div&gt;
+&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/a43c29e6901da87048267c266ecf9619ee2a9ff2de7b766f5fe29f2fc1e015e1.png" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;&lt;span&gt;上海留下的美好回忆&lt;/span&gt;&lt;/p&gt;&lt;p&gt;今年的 WePlay 现场人潮涌动，数千名访客来到《黎明杀机》展台。对玩家而言，这是一次难得的机会，让大家暂时走出恶灵幻境，与那些共同创造这个世界的人们相聚。&lt;/p&gt;&lt;p&gt;此处观看 BHVR x WePlay2026 | 精彩回顾视频：&lt;/p&gt;&lt;div&gt;
+&lt;figure&gt;&lt;p&gt;&amp;lt;内嵌内容，请前往机核查看&amp;gt;&lt;/p&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;从展馆内的各种庆祝活动——包括 400 多位《黎明杀机》角色扮演爱好者到场——到几乎座无虚席的主舞台演讲，中国社区的热烈反响令人印象深刻，也让所有参与其中的人都度过了一段难以忘怀的时光。&lt;/p&gt;&lt;p&gt;除了展会活动，团队也很高兴有机会探索上海，感受这座城市的活力与文化，并体验主办方的热情款待。Behaviour Interactive 谨向所有到场支持团队的朋友，以及让《黎明杀机》此次回归变得格外特别的中国玩家们，致以诚挚谢意。&lt;/p&gt;&lt;div&gt;
+&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/6b68caab1ce2108ff1b72465404c18be77624d6a2b4296b239fad8259e97165b.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
+&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/3b081c5548fdc29ace012c89494a13d75620cbafc2afb3958a67ccaf5681a191.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;&lt;span&gt;《The Scooby-Doo! 史酷比！》联动收藏&lt;/span&gt;&lt;/p&gt;&lt;p&gt;2026 年即将结束，但《黎明杀机》还为恐怖游戏爱好者准备了几份惊喜。其中最受期待的内容，便是在游戏十周年庆典期间首次公布的《The Scooby-Doo! 史酷比！》联动收藏。&lt;/p&gt;&lt;div&gt;
+&lt;figure&gt;&lt;p&gt;&amp;lt;内嵌内容，请前往机核查看&amp;gt;&lt;/p&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;该收藏已于 12 月 11 日进入迷雾领域，带来 5 款非常稀有级外观，灵感均来自神秘公司中那些标志性角色。菲利克斯·里奇特、凯特·登森、米凯拉·里德、雷纳托·利拉和德怀特·费菲尔德将分别换上弗雷德、达芙妮、维尔玛、夏奇，以及史酷比的装扮。眼尖的玩家还可以在部分地图中发现那辆再熟悉不过的神秘机器。&lt;/p&gt;&lt;p&gt;《&lt;span&gt;The Scooby-Doo! &lt;/span&gt;史酷比！》联动收藏已于 &lt;span&gt;2026 年 12 月 11 日&lt;/span&gt;在《黎明杀机》游戏内商店上架。&lt;/p&gt;&lt;div&gt;
+&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/68a6d966146d5f3dd29ad91416be928b2a86aa9b3f2d62e29249303fdba3cadb.png" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;&lt;/p&gt;</content>
+    <source>
+      <title>机核 GCORES</title>
+      <link rel="self" href="https://www.gcores.com/rss"/>
+      <link rel="alternate" href="https://www.gcores.com"/>
     </source>
   </entry>
   <entry>
@@ -599,26 +795,6 @@
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:fce0bf28-ce4b-50e6-b7fe-8d28b98343b2</id>
-    <title>《007 初露锋芒》开发者介绍1.4.0版本更新</title>
-    <updated>2026-12-11T05:00:00.000Z</updated>
-    <author>
-      <name>机核 GCORES</name>
-    </author>
-    <published>2026-12-11T05:00:00.000Z</published>
-    <link rel="alternate" href="https://www.gcores.com/articles/223410"/>
-    <category term="每日速览"/>
-    <content type="html">&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/08159bdb28f5633c20fc2e26ff1d344e41683126b86b7ec5079f7708df0db8c4.jpg" /&gt;&lt;p&gt;《007 初露锋芒》开发者在 TGA 现场介绍了1.4.0版本更新。官方表示，自&lt;span&gt;免费入门版&lt;/span&gt;推出以来，大批新玩家加入了游戏，团队每天都在阅读大家的评测、问题报告和留言，很高兴地告诉大家，1.4.0版本的许多内容&lt;span&gt;正是源自这些反馈。详情如下：&lt;/span&gt;&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;p&gt;&amp;lt;内嵌内容，请前往机核查看&amp;gt;&lt;/p&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;很多玩家告诉我们，希望通关之后还有更多内容可玩，因此我们推出了“加倍或死亡”：一款可以反复游玩的战术模拟系统Roguelite模式。来杯马提尼，挑好强化，推门而入，看看你能在好运耗尽之前走多远。如果你想要一场真正的挑战，全新的“命只有一条”剧情模式：邦德在整个故事中只有一条命。一旦失败，你的存档就将不复存在。祝你好运，你会用得上的。&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/b85c4df18a8961bd076f39d5258eb4a08e957deb2e396f6fa7c76b4c0576820d.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;Q部门也没闲着：全新的G2眼镜是我们与Even Realities联合打造的全新装置，能标出敌人的行进路线和弱点。导弹钢笔也得到了加强，新增三项升级(详见下文)。大家还希望画面更简洁，现在你可以完全隐藏HUD了，更完善的自定义选项也在开发中，将在后续更新中推出。&lt;/p&gt;&lt;p&gt;此外还有：新增乌克兰语支持、新服装和新武器，以及180多项问题修复。如果你参加了我们的拍照模式大赛，不妨去战术模拟中心看看，入围作品现已挂在展板上，就在我们心爱的斗牛犬杰克旁边。翻看大家的照片，是我们今年秋天最开心的事情之一。&lt;/p&gt;&lt;p&gt;感谢大家一路相伴，也感谢大家告诉我们你们的想法，无论好坏。欢迎继续畅所欲言。&lt;/p&gt;&lt;p&gt;&lt;span&gt;新内容&lt;/span&gt;&lt;/p&gt;&lt;p&gt;全新模式：加倍或死亡&lt;/p&gt;&lt;p&gt;在“加倍或死亡”中，你需要连续完成十个竞技场，每个竞技场都有各自的目标，难度也逐个提升。所有竞技场均采用模块化设计，并加入了随机元素，因此每一局都不会重样。&lt;/p&gt;&lt;p&gt;每两个竞技场之间，你会进入大厅稍作休整、强化装备、预览下一个目标，并最终决定为本局加入哪一项规则变化。你所选的优势将在整局中持续生效，既能形成有趣的组合，也会为下一个竞技场带来挑战。请慎重选择。&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/ba377f75edd8b2d8d5f64e68d0648d7548e096224440ea966a4d280bb351b846.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;“命只有一条”剧情模式&lt;/p&gt;&lt;p&gt;在“命只有一条”模式中，邦德在整个剧情中只有一条命，而且无需先通关游戏即可体验。开始新剧情游戏时，在选择存档槽位的同时使用“命只有一条”按钮，该存档即成为“命只有一条”存档。一条命，没有第二次机会。&lt;/p&gt;&lt;p&gt;一旦邦德死亡，本次游玩即告结束，该存档的进度将会丢失，只能从头再来。不过，中途退出没有问题，你可以从上一个检查点继续游戏。&lt;/p&gt;&lt;p&gt;全新装置：G2眼镜&lt;/p&gt;&lt;p&gt;为了帮助邦德应对这些新挑战，Q实验室对一副Even Realities G2智能眼镜进行了改装，旨在强化邦德在外勤中的直觉。&lt;/p&gt;&lt;p&gt;看穿混乱：多组传感器可隔着烟雾和障碍物高亮显示敌人，并以AR模拟投射出他们的巡逻路线。&lt;/p&gt;&lt;p&gt;暴露弱点：在战斗中，眼镜会标示出敌人的弱点，从防弹衣的缝隙、裸露的皮肤，到机器人对手的薄弱部位。命中弱点可造成暴击伤害、直接穿透护甲，更快放倒敌人。&lt;/p&gt;&lt;p&gt;G2眼镜消耗电力资源，每次可持续生效一分钟。该装置可在战术模拟系统的装置车中免费获取，并可在新游戏+的任意任务中装备。&lt;/p&gt;&lt;p&gt;全新导弹钢笔升级&lt;/p&gt;&lt;p&gt;范围增加&lt;/p&gt;&lt;p&gt;权限等级15 - 4,000情报&lt;/p&gt;&lt;p&gt;分裂导弹&lt;/p&gt;&lt;p&gt;获得此升级后，导弹在撞击时会分裂成多个自动寻的子弹头。&lt;/p&gt;&lt;p&gt;权限等级16 - 4,000情报&lt;/p&gt;&lt;p&gt;电能导弹&lt;/p&gt;&lt;p&gt;此升级会将爆炸替换为电击，因此导弹钢笔现在在未获得杀人执照时也可使用。&lt;/p&gt;&lt;p&gt;权限等级17 - 4,000情报&lt;/p&gt;&lt;p&gt;拍照模式入围作品展示&lt;/p&gt;&lt;p&gt;拍照模式大赛的冠军和七位入围者的作品，现已挂在战术模拟中心的社区展板上，就在杰克旁边。感谢所有参赛的玩家。评审所有参赛作品是一件非常愉快的事，也让我们看到了社区中蕴藏的丰富创意。&lt;/p&gt;&lt;p&gt;新功能&lt;/p&gt;&lt;p&gt;隐藏HUD设置&lt;/p&gt;&lt;p&gt;现在你可以隐藏HUD了。在选项菜单中开启“禁用HUD”，即可一键移除屏幕上的所有HUD和界面元素。开启时会弹出警告提示。&lt;/p&gt;&lt;p&gt;这是该功能的第一个版本，刻意保持简单：只有一个控制所有元素的开关，也还有一些不够完善的地方。隐藏HUD时，部分元素(例如掩体指示标记)仍可能出现;依赖屏幕引导的内容(例如教程)在没有HUD的情况下也会更难理解。&lt;/p&gt;&lt;p&gt;我们正在研究更细化的选项，让你可以精确选择在屏幕上保留哪些元素，并将在未来的更新中推出该功能的改进版本。&lt;/p&gt;&lt;p&gt;乌克兰语支持&lt;/p&gt;&lt;p&gt;新增乌克兰语文本和字幕支持。PS5版将于下周通过热修复补丁推出。&lt;/p&gt;&lt;p&gt;AMD FSR 4.1和Anti-Lag 2&lt;/p&gt;&lt;p&gt;本次更新为PC玩家带来两项来自AMD的改进：游戏的超分辨率技术已升级至AMD FSR 4.1，并新增对AMD Anti-Lag 2的支持，可降低输入延迟，让瞄准和移动的响应更加灵敏。&lt;/p&gt;&lt;p&gt;以上两项功能均适用于受支持的AMD Radeon显卡。&lt;/p&gt;&lt;p&gt;战斗手感进一步优化&lt;/p&gt;&lt;p&gt;改进了终结技、踉跄和布娃娃动画，让徒手格斗体验更加流畅。&lt;/p&gt;&lt;p&gt;新解锁内容&lt;/p&gt;&lt;p&gt;剧情模式中此前无法获取的两把武器，现已在战术模拟系统的情报商店上架：K&amp;amp;S点射手枪和祖科夫斯基-95突击步枪。&lt;/p&gt;&lt;p&gt;K&amp;amp;S点射手枪&lt;/p&gt;&lt;p&gt;权限等级10 - 3,000情报&lt;/p&gt;&lt;p&gt;祖科夫斯基-95突击步枪&lt;/p&gt;&lt;p&gt;权限等级13 - 4,000情报&lt;/p&gt;&lt;p&gt;镀金冲锋枪&lt;/p&gt;&lt;p&gt;权限等级20 - 15,000情报&lt;/p&gt;&lt;p&gt;白霜(消音制式手枪)&lt;/p&gt;&lt;p&gt;Twitch掉宝[12月10日12:00 - 2027年1月3日12:00(UTC)，即北京时间12月10日20:00 - 2027年1月3日20:00]&lt;/p&gt;&lt;p&gt;幽魂(K&amp;amp;S栓动步枪)&lt;/p&gt;&lt;p&gt;Twitch掉宝[2027年1月11日12:00 - 2027年1月25日12:00(UTC)，即北京时间2027年1月11日20:00 - 2027年1月25日20:00]&lt;/p&gt;&lt;p&gt;森林特工&lt;/p&gt;&lt;p&gt;权限等级13 - 4,000情报&lt;/p&gt;&lt;p&gt;绯红晚宴&lt;/p&gt;&lt;p&gt;权限等级5 - 20,000情报&lt;/p&gt;&lt;p&gt;王者风范&lt;/p&gt;&lt;p&gt;在任意平台的《杀手：暗杀世界》中游玩巴瓦马“行踪不定的目标”即可解锁。需拥有一个同时关联两款游戏(《007 初露锋芒》和《杀手：暗杀世界》)的IOI账户，方可获得该服装。&lt;/p&gt;&lt;p&gt;机组服&lt;/p&gt;&lt;p&gt;邀请两位好友加入《007 初露锋芒》，你和好友都能获得机组服。&lt;/p&gt;&lt;p&gt;登录你的IOI账户，打开全新的“邀请好友”标签页，即可找到你的专属邀请链接。&lt;/p&gt;&lt;p&gt;将链接分享给好友，分享人数不限。&lt;/p&gt;&lt;p&gt;好友需通过你的链接创建IOI账户，并在7天内启动《007 初露锋芒》(免费入门版也算)，使用IOI账户登录。&lt;/p&gt;&lt;p&gt;当有两位好友完成以上步骤后，你和好友都将解锁机组服。奖励会在48小时内自动发放。&lt;/p&gt;&lt;p&gt;补丁详情&lt;/p&gt;&lt;p&gt;稳定性与性能&lt;/p&gt;&lt;p&gt;修复了长时间游戏时内存泄漏可能不断累积的问题。&lt;/p&gt;&lt;p&gt;降低了关闭路径追踪时的系统内存占用。&lt;/p&gt;&lt;p&gt;修复了开启路径追踪时跳过Q的介绍过场动画，可能导致在军情六处开始选择Q博士腕表时罕见崩溃的问题。&lt;/p&gt;&lt;p&gt;修复了在马耳他的高级训练中登船后罕见崩溃的问题。&lt;/p&gt;&lt;p&gt;修复了在第07章“骑陨”中执行处决时罕见崩溃的问题。&lt;/p&gt;&lt;p&gt;修复了开启路径追踪时的若干罕见崩溃问题，涉及第04章与第05章、物流区B、在009的船上被陷阱杀死后重新读取时，以及从阿列夫读取至沉船残骸时。&lt;/p&gt;&lt;p&gt;修复了在第09章“未来浪潮”的风力涡轮机隧道场景中，开启路径追踪时罕见崩溃的问题。&lt;/p&gt;&lt;p&gt;修复了战术模拟系统“Valhalla协议：日间”中伐木区之后发生崩溃的问题。&lt;/p&gt;&lt;p&gt;提升了开启路径追踪时多个区域的性能，包括：第00章中裂隙之后的山谷、“信号”段落和逃脱段落，第01章与第02章中的训练蒙太奇、高级训练和夜总会，第04章的路虎驾驶段落，第08章“死期已至”，第09章中的门房、货梯和发射井，以及尾声过场动画。&lt;/p&gt;&lt;p&gt;画面&lt;/p&gt;&lt;p&gt;修复了关闭路径追踪时镜面反射出现条纹的问题。&lt;/p&gt;&lt;p&gt;开启路径追踪时，镜面反射中的头发不再显得过于光亮。&lt;/p&gt;&lt;p&gt;开启路径追踪时，邦德的眼睛在反射中现在会完整显示细节。&lt;/p&gt;&lt;p&gt;修复了军情六处Q实验室可穿戴设备区天花板闪烁的问题。&lt;/p&gt;&lt;p&gt;在超宽屏上，“登录IOI账户”界面的背景图片不再被裁切。&lt;/p&gt;&lt;p&gt;在超宽屏上，战术模拟系统情报商店中的图片现在会铺满整个屏幕。&lt;/p&gt;&lt;p&gt;玩法与AI&lt;/p&gt;&lt;p&gt;敌人从战斗冲锋中恢复后，现在会重新对枪声作出反应。&lt;/p&gt;&lt;p&gt;修复了敌人在对峙中翻越障碍后，可能一直卡在追逐邦德状态的问题。&lt;/p&gt;&lt;p&gt;从掩体后执行处决时，现在会按预期自动扒窃敌人。&lt;/p&gt;&lt;p&gt;敌人投掷手雷后，现在会重新握枪。&lt;/p&gt;&lt;p&gt;邦德无法再在门打开的过程中隔门执行处决。&lt;/p&gt;&lt;p&gt;修复了在战斗冲锋缴械动画中，敌人的枪卡在邦德手上的问题。&lt;/p&gt;&lt;p&gt;修复了敌人双手持枪时，处决过程中枪支仍附着在敌人身上的问题。&lt;/p&gt;&lt;p&gt;有敌人在梯子上时，邦德无法再攀爬该梯子。&lt;/p&gt;&lt;p&gt;辅助功能&lt;/p&gt;&lt;p&gt;修复了在第00章“逆势而战”的“逃亡”中，即使开启了“自动完成QTE”，邦德仍可能因QTE失败而死亡的问题。&lt;/p&gt;&lt;p&gt;服装与拍照模式&lt;/p&gt;&lt;p&gt;修复了邦德快速移动时，身体部位穿透“敏锐间谍”服装的问题。&lt;/p&gt;&lt;p&gt;“敏锐间谍”服装上的纽扣不再看起来与外套分离。&lt;/p&gt;&lt;p&gt;“敏锐间谍”服装的描述不再将西装称为深绿色。&lt;/p&gt;&lt;p&gt;移除了“灰色标准西装”上看起来像金属的弹孔，并修复了其右臂下方的贴图拉伸问题。&lt;/p&gt;&lt;p&gt;移除了邦德身穿“传统剪裁服装”中弹后出现的一些金属质感痕迹。&lt;/p&gt;&lt;p&gt;在新游戏+中，战术模拟系统服装和肯辛顿服装在部分任务中不再显示为卷起状态。&lt;/p&gt;&lt;p&gt;修复了在拍照模式中为身穿“浓缩咖啡指令”、“远征”和“头等舱”服装的邦德摆姿势时出现的穿模问题。&lt;/p&gt;&lt;p&gt;在拍照模式中，高级训练乘船段落的水面不再变白。&lt;/p&gt;&lt;p&gt;修复了拍照模式中镜头可能穿墙或显示关卡外区域的位置，包括第00章的海岸线和“逃亡”、第03章的停车场、第04章的阿列夫入口、黑市和港口、第06章的一条小巷、第07章的多个房间和“突击”，以及军情六处的环球进出口公司大厅。&lt;/p&gt;&lt;p&gt;在线与战术模拟系统&lt;/p&gt;&lt;p&gt;“朱红代码”对话不再在每次进入战术模拟系统时播放。感谢社区中报告此问题的每一位玩家。&lt;/p&gt;&lt;p&gt;“极地天空”第1级中的“说‘茄子’!”挑战现在可以完成了。感谢社区玩家的反馈。&lt;/p&gt;&lt;p&gt;“事态升级”现在会在战术模拟系统开放后立即解锁，无需等到后续剧情进度。&lt;/p&gt;&lt;p&gt;移除了日志中“规则变化”标签页的占位文本。&lt;/p&gt;&lt;p&gt;在战术模拟中心，邦德与杰克互动时，收起的武器不再消失。&lt;/p&gt;&lt;p&gt;离开战术模拟中心的服装选择界面时，镜头不再翻转。&lt;/p&gt;&lt;p&gt;杰克打哈欠时，犬牙不再被拉长。&lt;/p&gt;&lt;p&gt;在Epic Games Store上，以离线模式启动游戏后，现在可以连接在线服务。&lt;/p&gt;&lt;p&gt;在Epic Games Store上，离线游玩时现在可以使用“骷髅套装”和“沙漠探险家”服装。&lt;/p&gt;&lt;p&gt;在“Valhalla协议”中，Valhalla不再在坡道一侧或木料堆附近陷入地面，长武器也不再穿过车底。&lt;/p&gt;&lt;p&gt;封堵了“Valhalla协议：日间”中第一个坡道之后玩家可跳出地图边界的位置。&lt;/p&gt;&lt;p&gt;开启路径追踪时，Valhalla的后视镜不再模糊，其车头灯投在麦田上的阴影也不再闪烁。&lt;/p&gt;&lt;p&gt;在“突击”中重新开始模拟后，敌人不再在视野内刷新。&lt;/p&gt;&lt;p&gt;在“花园派对”中，B展区的摄像头现在可以被射击，邦德的挤过动画也能正确对齐。&lt;/p&gt;&lt;p&gt;在“花园派对”中，启用“无Q眼镜”规则变化时，敌人不再被高亮显示;邦德也不会再卡在酒水推车里。&lt;/p&gt;&lt;p&gt;在“工作间”中，对中了飞镖的敌人执行处决现在总会计入目标;“断线”挑战也无法再在通往工作间的走廊中完成。&lt;/p&gt;&lt;p&gt;移除了“无痕潜入”中地图周围的白色雾霭，“处决马拉松”挑战现在可以完成了。&lt;/p&gt;&lt;p&gt;在“锈蚀之王”中，修复了玩家可从边缘跑出地图边界的位置，以及沉船残骸边缘显示关卡外区域的问题。&lt;/p&gt;&lt;p&gt;在“锈蚀之王”中，烤架附近的敌人不再走出地面，邦德在栏杆旁执行处决终结技时也不再短暂卡住或瞬移。&lt;/p&gt;&lt;p&gt;降低画面设置后，“锈蚀之王”不再丢失贴图。&lt;/p&gt;&lt;p&gt;在“丛林劫案”中，别墅周围的玻璃围栏不再阻挡敌人视线，“泳池派对”挑战也不会在未满足条件的情况下完成。&lt;/p&gt;&lt;p&gt;在“高级战术训练”中，修复了冲向徒手假人导致的软卡关问题，以及第3级中可让玩家进入不可游玩区域的漏洞。&lt;/p&gt;&lt;p&gt;修复了“高级近战格斗训练”第3级中某个房间光照错误的问题。&lt;/p&gt;&lt;p&gt;挑战&lt;/p&gt;&lt;p&gt;第06章的“维修中，已关闭”挑战不再在邦德从屋顶跳入花园时自动完成。&lt;/p&gt;&lt;p&gt;第07章的“IT专家”挑战无法再通过重新开始检查点完成。&lt;/p&gt;&lt;p&gt;第07章的“移动枪靶”挑战现在无需重新开始检查点即可完成。&lt;/p&gt;&lt;p&gt;文本与本地化&lt;/p&gt;&lt;p&gt;拉丁学名现在会以斜体和正确的大小写显示。&lt;/p&gt;&lt;p&gt;任务专项修复&lt;/p&gt;&lt;p&gt;第00章“逆势而战”&lt;/p&gt;&lt;p&gt;修复了邦德可攀上海滩上落单敌人身后的山崖边缘并被卡住的软卡关问题。&lt;/p&gt;&lt;p&gt;邦德接近尸体时，箭镞士兵不再凭空出现。&lt;/p&gt;&lt;p&gt;重新读取检查点后，军事营地中的一名守卫不再在另一名守卫身上刷新。&lt;/p&gt;&lt;p&gt;如果邦德在拿到解毒剂之前死亡，心跳声和音频失真效果不再延续至中心营地。&lt;/p&gt;&lt;p&gt;修复了“逃亡”中两名敌人行为异常的问题。&lt;/p&gt;&lt;p&gt;修复了逃脱段落中一处小瀑布水面呈黑色的问题。&lt;/p&gt;&lt;p&gt;第01章“针之眼”与第02章“夜间出行”&lt;/p&gt;&lt;p&gt;恢复了M办公室门上的安全锁音效。&lt;/p&gt;&lt;p&gt;在Xbox Series S上，在基础训练中读取检查点后，朗森的台词不再被截断。&lt;/p&gt;&lt;p&gt;克蕾西达在与辛格的战斗结束时，现在会正确地拿着笔记本。&lt;/p&gt;&lt;p&gt;在新游戏+中，修复了基础训练战斗后的过场动画中“敏锐间谍”服装严重穿模的问题。&lt;/p&gt;&lt;p&gt;移除了拾取Q博士腕表时短暂出现的多余互动提示。&lt;/p&gt;&lt;p&gt;在高级训练的靶场中，装置菜单不再将冲击波摄像头和烟雾弹显示为已装备。&lt;/p&gt;&lt;p&gt;在高级训练中，邦德在某些镜头角度下不再在角落中消失;与门罗的双人处决之后也不再显示关卡外区域。&lt;/p&gt;&lt;p&gt;装备其他服装时，邦德在测谎环节中不再换回夜总会服装。&lt;/p&gt;&lt;p&gt;在夜总会中，修复了VIP区域约书亚·派克附近墙面闪烁的问题，以及跳过开场过场动画后克蕾西达的托盘悬空的问题。&lt;/p&gt;&lt;p&gt;在夜总会中，邦德送酒之前不再显示关卡外区域，简报过场动画也不再显示占位文本。&lt;/p&gt;&lt;p&gt;邦德无法再将军情六处靶场的手枪带入第03章。&lt;/p&gt;&lt;p&gt;修复了章节末尾M办公室附近窗户闪烁的问题。&lt;/p&gt;&lt;p&gt;第03章“有的是时间”&lt;/p&gt;&lt;p&gt;修复了开场驾驶段落中，以斜角接近大门时可能失去车辆控制的软卡关问题。&lt;/p&gt;&lt;p&gt;后台墙面装饰现在与“幕后证人”提示相符。&lt;/p&gt;&lt;p&gt;如果在机场过场动画开始前刹车，过场动画中不再出现动态模糊。&lt;/p&gt;&lt;p&gt;阿斯顿·马丁的车头灯不再投射出自身格栅和保险杠的阴影。&lt;/p&gt;&lt;p&gt;在新游戏+中，邦德的服装在自由落体过程中不再变回默认服装。&lt;/p&gt;&lt;p&gt;在PlayStation 5上，修复了在军情六处与塞琳娜·谭对话期间，于离线状态下选择前往战术模拟系统后，邦德无法再与任何物体互动的软卡关问题。&lt;/p&gt;&lt;p&gt;第04章“往事不曾远去”与第05章“死亡之后”&lt;/p&gt;&lt;p&gt;邦德用冲锋将守卫推下边缘时，守卫不再骂脏话。&lt;/p&gt;&lt;p&gt;修复了阿列夫入口、天蝎座私人军事公司机会附近以及港口处物体闪烁和显示关卡外区域的问题。&lt;/p&gt;&lt;p&gt;在Xbox Series S上，调暗了天蝎座前哨中过亮的灯光。&lt;/p&gt;&lt;p&gt;修复了通往VIP区域楼梯上的暗线，以及拍卖前船上可见的接缝问题。&lt;/p&gt;&lt;p&gt;读取“潜入”存档后，与阿里的场景中不再显示目标。&lt;/p&gt;&lt;p&gt;用冲锋将敌人推下边缘后反复按擒抱键时，邦德不再重复播放松手动画。&lt;/p&gt;&lt;p&gt;邦德在栏杆旁执行处决终结技时，不再卡住或瞬移。&lt;/p&gt;&lt;p&gt;修复了驶向环球号途中海面出现黑色方块，以及镜头朝下时邦德身后地板碎片消失的问题。&lt;/p&gt;&lt;p&gt;修复了邦德可驶入被驾驶辅助封锁区域的软卡关问题。&lt;/p&gt;&lt;p&gt;读取“想办法进入沉船残骸”存档后，屏幕上不再闪现目标标记。&lt;/p&gt;&lt;p&gt;在环球号之后的枪战中，第二辆车的敌人现在能在邦德躲在掩体后时找到他。&lt;/p&gt;&lt;p&gt;第06章“不速之客”&lt;/p&gt;&lt;p&gt;在环球号之后的枪战中摧毁其中一辆车后，晚会上不再出现烟雾或闪光雷。&lt;/p&gt;&lt;p&gt;邦德厨房里的碗被摧毁后，无法再被投掷。&lt;/p&gt;&lt;p&gt;在Xbox Series X|S上，重新开始检查点后，踢开起重机门的音效不再过早播放。&lt;/p&gt;&lt;p&gt;邦德抵达安保办公室屋顶时，车辆不再消失。&lt;/p&gt;&lt;p&gt;从某扇窗户被扔出去的敌人不再摔死。&lt;/p&gt;&lt;p&gt;邦德在庭院中挤过狭窄空间时，不再穿过物体。&lt;/p&gt;&lt;p&gt;穆尔托最后一段生命值被处决打掉时，现在会播放正确的倒地动画。&lt;/p&gt;&lt;p&gt;穆尔托的字幕现在与其语音一致。&lt;/p&gt;&lt;p&gt;第07章“骑陨”&lt;/p&gt;&lt;p&gt;修复了一名守卫在检查空调后滑动的问题。&lt;/p&gt;&lt;p&gt;修复了行政楼层门下缝隙显示关卡外区域的问题。&lt;/p&gt;&lt;p&gt;两块玻璃被射击时现在会播放正确的音效。&lt;/p&gt;&lt;p&gt;修复了“突击”中邦德可能卡在关卡外区域的软卡关问题。&lt;/p&gt;&lt;p&gt;修复了任务结束后军情六处电梯楼层外天空呈白色的问题。&lt;/p&gt;&lt;p&gt;第08章“死期已至”&lt;/p&gt;&lt;p&gt;修复了多个软卡关问题：邦德在前往采石场途中可能卡在箱子上、在寻找洛尔卡时可能进入不应到达的区域，或被帝王别墅中一扇开得过大的门挡住。&lt;/p&gt;&lt;p&gt;邦德无法再走上嶙峋的岩石并卡在坠落动画中。&lt;/p&gt;&lt;p&gt;邦德从较大角度接近卡车梯子时，现在能正确抓住梯子。&lt;/p&gt;&lt;p&gt;调整了THEIA房间外一名离墙过远的NPC的位置。&lt;/p&gt;&lt;p&gt;邦德在对话时使用扫描仪，动画不再重复播放两次。&lt;/p&gt;&lt;p&gt;第09章“未来浪潮”&lt;/p&gt;&lt;p&gt;修复了因读取后仿生人平台保持降下状态，导致在机器人部门入口前可能掉出关卡的软卡关问题。&lt;/p&gt;&lt;p&gt;追逐过程中邦德与钱班霓的对话现在可以听到了。&lt;/p&gt;&lt;p&gt;暂停后，邦德弹奏的钢琴曲不再从头开始。&lt;/p&gt;&lt;p&gt;敌人中飞镖后不再穿入环境中。&lt;/p&gt;&lt;p&gt;被摧毁的吊扇掉落在地上后不再继续旋转。&lt;/p&gt;&lt;p&gt;第10章“为了英格兰”&lt;/p&gt;&lt;p&gt;通往THEIA的第一扇门现在可以阻挡子弹。&lt;/p&gt;&lt;p&gt;修复了安保办公室中红色燃气管道重置时发生旋转的问题。&lt;/p&gt;&lt;p&gt;在Q实验室中，玻璃破碎后贴花不再悬浮在半空中，邦德使用电话亭时也不再跪下。&lt;/p&gt;&lt;p&gt;泄洪舱室中升起墙壁的控制台现在会播放音效。&lt;/p&gt;&lt;p&gt;开启路径追踪时，虚无空间中脉动红光的反射不再出现延迟。&lt;/p&gt;&lt;p&gt;已知问题&lt;/p&gt;&lt;p&gt;如需查看最新的已知问题列表，请访问我们的已知问题专题页面。页面中还列出了一些在你遇到问题时可能有所帮助的临时解决方法。&lt;/p&gt;&lt;p&gt;如果你遇到的问题未列在已知问题页面中，请联系我们的玩家支持团队并提供详细信息。&lt;/p&gt;&lt;p&gt;一如既往，衷心感谢大家对《007 初露锋芒》的支持，以及帮助我们改善游戏体验的宝贵反馈。&lt;/p&gt;&lt;p&gt;《007 初露锋芒》开发团队&lt;/p&gt;</content>
-    <source>
-      <title>机核 GCORES</title>
-      <link rel="self" href="https://www.gcores.com/rss"/>
-      <link rel="alternate" href="https://www.gcores.com"/>
-    </source>
-  </entry>
-  <entry>
     <id>urn:uuid:7774581d-589b-5668-91d7-7405eb0171c3</id>
     <title>建设性意见｜这么多的仇恨，到底是从哪儿来的？</title>
     <updated>2026-12-11T04:55:06.000Z</updated>
@@ -628,7 +804,7 @@
     <published>2026-12-11T04:55:06.000Z</published>
     <link rel="alternate" href="https://chinadigitaltimes.net/chinese/734888.html"/>
     <category term="每日速览"/>
-    <content type="html">&lt;a href="https://chinadigitaltimes.net/chinese/734888.html"&gt;&lt;img width="564" height="240" src="https://yhqyangbin-crypto.github.io/rss-reader/media/17cfdf2403d8ef38783994f80ae154604ab20e5ec3e3df713f39143d5896d3b6.jpg" alt="" /&gt;&lt;/a&gt;&lt;div&gt;
+    <content type="html">&lt;a href="https://chinadigitaltimes.net/chinese/734888.html"&gt;&lt;img width="564" height="240" src="https://yhqyangbin-crypto.github.io/rss-reader/media/17cfdf2403d8ef38783994f80ae154604ab20e5ec3e3df713f39143d5896d3b6.jpg" alt="" loading="lazy" /&gt;&lt;/a&gt;&lt;div&gt;
 &lt;div&gt;&lt;div&gt;&lt;span&gt;&lt;/span&gt;CDT 档案卡&lt;/div&gt;&lt;div&gt;
 &lt;strong&gt;标题：&lt;/strong&gt;建设性意见｜这么多的仇恨，到底是从哪儿来的？&lt;br /&gt;
 &lt;strong&gt;作者：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E5%BB%BA%E8%AE%BE%E6%80%A7%E6%84%8F%E8%A7%81" target="_blank"&gt;项栋梁&lt;/a&gt;&lt;br /&gt;
@@ -911,508 +1087,6 @@
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:e7c79c67-d3b5-5941-bfc9-da6188ac96bb</id>
-    <title>《逆转裁判》系列全新作品，正式确定制作</title>
-    <updated>2026-12-11T04:19:37.000Z</updated>
-    <author>
-      <name>机核 GCORES</name>
-    </author>
-    <published>2026-12-11T04:19:37.000Z</published>
-    <link rel="alternate" href="https://www.gcores.com/articles/223395"/>
-    <category term="每日速览"/>
-    <content type="html">&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/d7cfb418b7c8956bea9c33f4c77ce667e0e6c16ae7abebd75dd117b815e52e12.jpg" /&gt;&lt;p&gt;《逆转裁判》在TGA宣布正式确定制作系列全新作品。&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/04ce21ac3453939098d6c9681e8ecc8b6aa4f333858ac0c42a7a06c222297da0.png" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;【CAST】&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;谜之酒保：佐藤拓也&lt;/li&gt;
-&lt;li&gt;成步堂龙一：梶裕贵&lt;/li&gt;
-&lt;li&gt;裁判长：杉田智和&lt;/li&gt;
-&lt;/ul&gt;&lt;p&gt;由系列之父——巧舟亲自操刀，全新的逆转剧即将揭开序幕！敬请观赏“逆转裁判”系列全新作品的发表宣传片，并期待更多后续消息。  &lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/7b0d70115bc2e079fc0531152a6c6c923fffb025b94bb9145443a6bfdcd2f9a1.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/5d2aaff0132231f1196d8c4184ccb3738af51ce603f476e37e8b5c163b3137ff.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;本作预定于Nintendo Switch 2、PlayStation 5、Xbox Series X|S、Steam（PC）平台推出。 各平台的商店页面将陆续公开，诚挚邀请各位将本作加入愿望清单！ &lt;/p&gt;&lt;p&gt;※愿望清单功能的提供情况及开放时间，可能因平台及地区而有所不同。&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</content>
-    <source>
-      <title>机核 GCORES</title>
-      <link rel="self" href="https://www.gcores.com/rss"/>
-      <link rel="alternate" href="https://www.gcores.com"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:182a4ce8-533b-53cb-95a5-f662d6b38df8</id>
-    <title>《不义联盟3》正式公布：TGA 2026游戏资讯汇总</title>
-    <updated>2026-12-11T04:18:57.000Z</updated>
-    <author>
-      <name>机核 GCORES</name>
-    </author>
-    <published>2026-12-11T04:18:57.000Z</published>
-    <link rel="alternate" href="https://www.gcores.com/articles/223376"/>
-    <category term="每日速览"/>
-    <content type="html">&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/4e54b4e5929d15b4214679fd1621184a96e76463f6116d8617106bdae7968a23.jpg" /&gt;&lt;p&gt;在今年的 TGA 游戏大奖评选中，《侠盗猎车手6》荣获了年度最佳游戏的殊荣。同时，各大游戏公司也公布了旗下游戏的最新资讯，其中不乏重磅新作。完整汇总如下：&lt;/p&gt;&lt;h1&gt;《C2135》正式公布&lt;/h1&gt;&lt;p&gt;《C2135》正式公布。本作是一款黑暗而忧郁的冒险游戏，故事发生在一座由梦境塑造的纪念碑中。挑战虚空，探索垂直开放世界，攀登泰坦巨像，并调查一座本不该存在的塔楼。&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/e813e1f3bbc3ff6feea5d9b9d67d173900e5bfb287c5713cc5218b7d09a18b93.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/e4dbce38b1469caf0f7318556f2bc73fd5e336b79a655970feeb6df1694d1214.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/ebf2a7ea807a2df4100fb6aa9d1e5dc1c7b6b0c3bb9c227fa0038ea7ecb6feb2.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/4a728a77c6edfdf0dbaf35913117ed658ee36f6da5460ad1e7270d19bd32ec4b.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/cf2baba6bdaea843452373c3162558f90e2e9db2bdbf9a70eaab74948d28e994.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;h1&gt;《围攻小队》正式公布&lt;/h1&gt;&lt;p&gt;《围攻小队》正式公布。本作是一款合作攻城游戏，打造脑洞大开的战争机器，将它们开上战场并手忙脚乱地想办法保住小命！赢得战利品解锁更多建造部件和装备，在一场接一场的攻城战中，尽情享受物理破坏的乐趣。&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/eb55d4f02608c1dd2ac5522510eefb35faac30371288030322308958659410f1.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/ad183098fde72c36b5f4d325c8bb18910945fabc2e19fa6ce639cd551e25a03f.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/dc7ccd2176d86f24e1867bc76045c503ab5b7f84022ba1b3f8dbb6dae26f390a.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/1c1ce8a658f74c4bd431295794378081cb8528b0e56b90918398526b3b03ada6.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/3e416efa086d9a60b8a6e7c2dee09558d95acc73ec0e411979a4157d721f23cb.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/dd68462a7353f7a4bd5547d59905aa71ce1aaa636eaa6581b5ae34000572d94f.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;h1&gt;《怪物猎人荒野凌越》将于今日晚些时候开启公开测试&lt;/h1&gt;&lt;p&gt;《怪物猎人荒野凌越》宣布，将于今日晚些时候开启公开测试。&lt;/p&gt;&lt;p&gt;玩家可体验于全新原野“云居遗迹群”中狩猎群居型新怪物“喷冲鸟”的任务，以及于涌油谷挑战古龙“炎王龙”的讨伐任务。此外，还可于各项任务及训练场中抢先体验全新动作系统“增幅动作”！&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;p&gt;&amp;lt;内嵌内容，请前往机核查看&amp;gt;&lt;/p&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/6d1b56a5c9e9286009524ee9b3e7819ae2beb10a36ee0a86113fdcf880891da0.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/1c56ed620286791a978cd194643ecd395713b6c67597c7765e9481fdc1992233.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/f567b567ba33342bd0143f5995930d6e04cf85705fe508242db25b3fc6bcd8f0.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/4c45fb16b3e9b6d666eeebca0ef04b9839f4ccdafd5f159e1254d356e920052c.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;h1&gt;《人类2》公布最新画面，2027年发售&lt;/h1&gt;&lt;p&gt;《人类2》公布了最新画面，将于2027年发售。在这款历史题材回合制策略游戏中，玩家将有机会建立一个跨越时代的文明。融合不断演变的文化，建设城市，统率军队，扩张帝国；随着气候变化重塑世界，历史进程与发展道路也将随之改变。&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/1c61f7a4ac45136774756f758dbeebf72ed421669d50d8becff381abeb748276.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/9dd68bb816f47c62dc85408a1a5cdb4a3a8236ce36315431ecf11ab222ed38e7.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/493ff117cbd8698b918725c327c79a330242d74827ec860170c8019ec35a49f5.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/841eb8eddd4d2ae76533d69e19b1a6e0de97533dbafc6ea4333aab84806706b2.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/c07227e0faa54b0d78359e650fef9018987ffaabe0902200f562531d402f632e.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/55bfc2503a8754f0909354d27e1085d6b58e1bfd87ba499b7c5fa3dabe95dffa.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;h1&gt;《熙末拉的陨落》正式公布&lt;/h1&gt;&lt;p&gt;《熙末拉的陨落》正式公布。在这款引人入胜的解谜冒险游戏中，化身四位独具个性的主人公，解决错综复杂的谜题，利用环环相扣的蝴蝶效应，改写整座城市的命运。能否找出挽救熙末拉的关键，抑或它终究难逃覆灭？&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/5b0873c16a75ec1916118a094f9f9813236f305354fe80e884a617afeb8bcc4e.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/97309bb7f8a808569c0a8a16f074fe257808ae472aabfde29d9fd4daeaba2a88.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/9364147fb68a3986ab147de88e154eac2d646cfbf7b337fa70c6fbd8ef3688df.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/70206233f956f5bf1ea3aa335ef777e38a32e98c64a0f6f0f7a4165ab863b0ff.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/b7a087dc1287f922d46468327668a304571a74632e2fbc8c267e66ec807352ce.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/31ca68f97bfcae9b99fae2078d344e3a471cbdd60e870bb01c3b765745f246e7.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;h1&gt;《Veera》正式公布&lt;/h1&gt;&lt;p&gt;《Veera》正式公布。本作出自 BAFTA 获奖作品《Venba》（薇妮巴一家）的团队之手。如今神明已死……而且是你所致！三个孩子被迫在暗中扮演神明，而这正是他们的冒险。切换角色（同时还会切换游戏视角？！），追踪调查入侵的强盗，并将其一一击溃，让村庄的祈愿成真。&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/d22ae6db9d8f2a9cf352c9840658d1016c92e4f1c73582376ee6d06a1a068203.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/e28e4a07391b7ddea86508b0f9999c80375f22ca99c80da0692ef2efcdd26879.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/26e4cfe9f7e8afd0cceaedf373cf31cd2436bc6bf36fe55af140388296cdcca4.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/e1e257901f89966177fc1a1b4bca79cd7b80f9626931578e50c23720dd990418.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/33eff233656fe8cd8ff7a65bfb2a806e70a742ad14596b0ec485421002411f11.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/566b2dd918d7bf380d2525e58c5c8684982b1f11c3631c24032d9c7cd2e7241d.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;h1&gt;《Ovates of the Wheel》正式公布&lt;/h1&gt;&lt;p&gt;《Ovates of the Wheel》正式公布。在这款低多边形3D动作冒险游戏中，驾驭四季的魔力。玩家将探索一个沉浸式的手工打造世界，这里遍布地牢、秘密和奇遇，追捕那些威胁要腐蚀现实结构的邪恶势力。&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/d7c20b5677c6a460b4e74e1c984b5f57352dbfcc229b2c01c00371ce7478cc76.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/415d1bc944787e20f3c802a900d6da69af55a8e72b34d2b231a0c60abdf37be3.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/81ec9ec36dd1254d95f21d51f2648be2f711dd3941731f226f7c8f3ffa255f09.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/8139445bdfdbb28ac7082bb21536002af3467f19f800b0e0909578a74122cbcd.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/860e794f6cbad9eaed3823d02f44ff56582aca7227be3c2bc07d292b9147c25a.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/97625f8d19bdd9353eeca08603aa18432a1ea88b181e2b33546714c467170cb4.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;h1&gt;《风中行者》将于2027年3月4日结束抢先体验并正式发售&lt;/h1&gt;&lt;p&gt;《风中行者》将于2027年3月4日结束抢先体验并正式发售。一路畅快突进、俯冲、大杀四方，穿梭于大气旋毁坏的浮岛之间，体验《死亡细胞》团队带来的超快节奏轻度类 Rogue 动作游戏。单人出击，或者最多三人在线组队，用切换武器触发的特殊攻击击败头目，配出强到离谱的构筑，兑现你怎么都想不起来的一个诺言……&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/fef4da3c3f00af1ac54b76e5f868f045c48061e5b9a237aa34d80672ac86027a.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/191ed0abd061225504370f13b665ecf90180325d8fb8c852d516cd9a05e7aaa9.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/0bc05179dcff43a606aa0835fe61c071eca1a6823e06d7b43d795c8c9fcef2df.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/fd399e5dada5b2638bf54ed28936c9ddc0e93313582a3f1dad732e1ef5270906.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/ed7b51b3fe69d2dcb0ba2be9af17d66d5479283aa94f91d9e8e35dacd8b1887a.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/fbbeb8dce169ea7915dc3708b5e6f6e4e61f0608287897fd11339b08a9dae5b3.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;h1&gt;《祝你好潜》正式公布，支持最多4人在线合作&lt;/h1&gt;&lt;p&gt;《祝你好死》和《非常英雄》背后的独立开发团队倾力打造的《祝你好潜》正式公布，即将带来一场充满奇趣的海岛冒险！支持最多 4 人在线合作。在宁静温馨的岛屿上稍作休憩，结识一群性格古怪却惹人喜爱的居民。驾驶可不断升级的潜艇，深入危机四伏的深海，与变异生物展开激战，打造关键装备，潜入深渊，揭开未知世界的秘密！&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;p&gt;&amp;lt;内嵌内容，请前往机核查看&amp;gt;&lt;/p&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/f72bda2b0d7deb135b2a0c991d3e6b24a704d2bc7680fbbf114745f446163576.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/4e5cae9cb39fdc28eb7d4151ed37792b14fbeefa037c3738f985274c7eb72ce4.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/f943fcfdd8a887a5ee5406add72add2b7e7dad0e49c077da1dfa91e3dbbcff5c.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/4b289d1fd8c1c30250b53cd429fdbed80d55358a5b6aa8f9a2d802029509d831.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/37054077c6ad0038446359a441178a116e7768efa0d49536a282684d416fefd6.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/f71ff7410c3060ff60782995c4637036453262e030f056c2961566013f86318a.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;h1&gt;《坦克狂途 TankRat》将于2027年1月15日发售&lt;/h1&gt;&lt;p&gt;《坦克狂途 TankRat》宣布将于2027年1月15日发售。濒死的世界里，钢铁是唯一的规则。被腐化的机兽，成群地游荡于荒芜废土之上。游荡、摧毁、搜刮、拆解……玩家将从残骸中重铸自我，以掠夺铸新生。唯一的目标：穿越废土，抵达高点城。&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/70c2f9118b5e84029732e908f2c903bf664738f3fd5cfb7a0e73c5bf4c59b831.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/6422979ab27554b58aebdfc47888a1c17b7d10b9861c7bf2e977199605d2bfce.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/6696d666b88b73f6f84b20c78a88efb9ef0f69d934ddabac9e9f2cbd15fc1d14.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/ebc22e2a01ba623cb572826494df3e4819ae90a26103a76e2ab17dd99bfc41f0.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/c5833b20bbf037214772eee303af4d5a6b364baaa30885d6643a204c37921ee0.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/ea1f56fbdfc2e1abf8eb95bc1d4e2a0367d0fa5ebae11e77b3c724bdff9777ab.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;h1&gt;蒂法将于1月26日参战《街头霸王6》&lt;/h1&gt;&lt;p&gt;卡普空宣布，蒂法将于1月26日参战《街头霸王6》。&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;p&gt;&amp;lt;内嵌内容，请前往机核查看&amp;gt;&lt;/p&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/2297c9a595d7905b295fb9e5325b3fa0119ec397409f54dc149555c661fac98b.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/16f39b228f378d915b18c05fecff200202aeb297c0a8552eb32cd8c86311e9e1.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/b0525c9ad4af96b50424cb600bc815be88bc216b34bb492fbf58028001e370a8.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/465fb25b636e043c2bb671599a365cc7f207b00c93c1613fa44105fee4e9d645.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;h1&gt;《深渊传说》重制版《深渊传奇 重响》正式公布&lt;/h1&gt;&lt;p&gt;《深渊传说》的重制版《深渊传奇 重响》正式公布！受预言支配的世界里，丧失过往记忆的青年“路克”的命运就此揭开序幕――保留2005年发售的名作《深渊传奇》的魅力，重新谱写故事篇章。搭配爽快的动作战斗以及全新的画面，“知晓诞生的意义的RPG”，即将再度奏响。&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;p&gt;&amp;lt;内嵌内容，请前往机核查看&amp;gt;&lt;/p&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/49a7ab8065ff537bf6cfff141e450a70e4c15b9fe9c36fd808f0ba450dfc0ec2.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/c2d53dcc5f82682dcf7f42e480504473b7bddff8039f64e71ca55c466eac804d.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/c308ff1d95757f50519989aece3a24582ec50147fe6682c62a31e069f1ac872a.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/04ac08eef4faace73e50196edc5f8d1b8bb7ab2d8728ca70673ecb574d9b30e5.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/96f0d61c816a4e493a2abaa14e34dd298ea547812e6a0f56c1b7701c9a77b830.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/623d5193cd18f573d17425dce5d5f677d550efdb4f1c9575bd544fcfaab8a21b.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;h1&gt;《生化奇兵》新作《生化奇兵 Memento Mori》正式公布&lt;/h1&gt;&lt;p&gt;《生化奇兵》新作《生化奇兵 Memento Mori》正式公布！&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;p&gt;&amp;lt;内嵌内容，请前往机核查看&amp;gt;&lt;/p&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/f5eb17feaedb6906f9dba9a7f7304103dc056f50eb2108a9ecbf5d7ccc6c59c3.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/163f2e89410b58f6852d999f2f9f196c6fe936952a1a52b4de54a7e2f3ccec09.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/b399686e2409d4fe5737a0aec8bb3bfad8a95228184dd9085c8a3637d97f9b4b.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/4079fd35262818ff95b0b428004bb63f9e0d770603e2ac11e2439f996aeb372e.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/c1c588d7135d89e95ef4ec5d2d822abb5ab80d1c61b3174a02162a6893353339.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/d7e3f2fb17b281e75eb41088dced430890ed1308d940265045623f90f5907cbe.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;h1&gt;《生化奇兵》初代重制公布，将于2028年发售&lt;/h1&gt;&lt;p&gt;《生化奇兵》初代重制正式公布，将于2028年发售。&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;p&gt;&amp;lt;内嵌内容，请前往机核查看&amp;gt;&lt;/p&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/4e2dd796df729e6f1b8345bd0222b5de9c40e0dd52ecedee7ed979ca23d2049d.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/dc93d4e5233c7d0aa0f9e5de3edaf23b1cab7d6f5259acf5a59b0f8ca27afb2a.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/58c949f3f6c5b1d22fd8449771ca1fda43509543b9ba7bcb4cac308f8e8b7301.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;h1&gt;《巫师4》公布最新预告，将于2028年发售&lt;/h1&gt;&lt;p&gt;《巫师4》公布最新预告，将于2028年发售。&lt;/p&gt;&lt;p&gt;一场凶险的巨变即将到来。天球交汇将再度发生。随着无数世界逐渐逼近，现有的魔法秩序开始崩塌，异象在大陆各处蔓延，前所未见的生物相继现身，古老的恐惧也随之苏醒。&lt;/p&gt;&lt;p&gt;面对接踵而至的恐怖威胁，希里选择踏上属于自己的猎魔之路，成为一名以猎杀怪物为生的职业猎魔人。万般阴影之下，这个世界需要的并非天选之人 —— 而是猎魔人。&lt;/p&gt;&lt;p&gt;此外，Lady Gaga确认出演《巫师4》。&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;p&gt;&amp;lt;内嵌内容，请前往机核查看&amp;gt;&lt;/p&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/7ef0b0c4f3ab04b217b253858c62c0675d91c29fc5be6c353d8b4eb1d15d704c.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/b02241f583cb15e71709a7500186737679dcc6fc60eb72d00853521818ec69c0.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/d201deba685e9793c94a169ea86d5b138ae68d3698ebe00ff6d0eca07a86f91b.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;h1&gt;《丧尸围城 Wreckoning》将于2028年发售&lt;/h1&gt;&lt;p&gt;《丧尸围城 Wreckoning》正式公布，将于2028年发售。&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;p&gt;&amp;lt;内嵌内容，请前往机核查看&amp;gt;&lt;/p&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/18470ba6811c5f2072f2bef96d3c4b8b5e0434f1fe5328712e710494dcceed5a.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/858277daa37191f226668607d749a6dec89fc92042013e43c421eb98f9d5962c.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/1267d8331899ddb292730056b19517ef89e6e416c75dcfaf4bcf5d328f388162.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/33f3ce9bb9f41c56141354b613c197ef9bc92fe6c1de7f1e3c5560a6b98af971.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/b95c9133f3c407bcc861e5012e81e626ef468c859e7eaa4fcd56822ffd374f4e.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/4d6b47f218b988cd5efdbd0a516f853a4940c24e2fc450403d2d9976c6adfeda.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;h1&gt;《Witchfire》将于2027年2月16日结束抢先体验并正式发售&lt;/h1&gt;&lt;p&gt;《Witchfire》宣布，将于2027年2月16日结束抢先体验并正式发售。本作是一款第一人称黑暗奇幻角色扮演射击游戏，玩家将扮演一名被改造成猎巫人的罪大恶极之徒，为了获得救赎而执行最后的任务。&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/b14d586a030f8264c3934aa93c095cbb7f3ac20d4d62a21ad2898731b92f983c.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/315184e24524ea908fafaa61722d8d19fa081fc3e94c2cf740d5f8a6c5550026.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/33b4408fe821ee076b72146479559e0f6c5864823f9a44159e2fb13af23dc711.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;h1&gt;《恐龙猎人：起源》将于2027年春季发售&lt;/h1&gt;&lt;p&gt;《恐龙猎人：起源》宣布，将于2027年春季发售。&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/acef1e2bfd270547037b439f37bfd64f769147e725d24039bbb24606e9ef33f4.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/0a9f474cf2045f06521b032402cc9b2c301c32c9405bb0cd4026a3ff7bdda925.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/2e43d92b2b6ab755dd83bdaba1f4a8f39022ef7b7f5c91d5b997581903d319ee.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/023d6e40ffe1031e17c19f8a0d188d1a501b4256c14ac6f8410a74d2d5c54764.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/4bfd6471d6e87ff80be28a4987256ce6e1c4db7be8a0655dbc2d386ccef1c66a.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/32bf8f991b6dbc9acad317fe65cf8c17c2a7e69300b5ea6aa3ea3c8e33dd49b4.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;h1&gt;《堡垒之夜》×《最终幻想VII》联动将于2027年1月实装&lt;/h1&gt;&lt;p&gt;《堡垒之夜》与《最终幻想VII》的联动宣布将于2027年1月实装。&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/6e0c0b8f2d170eaf441b5a4ebc9547caf05e548c00057a7cd622bd3f7b242f22.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/bce6815ad753f5fdce759052237394589c3ed4083ba898c4f1cdf4df361d109c.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/ea374acc03b91725ef9c539820d6255460e014bcc7ac9f449540facbd40274a9.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/7b7ff6a3a001f948fd4a6571adcc2aa4445159b858ad8d5a012c3e75b1299525.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;h1&gt;《最终幻想7 Revelation》将于2027年4月8日发售&lt;/h1&gt;&lt;p&gt;《最终幻想7 Revelation》公布最新画面，将于2027年4月8日发售。&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;p&gt;&amp;lt;内嵌内容，请前往机核查看&amp;gt;&lt;/p&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/6c7f8df3eb00cd29b0fd8d821becf72ae59d2b75817b5bb559d66cad781e3fbe.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/16bdb28eabfe7e644edf9766a239bc7f88cd121b621616c4eb98e49df7ce8afd.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/23399b4c82a07cd0443fe5dff6209ac29628bc68204c465c6cb684d4889a6ae1.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/3f46d4bbab706102fcafdda282805ab422248885bda5dde5557b68f95f2d60d4.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/3040ffa3347edf400118374546da7f63cd01e0d05181a2b7d89006b1b810c9ae.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/c178a72da7944d65c6ad2e10e1421f0bf682c343275a0a9bd59234d699b7244f.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;h1&gt;《王国之心4》将于2027年末发售&lt;/h1&gt;&lt;p&gt;《王国之心4》宣布将于2027年末发售，游戏将包括迪士尼的幽灵公馆以及疯狂动物城经典 IP。&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;p&gt;&amp;lt;内嵌内容，请前往机核查看&amp;gt;&lt;/p&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/2a6e2ea2464fa859d205d96ed02a167b134d6ea512c83793f3305df57f31e6a8.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/921f2d6ba166b8b8e3836c5806f734eacd77166d0043599af192b27fcbf99d2f.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/2ac9b0d017ad60b44bd58a1ff9447d3cff3fb5de3aa3246fb0a70ea0e7c54931.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/b1c08f4936ee74f975d7bf19efd7024da6518961cb4c64e53a3074091a12f99b.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;h1&gt;三上真司现场宣布三款新作&lt;/h1&gt;&lt;p&gt;三上真司现场登场，一口气宣布了三款游戏，其中包括《Project Sanguis》《Codename Rain》以及《露芙娜：隐光夜曲》。&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/5be4ced38946473e8585e69370b85bee7c4dfc56124ce6e52e9bb2ac6e2b1819.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/7c59c9a8646f5c38478eee2d7b430e7b8852bb0e4d95f74e6690f62c53614ba1.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/21eac0b693887bbecb1ee939d74032b2c41d8355620ee2d992a84af2da428703.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/a3693766f6be19d64477016f0f119b21bc202245c57390de1bb522b944d2811d.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/3b7359351f87de99352c58877979dbe568616cb2f8df1e8e9f4af17c22119958.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/131eed8b5f1e13982b42cd7b1d52ec2d061200fbe89b66374ea62ae08bae3f2f.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/b361909f43a7c7609117714641284ae1af4be2b3d418b0a09e5062a547b40c68.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/6278ed49ee14caa36378a200b8ad042a1b1ea5c56c33b6371539e073732c5da3.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;h1&gt;《辐射》影视剧第三季公布最新画面&lt;/h1&gt;&lt;p&gt;《辐射》影视剧第三季公布最新画面，将于2027年夏季推出。&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/4f1847c5d402cfc6f91928df6fc881c3f74288d85219929712aa5fa252f0b2e3.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/e8f88d80646b45f86310128949798f2218dc16f08de043b26ee2083731b8be6a.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/d9a2721db5c15f5177ed0a512c92331d5c3462725225ad6c8ea597386069b212.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;h1&gt;《007 初露锋芒》全新任务将于2027年2月发布&lt;/h1&gt;&lt;p&gt;《007 初露锋芒》揭晓最新更新详情，全新任务将于2027年2月发布。&lt;/p&gt;&lt;p&gt;团队推出了“加倍或死亡”：一款可以反复游玩的战术模拟系统 Roguelite 模式。来杯马提尼，挑好强化，推门而入，看看能在好运耗尽之前走多远。面向想要真正挑战的玩家，还有全新的“命只有一条”剧情模式：邦德在整个故事中只有一条命，一旦失败，存档就将不复存在。&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;p&gt;&amp;lt;内嵌内容，请前往机核查看&amp;gt;&lt;/p&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/914d87f10e879a6a8c95652d9cdef97c463e3ab398203927f1cf26d12c7d207f.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/142e0df070ac7de1c57879cb59572c5a4516560101acafa50c48fba5016ac321.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/0e4c486e8a5c840f06a74733a97c69607bad7a3cdd12af8c709e538aab868d0a.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;h1&gt;《地铁2039》将于2027年2月5日发售&lt;/h1&gt;&lt;p&gt;《地铁2039》公布最新画面，将于2027年2月5日发售。本作是 4A Games 推出的又一款里程碑式第一人称射击游戏，依旧延续了广受好评的重叙事风格。后末日之下，踏上一场直抵莫斯科黑暗腹地的苦痛之旅，在事关地铁存亡的争斗中寻找出路。&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;p&gt;&amp;lt;内嵌内容，请前往机核查看&amp;gt;&lt;/p&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/a8d00b3268b5acfe4ede61f415b1da2cb00e0a45fb562f5c01c97bb66b0ec246.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/203480626ab273d216365b8d7fee858b1f70338796ad1b5777f7162b88ffcf12.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/5a9a096b77d2d43bb75451e6e9bd13c775fd9d4145631fd3f9c6af6cee3ce83a.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/4abd65b22b21f267c592662ef3749ada89353953526b02f242768763da4c6c40.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/1b9d81af2d68aefb8da3587c138590e66053d9ae774988fe852e8f00672bc822.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/46d344587d0fd8d41283a1a4707c8273e995dfd638769786b1c7d9564403e72c.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;h1&gt;NS2独占游戏《黄昏血族》将于2027年3月18日发售&lt;/h1&gt;&lt;p&gt;FS社NS2独占游戏《黄昏血族》宣布，将于2027年3月18日发售。血族作为有着远超人类能力的族群，其动作性比FromSoftware此前的作品更加超人类和大胆，使用的武器和技能也会更加具有想象力。另外，在此世界中枪支普遍存在，所有角色都有远程攻击手段，这也是区别于此前作品的一大特色。&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;p&gt;&amp;lt;内嵌内容，请前往机核查看&amp;gt;&lt;/p&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/5df5d9942a46da04a91d3302cd3f46b4f305e07349706eeebd06e34580e22ed7.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/101dd531679f932cca7d468e598102e350d19160836489bb9baa5166c3fdf0f6.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/14040da6c3ac1d12d356cf4d45ed8f074b56843689a1da01fdcbf66fb3dd1031.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/b67417547ca4259f75e8cbd8c501e657fbf6ad73f0369a6d711c57ac7999b360.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/6d81decc6e018715d8a8d1e524b9df573d9a06368743a2cf8606e9f84d39f45d.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/a507e188da20643c91b0f4973c691305704ad86c76822b46b30dc944e964330d.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;h1&gt;《原子之心 The Cube》正式公布&lt;/h1&gt;&lt;p&gt;《原子之心 The Cube》正式公布。本作是一款以《原子之心》宇宙为背景的共享世界RPG射击游戏。探索庞大且不断旋转的Cube，每一次转动，都会改变世界的模样，环境条件与潜藏的危险也会随之变化。在赤蔓建立自己的家园，去Cube展开科学探险，迎战超乎常理的强大首领。唯有随机应变、团结协作，才能揭开其中的秘密。&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;p&gt;&amp;lt;内嵌内容，请前往机核查看&amp;gt;&lt;/p&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/459a96f590fb62d1898bfbb6f50c25ecc70c14614cab884df0b2230dc3cb6335.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/9a35f0bfe5b68244df7b107e14121fe59e488823e3e8bd8f7242d85b943c2f04.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/d1571e7507544e5a904b775046498b1ae919e13f0afb7127ee307e6b1cd0d160.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/ed52ccc57dcf3a1e9caf4efcac4d24f94bf3015c0679db52d0de390546fecb8a.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/ffc40a2827ed67ee41f34b17e116b977747cac9d2417f9b303978d02bebc303c.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/2d6381c934a36cd3acd3451627fa58295f7251fe18debe85fecf943d08ad5d47.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;h1&gt;《指环王Legolas》正式公布&lt;/h1&gt;&lt;p&gt;《指环王》系列新作《指环王Legolas》正式公布。本作由Crystal Dynamics打造。&lt;/p&gt;&lt;p&gt;Legolas 是《指环王》系列中的精灵角色，由奥兰多·布鲁姆饰演。他是黑森林王国的精灵王子，父亲是国王瑟兰杜伊，名字在辛达精灵语中意为“绿叶”。&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;p&gt;&amp;lt;内嵌内容，请前往机核查看&amp;gt;&lt;/p&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/9ef19b4b9c24e6f42b2df7d4e0eb4034f8ae65de1a16995d91518598b9bb96ad.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/61c9587a5f5a86a45a39aa2ee884e3d44bc91f481d1c60028cc4098c61ccb68c.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/9dfc459d825c1979683007e4bf817042510b15fa55c589abddd94919a0d1bf16.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/b2a4ad0c0a0bce00f5c5cdb90a203cc9d686082740e964e8e77f8794bf036490.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;h1&gt;《大迁离 EXODUS》推出试玩 Demo&lt;/h1&gt;&lt;p&gt;《大迁离 EXODUS》宣布在各大平台推出试玩 Demo。在遥远未来的全新科幻宇宙中，体验电影级单人动作角色扮演冒险。从拾荒匠成长为巡星使，探索饱受时间摧残的全新世界；踏遍宇宙险域，寻找人类延续的关键。&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;p&gt;&amp;lt;内嵌内容，请前往机核查看&amp;gt;&lt;/p&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/cb1a952e44bce5f624213954e06e67820a340f6c47325f5f953852e1e0eacea2.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/ea59db4bd2e2aae9925fac776e635946af429add589d1836e7402b8312c1dccb.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/2dad65cd83f286c43c113479dfe82629e37c14aac52702b5114fcf4b4b0041e9.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/c65342645215cd4c50dfe3c431901a845cef12a32447ca0e6a0a27502f16c106.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/a9f72e5b5a35e6bbb878b879a37e6dbcf0b4dc7a2bff04a2474dcb3e2b2490d3.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/f21e83bb377885942f6351c4027e31df7b3b0839bf13e885e7c24159f8bcbe56.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;h1&gt;《CLUTCH 离合：红线》将于2027年3月8日发售&lt;/h1&gt;&lt;p&gt;《CLUTCH 离合：红线》宣布将于2027年3月8日发售。本作是一款电影级开放世界动作飙车游戏，在这里，职业赛场的荣耀与地下街头的狂野，将在法国蔚蓝海岸彻底碰撞。&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;p&gt;&amp;lt;内嵌内容，请前往机核查看&amp;gt;&lt;/p&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/2d1b3bbc98654c5b90c98dec5832e7a7b7957abf52cd219c9deae20860616986.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/7c833bf12393f01cd8482816bcefc079e93f473c996bc4c4b7186f2143f74ac8.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/fcde00935247fd049920dd2971f749fdca46eb4205323d2c3d40971bdc0e340d.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/7eed722a1200c7b7515c5e8589b7bbbf1c5e40cc4941d1dfb1668aef9ff809dc.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/01a89550e4740bee730fa75a12e6949e02e380e8f4f9210ef76025510c5f8092.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/a97414cacf99c182cfd7901accb200ca791f09f280515718c1ed1abf984d4b57.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;h1&gt;《Vindictus：Defying Fate》公布最新画面&lt;/h1&gt;&lt;p&gt;《Vindictus：Defying Fate》公布最新画面。本作是一款基于凯尔特神话的黑暗奇幻动作RPG，与2010年网游《洛奇英雄传》共享世界观。&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;p&gt;&amp;lt;内嵌内容，请前往机核查看&amp;gt;&lt;/p&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/9482a1bebccd1e458e1e617ee7accdbf65381a69924b1b818ff6a01498a3dd68.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/c49c08576206ff38861b3058597b2bf48d40d3f41ae49b07f44e47a1cac1a69b.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/4073f5a138f375f6c1dc1f33957c4fd75751179bb4fef8fe555df4a6cc040001.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/9edc3282aef9fbd4f91a768ec849fb7d19680331fab2b519755f3759c90aa080.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/2f822a8c58c4c07dbfc605cef8b33307f4a6200bd8b675b8906c200ee4caf6d7.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/dd8c594b8f37f86c1e78348e5024ff12e5f4b8f29bac82ca7312fa4d97aeb7e2.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;h1&gt;《无畏契约》公布动画短片先导预告，完整版1月22日放出&lt;/h1&gt;&lt;p&gt;《无畏契约》公布动画短片的先导预告，完整版将于1月22日放出。&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/4b88ff55892a269c51e04dad99c27a86fcceaf56029b6a71298ff8e6705bada2.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/9c05955081e638b461e64d20b6903624faae5b121d396f1e883063494ba46bce.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/5718367343e4f042aa41088105ec58a54936bab4d9a6b10c2a8693ef2ec61552.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/7ac6d64f64c29a49ad5ad904f2bfa506fd21c9f6deba2d004bf6411d96dabb12.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;h1&gt;《战神：劳菲》公布最新画面&lt;/h1&gt;&lt;p&gt;《战神：劳菲》公布最新画面。为了拯救挚爱，菲必须在众神的死后世界“万时界”中杀出一条血路。在这片充斥着危险魔法的土地上，来自各大神话的无情神祇正在争夺权力。运用菲的速度、自制力和不屈不挠的精神，发挥利落致命的精准度，压制最凶猛的敌人。&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;p&gt;&amp;lt;内嵌内容，请前往机核查看&amp;gt;&lt;/p&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/8dfa8afc5b8d173b2d64aa2ec01cad0390b41bdf65ed0277558ae4cf84754a8c.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/a372b4abc80a5f51775b05ca950934a2b5f967ca2e60fe25d085f6c944da0469.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/c2caf344e298f325561d24c3b9c3e64125e58fd182dacf136cc14199a3248d7c.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/55bddfe7eb60435ef9ac69695aeccfb964cd8e9a064de33aa14a621a461d651f.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/dee5555a10cea2c9d7e85a4601145914b94401cb488a2df4e9a82eca15ca0dfd.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/5165532ba237aba8c685f7fe95bbfe6e199d493dc20dbb62747ad67596b42da6.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/c1235db294867f66260f5852bfed3b2e9e97604ca7b4dbe55e066b39beda85ef.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/5952fb8b57b82c3ebd34aa570bd493f8ef71d3edeca95c955645547a919092f1.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;h1&gt;《杀手》难以捉摸的目标由吉安卡洛·埃斯波西托扮演，2月实装&lt;/h1&gt;&lt;p&gt;《杀手》难以捉摸的目标确认将由吉安卡洛·埃斯波西托扮演，将于2月实装。&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;p&gt;&amp;lt;内嵌内容，请前往机核查看&amp;gt;&lt;/p&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/a201995272d25146353868cf2e6e714bcb48390ebf53a5d579c2bccf2d64f00f.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/aac5cace56dc34d7b22015529b6904f420b5954ee6071cf71acc2c3adb1b66ca.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/72082dbca9d1fe8454b84b98897a3666aade4dee7fb8b33817041e491e02ae6b.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/978f9e9adcb728d5acaadc789a61c0c1387686da946d8245fadf8702dba1c436.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;h1&gt;《生化危机：安魂曲》Echoes of Spencer DLC将于3月19日发售&lt;/h1&gt;&lt;p&gt;《生化危机：安魂曲》Echoes of Spencer DLC正式公布，将于3月19日发售。&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;p&gt;&amp;lt;内嵌内容，请前往机核查看&amp;gt;&lt;/p&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/1e59b2f98a75a10de86d891cb1e999c4b58685f1b5e938bbce7f2d34be314dfe.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/49f8498ab53c27f328b6d8583528465db27a2f7c1ced99a2f71b693f07bdceba.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/706529a7639f10e0110f686885b78d1c3dd85cd391a61db553ba3c5dd52e7e91.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/5d8db93d47a0ebb3c3264e33c2c0f5dafc9c8d04d8be9ee93ddf98dc5fb8ab78.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/e0b55217925e5660a5fc38bc7591d363393b6c647dba134846935994dedf50cc.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/7615cd660d75a383076ad458c8a1a08f059c0a90e53c195583289820b5fe2143.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;h1&gt;《生化危机：fragments》将于2027年播出&lt;/h1&gt;&lt;p&gt;《生化危机》系列动画短片《生化危机：fragments》正式公布，将于2027年播出。&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;p&gt;&amp;lt;内嵌内容，请前往机核查看&amp;gt;&lt;/p&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/b4dceb5264b186de0a07e53a5f01da45d266b8ed3dc2cab37307df1057d8de2e.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/30c420423e8e85483507ec7715c2c0fed34144ecb1ecef40ef3aa549624f8ac3.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/8cb70efb86d27dcd7efa3c95ba104a2ff3c9a0619e3177cb221132a8bb99ac14.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/2f863adc9fcb99d4b263a7dc27450b48a0cbae33e4e1f7faa95754ae26699a99.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/302e5254dde60f447b92117f0704e866e5d93201041b4dc3a12cac0fe92c35fc.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/439f824402456cf4b7d6797f0946e61b346218685013a7321d918cf9751a472e.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/6ed94394bb090e15cf94ee3a753457defa7a38ad6392d44014f2a21d8040462b.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;h1&gt;《辛普森一家：横冲直撞》重制版将于2027年夏季发售&lt;/h1&gt;&lt;p&gt;《辛普森一家：横冲直撞》重制版正式公布，将于2027年夏季发售。在美国，有这么一群家喻户晓的卡通人物，他们是疯狂搞笑的一家子，他们用自己独特的颠覆传统的行为方式敲打着无数观众的笑神经，一幕幕无厘头式的闹剧虽然乖张怪异，但却辛辣地影射和讽刺着现实社会的种种实际问题。&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;p&gt;&amp;lt;内嵌内容，请前往机核查看&amp;gt;&lt;/p&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/9529fb2384c55fc74b5c21ef43d26c92351dc57b208bd4fcab7d4a4b7d81f7ae.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/35bb005f7dcf9b916161485a2342b9639fd52db5af1e83ddc55abbce11244c2b.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/75ad7614f4d81014eec23112652dc9a9d7497121981cbbc233e1e6c3ea463a42.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/2152f036b4d9988233432ddca9b52b81565b9d65fb4c48c040d774c88251ddb7.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/7141137ebdd310e7b7bbfc556b30604c9c29f750938b44ab01536cd757e1206a.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;h1&gt;《双人成行2》正式官宣&lt;/h1&gt;&lt;p&gt;《双人成行2》正式官宣。冒险在《双人成行2》中再启新篇！这回，科迪将与女儿罗斯踏上一段暖心之旅，穿越家门外惊险刺激的世界，迎接无处不在的意外挑战。&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;p&gt;&amp;lt;内嵌内容，请前往机核查看&amp;gt;&lt;/p&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/2d444466868e50e7e0e88bf962793ea28cdeaa3cc16f8234ad1a5abdbbc7dc6b.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/1d60030b1f10a02813e24f7e7add5e26111c6d22d479597261a8f531b97a8d63.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/09fb90addd510b9d513a0e1559541214df11f36aac374ab85256157d4f8e33b9.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/ba308c077d80ac8b2105938cd5c6035f27a52708424895bbf674dc2396e0d8d4.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/c1da0a941695e357a0d4e49fabfbe0a83239485428c7634a08de52cfbb92b2a7.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;h1&gt;Cygames《Lost Order》将于2027年发售&lt;/h1&gt;&lt;p&gt;来自Cygames的《Lost Order》公布最新画面，将于2027年发售。本作集恢弘的世界观、厚重的剧情与精美的画面于一身，是堪称“电影式RPG”的巅峰之作。经典的回合制指令战斗和阵容搭配将带来丰富深奥的策略乐趣。&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/59bc78b5c778adfcb892b26c054a9ca11f39e8c8e4d4c64a56ead3cf4656c21c.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/e7fbffaed467212b3d2cdd15df2692b703babd4429bf314a1173f79c3dd3366d.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/5331bf45ba7d37505f085e27ff5018a02bf40498ce01437d8b0a2aff239e9084.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/de88a39f8171dafb9c19db6d57acd4d7f43dcc0390763712d100905d9eec22d0.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/f730b4a3652b1edf697bcc26350f498f5ea4284502579213e1f3ab51f32d17a3.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;h1&gt;《喋血复仇2》正式公布&lt;/h1&gt;&lt;p&gt;《喋血复仇2》正式公布。本作同样由备受好评的《求生之路》系列创作者打造，是一款惊险刺激的合作第一人称射击游戏。&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;p&gt;&amp;lt;内嵌内容，请前往机核查看&amp;gt;&lt;/p&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/96b20a85f8a928677f2d356f9a8ff34ab3e56483e4757207b9e0aab862a624e7.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/df85e79494caeec0d5e797287e1afd17ce148ec2de3b2ac5d2f026c1216e0b0b.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/bf7ca66011a8e373cf008dac200143ef8955e95a92a27dc1d0698f3b0a80b0c2.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/39d2dd32a337813cc2bc6b69e513a20574758b85e279380c400717b3aaf74765.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/9324226894eedec8f7f75845c5eee485adcc6df715ee05a067be3289ee2b248a.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/cc2570007021dfff127bb110bf8de3ebc21dd0563650b76ebbefaa0a0cc74add.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;h1&gt;《Warrants》正式公布&lt;/h1&gt;&lt;p&gt;《Warrants》正式公布。本作是基于《严阵以待》的单人射击游戏。预算削减掏空了洛斯苏埃诺斯警方，逮捕搜查令却不断下发。总得有人上门执行任务。警员单独行动，没有搭档，不着制服，毫无支援。每扇门后都是他人崩塌的世界；一旦出事，孤立无援。&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;p&gt;&amp;lt;内嵌内容，请前往机核查看&amp;gt;&lt;/p&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/c843827d1097b983f22d3a84dac5356ec7e11fbb4fac2e300b6058b1205abe58.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/30d694103aea76be1271ff102e1475f918ada3b9a6ace22b4adee144536f35de.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/a21f77478f70b53d0553dd412ee4cc91e821c7155c67fd4926a0da85cb7ca6e6.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/843bd4b451a40325cafe119eab1aea9b68267996cea5cf53cec92264c1ffe1e2.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;h1&gt;《小龙斯派罗：天外国度》将于2027年4月2日发售&lt;/h1&gt;&lt;p&gt;《小龙斯派罗：天外国度》公布最新画面，将于2027年4月2日发售。当小龙斯派罗意外被困异界，踏上寻找归途的旅程时，一群被称为Scavs的凶残入侵者突然出现，打断了他的计划。&lt;/p&gt;&lt;p&gt;在这个世界被彻底改变之前，小龙斯派罗必须结交新的盟友，挺身而出保护这片土地。感受自由飞行的畅快，在绚丽多彩的景观上空翱翔，于树梢之间穿行，从宏伟地标一跃俯冲，以振翼之姿探索这片全新领域，体验小龙斯派罗™迄今最大胆的一次进化。&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/00e8189c231edb3f5a62404df0f3405a628ef1d11416d2356ab406e0ea9221e2.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/afba16b4c9900459b9f120a89de7ce992538f275b2838a4e9f70ba5d7fbbc1db.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/31a8bcbfdfa42d52630d7d6c480e0249404416c4c95289181c81f92af10ab811.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/643d890a7553c2ac584cad1398a2d7753ffbb48d110527315edfb46fbece1629.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/4254d4d82fe8e13faec56afbb57b92a44d411c0a94256a248a273d6905560996.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/822a341f44392d6375f6e51d19d013ec6d3fb31e315a55b3e29a574e8478b14a.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/a89329d7c9ec2fdee7b3b60e72d2aae6270e5f7e8320c11ac4478cc2277faf6b.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;h1&gt;Gylee Games与Post Malone联手打造的《SUNDOWN》正式公布&lt;/h1&gt;&lt;p&gt;由 Gylee Games 和 Post Malone 联手打造的《SUNDOWN》正式公布。本作是一款科幻西部卡牌决斗游戏。玩家需要构筑自己的牌组，在战术网格上移动。&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/8d0e91078aca88a8e2e4dde668b5c2b816c00a71318e2f4caccaa9fcda8c21ca.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/3aa50d7aff324d3423321e735caef8d23641dc71a558de437ec972e5d903c0d1.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/e1cbb71fd4d09b3d88ae788d9e7b49191f484af84a60de835e511a3cfefb5b46.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/c6f68f61386fa205ce36356d39fdb8d442a38ef7e38d82872acfbcdee7518f5f.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;h1&gt;《直到黎明2》公布最新画面&lt;/h1&gt;&lt;p&gt;《直到黎明2》公布最新画面。游戏采用独立的全新故事，舞台转移至热带地区，主角是一支名为“Dead True”的虚构灵异频道团队。游戏延续系列“电影式互动恐怖”玩法，包含大量剧情分支与道德抉择，并保留了“所有人都可能活下来，也可能全部死亡”的核心设计以及“蝴蝶效应”系统。神秘角色心理医生Dr. Hill也将在本作中回归。&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;p&gt;&amp;lt;内嵌内容，请前往机核查看&amp;gt;&lt;/p&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/9e349396c7b3a9bcb4c407b6dfa42c5116d9b45d4e959a6ab99140c3d6dda18e.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/b4b59364931238eefa41e1180e46a48766ef82131543a590f685d64d9c31180c.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/dc1c2b0c0f02a6d21942564bf13c3d000165eb0708b9574f0fc3dcf82f8a0512.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/c9a5ed1a3559c7110366d90de3741861ef03a23e423c39b49544c83063de32b4.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/35662d62907d1fb60aa0c761a16d4265af668ca2d5e18ca49fc03bb2dc8e186e.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/7d6591170287524fbab273038359db365ce2824408006559aa983da690495bba.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;h1&gt;《漫威争锋》“毁灭博士”将于1月8日实装&lt;/h1&gt;&lt;p&gt;《漫威争锋》“毁灭博士”将于1月8日实装。&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/1f6b555b394c5c6293eb90c5a98994ee7460f54f2f5dc2b2469edd135fac2f81.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/c6902d6d3192223c2f0178f4df1e7389a1f10550f626c881193b9670e52921c1.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/e2c34bb9a44db0c3814e672b6993b5fd94c5e0dee3b35d139c594390cc23ab61.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/99d43ff5f18e54852a244b3e8e3543275acff8393662cf8eca4a3bb6a664efd4.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/2ba9b75683ef3e801eb8182abf5d8960e86f6dab80c38752f6bcd5cab1b2e107.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/e1b989e402132cd24aa1e858d98f06adb33338b649e390350e0ae14f39133b58.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;h1&gt;《纳克园：最后的乐园》正式公布&lt;/h1&gt;&lt;p&gt;《纳克园：最后的乐园》正式公布。本作是一款以韩国都市为背景的多人丧尸生存游戏。白天要管理住所，晚上则需探索危险城市，寻找资源。在感染者与其他幸存者混杂的城市中，利用专属于自己的策略搜集资源。生存没有标准答案。为了生存，不择手段。记住，不要轻易相信任何人。&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/adc05bc76766d7f4dde073a4da70b91591d2d85173eaf450b65f5c55dee561ce.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/7cfe8297284340d24de2e89249c810b6653bb8995cc0eb8d498e3d4e982947d0.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/f44ac394387c02260b463f8bc5d9c1e9ca42df749e061030a49756165bb63a13.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/ed1017452bd8538731562674f623c9b011b778bf016c2ce9a936e254d78a07c3.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/d80994343e69ada27a1c34f92e9384e9a5b0d0b48837bc8d1be51c9438ff72fd.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/a10514a8c30449e6a3df208dde45efeedb323e0b5403e51d181d31c0c0078a4d.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;h1&gt;《For The Stars》正式公布&lt;/h1&gt;&lt;p&gt;《For The Stars》正式公布，邀请玩家一起来探索广袤的宇宙，踏上形形色色的星球并于之上定居的奇妙之旅。每个星球都有独特的奇观和神秘等着玩家去揭开。在恶劣的外星生物中克服重重挑战，结成盟友，打造横跨银河系的辉煌传奇。&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/a06039a4897c57c56335f82a7613b3d84a0c524dcac71cddf83356e91b03a12d.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/e6d1424ea44e47f166dee54c13ca81a15abb8c5273a36f31ee47cb2e887d5a6b.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/833a85de7a786ce6c032ed415117d375b3b9b360ee9a4bc775f44a487262a487.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/4daf87bbbfa8e54f4d7355b47a36fcfe7ee49b86fe8da49ffea3df6ce81cb245.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/6e971f22260e05edc7782623ee969d86f69430a2e7c882d9c68a958cbb3a01f2.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;h1&gt;《赛博朋克》衍生动画《夜之城物语》将于2027年播出&lt;/h1&gt;&lt;p&gt;CDPR宣布，《赛博朋克》系列衍生动画《夜之城物语》将于2027年播出。&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;p&gt;&amp;lt;内嵌内容，请前往机核查看&amp;gt;&lt;/p&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/9c7f4aeb9db9662b5f6ee4dc80de1402f42099faac3ab75f2226a3f50ba2fa95.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/452a2e8174cfc6c54969b6ebf4e807eb58bb89d3349a43ffe598476864b09901.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/d135bff250a5dc62b6ac3e6a32efe61572948112d2f2f4fa76406f9802ae92d0.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/ed76605723dfa171f5817b16e18e47133c3d2a7b7513dd0e922a9b318bb12107.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/8643761a827918fa1120832e25a53def105575eed41c11378990f262d055f9da.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/facc36ad5cd3c373aa8446c2dd8a5a153148aa3065f7ca2447358b21c1a7ff6e.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;h1&gt;《装甲核心 Prisoner's Vigil》将于2027年发售&lt;/h1&gt;&lt;p&gt;《装甲核心》系列新作《装甲核心 Prisoner's Vigil》正式公布。本作确认支持跨平台多人游戏和合作模式，将于2027年发售。&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;p&gt;&amp;lt;内嵌内容，请前往机核查看&amp;gt;&lt;/p&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/fd05bbe5fdfe0f55c199f7bc1d675786fe2c1b8a6f0e8500e2a63801dc62cbba.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/fd57e717065a805c2de5c7c483c32e5bdcfcaa04f6c681944bddef6a47db86d6.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/7e6df4b5d5ecda2b9a296519b97413388ecb96afd1994ca693827531ff84416c.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/ef9d9fcb840c96197db2715f44d6906b84a3330ac605d8e793f375ac0786a427.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/aa48c5c21632a70560355c7fb56afe52cd718e33b31bf4c1d095bb879715fb9e.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/f4764985ab2a1c4ed44fba50c604ad9d428ad5cb8d0e34c0bc3405b8d4ed8864.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;h1&gt;《Judas》正式公布&lt;/h1&gt;&lt;p&gt;《Judas》正式公布。一艘正在瓦解的星际飞船，一场孤注一掷的逃亡计划。玩家将扮演才智过人却麻烦缠身的犹大，想要活下去，只能在昔日的敌人之间周旋，结盟或决裂。是与他们联手收拾自己留下的烂摊子，还是任由一切化为焦土？&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;p&gt;&amp;lt;内嵌内容，请前往机核查看&amp;gt;&lt;/p&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/96473dc6921afeaa3f1b97a669b2ca030212db93b5f16fb286a3408545a1a8a0.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/40b2bfc43880b8dc67679daee0fc57a11ca9eeb11b4bece15e73381397b80b6a.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/9a1656536d296fb91d7fc9ff5f19a1328fbe5573428fd139d404dbaff14a3cfa.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/4a5d6a27a5c25364f39e325c0181fa3d4fc30c5e80e738b70b6e38480d6d80a3.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/0f1677fe16e6eb2d04e270fa43e2c4a870e2adfba72f1de16c8f0eb9fc829f50.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/a4ef3f8368568b448ecb1f580e4b7a09a2bfe3613f1656770b7b98969e50684f.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;h1&gt;《崩坏：星穹铁道》将与《最终幻想7》联动&lt;/h1&gt;&lt;p&gt;《崩坏：星穹铁道》宣布将与《最终幻想7》联动，蒂法也将登场。&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;p&gt;&amp;lt;内嵌内容，请前往机核查看&amp;gt;&lt;/p&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/5bd2bbb909c43a5120ea61dc026394d1e92867855df032649dd14a820943ad18.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/4a090905d027a52437d4f6689371691103ac35840c0ed9fd4d6d78879e100f43.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/79feb5828b5aef673e8a5eb71f467c16330db66cea1ec8fd9b487b2f350821ae.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/69184eecfa8e78a460051d69da6187ca522f820e04e5da2c10871f3d23903b12.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;h1&gt;《Nekome: Nazi Hunter》公布最新画面&lt;/h1&gt;&lt;p&gt;《Nekome: Nazi Hunter》公布最新画面。这是一款单人第三人称格斗游戏。在这款游戏中，玩家将扮演 Vano Nastasu，一位年轻的罗姆人，因家人惨遭纳粹士兵残忍杀害而深陷悲痛之中。&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/2760583994a8e20b827b2f14d92376ff5f47fde9fd6eb46e907231802ab745ad.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/9b4bef76ed3d62640e8b505139c720264c4682f23bdf6a1518b1180245303db6.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/5882f0a0b8e881965ac31bfc277ed5f49ea94889a357bca71451a5ee9e79d6f2.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/3d3926788c31138bdcf7634d2fb80dd5a84a25f4168855a27e44e2d666893e7c.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;h1&gt;《白银之城》全球公测将于12月14日开启，预约人数突破3500万&lt;/h1&gt;&lt;p&gt;乐元素旗下虚幻引擎5大世界侦探ARPG《白银之城》发布全新预告片，向全球玩家展示了更多剧情谜团、角色战斗等精彩内容。目前，游戏全球预约人数已突破3500万，全球公测将于12月14日正式开启，游戏PC、iOS、安卓预下载现已开放。&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/fe1ec5d2b337eea7d731a3e9c58bc055486c2a54e9cddf17afbf912693253481.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/faeb30533b93495dc1231d00204c66bd1690958304ca36949196d46c5031f21d.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/fa811a8fcfd67cdcebdd7ff569caa4ed6c9f68fce324e894fbbc76ff00c5a62a.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/ac1881c5e7f9c34035ceff48718035a7cdd7e012a94ae305a5f9bb07dab0cfdd.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;h1&gt;《女神异闻录6》登场，再度放出Logo&lt;/h1&gt;&lt;p&gt;《女神异闻录6》登场，并再度放出了Logo。本作在继承长年备受玩家喜爱的系列独特世界观与创新游玩体验的同时，将在全新的舞台中为玩家们带来全新的故事。&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/a55895bb3915a8ce731f902f6d8b3be3ad0da0980fe79e71c8374d2ce6f413db.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/3879f44134d9977957644fdc413787cc5d505bbde3fb2f7eef2591f1da16b82f.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/020db499eb76bd1afaca3f7116c5e30570933293f7651470aee5c7fb3b943f39.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/14e68fac4d70106746da17a4e60a9a337060dd81ae345c64b4d71f457a067af4.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;h1&gt;《生化危机：维罗妮卡》重制版公布最新画面&lt;/h1&gt;&lt;p&gt;《生化危机：维罗妮卡》重制版公布最新画面。本作为首个生化危机外传游戏的重制作品。1998年12月，为了寻找哥哥克里斯·雷德菲尔德而潜入保护伞公司巴黎研究所的克莱尔·雷德菲尔德，因行踪暴露而遭到逮捕，并被押送到洛克福特岛的收容所。&lt;/p&gt;&lt;p&gt;这个刑务所是由保护伞公司创始家族之一阿什福德家族所有，是个与外界隔绝的地方。在此时，岛上监狱发生T病毒外泄事件，克莱尔遇见了史蒂夫·伯恩赛德，两人的亡命之旅就此展开。&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;p&gt;&amp;lt;内嵌内容，请前往机核查看&amp;gt;&lt;/p&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/1ffeac4b295e8e816cc32252a03723e3c4fd00f3fab58e1f5dde0ac0ecfd9172.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/3e4c9a21787c5940076ce644e011bb226ea1dcb8a573956a47478416be3e8c50.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/b5cc0e0af25c71331648a8f880aeca323a4a56649f8b1b62727d21848e54be26.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/dec9578526a53332477842dffcd777173a805939453c1235dace3cc2385602ee.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/548828a79a774997b8b9ea214d0113bff5817f6f5d015759dd788c34d97a2e7f.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/6b2f2453a3ef0ea0469b3e8474129b3538136f4a45c62d2f95d495c4ac98380e.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;h1&gt;主打史诗单人剧情的《穿越火线》新作公布最新画面&lt;/h1&gt;&lt;p&gt;主打史诗单人剧情的《穿越火线》新作公布最新画面。&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;p&gt;&amp;lt;内嵌内容，请前往机核查看&amp;gt;&lt;/p&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/6c16c19ad21782c63e6d9d58b5a278d2e236d738e1b3e39c7780fade3ddd31c8.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/0d5d8a01ab01699b98062155bb3f956f94c543f8d183092ab3f46f2f8780cc04.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/fa732913b7d8fa78c481110dbc818c8c4bfd35937b240baeb55eeda67605d4bc.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/e8ca069b85cceedc951dc8855283309a1f4d5e25029be47f86074f91da20f7e2.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/fec4608858977f5b58a9616098dd464ae7f7950e2165ca33a7238fb39ca41bde.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/9d692f2476bcef8e344906a34a783efdf266595c16d313c176140bffa880f4e0.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;h1&gt;《破晓之焰》正式公布&lt;/h1&gt;&lt;p&gt;《破晓之焰》正式公布。本作是一款支持单人或合作游玩的奇幻角色扮演游戏。玩家将化身最后一名苏醒的符文守卫，击败可怕的暗厄，拯救充满魔法的卡隆世界。掌握符文战斗技巧，磨砺手中利剑，在黑暗吞噬又一个世界之前将其击退。&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/f1d1d794ac721d0960045ec244ac9e7bd1ef2b4b5489233947a1ea9fabba8676.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/07ff9fa5b2fa165a06352ef54626c7a0506641d8ce7203aec3dd355f4268c533.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/4bb5ab474a79574162485410817ac1402ead6d5ce024521d0ceeb3dc8a902d07.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/e8c89930ae92fe5ac3265d9dad92217357c8d4944918153b278e3611ded82198.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/3e0ceca7a631ebf08563243b853f49cc5886a6eb30ef52d05f645f1b6d57db1a.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/fb830710387f6083fff124cff7ba29d9a0755f2465838ff765ca817aeb0c68a1.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;h1&gt;《不义联盟3》将于2027年4月27日发售&lt;/h1&gt;&lt;p&gt;《不义联盟3》正式公布，将于2027年4月27日发售。&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;p&gt;&amp;lt;内嵌内容，请前往机核查看&amp;gt;&lt;/p&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/697e26b77f712b28c6941393c6b3593e3a86761dc4421a0a90a57a5e39a7cbb8.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/ef1bb6954954f827fb756e840ec7cc5cd5aaed6ee8211ead03bb3f802b4a1248.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/013efc974aabdfba42dec02f15cb4c0abf55c78c51820dc7b74caa2c5e294c3f.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/9049a0fa5000bac99ba20da908af8d855df72a445d3328ccff1b30d9d2b39e62.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/e2a441f70e0c32dd4473485cb722fb95953eb5b142d54d5caca399497058c1da.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/e661ea733f0efcff8919374877550bc1939523938f978db41e966b1be375b04a.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/3f07e6df3994bf5c802bad79821f0aa4a03d67b413325eb0fe6b96d0faf1238f.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;h1&gt;《星球大战：旧共和国武士》重制版正式公布&lt;/h1&gt;&lt;p&gt;《星球大战：旧共和国武士》重制版正式公布，确认带来主角完整配音。&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;p&gt;&amp;lt;内嵌内容，请前往机核查看&amp;gt;&lt;/p&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/43426026d266869f8c18a003423de8181d45a0ac78504c80b156704b7d31229e.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/1078a8c53fc1f9ad24f19f0c517343a050f7ad510c4826d0c42d49a6b71ba079.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/42e8e587cd863296e9179ad8737d973ab7389e63bf3473019dd6e4c363caea5c.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/398eced67d8dc01014883e5c453b562d3ecaa3a84c2947b5d51553388b0be63b.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/40075177f04f907e9dd387f6692febf11bb8f8548d195062f27d0c27bf397765.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/529c8a44c9b9eea7f682e97c12458fbcd11bc38e297de0e6776a2fd1fe1b6b1b.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;h1&gt;《极限竞速：地平线6》首个扩展包正式公布&lt;/h1&gt;&lt;p&gt;《极限竞速：地平线6》首个扩展包正式公布，名为赛车天堂。&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;p&gt;&amp;lt;内嵌内容，请前往机核查看&amp;gt;&lt;/p&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/987382a7dca6369100c5b689b0ae85027503a1e67eb69256339b22b28d2a8e69.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/4ce4ef5570a6f9722fd8deda3a522d0f92fb8bb7183943545a7c3839d71a2fdb.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/cc4b46a7e0bd268613eda8a8edfce6783389198b5511b069bacfe305a689af8f.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/0cf898fd9e2e94b26be7776313e2c903f1c058f81f12f13d3a40bef5239aa999.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/8eb6390ac7af7023358f49a5e920e98514b3e4b0b84e3adb0e3887a35f6bf88f.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;h1&gt;《逆转裁判》新作正式公布&lt;/h1&gt;&lt;p&gt;《逆转裁判》新作正式公布！&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;p&gt;&amp;lt;内嵌内容，请前往机核查看&amp;gt;&lt;/p&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/24f1e9721d9325d246d318b728a401bbe3d40ba7c016b7c01bcc9bfb2ab6dc15.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/ea84d1174ad2b5daf05b8e41824b245fe06bb5e79a1035a7ed37a117d0e89a47.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/4369aa71ad1088904f2daa99bd93c21e80152135fe9652d051601dfbdd705766.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/ce04c66782685f6545479ab8ac01ae55512ec48f1217c1f12f3eb9acddd430e4.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/d7795e301649b4830178c777af584bce6d43c8aeb54813295036be53f3b3a25c.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/58b0ee55675db1cec757c43b533af1e4cd127b016b35f751c66f5f2c7e36d579.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;&lt;/p&gt;</content>
-    <source>
-      <title>机核 GCORES</title>
-      <link rel="self" href="https://www.gcores.com/rss"/>
-      <link rel="alternate" href="https://www.gcores.com"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:29575550-611f-51d3-a026-fe4920a7c9ef</id>
-    <title>《侠盗猎车手6》大获全胜：TGA 2026获奖名单汇总</title>
-    <updated>2026-12-11T04:16:21.000Z</updated>
-    <author>
-      <name>机核 GCORES</name>
-    </author>
-    <published>2026-12-11T04:16:21.000Z</published>
-    <link rel="alternate" href="https://www.gcores.com/articles/223375"/>
-    <category term="每日速览"/>
-    <content type="html">&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/bea636eee38039736e24bb55c39e44f0c7c37aaadea5adf5ba256b8fb3e420e2.jpg" /&gt;&lt;p&gt;由知名加拿大籍游戏主持人 Geoff Keighley 主持的游戏大奖(The Game Awards) 于北京时间12月11日早8时30分准时开幕。 历经激烈的角逐和评选，《侠盗猎车手6》荣获年度最佳大奖在内的多项大奖。&lt;/p&gt;&lt;p&gt;以下是TGA 2026完整的奖项名单：&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;p&gt;&amp;lt;内嵌内容，请前往机核查看&amp;gt;&lt;/p&gt;&lt;/figure&gt;&lt;/div&gt;&lt;h1&gt;
-&lt;span&gt;年度最佳游戏&lt;/span&gt;&lt;/h1&gt;&lt;p&gt;《侠盗猎车手6》&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/3ee21e8433a0de1e590867ce5e8e691e8dc4e1f637595e2b8a51b32e1e3ae771.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/b6ba16e018d65cd7a7ea881864840bbb7c1b637e01dfcb311058ccb62e21a9a5.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;h1&gt;
-&lt;span&gt;最佳游戏指导&lt;/span&gt;&lt;/h1&gt;&lt;p&gt;《侠盗猎车手6》&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/d49dfc2f265669eac995f9fc3a279737f6e8f9d70a53dbb7c50913499618948e.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/6a1da0f4d6a0e46ddca185b32ed75eb365749aa7fe2baecceca43eaee58d9540.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/0b31362cc978509af5d27d686529f412cb4882a5978ad6d23b01e720da6aeee6.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;h1&gt;
-&lt;span&gt;最佳艺术指导&lt;/span&gt;&lt;/h1&gt;&lt;p&gt;《塞尔达传说 时之笛》&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/6c22d64a56da7876f4d0e94d66d30b0b7ace1c7afae85c7b0fa06ea085ced856.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/02d713614638de5ecc9e1b5df52f879606d30c5f8d093f5ddb8fc23f55a2052d.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;h1&gt;
-&lt;span&gt;最佳音效设计&lt;/span&gt;&lt;/h1&gt;&lt;p&gt;《侠盗猎车手6》&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/1328f91c11d323bfb05ea9431427ebefd43974716e01fbb9b8a1d1899c358ecf.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/99b88ffa271ad8ed6192aced8724db17b4f99100a499da50cb472b87f0c8823c.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;h1&gt;
-&lt;span&gt;最佳叙事&lt;/span&gt;&lt;/h1&gt;&lt;p&gt;《侠盗猎车手6》&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/adc5a72d104a066667edc33c111f04108bfbbd07ab273835d56f927434be72b0.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;h1&gt;
-&lt;span&gt;最佳配乐/音乐&lt;/span&gt;&lt;/h1&gt;&lt;p&gt;《侠盗猎车手6》&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/c88a787a74aeab179fe685feaae5f2114bf61918dc3401f98b04f46211299667.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;h1&gt;
-&lt;span&gt;最佳表演&lt;/span&gt;&lt;/h1&gt;&lt;p&gt;Manni L. Perez（《侠盗猎车手6》）&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;p&gt;&amp;lt;内嵌内容，请前往机核查看&amp;gt;&lt;/p&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/b9d5c88b5d9a82901c8311a8de68ded17ca3549108dbedf235c0e5aa4f74b786.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/e98f8ab2cbc1fcdfc535701888a44af2d82aafd527f2b0e09fb6e9edc327f398.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;h1&gt;
-&lt;span&gt;最具影响力游戏&lt;/span&gt;&lt;/h1&gt;&lt;p&gt;《大步走 Big Walk》&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/31b8a6170d33cf0f150c64be52c6ad5d6926195db18bdf6f282e24bf9b9adc5f.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/62ce4f1689993dfffc5f5a67c92deb1013c286ae0a05d060d013020c421d23fe.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;h1&gt;
-&lt;span&gt;最佳持续运营游戏&lt;/span&gt;&lt;/h1&gt;&lt;p&gt;《巫师3：狂猎》&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/57045b0950e0773f1276cb1a38d6cf4cd4cb8954513b22d7d45a0a847f66c1f6.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/4aa0e2a1c3c2b526110cdd00a1664c9fe5f2197ceae1bf9ab9946218ee0939eb.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;h1&gt;
-&lt;span&gt;最佳社区支持&lt;/span&gt;&lt;/h1&gt;&lt;p&gt;《红色沙漠》&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/9993c5b8bd8c93e7dd7d7e7e876d8fb9eb7aec1ede3eaac371b833ddfa5924f7.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;h1&gt;
-&lt;span&gt;最佳独立游戏&lt;/span&gt;&lt;/h1&gt;&lt;p&gt;《探地者米娜》&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/ed1af1ec004b2bdb71f6621b0049379856e50f98253a456180a25f7c7340e3c1.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/f99350a09319723892ee99c4935c9dc442204ac5890e1bff3436d272fe6f8898.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/dc9a0d1c9520d86fab19fbc893a251081a02b9de0a984ff138eeb101bd151da6.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;h1&gt;
-&lt;span&gt;最佳首发独立游戏&lt;/span&gt;&lt;/h1&gt;&lt;p&gt;《轨道双子星Orbitals》&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/e025d58e9f00f71f2e3619f90fc48e5c6cd3813a50ee1f07d5b21cb394bb573d.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/e12f70ef6f5cdf093930eb1614e370f6b49369a2d9240bc394db6fada52973a7.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;h1&gt;
-&lt;span&gt;最佳AR/VR游戏&lt;/span&gt;&lt;/h1&gt;&lt;p&gt;《小小梦魇VR：异境回响》&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/42147eed7069487dbf29e6e77c58568699891f02c0371c37b16a3b7bd63f3d1f.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;h1&gt;
-&lt;span&gt;最佳动作/冒险游戏&lt;/span&gt;&lt;/h1&gt;&lt;p&gt;《侠盗猎车手6》&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/2f834a95d8d2472fdbfbcb69ec38d5d011dd9899d3938a718ef39672d1724d22.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;h1&gt;
-&lt;span&gt;最佳格斗游戏&lt;/span&gt;&lt;/h1&gt;&lt;p&gt;《漫威斗魂》&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/1515cd6e983771c2fa00dc008357fda19f59c858017fbb16e392afe9cb562bd9.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;h1&gt;
-&lt;span&gt;最佳家庭游戏&lt;/span&gt;&lt;/h1&gt;&lt;p&gt;《宝可梦 Pokopia》&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/0039c6bf04efd69ae6bd7405160ad801b30da15e8acfb03c4c2bd3857ac7f47b.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;h1&gt;
-&lt;span&gt;最佳角色扮演游戏&lt;/span&gt;&lt;/h1&gt;&lt;p&gt;《黎明行者之血》&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/c452d4ff6016e5cdf53ace46a4e163abf66c2c8361251017faf2faf7c543b8de.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/7ac59aee12cf2d293372104bea9101500941ae57a1012d96d5db789784dc9f39.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;h1&gt;
-&lt;span&gt;最佳动作游戏&lt;/span&gt;&lt;/h1&gt;&lt;p&gt;《影之刃零》&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;p&gt;&amp;lt;内嵌内容，请前往机核查看&amp;gt;&lt;/p&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/81de1819ae669256faf6cc2e2a45cb234cea4331b5120bc5daa23dd5057f85c5.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/5243ade486098eee4d093e9c5f862f27364b192bef637c5c27fdfc683141a05a.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;h1&gt;
-&lt;span&gt;最佳手机游戏&lt;/span&gt;&lt;/h1&gt;&lt;p&gt;《燕云十六声》&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/2924dc8291842ba92036f80d43c973c3a0fc674e84632e703eb3d4eb9e4ba9a2.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;h1&gt;
-&lt;span&gt;无障碍创新奖&lt;/span&gt;&lt;/h1&gt;&lt;p&gt;&lt;span&gt;《&lt;/span&gt;漫威金刚狼》&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/fa8bb09ff523c2dfea3847d34b4df7b1c305911a0d9c4ac41b4e66f916c39335.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/2ede469f35fb0bdcd6444a0517905ad554574039f17f131efc32509015d9d2c4.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;h1&gt;
-&lt;span&gt;最佳模拟/策略游戏&lt;/span&gt;&lt;/h1&gt;&lt;p&gt;《宝可梦 Pokopia》&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/7c86250ee061c1617fa18f46ddeb19200d9b24c99daeeb969c3cb64c7bae5246.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;h1&gt;
-&lt;span&gt;最佳体育/竞速游戏&lt;/span&gt;&lt;/h1&gt;&lt;p&gt;《星球大战：银河赛车手》&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/54a18ddcac637a14bc46c6ff89e284829a33052050b7b02dc7d1fe9d1247d7ae.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/c3ae725dd93bb7a7079bd5e928e34193a73ab7b5ab26c837122af47770756ebb.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;h1&gt;
-&lt;span&gt;最佳多人游戏&lt;/span&gt;&lt;/h1&gt;&lt;p&gt;《大步走 Big Walk》&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/535298eae0fd47397aa16b288c299932defb398b4f1a1dccf7706499f524685c.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;h1&gt;
-&lt;span&gt;最佳改编作品&lt;/span&gt;&lt;/h1&gt;&lt;p&gt;《生化危机》&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/2befe29d0b9c04ba45dc226bdb682bd0dff85a643f121ef182b1db90a3bf133a.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/b34a53f035c364918e5406863debc7ac24b2a4cd847121b6632dc8161bdc49fa.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/0cae7f878297ba4af99b6fd63f70e96cf207e83e93369158a936db60e4db69b2.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;h1&gt;
-&lt;span&gt;年度内容创作者&lt;/span&gt;&lt;/h1&gt;&lt;p&gt;iShowSpeed&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/9077071fc9e71103d1280af44c6fee1a27b281e972aaccd601c7562370c30779.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;h1&gt;
-&lt;span&gt;最受期待游戏&lt;/span&gt;&lt;/h1&gt;&lt;p&gt;《巫师4》&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/9e2ef254b97a98ae8ef0d8640b32db9a3fef8eda301ab2bab32f8e7be7269e8d.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;h1&gt;用户创作奖&lt;/h1&gt;&lt;p&gt;《A Dream of Silence: Revamped》（《博德之门3》MOD）&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/2dc37b01172fc5f92f822d2424e5d01fb2d6080feb5a0c057cbb5fb4f5f05eae.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;h1&gt;
-&lt;span&gt;最佳电竞游戏&lt;/span&gt;&lt;/h1&gt;&lt;p&gt;《英雄联盟》&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/41a8a78482c124970d33d40c59b1eda174f347d57511e705731c6c2d29cec2b6.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;h1&gt;
-&lt;span&gt;最佳电竞选手&lt;/span&gt;&lt;/h1&gt;&lt;p&gt;Yatoro（Team Spirit）&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/70d409766fa3ef7ab344628511c392a79cf18b4890d04e92a2f4fe8462cc1d2a.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;h1&gt;
-&lt;span&gt;最佳电竞战队&lt;/span&gt;&lt;/h1&gt;&lt;p&gt;Team Vitality（《反恐精英2》）&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/ddd37500e32da2c5f6f482eb9c38b73784f21b71110a04b4c226a5ce23ceda73.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;h1&gt;
-&lt;span&gt;玩家心声奖&lt;/span&gt;&lt;/h1&gt;&lt;p&gt;《侠盗猎车手6》&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/62d29cc24dfc604c9610363cca220ddadc02e7c3914e349384e851e2ed0b1db8.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;</content>
-    <source>
-      <title>机核 GCORES</title>
-      <link rel="self" href="https://www.gcores.com/rss"/>
-      <link rel="alternate" href="https://www.gcores.com"/>
-    </source>
-  </entry>
-  <entry>
     <id>urn:uuid:e7530b21-9947-51a3-8776-62067597ab49</id>
     <title>AI 时代，孩子还需要培养阅读能力吗？</title>
     <updated>2026-12-11T02:45:51.000Z</updated>
@@ -1602,10 +1276,10 @@ Zapret的做法，就是利用TCP封包切割、亂序、TTL、校驗和偽裝�
     <published>2026-12-11T00:00:00.000Z</published>
     <link rel="alternate" href="/question/78257"/>
     <category term="每日速览"/>
-    <content type="html">按照四川Transgender刘仲敬的理论，《团结亚裔》为广东厨子梁杰财抗议游行，是干预广东内政&lt;br /&gt;&#xD;
+    <content type="html">按照四川Crossdresser刘仲敬的理论，《团结亚裔》为广东厨子梁杰财抗议游行，是干预广东内政&lt;br /&gt;&#xD;
 &lt;br /&gt;&#xD;
 注：&lt;br /&gt;&#xD;
-YouTube拥有7.67万订阅的四川Transgender刘仲敬2026.12.7还在发布会员专享视频</content>
+YouTube拥有7.67万订阅的四川Crossdresser刘仲敬2026.12.7还在发布会员专享视频</content>
     <source>
       <title>新·品葱</title>
       <link rel="self" href="https://pincong.rocks/feed"/>
@@ -2019,169 +1693,6 @@ YouTube拥有7.67万订阅的四川Transgender刘仲敬2026.12.7还在发布会�
     <category term="每日速览"/>
     <content type="html">&lt;p&gt;政治不会放过你。&lt;/p&gt;
 &lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/5ea7257a510e7452fe20c6a595146dee6b3e9f91a689d66684e3c491e60095db.png" alt="image" /&gt;&lt;/p&gt;</content>
-    <source>
-      <title>中国数字时代 CDT 中文</title>
-      <link rel="self" href="https://chinadigitaltimes.net/chinese/feed/"/>
-      <link rel="alternate" href="https://chinadigitaltimes.net/chinese"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:6598edb2-64af-503c-8b95-d5f803803568</id>
-    <title>搜狐新闻｜同在隧道中，两辆大巴的迥异命运</title>
-    <updated>2026-12-10T12:00:17.000Z</updated>
-    <author>
-      <name>既要又要还要</name>
-    </author>
-    <published>2026-12-10T12:00:17.000Z</published>
-    <link rel="alternate" href="https://chinadigitaltimes.net/chinese/734861.html"/>
-    <category term="每日速览"/>
-    <content type="html">&lt;a href="https://chinadigitaltimes.net/chinese/734861.html"&gt;&lt;img width="564" height="240" src="https://yhqyangbin-crypto.github.io/rss-reader/media/d7aa5f3001b77c69c51c099ee6c2f46e6de5c2d004367fc7c9ab1d0435b1ca03.jpg" alt="" loading="lazy" /&gt;&lt;/a&gt;&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/4c547005bd3b7e0e684a90fda582bbfbe6be7190cab85d8bf7ffef358d6b9923.jpg" alt="img" /&gt;&lt;/p&gt;
-&lt;p&gt;12月5日，抢修人员在沈海高速福鼎段吉坑隧道内进行抢修作业。&lt;/p&gt;
-&lt;p&gt;文 | 王倩 李佳彤 田卓雅&lt;/p&gt;
-&lt;div&gt;
-&lt;div&gt;&lt;div&gt;&lt;span&gt;&lt;/span&gt;CDT 档案卡&lt;/div&gt;&lt;div&gt;
-&lt;strong&gt;标题：&lt;/strong&gt;搜狐新闻｜同在隧道中，两辆大巴的迥异命运&lt;br /&gt;
-&lt;strong&gt;作者：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E6%90%9C%E7%8B%90%E6%96%B0%E9%97%BB" target="_blank"&gt;原点记者&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;发表日期：&lt;/strong&gt;2026.12.10&lt;br /&gt;
-&lt;strong&gt;来源：&lt;/strong&gt;&lt;a href="https://mp.weixin.qq.com/s/8JLOxMKp2asUHiGPiYpTAQ" target="_blank"&gt;微信公众号-搜狐新闻&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;主题归类：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E5%90%89%E5%9D%91%E9%9A%A7%E9%81%93%E4%BA%8B%E6%95%85" target="_blank"&gt;吉坑隧道事故&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;CDS收藏：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E5%85%AC%E6%B0%91%E9%A6%86" target="_blank"&gt;公民馆&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;版权说明：&lt;/strong&gt;该作品版权归原作者所有。中国数字时代仅对原作进行存档，以对抗中国的网络审查。&lt;a href="https://chinadigitaltimes.net/chinese/copyright"&gt;详细版权说明&lt;/a&gt;。
-&lt;/div&gt;&lt;/div&gt;
-&lt;/div&gt;
-&lt;p&gt;编辑 | 王潇&lt;/p&gt;
-&lt;p&gt;12月7日早上，福建漳州一家客运公司的会议室，四十多位大客车驾驶员聚在一起，讨论着前两天发生的沈海高速吉坑隧道事故中，鲁BC3986驾驶员的一个操作细节：车停下之后，门为什么没有在第一时间打开。&lt;/p&gt;
-&lt;p&gt;5日零时许，沈海高速吉坑隧道内一辆重型半挂货车起火，浓烟迅速蔓延，58部车辆被困。鲁BC3986客车内26人死亡、10人受伤，遇难者均来自这辆从山东威海开往福建莆田的大巴。生还者称，驾驶员未在起始阶段打开车门让乘客及时逃离，也未组织乘客逃生，后来两名驾驶员和售票员自行逃离车辆。&lt;/p&gt;
-&lt;p&gt;同一条隧道里，相隔一辆车的另一辆大巴，同样从山东开往福建，全员安全撤离。乘务员说，司乘人员发现情况不对，马上打开前后门，两名司机各守一个门，引导乘客下车，整个过程两到五分钟。同样的浓烟，两辆车结局不同。&lt;/p&gt;
-&lt;p&gt;事故调查仍在进行，但客运行业内部已经开始了关于“应急”的反思：当危险逼近，驾驶员的第一反应应当是什么？安全培训为何没能转化为现场处置能力？演练又怎样才能真正练到手上？&lt;/p&gt;
-&lt;h3&gt;“看到前面大巴司机的反应，感觉不可思议”&lt;/h3&gt;
-&lt;p&gt;“非常震惊。整个行业的人都很痛心。”林耀国是漳州一家客运车公司的负责人，从业13年，管理着大小客车上百部。&lt;/p&gt;
-&lt;p&gt;在他看来，鲁BC3986的驾驶员严重误判了情况，“司机必须要现场分析，根据现场的情况应急处置，前、后车门必须同时打开，叫所有人赶紧下车。再整车检查一遍，看车上还有没有人员，确定没有人员的话，驾驶员才可以撤离。”&lt;/p&gt;
-&lt;p&gt;“不是说他没有应急时间，完全有应急时间。”林耀国在新闻中注意到，事故现场附近还有另外一台大巴车，人员全部安全撤离，“对比太强烈了。这就是司机现场应急反应能力的差距。”&lt;/p&gt;
-&lt;p&gt;那辆和鲁BC3986相隔一辆车的大巴，同样从山东开往福建。该车乘务员邓先生在接受采访时回应，司乘人员发现情况不对，马上打开了前、后门，两个司机各守一个门，引导乘客下车，整个撤离过程花费两到五分钟。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/b9986212244622ef4ce32cd64ecef12af480961e8d5d3b1f7b90cb14d1bf7822.jpg" alt="img" /&gt;&lt;/p&gt;
-&lt;p&gt;甘肃甘南一家客运车队的管理者孙卓看到新闻后的第一反应是“不可思议”。从业十多年，手下管着二十多名司机的孙卓说，司机的职责就是要组织、引导乘客疏散。“这趟车上，驾驶员好比班主任，出站那一刻，所有人的生命就交到你们手上了。”&lt;/p&gt;
-&lt;p&gt;孙卓介绍，他们车队也有与涉事车型一模一样的车。该车型除了前后门外，还有一处逃生门，四扇应急窗，不破坏玻璃、能打开的出口有7个，包括3个门，4扇窗。“就一个弹簧按钮，直接打开就行了。”&lt;/p&gt;
-&lt;p&gt;陕西的客运司机安康看到新闻，心里同样难受，觉得那位大巴司机的反应“有点迟钝了”。他设想自己在那个位置，“先观察，用最短的时间判断，确定过不去，就开门疏散。如果两个门，还要快一点。一个门的三十多座，最快一两分钟就能下完。”&lt;/p&gt;
-&lt;p&gt;林耀国从报道中看到，涉事客车的运营方是青岛青爱旅游汽车运输有限公司，这家公司成立时间不长，却已被多次处罚，“这家公司已经踩红线好几次。”他据此推测，对方平常疏于安全管理。&lt;/p&gt;
-&lt;p&gt;“企查查”信息显示，涉事客车所属的青爱公司成立于2025年7月。2026年4月至10月，半年内，该公司因“客运包车线路两端均不在车籍所在地"和“擅自改装已取得车辆运营证的车辆”等违法事实，三次受到行政处罚。在青岛公安交管部门公布的2026年10月高风险运输企业名单中，青爱公司在列。&lt;/p&gt;
-&lt;p&gt;案发当日，福鼎市公安局以涉嫌重大责任事故罪进行立案侦查，对逃生的起火货车驾驶员与后方客车司机等5名相关责任人员刑事拘留，案件正在进一步侦查中。&lt;/p&gt;
-&lt;h3&gt;“第一反应不是报警，是给老板打电话”&lt;/h3&gt;
-&lt;p&gt;多位客运从业者认为，问题不只出在某一个司机身上。日常安全培训如何补上应急操作的短板，是行业共同的考题。&lt;/p&gt;
-&lt;p&gt;安徽一家车队的老板张川管理着十几台客运大巴。车队的驾驶员每周三、周五晚上都会参加固定安全学习，但他直言“光学习，不到位”。他打算之后让司机每天发车前面对乘客演练：演示开应急窗、使用灭火器，一方面提醒乘客，一方面强化驾驶员的熟练度。&lt;/p&gt;
-&lt;p&gt;“很多司机遇事第一反应不是报警、不是开门，而是给老板打电话。”张川说，驾驶员的安全意识欠得太多。 他记得有一次，一名驾驶员在高速上爆胎，不打求救电话，不打应急电话，而是先打给他。“我是驾驶员出身，我敢说，相当一部分驾驶员都是这种心理素质。”&lt;/p&gt;
-&lt;p&gt;孙卓说，客运大巴出站前半个小时，车内两块电子屏幕就开始播放如何使用逃生门、灭火器、遇险逃生等安全告知视频。车子上高速跑十几分钟后，视频才能关闭。“但一般乘客也不太研究这些。”他安排了专人，每日一早一晚在司机群发布安全提醒，“我们每天每日都在强调安全。”&lt;/p&gt;
-&lt;p&gt;在林耀国看来，司机才是“定海神针”，“驾驶员一个人，可以救走整车人。只要司机培训够了，练出肌肉记忆，真出事不会慌。门一打开，给乘客说能走马上走，实在走不了，该破窗就破窗。两三分钟，就疏散好了。”&lt;/p&gt;
-&lt;p&gt;事实上，大巴车司机一直被要求常态化安全培训。交通运输部、公安部、应急管理部印发的《道路旅客运输企业安全管理规范》规定，客运驾驶员岗前培训不少于24学时；客运企业对客运驾驶员进行定期全覆盖培训，每人安全教育培训应当每月不少于2学时，内容应当包括：法律法规、典型交通事故案例、技能训练、安全驾驶经验交流、突发事件应急处置训练等。&lt;/p&gt;
-&lt;p&gt;林耀国的车队每月集中安全学习一次，培训时长约30分钟。培训大多是观看视频的形式，学习事故案例，司机再进行讨论。学习要签到，运管所有会有IP定位，人必须到公司，上传照片和地点。公司还会不定期组织消防演练，“放一个铁桶，点一把火，司机轮流使用灭火器去灭火。”林耀国说，即便没有一个同样的场景，有烟和火，司机还是会有真实的感受。&lt;/p&gt;
-&lt;p&gt;安康所在的运输公司，每周一早上开安全例会，要求全员参加，时长不少于一个半小时。先看事故视频，再传达公司会议精神，通报超速、超员、不按规定车道行驶的处理，讲防御性驾驶，会后还要讨论。“驾驶员在外地的，回来要补。”此外，还有不定期考核，组织驾驶员进行闭卷考试加实际操作。&lt;/p&gt;
-&lt;p&gt;“有的驾驶员，根本不知道应急开关在哪。”安康说，这种情况很少，但确实有，有的人是刚进公司，或者换了车型不熟悉。&lt;/p&gt;
-&lt;p&gt;“保持冷静，非常重要。”但在车队老板张川看来，即便完成了规定的安全学习，驾驶员的安全意识仍然达不到要求，处理应急问题照样慌乱。&lt;/p&gt;
-&lt;p&gt;“实质性的演练还是缺乏的。应急的情况千变万化，隧道这种事，驾驶员根本想不到。”张川说。&lt;/p&gt;
-&lt;p&gt;一名业内人士说，驾驶员安全培训也存在走过场的情况。“每家公司每个月都有安全学习教育，在手机上面做题目。很多时候就是把手机往那儿一放，人也不看，时间够了，学习就算通过了。”&lt;/p&gt;
-&lt;p&gt;“有的驾驶员，他只知道车上这个地方是应急门，但不知道怎么用。”张川补充说道，还有驾驶员觉得自己技术好，不会摊上这种事情，潜意识里演练就是别人的事。&lt;/p&gt;
-&lt;p&gt;他还提到，客运行业异地经营、挂靠脱管的车辆长期存在，“GPS在线，人已经脱离管理了”。在他看来，这也是安全培训难落地的背景。&lt;/p&gt;
-&lt;h3&gt;演练，能不能练到手上&lt;/h3&gt;
-&lt;p&gt;事故发生的当天，林耀国就组织了驾驶员线上学习。周末大多车辆外出，他要求所有驾驶员周一早上8点半，来公司进行车辆逐项核验。&lt;/p&gt;
-&lt;p&gt;检查灭火器、安全带、安全锤、底盘，更换临期灭火器，全部检查完毕已经过了10点。驾驶员再坐下来开会，一起分析这次事故。&lt;/p&gt;
-&lt;p&gt;会议最后的总结时，林耀国又强调了一遍，一旦发生类似情况，不考虑车，优先考虑人。“出现比较重大的事故，最不值钱就是车，那个时候车就是废铁。司机第一情况下，一定要安全把乘客送离。”&lt;/p&gt;
-&lt;p&gt;他的车队承接不少研学业务，日常管理中也在反复讲安全，“比如我们会分析，一个小孩在车上睡着了，假如司机没有去巡查，下车走了，夏天车上什么温度，会有什么后果。”&lt;/p&gt;
-&lt;p&gt;“一家企业如果没有安全，不要去谈盈利，赚再多钱没有用。像发生这种事情，一家企业干几辈子都不够应付这次的案件。没有安全，就没有后面的事。”&lt;/p&gt;
-&lt;p&gt;12月7日傍晚，林耀国接到当地交警通知，带着公司四十多位大客车驾驶员去参加“高速隧道桥面应急处置”专项培训。接下来，他还准备再开两三次安全警示会，并要求安全员每周固定往各个司机群发送警示案例，“这件事提醒着全国客运人时刻自省。”&lt;/p&gt;
-&lt;p&gt;7日上午，张川联系了当地交警支队的高速大队和县应急中心，申请在高速上做一次实战演练。“我们准备让乘客用真车去试，怎么敲玻璃，怎么逃生。车上你想不到的问题，各种情况都有。”&lt;/p&gt;
-&lt;p&gt;他现在对司机的最新要求是，每天出车前当着乘客演练一遍开应急门、应急天窗，灭火器、安全锤也挨个过手。从7日下午起，车队出车时照做。“跟坐飞机一样，空乘现场演示一遍，脑子里总归留点印象。”张川觉得，熟能生巧，长期练下来，驾驶员手上才有数。&lt;/p&gt;
-&lt;p&gt;12月8日，最高人民检察院对福建宁德吉坑隧道火灾事故案予以挂牌督办。事故调查还在进行。&lt;/p&gt;
-&lt;p&gt;（文内孙卓、安康为化名）&lt;/p&gt;
-&lt;p&gt;以独特的观点解释新闻的意义，用最真实的温度与态度守护独立思考的能力。一起来一次思想的碰撞吧。&lt;/p&gt;</content>
-    <source>
-      <title>中国数字时代 CDT 中文</title>
-      <link rel="self" href="https://chinadigitaltimes.net/chinese/feed/"/>
-      <link rel="alternate" href="https://chinadigitaltimes.net/chinese"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:af9a9e80-553b-5b68-8d5f-c3a97b5b2b5a</id>
-    <title>真实故事计划｜生育率敏感行业开始出清</title>
-    <updated>2026-12-10T11:57:16.000Z</updated>
-    <author>
-      <name>既要又要还要</name>
-    </author>
-    <published>2026-12-10T11:57:16.000Z</published>
-    <link rel="alternate" href="https://chinadigitaltimes.net/chinese/734851.html"/>
-    <category term="每日速览"/>
-    <content type="html">&lt;a href="https://chinadigitaltimes.net/chinese/734851.html"&gt;&lt;img width="564" height="240" src="https://yhqyangbin-crypto.github.io/rss-reader/media/072823dc1e429aa3a38952abd4e03b1b5e89ac3f1fd59dd76d9ab87036b5ca2c.jpg" alt="" loading="lazy" /&gt;&lt;/a&gt;&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/0a4a8932295ebfa68e75931ac5f0991503be17c37e5f11a1077ae3002abcce69.jpg" alt="img" /&gt;&lt;/p&gt;
-&lt;p&gt;从月子中心、母婴店，到儿童乐园、幼儿园，人口结构变化带来的连锁反应，正沿着孩子成长的轨迹，一环环向后传递。&lt;/p&gt;
-&lt;p&gt;过去十年间，全国出生人口从1786万降到792万。&lt;/p&gt;
-&lt;p&gt;在一些从业者眼里，这已经是夕阳产业。有人苦撑，有人离场，也有人找到了新的活路。&lt;/p&gt;
-&lt;h3&gt;进账91.5元&lt;/h3&gt;
-&lt;p&gt;2026年11月下旬的一天，北京某天街一家97平米的儿童乐园，全天只卖出两件东西：一个60元的风火轮，一个31.5元的多美卡小车，进账91.5元。&lt;/p&gt;
-&lt;div&gt;
-&lt;div&gt;&lt;div&gt;&lt;span&gt;&lt;/span&gt;CDT 档案卡&lt;/div&gt;&lt;div&gt;
-&lt;strong&gt;标题：&lt;/strong&gt;真实故事计划｜生育率敏感行业开始出清&lt;br /&gt;
-&lt;strong&gt;作者：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E7%9C%9F%E5%AE%9E%E6%95%85%E4%BA%8B%E8%AE%A1%E5%88%92" target="_blank"&gt;真实故事计划&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;发表日期：&lt;/strong&gt;2026.12.10&lt;br /&gt;
-&lt;strong&gt;来源：&lt;/strong&gt;&lt;a href="https://mp.weixin.qq.com/s/FSjiqYk2QpodKf1U-_baFw" target="_blank"&gt;微信公众号-真实故事计划&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;主题归类：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E7%94%9F%E8%82%B2%E7%8E%87" target="_blank"&gt;生育率&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;CDS收藏：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E5%85%AC%E6%B0%91%E9%A6%86" target="_blank"&gt;公民馆&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;版权说明：&lt;/strong&gt;该作品版权归原作者所有。中国数字时代仅对原作进行存档，以对抗中国的网络审查。&lt;a href="https://chinadigitaltimes.net/chinese/copyright"&gt;详细版权说明&lt;/a&gt;。
-&lt;/div&gt;&lt;/div&gt;
-&lt;/div&gt;
-&lt;p&gt;33岁的陈默在北京干了这一行八年，最多时同时开着四家商场儿童乐园，如今只剩这一家。&lt;/p&gt;
-&lt;p&gt;2018、2019年是最火的时候。周末商场里的孩子像赶场一样，这个点学乒乓球，下个点上思维课，再下个点去学英语，他的店正好卡在孩子们的“课间”，门票40元就能玩一天。&lt;/p&gt;
-&lt;p&gt;“到了周末，店门口能排两三层家长，微信和支付宝一天五六十笔收款。刨去租金和人工，每家店一个月净赚两三万，旺季能到五六万。”说起那两年，陈默语气明显高了起来。&lt;/p&gt;
-&lt;p&gt;转折从2019年底开始。商场涨租、同场冒出四家竞品，加上随后几年的疫情，他陆续关掉几家店。疫情放开后，生意只好了不到半年就急转直下，“之后就是一年不如一年。”&lt;/p&gt;
-&lt;p&gt;即便如此，2026年元旦前后，陈默还是决定再赌一把。&lt;/p&gt;
-&lt;p&gt;他签下两年合同，背上每月2.7万元的租金和两个店员的工资，开了现在这家新店。上一年刚撤掉的旧店离这不算远，库房里攒下的设备放着也是放着，他想用新店接住老客。&lt;/p&gt;
-&lt;p&gt;可新店刚开张两天，看着账面上的收益，他“心里就一凉”。今年暑假期间，店里周六日也才卖一千多元，周中甚至有一天只卖了82元。以前429元一个的万代奥特曼变身器，每周能卖出去几个，现在摆了半年无人问津。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/d0015a30d821c4b15d946e445c32a632b6845f96a2d4156d1cf3758cf5ad8d82.jpg" alt="img" /&gt;&lt;/p&gt;
-&lt;p&gt;图 ｜ 陈默的儿童乐园&lt;/p&gt;
-&lt;p&gt;玩具销售在商场里要面对杂物社的分流，在线上更拼不过低价。拼多多上蹲券买玩具，甚至比门店拿货价还便宜，大卖家平进平出走量、赚厂家返点，传统靠进销差价赚钱的小店根本无力招架。&lt;/p&gt;
-&lt;p&gt;店不在小区底商，没法去幼儿园引流，改区域、添新设备也收效甚微。要不要继续往里投钱，他一度陷入纠结：“万一之后生育率好起来了呢，就跟买彩票似的。”&lt;/p&gt;
-&lt;p&gt;几天前，一位曾在同一商场开撸猫馆、客群相近的朋友来找他聊天。盘完最近的生意，陈默原本还抱着一丝侥幸，觉得龙年出生的孩子不少，再挺两三年，等这波孩子长起来或许能好一点。&lt;/p&gt;
-&lt;p&gt;朋友当场拿出出生人口数据给他看——从2016年的1786万，一路跌到去年的792万。看完他彻底死了心：除非商场租金降下来，否则这行没有活路。&lt;/p&gt;
-&lt;p&gt;陈默还没离开，只是因为押金压在商场手里，“现在关店就拿不回来了，只能把剩下一年多硬挺过去”。&lt;/p&gt;
-&lt;p&gt;家里人看他天天着急上火，劝他回去上班，但他还是想自己做买卖，考虑过开九号电动车店、便利店，没再想过碰跟孩子有关的生意。&lt;/p&gt;
-&lt;p&gt;陈默不是个例。产房、月子中心、母婴店、儿童乐园、早教、幼儿园，这些靠一批批孩子接续的“生育率敏感行业”，曾经跟着孩子一起长大，如今也跟着孩子一起变少。&lt;/p&gt;
-&lt;h3&gt;换一群客人&lt;/h3&gt;
-&lt;p&gt;比起被合同和押金套牢的陈默，另一批更早感受到寒意的从业者，已经主动寻找出路。&lt;/p&gt;
-&lt;p&gt;凌晨三点，李敏和丈夫才把母婴店里的货搬空。能退的退给经销商，剩下的拉回家。房屋交接日期被临时提前，天亮后，这间铺子就要交给新租户改做美容。&lt;/p&gt;
-&lt;p&gt;两万元转让费加上退回的五千元押金，几乎抵得上他们关店前大半年的利润。最后那段时间，夫妻俩每天守店十一二个小时，扣掉4500元的房租、水电和物业，一个月只剩三四千元，有时一整天都等不来一个客人。&lt;/p&gt;
-&lt;p&gt;生意最好的时候，店里一个月营业额接近二十万，一天能卖三四箱奶粉；后来掉到十二三万，再滑到四五万。李敏说这是“温水煮青蛙”。&lt;/p&gt;
-&lt;p&gt;母婴店靠的是不断拉新，一个客户只做两三年。李敏一直盯着出生率看，按她的经验，前一年出生的孩子，才是次年的主力客源。龙年出生人口回升时，同行都盼着第二年能好做些，结果只是勉强持平。&lt;/p&gt;
-&lt;p&gt;门店上游也在跟着退潮。过去经销商舍得花钱维护门店，曾全包费用请她去武夷山玩三天两晚，年底两家经销商的饭局还曾经撞在同一天。如今，有的经销商已经关门，有的撤掉厦门办事处退回泉州。&lt;/p&gt;
-&lt;p&gt;品牌方拉新用的小罐试用装越来越少，甚至还开始绕过门店，直接给老客打电话、发短信，引导他们去更便宜的官方小程序下单。&lt;/p&gt;
-&lt;p&gt;关店后，李敏把主业换成了跨境电商，在速卖通上卖袜子，一个月能赚一万多元。老客户要奶粉，她依然送货上门或发快递。算下来，光是顺手给老客送货，这几个月赚得反而比关店前守店时多。  “丢的客户，肯定也没有房租贵。”&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/7fd29a1c03202dbe4ffca2f76b07c67c87466cf2c0f080735b081ade78dedbaf.jpg" alt="img" /&gt;&lt;/p&gt;
-&lt;p&gt;图 ｜ 李敏曾经的母婴店&lt;/p&gt;
-&lt;p&gt;山水艺术幼儿园关门前的最后几天，楼上还是跑跳的孩子，楼下已经住进了几个老人。林凌挨个给家长打电话，把剩下的孩子转去她经营的另一所幼儿园。&lt;/p&gt;
-&lt;p&gt;这所园被她改成了养老院。“现在老龄化多严重啊，得跟着趋势走。”林凌有自己的现实考量，“场地空着也是空着，加上我们年纪大了，自己也有父母。”&lt;/p&gt;
-&lt;p&gt;原本的幼儿园带着院子，教室稍加改造就能住人，客源半径还比以前广了不少：孩子上幼儿园讲究就近，老人住进来不用天天接送，连周边县区的家庭都找了过来。&lt;/p&gt;
-&lt;p&gt;住进来的多是农村、郊区和工薪家庭的老人，不少已经不能自理。“家里上有老下有小，儿子要上班，请个住家保姆没四五千没人干，只能送到养老院。”&lt;/p&gt;
-&lt;p&gt;一个老人每月收两三千元。第一年收支平衡，第二年开始盈利，“现在一个月能赚万把块”。只是照护全年无休，琐事多、责任重，“钱没有当年办幼儿园可观，还很累”。&lt;/p&gt;
-&lt;p&gt;十多年前，林凌还是河南某三线城市的中学老师。二孩政策松动后，满大街都是孩子，她辞职办起民办幼儿园，完全不愁生源，一所园一年营收就能到百十来万。&lt;/p&gt;
-&lt;p&gt;如今，她手里还留着两所幼儿园。为了招生，学费降到每月八百八，发动家长转朋友圈、进小区做活动，报名就送园服书包，可这学期只新招来十个八个孩子，连一个班都凑不满。好不容易跟房东谈妥降租，两所园才勉强开下去。&lt;/p&gt;
-&lt;p&gt;“老师跟我们干了十几年，五险一金一直交着。”念着这些老员工，林凌还想再撑一撑。在她眼里，幼儿园早已成了夕阳产业：“孩子太少了，跟小孩有关的钱都难赚。”&lt;/p&gt;
-&lt;h3&gt;漫长的洗牌&lt;/h3&gt;
-&lt;p&gt;出生人口十年间缩水一半，并不意味着与孩子相关的需求彻底消失，而是终结了过去靠人口红利普涨的时代。&lt;/p&gt;
-&lt;p&gt;蛋糕不再变大，零售端整条产业链的利润开始重新分配。&lt;/p&gt;
-&lt;p&gt;奶粉巨头飞鹤2025年营收下降12.7%，归母净利润下降45.68%；澳优2026年上半年，羊奶粉和牛奶粉收入分别下降29.1%和45.6%。为了保住销量和利润，头部品牌开始削减渠道费用、收缩代理，直接绕开中间层触达消费者。&lt;/p&gt;
-&lt;p&gt;当上游收回渠道利润、线上又不断压低价格底线，靠进销差价的传统门店，生存空间迅速收窄。2016年二孩政策落地时，全国母婴实体店多达25万家，到2024年已缩减至12.9万家，业内预计2026年至少还要再减少1万家。&lt;/p&gt;
-&lt;p&gt;而在无法被线上替代的线下服务业里，出清则表现为供给过剩里的互相消耗。跑路潮和价格战，往往会把原本还能活下去的生意一起拖下水。&lt;/p&gt;
-&lt;p&gt;在儿童乐园、早教这类高度依赖预付费的赛道，疫情放开后，一些新进品牌走起快招路子，先拓店再放加盟，不再指望靠赚顾客的钱活下去。同行频频跑路，消耗的是整个行业的信用，家长也不敢再轻易办卡。&lt;/p&gt;
-&lt;p&gt;而在月子中心，消耗则直接演变成了价格战。月子中心的固定成本占比高达65%，但90%的同行都卷进了价格战。“不跟着降价就没客源，降价就亏本。”&lt;/p&gt;
-&lt;p&gt;2026年，常德、南宁、长沙、成都等地接连出现月子中心突然关门、客户退费和员工讨薪，不少门店入住率并不差，却在同行压价中住得越满、亏得越多。&lt;/p&gt;
-&lt;p&gt;市场里的商铺撑不住还能关门止损，甩掉房租重新来过；但落到医院、幼儿园和小学，牵扯公共服务与庞大的从业群体，退场和转身都没那么干脆。&lt;/p&gt;
-&lt;p&gt;最上游的产房最先空下来。安徽广德、福建莆田、江西赣州等地，均有医院暂停或停止了分娩服务。按国家卫健委的建议，人口30万以下的县，县医院和中医院的妇产科、儿科，要优先整合到县级妇幼保健院。&lt;/p&gt;
-&lt;p&gt;县级妇幼自身也在收缩。一位刚考上家乡县妇幼编制的医护，8月初去报到，院方就找她谈话：妇产科“人满为患，只能缩减不能进人”，医院正准备往综合方向转型。直到现在，她还在各个科室之间轮转。&lt;/p&gt;
-&lt;p&gt;沿着孩子的年龄线往后，压力已经落到学校和老师头上。教育部统计公报显示，2025年全国幼儿园减少2.14万所，在园幼儿少了约358万人，学前教育专任教师减少21.93万人，全国小学在校生也减少了约406万人。&lt;/p&gt;
-&lt;p&gt;许多从业者曾指望熬走同行就能迎来拐点，但出生人口的下滑不是一次性冲击。只要出生率还在下移，淘汰掉一批竞争者后，剩下的盘子依然不够分。&lt;/p&gt;
-&lt;p&gt;多地开始鼓励将闲置幼儿园改建为养老设施，但能像林凌那样腾出场地转出一条路的毕竟是少数；更多人面对的是直接退场。&lt;/p&gt;
-&lt;p&gt;林凌记得，当地教体局开会时多次提醒：实在经营不下去就尽早申请闭园，别等到房租和工资都付不出来。在她认识的同行里，已经有约三分之一不再办园。&lt;/p&gt;
-&lt;p&gt;跟着林凌干了十几年的老师们，知道幼儿园快撑不住了，早有了心理准备。林凌自己也清楚，真到了扛不住那天，还是得及时止损。&lt;/p&gt;
-&lt;p&gt;“我现在都是一个学期一个学期观望，不行就关。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;本文原载于公众号：真故研究室&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;撰文｜齐雅礼&lt;/p&gt;
-&lt;p&gt;编辑｜张   铎&lt;/p&gt;</content>
     <source>
       <title>中国数字时代 CDT 中文</title>
       <link rel="self" href="https://chinadigitaltimes.net/chinese/feed/"/>
@@ -2704,6 +2215,23 @@ AI應該要被允許直接和給他命令的人說 停下吧 別再追求多巴�
       <title>资源分享师</title>
       <link rel="self" href="https://www.youtube.com/feeds/videos.xml?channel_id=UC_xA9Rqnme55LCQOJIMcyJQ"/>
       <link rel="alternate" href="https://www.youtube.com/channel/UC_xA9Rqnme55LCQOJIMcyJQ"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:8034dc96-b248-5697-bd17-b030f1a8c9bb</id>
+    <title>如何看待中国籍男子梁杰才在纽约地铁被美国人殴打致死？</title>
+    <updated>2026-12-05T00:00:00.000Z</updated>
+    <author>
+      <name>新·品葱</name>
+    </author>
+    <published>2026-12-05T00:00:00.000Z</published>
+    <link rel="alternate" href="/question/78228"/>
+    <category term="每日速览"/>
+    <content type="html">如题</content>
+    <source>
+      <title>新·品葱</title>
+      <link rel="self" href="https://pincong.rocks/feed"/>
+      <link rel="alternate" href="/"/>
     </source>
   </entry>
   <entry>
@@ -3922,24 +3450,6 @@ AI應該要被允許直接和給他命令的人說 停下吧 別再追求多巴�
       <title>向北</title>
       <link rel="self" href="https://www.youtube.com/feeds/videos.xml?channel_id=UCe-TLzlrBZrJCavjQHll3lg"/>
       <link rel="alternate" href="https://www.youtube.com/channel/UCe-TLzlrBZrJCavjQHll3lg"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:7d7988f8-42f8-5fe5-88d2-2c04f05d1b0f</id>
-    <title>为什么更极端的狼图腾一直是中国高校畅销书？</title>
-    <updated>2020-07-31T00:00:00.000Z</updated>
-    <author>
-      <name>新·品葱</name>
-    </author>
-    <published>2020-07-31T00:00:00.000Z</published>
-    <link rel="alternate" href="/question/29221"/>
-    <category term="每日速览"/>
-    <content type="html">同为批判中国人(汉族人)的前提下，刘仲敬给中国人的药方偏向解体中央集权制度，尽管偶尔有核平拆纳言论，他的解释是用来回应三毛们“核捆绑”危害文明世界的回应。相比之下，狼图腾作者，初中学历的吕嘉民药方直接了当，应剥夺汉族人球籍，比殖民三百年更简单粗暴。&lt;br /&gt;
-这本书的文笔和逻辑相当于赵国小学作文水平，用编造的蒙古人处处崇拜狼影射到民族的保护环境和武德精神，进而推理出中国(汉族)人是垃圾民族需要屠杀解决。极端如此的奇书没有被封杀干净，可能下到广电东厂、上至七常侍们也一直不认为自己是中国(汉族)人？</content>
-    <source>
-      <title>新·品葱</title>
-      <link rel="self" href="https://pincong.rocks/feed"/>
-      <link rel="alternate" href="/"/>
     </source>
   </entry>
 </feed>
