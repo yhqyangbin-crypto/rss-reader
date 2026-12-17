@@ -1,0 +1,17 @@
+{
+  "all": "feeds/all.xml",
+  "categories": [
+    {
+      "title": "墙外中文",
+      "path": "feeds/categories/47610910bf76501c2f1b621222eb29e0c6955c4e8111c4eb856724608fff3d6d.xml"
+    },
+    {
+      "title": "每日速览",
+      "path": "feeds/categories/325214c62997b5dae326b9231565ecc48a3f6156699bc3fe7f548ca4c30ca650.xml"
+    },
+    {
+      "title": "深度技巧",
+      "path": "feeds/categories/115ec5c8f4012839dc6be06d58ec09d1ee60e05e1d1ad2bc8b0dc27f42c2dd87.xml"
+    }
+  ]
+}
