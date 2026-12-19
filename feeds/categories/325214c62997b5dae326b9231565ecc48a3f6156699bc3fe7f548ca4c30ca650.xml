@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:uuid:af33ed77-a8ec-5202-96df-f3e6cff2c40a</id>
   <title>每日速览 — Feeds</title>
-  <updated>2026-12-18T11:16:53.000Z</updated>
+  <updated>2026-12-19T00:46:12.239Z</updated>
   <author>
     <name>Feeds</name>
   </author>
@@ -10,6 +10,323 @@
   <link rel="self" type="application/atom+xml" href="https://yhqyangbin-crypto.github.io/rss-reader/feeds/categories/325214c62997b5dae326b9231565ecc48a3f6156699bc3fe7f548ca4c30ca650.xml"/>
   <link rel="alternate" type="text/html" href="https://yhqyangbin-crypto.github.io/rss-reader/"/>
   <subtitle>Distinct stored items belonging to 每日速览</subtitle>
+  <entry>
+    <id>urn:uuid:b5f7ae60-b287-5b0f-8ca6-8f33dec050cb</id>
+    <title>我演洛奇</title>
+    <updated>2026-12-19T00:46:12.239Z</updated>
+    <author>
+      <name>豆瓣电影 一周口碑榜</name>
+    </author>
+    <published>2026-12-19T00:46:12.239Z</published>
+    <link rel="alternate" href="https://movie.douban.com/subject/36885904/"/>
+    <category term="每日速览"/>
+    <content type="html">&lt;p&gt;标题：我演洛奇&lt;/p&gt;&lt;p&gt;评分：7.7分&lt;/p&gt;&lt;p&gt;标签：2026 / 美国 / 剧情 传记 / 彼得·法雷里 / 安东尼·伊波利托 安娜索菲亚·罗伯&lt;/p&gt;&lt;p&gt;影片信息：&lt;/p&gt;&lt;p&gt;&lt;img src="https://img2.doubanio.com/view/photo/m_ratio_poster/public/p2938331801.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2937077817.webp" /&gt;&lt;img src="https://img2.doubanio.com/view/photo/m/public/p2926366591.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2932230599.webp" /&gt;&lt;/p&gt;</content>
+    <source>
+      <title>豆瓣电影 一周口碑榜</title>
+      <link rel="self" href="https://rsshub.rssforever.com/douban/movie/weekly"/>
+      <link rel="alternate" href="https://m.douban.com/subject_collection/movie_weekly_best"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:0e024274-59c4-5ac5-a4c5-4d44e8c01869</id>
+    <title>编个丈夫</title>
+    <updated>2026-12-19T00:46:12.238Z</updated>
+    <author>
+      <name>豆瓣电影 一周口碑榜</name>
+    </author>
+    <published>2026-12-19T00:46:12.238Z</published>
+    <link rel="alternate" href="https://movie.douban.com/subject/36618556/"/>
+    <category term="每日速览"/>
+    <content type="html">&lt;p&gt;标题：编个丈夫&lt;/p&gt;&lt;p&gt;评分：7.4分&lt;/p&gt;&lt;p&gt;标签：2026 / 美国 英国 / 剧情 爱情 奇幻 / 埃莉诺·威尔逊 亚历克斯·休斯顿·费希尔 / 奥利维娅·科尔曼 亚历山大·斯卡斯加德&lt;/p&gt;&lt;p&gt;影片信息：&lt;/p&gt;&lt;p&gt;&lt;img src="https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2937802985.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2934527879.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2934527190.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2934591718.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2937802967.webp" /&gt;&lt;/p&gt;</content>
+    <source>
+      <title>豆瓣电影 一周口碑榜</title>
+      <link rel="self" href="https://rsshub.rssforever.com/douban/movie/weekly"/>
+      <link rel="alternate" href="https://m.douban.com/subject_collection/movie_weekly_best"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:5e1fcbf7-b5b8-5dbe-bd4f-0473650dbaf1</id>
+    <title>故土</title>
+    <updated>2026-12-19T00:46:12.238Z</updated>
+    <author>
+      <name>豆瓣电影 一周口碑榜</name>
+    </author>
+    <published>2026-12-19T00:46:12.238Z</published>
+    <link rel="alternate" href="https://movie.douban.com/subject/37487816/"/>
+    <category term="每日速览"/>
+    <content type="html">&lt;p&gt;标题：故土&lt;/p&gt;&lt;p&gt;评分：7.6分&lt;/p&gt;&lt;p&gt;标签：2026 / 波兰 德国 意大利 法国 / 剧情 传记 / 帕维乌·帕夫利科夫斯基 / 桑德拉·惠勒 汉斯·齐施勒&lt;/p&gt;&lt;p&gt;影片信息：&lt;/p&gt;&lt;p&gt;&lt;img src="https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2935691855.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2932424333.webp" /&gt;&lt;img src="https://img9.doubanio.com/view/photo/m/public/p2935678485.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2931896249.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2935678492.webp" /&gt;&lt;/p&gt;</content>
+    <source>
+      <title>豆瓣电影 一周口碑榜</title>
+      <link rel="self" href="https://rsshub.rssforever.com/douban/movie/weekly"/>
+      <link rel="alternate" href="https://m.douban.com/subject_collection/movie_weekly_best"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:f04ec0a1-e59c-59ff-9861-62404914424a</id>
+    <title>错觉而已</title>
+    <updated>2026-12-19T00:46:12.238Z</updated>
+    <author>
+      <name>豆瓣电影 一周口碑榜</name>
+    </author>
+    <published>2026-12-19T00:46:12.238Z</published>
+    <link rel="alternate" href="https://movie.douban.com/subject/37296217/"/>
+    <category term="每日速览"/>
+    <content type="html">&lt;p&gt;标题：错觉而已&lt;/p&gt;&lt;p&gt;评分：7.8分&lt;/p&gt;&lt;p&gt;标签：2026 / 法国 / 剧情 喜剧 / 埃里克·托莱达诺 奥利维埃·纳卡什 / 西蒙·鲍伯利 路易·加瑞尔&lt;/p&gt;&lt;p&gt;影片信息：&lt;/p&gt;&lt;p&gt;&lt;img src="https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2936117847.webp" /&gt;&lt;img src="https://img9.doubanio.com/view/photo/m/public/p2935726586.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2935726583.webp" /&gt;&lt;img src="https://img9.doubanio.com/view/photo/m/public/p2929423485.webp" /&gt;&lt;img src="https://img9.doubanio.com/view/photo/m/public/p2935259796.webp" /&gt;&lt;/p&gt;</content>
+    <source>
+      <title>豆瓣电影 一周口碑榜</title>
+      <link rel="self" href="https://rsshub.rssforever.com/douban/movie/weekly"/>
+      <link rel="alternate" href="https://m.douban.com/subject_collection/movie_weekly_best"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:2d5f0f94-4b27-5e2c-a672-897dd5a23874</id>
+    <title>附带伤亡</title>
+    <updated>2026-12-19T00:46:12.237Z</updated>
+    <author>
+      <name>豆瓣电影 一周口碑榜</name>
+    </author>
+    <published>2026-12-19T00:46:12.237Z</published>
+    <link rel="alternate" href="https://movie.douban.com/subject/38617828/"/>
+    <category term="每日速览"/>
+    <content type="html">&lt;p&gt;标题：附带伤亡&lt;/p&gt;&lt;p&gt;评分：8.4分&lt;/p&gt;&lt;p&gt;标签：2026 / 英国 美国 / 纪录片 / 尤瓦尔·亚伯拉罕 拉谢尔·瑟尔 / 尤瓦尔·亚伯拉罕&lt;/p&gt;&lt;p&gt;影片信息：&lt;/p&gt;&lt;p&gt;&lt;img src="https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2936133407.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2935259862.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2937169007.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2938403779.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2937361919.webp" /&gt;&lt;/p&gt;</content>
+    <source>
+      <title>豆瓣电影 一周口碑榜</title>
+      <link rel="self" href="https://rsshub.rssforever.com/douban/movie/weekly"/>
+      <link rel="alternate" href="https://m.douban.com/subject_collection/movie_weekly_best"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:724ebf5e-4eab-5342-a831-263b9622ad27</id>
+    <title>峡湾</title>
+    <updated>2026-12-19T00:46:12.237Z</updated>
+    <author>
+      <name>豆瓣电影 一周口碑榜</name>
+    </author>
+    <published>2026-12-19T00:46:12.237Z</published>
+    <link rel="alternate" href="https://movie.douban.com/subject/37168181/"/>
+    <category term="每日速览"/>
+    <content type="html">&lt;p&gt;标题：峡湾&lt;/p&gt;&lt;p&gt;评分：8.0分&lt;/p&gt;&lt;p&gt;标签：2026 / 罗马尼亚 法国 挪威 丹麦 芬兰 瑞典 / 剧情 惊悚 / 克里斯蒂安·蒙吉 / 塞巴斯蒂安·斯坦 雷娜特·赖因斯夫&lt;/p&gt;&lt;p&gt;影片信息：&lt;/p&gt;&lt;p&gt;&lt;img src="https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2935830446.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2931864227.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2931864223.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2935830530.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2931446250.webp" /&gt;&lt;/p&gt;</content>
+    <source>
+      <title>豆瓣电影 一周口碑榜</title>
+      <link rel="self" href="https://rsshub.rssforever.com/douban/movie/weekly"/>
+      <link rel="alternate" href="https://m.douban.com/subject_collection/movie_weekly_best"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:796f4eed-0f28-5eb7-b0c4-feefd6753e54</id>
+    <title>泥面人</title>
+    <updated>2026-12-19T00:46:12.237Z</updated>
+    <author>
+      <name>豆瓣电影 一周口碑榜</name>
+    </author>
+    <published>2026-12-19T00:46:12.237Z</published>
+    <link rel="alternate" href="https://movie.douban.com/subject/37154591/"/>
+    <category term="每日速览"/>
+    <content type="html">&lt;p&gt;标题：泥面人&lt;/p&gt;&lt;p&gt;评分：7.5分&lt;/p&gt;&lt;p&gt;标签：2026 / 美国 / 科幻 惊悚 恐怖 犯罪 / 詹姆斯·瓦特金斯 / 汤姆·里斯·哈里斯 娜奥米·阿基&lt;/p&gt;&lt;p&gt;影片信息：&lt;/p&gt;&lt;p&gt;&lt;img src="https://img2.doubanio.com/view/photo/m_ratio_poster/public/p2937582871.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2934285127.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2934329237.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2936917438.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2936647618.webp" /&gt;&lt;/p&gt;</content>
+    <source>
+      <title>豆瓣电影 一周口碑榜</title>
+      <link rel="self" href="https://rsshub.rssforever.com/douban/movie/weekly"/>
+      <link rel="alternate" href="https://m.douban.com/subject_collection/movie_weekly_best"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:7bb4006b-5bc6-506f-8cec-f2569c1ad60d</id>
+    <title>一切如你所见</title>
+    <updated>2026-12-19T00:46:12.236Z</updated>
+    <author>
+      <name>豆瓣电影 一周口碑榜</name>
+    </author>
+    <published>2026-12-19T00:46:12.236Z</published>
+    <link rel="alternate" href="https://movie.douban.com/subject/38643086/"/>
+    <category term="每日速览"/>
+    <content type="html">&lt;p&gt;标题：一切如你所见&lt;/p&gt;&lt;p&gt;评分：8.4分&lt;/p&gt;&lt;p&gt;标签：2026 / 美国 / 纪录片 犯罪 / 内森·菲尔德 兰斯·奥本海姆 / 伊丽莎白·霍姆斯 内森·菲尔德&lt;/p&gt;&lt;p&gt;影片信息：&lt;/p&gt;&lt;p&gt;&lt;img src="https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2936729175.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2936880563.webp" /&gt;&lt;img src="https://img9.doubanio.com/view/photo/m/public/p2937018644.webp" /&gt;&lt;img src="https://img9.doubanio.com/view/photo/m/public/p2936880564.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2936729177.webp" /&gt;&lt;/p&gt;</content>
+    <source>
+      <title>豆瓣电影 一周口碑榜</title>
+      <link rel="self" href="https://rsshub.rssforever.com/douban/movie/weekly"/>
+      <link rel="alternate" href="https://m.douban.com/subject_collection/movie_weekly_best"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:f95b2b19-49b6-59c4-8aa5-e1936e7a5dfb</id>
+    <title>古宅老友记：巴顿庄园鬼上身</title>
+    <updated>2026-12-19T00:46:12.236Z</updated>
+    <author>
+      <name>豆瓣电影 一周口碑榜</name>
+    </author>
+    <published>2026-12-19T00:46:12.236Z</published>
+    <link rel="alternate" href="https://movie.douban.com/subject/37199698/"/>
+    <category term="每日速览"/>
+    <content type="html">&lt;p&gt;标题：古宅老友记：巴顿庄园鬼上身&lt;/p&gt;&lt;p&gt;评分：8.5分&lt;/p&gt;&lt;p&gt;标签：2026 / 英国 / 喜剧 奇幻 / 西蒙·海琳德 / 夏洛特·里奇 基尔·史密斯·拜诺&lt;/p&gt;&lt;p&gt;影片信息：&lt;/p&gt;&lt;p&gt;&lt;img src="https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2935822327.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2933493143.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2930800257.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2935845243.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2935858859.webp" /&gt;&lt;/p&gt;</content>
+    <source>
+      <title>豆瓣电影 一周口碑榜</title>
+      <link rel="self" href="https://rsshub.rssforever.com/douban/movie/weekly"/>
+      <link rel="alternate" href="https://m.douban.com/subject_collection/movie_weekly_best"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:ee8a31ec-a2c0-5d66-a9a1-b9ffdad76bcc</id>
+    <title>以他人之名</title>
+    <updated>2026-12-19T00:46:12.231Z</updated>
+    <author>
+      <name>豆瓣电影 一周口碑榜</name>
+    </author>
+    <published>2026-12-19T00:46:12.231Z</published>
+    <link rel="alternate" href="https://movie.douban.com/subject/37854570/"/>
+    <category term="每日速览"/>
+    <content type="html">&lt;p&gt;标题：以他人之名&lt;/p&gt;&lt;p&gt;评分：8.5分&lt;/p&gt;&lt;p&gt;标签：2026 / 西班牙 / 剧情 悬疑 惊悚 犯罪 / 奥里奥尔·保罗 / 爱德华·费尔南德斯 马里奥·卡萨斯&lt;/p&gt;&lt;p&gt;影片信息：&lt;/p&gt;&lt;p&gt;&lt;img src="https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2938352566.webp" /&gt;&lt;img src="https://img9.doubanio.com/view/photo/m/public/p2938261875.webp" /&gt;&lt;img src="https://img2.doubanio.com/view/photo/m/public/p2938261871.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2938261870.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2938261873.webp" /&gt;&lt;/p&gt;</content>
+    <source>
+      <title>豆瓣电影 一周口碑榜</title>
+      <link rel="self" href="https://rsshub.rssforever.com/douban/movie/weekly"/>
+      <link rel="alternate" href="https://m.douban.com/subject_collection/movie_weekly_best"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:54390a70-2198-5522-9668-d3db516e6f1f</id>
+    <title>【CDT关注】柴静｜蒋介石之子是斯大林的人质还是信徒？</title>
+    <updated>2026-12-18T21:10:55.000Z</updated>
+    <author>
+      <name>unknown</name>
+    </author>
+    <published>2026-12-18T21:10:55.000Z</published>
+    <link rel="alternate" href="https://chinadigitaltimes.net/chinese/735149.html"/>
+    <category term="每日速览"/>
+    <content type="html">&lt;a href="https://chinadigitaltimes.net/chinese/735149.html"&gt;&lt;img width="564" height="240" src="https://yhqyangbin-crypto.github.io/rss-reader/media/7b7ff0e3379878af874a3c86b03751f77f9362d09ce184c4e52f5d26b8d0aeeb.jpg" alt="" loading="lazy" /&gt;&lt;/a&gt;&lt;div&gt;
+&lt;div&gt;&lt;div&gt;&lt;span&gt;&lt;/span&gt;CDT 档案卡&lt;/div&gt;&lt;div&gt;
+&lt;strong&gt;标题：&lt;/strong&gt;蒋介石之子是斯大林的人质还是信徒？&lt;br /&gt;
+&lt;strong&gt;作者：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E6%9F%B4%E9%9D%99" target="_blank"&gt;柴静&lt;/a&gt;&lt;br /&gt;
+&lt;strong&gt;发表日期：&lt;/strong&gt;2026.12.13&lt;br /&gt;
+&lt;strong&gt;来源：&lt;/strong&gt;&lt;a href="https://www.youtube.com/watch?v=_EJ7LCsxJsY" target="_blank"&gt;柴静&lt;/a&gt;&lt;br /&gt;
+&lt;strong&gt;主题归类：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E8%92%8B%E7%BB%8F%E5%9B%BD" target="_blank"&gt;蒋经国&lt;/a&gt;&lt;br /&gt;
+&lt;strong&gt;CDS收藏：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E4%BA%BA%E7%89%A9%E9%A6%86" target="_blank"&gt;人物馆&lt;/a&gt;&lt;br /&gt;
+&lt;strong&gt;版权说明：&lt;/strong&gt;该作品版权归原作者所有。中国数字时代仅对原作进行存档，以对抗中国的网络审查。&lt;a href="https://chinadigitaltimes.net/chinese/copyright"&gt;详细版权说明&lt;/a&gt;。
+&lt;/div&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;p&gt;1978年蒋经国当选台湾总统，与邓小平隔海对峙。50年前在莫斯科他对蒋介石宣称：“今后我不再认你为父”，自称共产主义青年团之子，与邓小平并排而立。苏联12年，蒋经国是斯大林的人质还是信徒？如何活过大饥荒和大清洗？&lt;/p&gt;
+&lt;p&gt;在苏联人眼里，他是忠诚的信徒；美国人眼里，他是受迫害的人质；当年同学说他站在共产党一边；台湾学者说苏联经历让他反共。蒋经国向不同的人讲起这十二年，说法也不相同。这一期节目，柴静把各方档案，两蒋日记和历史当事人回忆并置，校验，在复杂的历史情境里寻找人性的真实。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;h2&gt;赴苏留学：家族安排，也是现实需要&lt;/h2&gt;
+&lt;p&gt;1925年，16岁的蒋经国前往苏联。这个决定并不只是出于他个人的信仰。当时国民党的势力还主要局限在广东，北伐所需的武器、经费和军事顾问都要靠莫斯科提供。所以，蒋介石虽然对苏联和共产党心存戒备，还是同意儿子进入莫斯科中山大学。这所学校是苏联以孙中山的名义创办的，目的是为改造国民党和中国社会培养干部。&lt;/p&gt;
+&lt;p&gt;出发时，蒋经国身上还带着父亲要求的纪律观念和孝道。但在去苏联的船上，他换上了工人装，读起了共产主义书刊，渐渐把苏联看成锻造“革命新人”的中心。到了莫斯科，校内严密的组织生活深深吸引了他：学生要汇报思想、接受批评、互相监督，个人意志必须服从上级指示。这套秩序后来成为他理解政治、治理社会的重要底色。&lt;/p&gt;
+&lt;h2&gt;中大岁月：在组织中成长，与父亲决裂&lt;/h2&gt;
+&lt;p&gt;在莫斯科中山大学，蒋经国加入了共青团，和后来成为中国最高领导人的邓小平同班。邓小平擅长辩论，蒋经国也慢慢成了积极发言的学生。两人都接受组织对个人生活的严格约束，但蒋经国更敢公开表达不满。受到批评时，他会写信申辩，表明自己并不完全认同组织的指控。&lt;/p&gt;
+&lt;p&gt;这段时间里，蒋介石多次给儿子寄去《曾国藩家书》，叮嘱他用功读书、克制自己。蒋经国则用革命的语言追问民生主义和共产主义是什么关系，父亲有一阵也以“革命同志”的口吻回信。1927年“四一二”事变后，国民党在上海清洗共产党人，蒋经国公开称父亲是革命的叛徒，还在莫斯科的集会上批判他。柴静在节目中认为，这次公开决裂既是一种政治表态，也是一个长期在严父管教下长大的儿子对家庭权威的反抗。&lt;/p&gt;
+&lt;h2&gt;从批判蒋介石到质疑斯大林&lt;/h2&gt;
+&lt;p&gt;“四一二”事件使蒋经国陷入双重冲突：一方面，父亲镇压共产党让他感到羞耻。另一方面，他发现苏共高层早就在争论“蒋介石会不会背叛革命”：托洛茨基和拉狄克警告说国民党靠不住，斯大林却坚持继续利用蒋介石。后来国民党很快转向清党，证明了前者的判断，蒋经国也因此开始批评斯大林。&lt;/p&gt;
+&lt;p&gt;但这些批评并没有让他离开组织，反而让他更加努力地证明自己的忠诚。他和冯玉祥的女儿冯弗能谈恋爱，受到了政治审查，随后被要求分手。&lt;/p&gt;
+&lt;p&gt;蒋经国的导师拉狄克失势后，王明成了新的政治权威。失去了保护伞的蒋经国，不仅在校园内面临着愈发严苛的政治审查，更直接暴露在王明的锋芒之下。然而，蒋经国并没有选择一味顺从。面对王明借“江浙同乡会”案掀起的整风浪潮，他不仅在听证会上当众嘲讽这一莫须有的罪名，甚至在日后王明作为中共驻共产国际代表重返莫斯科、权倾一时之际，依然敢于在公开会议上旧事重提，直指王明当年制造冤案、排斥异己。&lt;/p&gt;
+&lt;p&gt;1929年以后，苏联对所谓托派、反革命与外国间谍的清查不断扩大。许多中国学生遭到审讯、流放或监禁，部分人后来被处决；蒋经国认识的导师、同学与曾经保护过他的干部，也陆续从政治生活中消失。节目引用的苏联统计显示，1937年至1938年约154万人被捕、68万人被枪决。&lt;/p&gt;
+&lt;p&gt;蒋经国没有像许多同学那样遭到最严厉的处置。节目提出一种解释：他的身份既是蒋介石之子，也是苏联可能用来与南京沟通的政治筹码。蒋经国持续提交入党申请、保证忠诚，并在文字中批判父亲，可能既有信仰成分，也有自我保护的需要。他在这段时期的日记留下许多空白，因此很难断定每一次表态究竟出于真心、恐惧，还是两者同时存在。&lt;/p&gt;
+&lt;h2&gt;集体化和饥荒改变了他的治理观&lt;/h2&gt;
+&lt;p&gt;1931年以后，蒋经国先是进工厂做工，后来又被派到农村参加集体化运动。他亲眼看到国家强行征收粮食、农民生活困苦，也看到基层的行政命令互相矛盾。&lt;/p&gt;
+&lt;p&gt;对这段经历，节目特别做了澄清。流传很广的“在阿尔泰金矿服苦役九个月”一说，现有档案无法证实。他的日记反而显示，1933年他在乌拉尔的一家重型机械厂工作。换句话说，他在西伯利亚的经历可以确认，但具体在哪里、是否服过苦役，不能全盘照收。&lt;/p&gt;
+&lt;p&gt;在工厂里，蒋经国强调纪律、技术和劳动效率，但也逐渐意识到，光靠惩罚提高不了生产。1934年的记录显示，他认为掌握技术、产品做得好的人应该拿更多报酬。可见他对计划经济的看法也在调整。多年后回顾自己在上海主持经济管制的经历时，他也承认，当年的做法太依赖意志和政治要求，很难长期维持。节目因此认为，苏联岁月对他来说更像一场复杂的历练，而不只是意识形态灌输。&lt;/p&gt;
+&lt;h2&gt;回国不是抹掉过去，而是把苏联经验重新组合&lt;/h2&gt;
+&lt;p&gt;1937年，大清洗进入高峰，蒋经国终于离开了苏联。在这之前，他的处境仍然非常危险：王明一再翻出旧案，他被撤掉了工厂的职务，还被牵扯进日本间谍的嫌疑。中方需要先确认，蒋介石是否愿意接纳这个长年留在苏联、公开批判过父亲的儿子。蒋经国自己也拿不准父亲是不是还想让他回家。走进中国大使馆时，他问的第一件事就是父亲是否真的希望他回国。十二年的分离，已经在父子之间留下了很深的不信任。&lt;/p&gt;
+&lt;p&gt;回到中国后，他向蒋介石提交报告，重新学习中文与传统经典，并以传统礼仪修复父子关系，但没有立刻否定苏联社会中关于平等、组织与群众动员的经验。&lt;/p&gt;
+&lt;p&gt;多年以后，蒋经国执掌台湾，邓小平也在中国大陆重新掌握最高权力。这对莫斯科的老同学，最终在海峡两岸形成了鲜明对照。对于蒋经国在苏联的十二年，节目没有给出非此即彼的结论。他可能曾经真诚地相信革命，也可能在关键时刻把信仰当作保护自己的工具。更准确的说法是：信徒、质疑者、人质和政治继承人，这几重身份长期交织在他一个人身上。&lt;/p&gt;</content>
+    <source>
+      <title>中国数字时代 CDT 中文</title>
+      <link rel="self" href="https://chinadigitaltimes.net/chinese/feed/"/>
+      <link rel="alternate" href="https://chinadigitaltimes.net/chinese"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:61f176cc-e578-565c-8b12-5cfbd15112ca</id>
+    <title>大众不喜欢，反而自己很喜欢的作品是？核市奇谭Vol.132</title>
+    <updated>2026-12-18T15:00:00.000Z</updated>
+    <author>
+      <name>机核 GCORES</name>
+    </author>
+    <published>2026-12-18T15:00:00.000Z</published>
+    <link rel="alternate" href="https://www.gcores.com/radios/223430"/>
+    <category term="每日速览"/>
+    <content type="html">&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/3633a91e63a4ed55944f929555eec90c68272be2bf1c05eaa4939ccd27dc8494.jpg" /&gt;&lt;p&gt;本期时间轴制作：佟和&lt;/p&gt;&lt;p&gt;看的作品多了，经常会有“逆风而行”的时候。大家喜欢的作品自己不喜欢，或者自己喜欢的作品评分并不高的，今天我们就想聊聊这个。同时也推荐了最近看的一些书影音作品，包括《名画无感太正常：艺术另一面》《流人》《青春共体》和《黑牢城》等。&lt;/p&gt;</content>
+    <source>
+      <title>机核 GCORES</title>
+      <link rel="self" href="https://www.gcores.com/rss"/>
+      <link rel="alternate" href="https://www.gcores.com"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:d6de9960-d605-5429-953b-2130904eabc7</id>
+    <title>《007》新作正式公开，继续由IOI开发并发行</title>
+    <updated>2026-12-18T14:59:38.000Z</updated>
+    <author>
+      <name>机核 GCORES</name>
+    </author>
+    <published>2026-12-18T14:59:38.000Z</published>
+    <link rel="alternate" href="https://www.gcores.com/articles/223737"/>
+    <category term="每日速览"/>
+    <content type="html">&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/a364b24226e5581ba78c063eadabdbe7510501c55d77d24ba2dc8061417c2d8a.jpg" /&gt;&lt;p&gt;《007》新作正式公开，新作依旧由IO Interactive开发并发行，并与亚马逊米高梅工作室合作打造。官方表示，詹姆斯·邦德将以一段全新冒险重返游戏世界。&lt;/p&gt;&lt;div&gt;
+&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/4cd5b218a859b307ac5a05ed474d64c47432044a8a09cecc511e927d1c3c33a5.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;&lt;/p&gt;</content>
+    <source>
+      <title>机核 GCORES</title>
+      <link rel="self" href="https://www.gcores.com/rss"/>
+      <link rel="alternate" href="https://www.gcores.com"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:88edcf25-4274-53c1-8b76-867fb2b8c511</id>
+    <title>从小给魔兽充点卡月卡终于轮到魔兽送我典藏版了</title>
+    <updated>2026-12-18T14:22:21.000Z</updated>
+    <author>
+      <name>机核 GCORES</name>
+    </author>
+    <published>2026-12-18T14:22:21.000Z</published>
+    <link rel="alternate" href="https://www.gcores.com/videos/223717"/>
+    <category term="每日速览"/>
+    <content type="html">&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/f41a74f62711ed35524d74c4736e12ca84dd0c0ef9320bfa6c444da71e506f4d.png" /&gt;&lt;p&gt;大家好，机核旗下新账号【核意味HYW】就这样跟大家见面了……这是一个围绕着游戏与生活进行视频更新的账号，也许会有人好奇“在游戏媒体上班”是什么感觉？这个账号会尽量记录，呈现这种生活和乐趣，希望你点个关注，只要不出长差会保证至少周更……&lt;/p&gt;</content>
+    <source>
+      <title>机核 GCORES</title>
+      <link rel="self" href="https://www.gcores.com/rss"/>
+      <link rel="alternate" href="https://www.gcores.com"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:de4a67db-49b9-54b8-a10c-ef57e0952858</id>
+    <title>《塞尔达传说》大电影直面会将于12月22日举行</title>
+    <updated>2026-12-18T14:17:42.000Z</updated>
+    <author>
+      <name>机核 GCORES</name>
+    </author>
+    <published>2026-12-18T14:17:42.000Z</published>
+    <link rel="alternate" href="https://www.gcores.com/articles/223735"/>
+    <category term="每日速览"/>
+    <content type="html">&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/f4dc3880eeb74c7e7775ea0744f59d4fd1fcd714a34f0200538cf0af84b3d521.jpg" /&gt;&lt;p&gt;任天堂于今日宣布，《塞尔达传说》真人电影专场直面会将于&lt;span&gt;北京时间2026年12月22日22时&lt;/span&gt;举行，届时将首次公开影片画面。官方此前确认电影无副标题，具体原因“在观看电影后就能明白”。&lt;/p&gt;&lt;div&gt;
+&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/4e2d519067522aa0d8af0725a2a30fb809c81583617435b24be264340ad5781a.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;&lt;/p&gt;</content>
+    <source>
+      <title>机核 GCORES</title>
+      <link rel="self" href="https://www.gcores.com/rss"/>
+      <link rel="alternate" href="https://www.gcores.com"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:4600c983-5401-5f40-b113-f0499267a846</id>
+    <title>《冰汽时代 2》终章「激流」现已正式推出</title>
+    <updated>2026-12-18T12:46:51.000Z</updated>
+    <author>
+      <name>机核 GCORES</name>
+    </author>
+    <published>2026-12-18T12:46:51.000Z</published>
+    <link rel="alternate" href="https://www.gcores.com/articles/223733"/>
+    <category term="每日速览"/>
+    <content type="html">&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/0e77fd38212e7e82c467e25d1953ecbf7732145b1ebc10182c1492fc0a10004f.webp" /&gt;&lt;p&gt;《冰汽时代2》的第三个，也是最后一个DLC——「激流」现已登陆PC、PlayStation 5 和 Xbox Series X｜S 平台。&lt;/p&gt;&lt;div&gt;
+&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/08aebf3d8f24af53a1de4cfe7bcb1475d8187656e43488dc2942f020d8b7621c.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;在泰坦上度过漫长岁月后，你的民众终于抵达特斯拉山谷，拼尽一切寻找深埋于冰层之下的答案。在这个史诗般的全新剧情场景中，城市将围绕特斯拉能量塔而建，而你的抉择也将引向截然不同的结局。&lt;/p&gt;&lt;div&gt;
+&lt;figure&gt;&lt;p&gt;&amp;lt;内嵌内容，请前往机核查看&amp;gt;&lt;/p&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;
+如何驾驭全新的电力基础设施，将是玩家面临的核心挑战。你需要建造发电厂、风力涡轮机和蓄电池枢纽，架设以铜线导电的特斯拉输电塔，还要学会驾驭致命的白幕，将风暴中蕴藏的巨大能量转化为电能并储存起来。深入山谷地下，你将发现冰封的废墟、特斯拉遗弃的实验，还有一个神秘的地下群体——狞笑者。各派系围绕机器的用途争执不休，而要揭开山谷的秘密你就必须有所牺牲。&lt;/p&gt;&lt;p&gt;&lt;span&gt;「激流」为《冰汽时代 2》的故事画上了句点，但冰雪消融之日依然遥遥无期。接下来，重新演绎系列初代作品的《冰汽时代 1886》将与大家见面。此外，还有一个尚未公布的全新项目，将继续开拓《冰汽时代》宇宙。&lt;/span&gt;&lt;/p&gt;&lt;p&gt;为庆祝《冰汽时代2》最终篇章的正式推出，&lt;span&gt;游戏现已在Steam平台开启限时特惠活动！游戏本体享受55%的折扣（4.5折），包含最新DLC「激流」在内的豪华版更享58%的折扣（4.2折）。&lt;/span&gt;本次优惠将持续至北京时间2027年1月5日凌晨2点。现在正是踏入冰封世界、体验《冰汽时代2》完整篇章的绝佳时机！&lt;/p&gt;&lt;div&gt;
+&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/2ecb02844000ac87cfe29dd3552771ff9013191afe30c5d9c68716d8c2190e4b.png" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;&lt;span&gt;核心特色&lt;/span&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;
+&lt;span&gt;特斯拉山谷史诗战役&lt;/span&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;多结局、多分支的叙事，交织着社会裂痕、科学奇迹、道德抉择与末日白幕，其结局将决定人类文明的下一个篇章。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;
+&lt;span&gt;电气基础设施&lt;/span&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;部署特斯拉能量塔与先进的电网系统。掌控发电厂、风力涡轮机、电池枢纽与铜导管电线杆，解锁各类电气强化科技。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;
+&lt;span&gt;驾驭白幕风暴&lt;/span&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;风力涡轮机将致命风暴转化为可再生能源，把大自然最恐怖的威胁化为可收集、可存储的战略优势。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;
+&lt;span&gt;探索地下遗迹&lt;/span&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;全新的洞穴挖掘行动将揭开冰封地底的城市、特斯拉遗留的废弃实验，以及神秘的“狞笑者”族群。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;
+&lt;span&gt;机器持续进化&lt;/span&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;与特斯拉的造物展开互动，解锁全新科研分支与剧情真相。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;
+&lt;span&gt;理想国建设者扩展&lt;/span&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;新增两张地图与诸多内容，通过社会权力与治理体系的无限组合，带来极高的重玩价值。&lt;/p&gt;</content>
+    <source>
+      <title>机核 GCORES</title>
+      <link rel="self" href="https://www.gcores.com/rss"/>
+      <link rel="alternate" href="https://www.gcores.com"/>
+    </source>
+  </entry>
   <entry>
     <id>urn:uuid:4348ba47-0bb5-5193-b73d-8c8e76c6cc5f</id>
     <title>墙上的画与脚下的路｜机事本12.12-12.18</title>
@@ -28,7 +345,7 @@
 &lt;a href="http://sports.sina.com.cn/g/pl/2012-09-27/10226241059.shtml"&gt;12年球童变首发！阿森纳中国男孩亮相 接过亚当斯队旗&lt;/a&gt;&lt;/p&gt;&lt;p&gt;我甚至还记得当时和老编辑讨论这篇的标题，我想的是球童变首发、亚当斯队旗这个传承，然后再带上中国血统，老编辑说，中国男孩四个字当然是最重要的，并且由于字数限制，最后也拒绝了我给中国男孩加上双引号的建议。&lt;/p&gt;&lt;p&gt;不论是新闻点还是纯流量，甚至这篇本身的文字规范，当时初出茅庐的我还是太嫩了，放14年后的我看到这篇稿子，有好多地方都是需要修改的。不过当时，老编辑还是给了我这个实习生很大的自主权，很多时候都是“事后再复盘”。&lt;/p&gt;&lt;div&gt;
 &lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/9aa1f9b66b5ddff051a1dcce97370a7bf02ca4356c936d4c346bbaa7e381f59e.png" alt="有点怀念的界面" /&gt;&lt;figcaption&gt;(有点怀念的界面)&lt;/figcaption&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;另一方面，很有趣的是，刚刚冒头的时候，“阿森纳小将有望为国足效力”这种话其实很多人是当笑话来看的。当时既没有这种先例，互联网的舆论也和今天截然不同，评论区里很多都是“人家为什么要来”，“小编有病得治”这种话。我当然也知道，所以文章末尾还说，几无可能为国足效力。&lt;/p&gt;&lt;p&gt;谁能想到，几年之后，中国足球就这样迎来了归化政策，作为更名正言顺的“血缘归化”，尼科·延纳里斯在2019年1月从当时还在英冠的布伦特福德加盟北京国安，然后完成国足的首秀、成为历史首位“归化球员”，从此，“延纳里斯”变成了“李可”。&lt;/p&gt;&lt;p&gt;其实在那时，当时在另一家媒体当足球编辑的同事们，就调侃过我的“率先报道”推动了这事儿。我当然知道这不可能，当时的政策、人选，是很多专业的人筛查做出的，哪怕归化这件事本身，后面的利弊还是有很大的争议。&lt;/p&gt;&lt;p&gt;从足球的角度，延纳里斯的职业生涯远不能算有多成功，最开始，人们认为英格兰次级联赛的队长，应付中超和亚洲足球国家队比赛应该算得上游刃有余，然而亚洲足球的进步以及自己的伤病体质，让李可的国家队和俱乐部生涯都谈不上达到预期，事实上，李可最终也就代表中国队出场了12次，0球，0助攻。&lt;/p&gt;&lt;div&gt;
 &lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/a647d63fd9585ff42f6d1e0df8e8ad959c31cc755b11f4f1f91a20de30b5525c.png" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;有人觉得归化到最后一地鸡毛，有人觉得像蒋光太这样的案例终究是成功的，但整体上，谈及那一批归化，不论是血缘还是非血缘，都会心照不宣地用利益交换当做底色。不过理论上，李可也确实是一个很职业的人，生涯后期，他又来到了中国的另一个大城市上海，加盟申花后还收获了职业生涯唯一的正式比赛冠军，中国超级杯。&lt;/p&gt;&lt;p&gt;看李可的退役小作文，还是有些感慨，如果将足球生涯比作生命，那每个人的墓志铭将各有特色，对每个人来说，都是一段神奇之旅的结束，我也很喜欢英语交际当中，退役的祝贺语是Congratulations，很难直译成祝贺，但又带着一丝特殊的情感。&lt;/p&gt;&lt;p&gt;而我，也趁机回忆了一下14年前的自己，也算是一种满足。&lt;/p&gt;&lt;h1&gt;搞搞：留不住算不出牛年&lt;/h1&gt;&lt;p&gt;我不打算说很多，因为我很懒，也因为我不习惯对非面对面的对象说话。我只打算打上一些字，把脑子里的想法尽可能快地胡噜出去。以解决眼下的问题。&lt;/p&gt;&lt;p&gt;今年是牛年。今年据说是马年，但实际是牛年——对我来说是这样。&lt;/p&gt;&lt;p&gt;比如今年最标志性的文化作品是《牛来》，想想它包含了多少东西并且是以电影市场的衰亡为背景、而电影市场的衰亡又有自己的背景。历史就是诸背景的背景（这是我在某个书上看到过的阐释）。另外还有《奥德赛》，它直接展示了马变成牛的过程：从代表着权力者、侵略者智谋的木马到招致暴力神罚的牛群。谁能成为那个旁观的幽灵呢？还有其他可以成为的东西么？&lt;/p&gt;&lt;p&gt;牛让我想到牲祭。想到基拉尔。想到彼得·蒂尔、尼克·兰德。两年前黑暗启蒙和科技封建主义还只是奇怪的meme，如今它至少已经变成舞台上的现实。&lt;/p&gt;&lt;p&gt;当然也有拜金牛犊，其重点是拜金。全面的资本主义和金融化在危机当中显现出来。与之相反的是以伊朗为显著和极端代表的传统，比如马尔蒂亚的母亲得知他要去Vice City后说那里的人没有道德、迷失了方向（大意如此吧）。我给杰森注册的第一辆车叫奔牛，从一个据点偷来的，我选择注册因为它操控性很好，还是夸耀式的撞色。后来我偷了一些跑车，在改装上花了十几万几十万。真是一个享受型资本主义模拟器，可以就这样简单的坠入一个迷宫般的符号系统中，去玩味那些图案、材质的感官差异。&lt;/p&gt;&lt;p&gt;还有儒家，因为最近看了《东亚的王权与思想》——是一本历史学文集，其中一大主题是儒学在中韩日三国不同社会和历史情况下不同的样态——感到有很多被我忽视甚或完全视而不见的历史的踪迹。&lt;/p&gt;&lt;p&gt;还买了烤牛馍给同事们。&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/d55ff57f7ca72390e4b8f0c5c52dc8955c9ba88e710caaaaf9c3a5c05cc49b5c.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;&lt;/p&gt;&lt;h1&gt;&lt;/h1&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</content>
+&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/d55ff57f7ca72390e4b8f0c5c52dc8955c9ba88e710caaaaf9c3a5c05cc49b5c.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</content>
     <source>
       <title>机核 GCORES</title>
       <link rel="self" href="https://www.gcores.com/rss"/>
@@ -621,38 +938,6 @@
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:ee2a3d9b-8426-5fed-9c3f-7b37fd453916</id>
-    <title>《魔女：终末旅途》25%新史低，开启人格解体联动</title>
-    <updated>2026-12-18T06:54:38.000Z</updated>
-    <author>
-      <name>机核 GCORES</name>
-    </author>
-    <published>2026-12-18T06:54:38.000Z</published>
-    <link rel="alternate" href="https://www.gcores.com/articles/223701"/>
-    <category term="每日速览"/>
-    <content type="html">&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/8ada32c474fda6d0c1b03ee0297383bebce7e33c5ef3384c4a8471dcdbb0c601.webp" /&gt;&lt;p&gt;多人联机卡牌 Roguelite《魔女：终末旅途》已在 Steam 上线一段时间，商店页目前保持「特别好评」。北京时间 12 月 18 日，游戏将随 Steam 冬季特卖推出一次重大内容更新：四位新魔女、三套新卡包，以及界面换新、对话方式改变以及各种卡包补充新物品，并开启最新史低25%折扣！&lt;/p&gt;&lt;p&gt;&lt;span&gt;新版本更新内容：&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span&gt;四位新魔女&lt;/span&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;
-&lt;span&gt;魔王 · 罪业原体&lt;/span&gt;：围绕罪业层数作战的魔王，层数与伤害成正比，判定成功会让地方灭亡&lt;/li&gt;
-&lt;li&gt;
-&lt;span&gt;主天使 克莉斯娜&lt;/span&gt;：用契约给全队降费、抬本源的主天使，就算倒下也会化作小克莉斯娜，等两回合再回来。&lt;/li&gt;
-&lt;li&gt;
-&lt;span&gt;教皇 格莉斯菲尔&lt;/span&gt;：以骑士为战的指挥官 —— 骑士附身友方起防御，附身敌方补输出，随时都能换位。&lt;/li&gt;
-&lt;li&gt;
-&lt;span&gt;万物归一者 犹格索托斯&lt;/span&gt;：抽取三阶牌与更换牌序的外神，也是这次与《人格解体》联动的角色。&lt;/li&gt;
-&lt;/ul&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/f94bde5efe340fd28e2a6ceed69636d50da69c890ebef36db6425918ecb619fc.png" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;&lt;span&gt;两套DLC里的新卡包&lt;/span&gt;&lt;/p&gt;&lt;p&gt;「万物归一者」围绕血线与「越界」做文章：状态占比跨过 50% 边界，触发越界效果；「帷幕」牌按当前形态免费触发后再翻面，每回合限一次；一半以上是「朦胧」，跌到一半以下是「真知」，形态切换本身就是收益。&lt;/p&gt;&lt;p&gt;「影魔集群」核心是「饕餮」：吞掉手牌换养分，一、二、三阶牌分别给 10、20、30 点，诅咒牌与生成的牌减半；被吞的牌永久离开牌组，养分则永久保存，喂过阈值就进化并继承。&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/b0383f73c76b07048d9ff44a8756047700d4d7fddfb524c26b9389fd4fa665e6.png" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;&lt;span&gt;界面重置，对话换新&lt;/span&gt;&lt;/p&gt;&lt;p&gt;主界面整体重置为横版场景式布局，主界面 UI 与对话逻辑一并翻新，剧情推进改为对话框呈现；标题界面加入 L2D 动效，赛琳妮新增一整套像素表情包。&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/53da5cdf7e2cb6e692e83351d405ae99246e4c1a5f9e5ca62c3152b36d9e3a40.png" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;&lt;span&gt;与《人格解体》的内容联动&lt;/span&gt;&lt;/p&gt;&lt;p&gt;角色「万物归一者 犹格索托斯」，以及卡包「万物归一者」，围绕门与星之钥的设定做了对应设计。联动以内容形式落地，随 6 元 DLC 一同解锁。&lt;/p&gt;&lt;p&gt;&lt;span&gt;联动捆绑包&lt;/span&gt;&lt;/p&gt;&lt;p&gt;本次联动捆绑包在本体已有的折扣上折上折，捆绑包20%折扣。&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/7c9e684ccb5852bcbdf6912ada7eebc6532630c532daf24e2d4f094d9d65341f.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;&lt;span&gt;关于游戏介绍：&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span&gt;魔女即是灾厄，而你执掌其命运&lt;/span&gt;&lt;/p&gt;&lt;p&gt;她们是末路之花，是世界终结的象征。你为每位魔女排好日程、安排因果，带她们一程一程走向终末；是成为毁灭的执行者，还是在绝境里留下一点微光，全在抉择之间。&lt;/p&gt;&lt;p&gt;&lt;span&gt;自由卡牌构筑，造出属于你的【超级卡牌】&lt;/span&gt;&lt;/p&gt;&lt;p&gt;消耗真理之晶，按规则自造「超级卡牌」，再自由剔除不需要的牌 —— 卡组完全按个人打法搭，没有固定套路。&lt;/p&gt;&lt;p&gt;并且可以围绕&lt;span&gt;卡牌、遗物、祝福：&lt;/span&gt;三维养成来让对局变得更加游刃有余&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/60b646fd95cb4796f6a3bae657daf0208528631b15c601929a9248ebe596215f.png" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;&lt;span&gt;最多四人联机，组建魔女小队&lt;/span&gt;&lt;/p&gt;&lt;p&gt;支持最多 4 人联机，与好友组队应对愈发危险的敌人。不同魔女的配合能拼出更多流派，给队友堆满 BUFF，或者故意坑上一把，各有各的乐趣。&lt;/p&gt;&lt;p&gt;&lt;span&gt;抽取命运牌，自定义这趟旅途&lt;/span&gt;&lt;/p&gt;&lt;p&gt;在地图界面抽取命运牌，排进时间轴，自定义她们每日的遭遇；巧妙的事件组合，会打开意想不到的剧情与奖励。&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/9432a12ea52826a216ae91f9937a35a0152142b8aa58afa1a5e56fd556924b91.png" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;&lt;span&gt;创意工坊已开放，终末世界持续生长&lt;/span&gt;&lt;/p&gt;&lt;p&gt;Steam 创意工坊现已开放，玩家可以创作新的魔女形象、卡牌、剧情与美术模组，为这个终末世界持续注入新内容。游戏同时支持 Steam 云存档、成就与集换式卡牌。&lt;/p&gt;&lt;p&gt;一场关于毁灭与拯救的卡牌史诗仍在继续。12 月 18 日，就在 Steam 搜索《魔女：终末旅途》，踏入奥尔德林，执笔写下魔女与世界的终末诗篇。&lt;/p&gt;&lt;p&gt;商店页：https://store.steampowered.com/app/3709430/&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</content>
-    <source>
-      <title>机核 GCORES</title>
-      <link rel="self" href="https://www.gcores.com/rss"/>
-      <link rel="alternate" href="https://www.gcores.com"/>
-    </source>
-  </entry>
-  <entry>
     <id>urn:uuid:e77b98aa-f441-54c7-a8d6-86f6f15a7bc7</id>
     <title>受够了在隐私和手感之间做选择，我自己做了款 iOS 输入法：Lokey</title>
     <updated>2026-12-18T06:53:18.000Z</updated>
@@ -670,181 +955,6 @@
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:3e652e21-52a8-51cc-8f44-b2cd75c57ba9</id>
-    <title>《魔界战记DISGAEA 7》全新DLC、《Nintendo Switch 2 Edition》、Steam版免费更新及DLC开始发布公告</title>
-    <updated>2026-12-18T06:38:00.000Z</updated>
-    <author>
-      <name>机核 GCORES</name>
-    </author>
-    <published>2026-12-18T06:38:00.000Z</published>
-    <link rel="alternate" href="https://www.gcores.com/articles/223693"/>
-    <category term="每日速览"/>
-    <content type="html">&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/72063a5e32f98b8c90b341bb0ffa84452221d2b2f7e51f0b3f931bec3d177e76.jpg" /&gt;&lt;p&gt;日本一宣布，史上最凶SRPG《DISGAEA 7》已于2026年12月17日（周四）开始发布全新DLC、Nintendo Switch 2 Edition，以及Steam版免费更新与DLC。&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/422ca29690f1101c2d9506be64a9e5a093ee2659eb7da152f2446571dfd16189.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;&lt;span&gt;【日本一的人气角色参战！新DLC加入全新剧情】&lt;/span&gt;&lt;/p&gt;&lt;p&gt;《DISGAEA 7》新DLC已于今日12月17日（周四）起在PlayStation®5、PlayStation®4、Nintendo Switch™、Steam®平台发布！新DLC将打破《DISGAEA》系列的边界，带来日本一的各种人气角色！新DLC中更有跌宕起伏的全新原创剧情，粉丝不容错过！各平台玩家可在Nintendo eShop、PlayStation Store或Steam上购买。敬请亲身体验进一步扩展的《DISGAEA 7》世界！&lt;/p&gt;&lt;p&gt;&lt;span&gt;▼可于此处查看《DISGAEA 7》新DLC的相关详情！&lt;/span&gt;&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;p&gt;&amp;lt;内嵌内容，请前往机核查看&amp;gt;&lt;/p&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/b2eb437851be1464d28495f9aee8ae9dbcd3bd177555bba6f3a352d54fc5b72b.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;&lt;span&gt;登场角色&lt;/span&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;比由里（《魔界战记 DISGAEA6》）&lt;/li&gt;
-&lt;li&gt;玛裘蕾努（《魔界战记 DISGAEA6》）&lt;/li&gt;
-&lt;li&gt;暴君瓦尔巴特杰（《魔界战记DISGAEA４》）&lt;/li&gt;
-&lt;/ul&gt;&lt;p&gt;&lt;span&gt;故事简介&lt;/span&gt;&lt;/p&gt;&lt;p&gt;孩子们的声援会化为力量！“新伙伴彩虹武士道参战？”富士接到了来自彩虹战队虹野比由里的热情邀请，魔法少女玛裘蕾努也跑来凑热闹，现场顿时乱成一团。&lt;/p&gt;&lt;p&gt;更有孤高的恶魔——暴君瓦尔巴特杰现身，难道这下要陷入绝境了？！最终成为彩虹战队新成员的究竟会是……？&lt;/p&gt;&lt;p&gt;&lt;span&gt;游戏画面&lt;/span&gt;&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/4928273feb501a32543f68b452a23099dff9e745de40979e4051e16338fd3be5.png" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/ac51c64b7bfccf53ba5251d8c4c23570d66dc680299ae2992c27a538a6787f27.png" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;新剧情：代理人与幽灵与黑暗圣母篇&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/b2b2b057c0c099d99d73f1bf19e4f328c6dc1eed98622199900302a71f029e6b.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;&lt;span&gt;登场角色&lt;/span&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;玛萝妮（《Phantom Brave:The Lost Hero》）&lt;/li&gt;
-&lt;li&gt;魔王普莉耶（《La Pucelle: Ragnarok》）&lt;/li&gt;
-&lt;/ul&gt;&lt;p&gt;&lt;span&gt;故事简介&lt;/span&gt;&lt;/p&gt;&lt;p&gt;想赚钱的话，直接从海盗身上搜刮不就行了！富士带着这套完美的理论去袭击海盗，却被扣上无中生有的罪名，被当成了坏人。不仅遭到心地善良的少女玛萝妮和幽灵青年亚修怀疑，&lt;/p&gt;&lt;p&gt;甚至还被人称“黑暗圣母”的魔王普莉耶当成绑架犯。富士究竟能否解开误会，无罪获释呢？！&lt;/p&gt;&lt;p&gt;&lt;span&gt;游戏画面&lt;/span&gt;&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/f4eb26960aa65eadde6437b36fa65a3776c0dbcaf313ecd15bdd1c24fa125472.png" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/6563119ad50377ef6006dcff1525726704aeef38146581c0f7519cff54611ac5.png" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;新剧情：平行世界的主角们篇&lt;/p&gt;&lt;p&gt;预计发布日期2026年12月17日（四）&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/71ebea67dfa16cff10f7163410536885b396ad03cbab120111734d711d5e6a21.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;&lt;span&gt;登场角色&lt;/span&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;雷帝拉哈尔（《魔界战记DISGAEA RPG》）&lt;/li&gt;
-&lt;li&gt;圣女艾特娜（《魔界战记DISGAEA RPG》）&lt;/li&gt;
-&lt;li&gt;冰帝罗莎琳德（《魔界战记DISGAEA RPG》）&lt;/li&gt;
-&lt;li&gt;西西莉XENO（《魔界战记DISGAEA RPG》）&lt;/li&gt;
-&lt;/ul&gt;&lt;p&gt;&lt;span&gt;故事简介&lt;/span&gt;&lt;/p&gt;&lt;p&gt;如果当初稍有那么一点不同，未来就会大不相同……众人将与来自不同于原本历史的世界线的角色们相遇。&lt;/p&gt;&lt;p&gt;为了寻找拥有强大力量的邪剑，雷帝拉哈尔与圣女艾特娜来到了日之本魔界。而觊觎那把邪剑的刺客——冰帝罗莎琳德也被派往此处。&lt;/p&gt;&lt;p&gt;富士一行人被卷入这场争夺战当中，最后挡在他们面前的幕后黑手竟是西西莉XENO。围绕着邪剑展开、赌上世界命运的故事，那令人意外的结局究竟是……！&lt;/p&gt;&lt;p&gt;&lt;span&gt;游戏画面&lt;/span&gt;&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/13727c6bf47dccb730176c61c63f3d86b8dc11d671f7d498260f7311123aeab6.png" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/b0a267c9652a8d8607e587af7126fb447547098870a1c0757d90f8a82ce61820.png" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;&lt;span&gt;新剧情：复仇老鼠与迷路女孩篇&lt;/span&gt;&lt;/p&gt;&lt;p&gt;预计发布日期 2026年12月17日（四）&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/796a2775505d3535112e49c06fc592fbfb2a9841d13d38686567789d2eef83e5.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;登场角色&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;MAD RAT（《MAD RAT DEAD》）&lt;/li&gt;
-&lt;li&gt;少女（《夜回》）&lt;/li&gt;
-&lt;/ul&gt;&lt;p&gt;故事简介&lt;/p&gt;&lt;p&gt;“你相信这世上有鬼怪存在吗？”富士和碧莉莉卡听说了怪谈后，来到了灵异地点。结果那座小镇周围空无一人，连鬼怪都不见踪影，显得诡异至极。他们唯一遇到的，是一只与富士完全合不来的凶暴老鼠MAD RAT。&lt;/p&gt;&lt;p&gt;为了揭开小镇的谜团，富士一行人不断向更深处探索。就在这时，一名神秘少女突然现身……？！以这座诡异的小镇为中心，一连串奇妙遭遇接连降临在富士和碧莉莉卡身上。&lt;/p&gt;&lt;p&gt;游戏画面&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/417c721b7cd85308d232a3d1c6f6b8c5e933fa99c133d782fc8070aed4a47b49.png" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/29a0dbcaf0b2fec7bb31983f13ef8e2fdf9dd8181dd076121083c8e21746d7e1.png" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;《DISGAEA 7》第二季礼包&lt;/p&gt;&lt;p&gt;预计发布日期2026年12月17日（四）&lt;/p&gt;&lt;p&gt;本礼包包含以下DLC：&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;·英雄与魔法少女与暴君篇&lt;/li&gt;
-&lt;li&gt;·代理人与幽灵与黑暗圣母篇&lt;/li&gt;
-&lt;li&gt;·平行世界的主角们篇&lt;/li&gt;
-&lt;li&gt;·复仇老鼠与迷路女孩篇&lt;/li&gt;
-&lt;/ul&gt;&lt;p&gt;&lt;span&gt;【画面更加清晰流畅 《DISGAEA 7》 Nintendo Switch 2 Edition登场！】&lt;/span&gt;&lt;/p&gt;&lt;p&gt;正在Nintendo Switch 2上游玩Nintendo Switch版《魔界战记DISGAEA 7 完整收入，点击就玩》或《DISGAEA 7》的玩家，好消息！购买“升级通行证”可将游戏升级至“Nintendo Switch 2 Edition”！“Nintendo Switch 2 Edition”不仅拥有更高的分辨率，游戏画面更加清晰细腻，同时也拥有更高的帧率，游戏体验更加流畅。“升级通行证”可在Nintendo eShop购买！&lt;/p&gt;&lt;p&gt;&lt;span&gt;■分辨率提升&lt;/span&gt;&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/6e836eeebbcf5df80145dc828ac9d1ee87fa72670a1ab1053a4f99d282fd970a.png" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/20b02b671a5f9b9321d8bc28e48567cf0cc5ed7bd95a24b2c80368784f3aa958.png" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;高分辨率使画面更加清晰细腻。&lt;/p&gt;&lt;p&gt;&lt;span&gt;■帧率提升&lt;/span&gt;&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/2e4d677de0b4ed584e09229c07a7d0cdf0636e2e1b86b5fb4d7a8c8c780b3fde.png" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/12e801744344685bbd2638658a6b4da9e8d9c51285a7096c8d86950356ea7100.png" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/88c5383ca0f5aff92bdfdf5f7fdcbf1e6e706b882b6917b2040d58ffec98eb3b.png" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/b180834a90ae6bc8ac696457089e8f138a52d95a8bb3a3824b90981d1fef372c.png" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/1369839cf36bfe07f0f1b001942b83de7f33d1771d1a8f25d9241851b3debac8.png" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;高帧率带来更加流畅的游戏体验！。&lt;/p&gt;&lt;p&gt;&lt;span&gt;＜凭持有者折扣可优惠购买升级通行证！＞&lt;/span&gt;&lt;/p&gt;&lt;p&gt;已购买Nintendo Switch 版《DISGAEA 7》并想升级到Nintendo Switch 2 Edition的玩家敬请注意！现能够以优惠价格188HKD，购买包含升级通行证在内的《魔界战记DISGAEA 7 Nintendo Switch 2 Edition 完整收入，点击就玩》。&lt;/p&gt;&lt;p&gt;对《魔界战记DISGAEA 7 完整收入，点击就玩》中包含的DLC感兴趣的玩家，千万不要错过本次机会！&lt;/p&gt;&lt;p&gt;&lt;span&gt;【Steam版《DISGAEA 7》免费更新与付费·免费DLC确定发布】&lt;/span&gt;&lt;/p&gt;&lt;p&gt;在Nintendo Switch/PlayStation5/PlayStation4版中作为免费扩展包发布的“新增伐神继承”“解锁能力值上限”“新增罗刹巴尔”等内容，也可在Steam平台通过免费更新获得！此外，讲述《DISGAEA 7》的角色挑战DISGAEA系列各个魔界的“界援队篇”将作为付费DLC登陆Steam平台；包含“葱”“气球”等在内的Comic Market 104 商品购买特典“趣味武器套装”则将作为免费DLC在Steam平台登场。正在Steam平台游玩《DISGAEA 7》的玩家欢迎借此机会，尝试各种新内容！&lt;/p&gt;&lt;p&gt;&lt;span&gt;＜新增伐神继承＞&lt;/span&gt;&lt;/p&gt;&lt;p&gt;可在主线剧情通关后通过议题“想要自由使用魔改神器！”解锁。议题通过后，所有角色均可发动“伐神模式”。&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/36c31c9eedef1118941a01378838fed4ad3abe9ceb10b81adafcc118c3727a29.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/e10b8d0f0d93d7c686f3010c98bfbc7157c66e2faa13cd7d72a21a50bd7d2a95.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;&lt;span&gt;＜解锁能力值上限＞&lt;/span&gt;&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/70aec630f8dc1fc15a725eec5ab47ec2a7a0ed41294fcd074bb6f91356764c33.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/2dbcf08f592ae78850a272c8e1bc431b27353a59be47a78243022327a590d114.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;可在完成“修罗巴尔降临篇”后通过议题“想要突破能力极限！”解锁。突破能力值上限，尽情培养自己心仪的角色吧！&lt;/p&gt;&lt;p&gt;&lt;span&gt;＜新增罗刹巴尔＞&lt;/span&gt;&lt;/p&gt;&lt;p&gt;可在完成“修罗巴尔降临篇”后通过议题“想要与突破极限的超魔王战斗！”解锁。挑战拥有异次元级强大力量，战胜实力远超最终头目的强敌“罗刹巴尔”吧！&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/9587db9a28642c09fbab33b9035a5db6b74df5a784c531818b7b55182f67ad4b.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/0655fc85f873ed053b5e5bf8c0245c227df72bb8638c719d8ee807aa047bcd43.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;&lt;span&gt;＜界援队篇＞&lt;/span&gt;&lt;/p&gt;&lt;p&gt;「可在主线剧情通关后游玩“界援队篇”。在完成“界援队篇”后，新角色“浅葱”将加入队伍。敬请关注富士一行冲出大僵户魔界，与“DISGAEA”系列历代人气角色同台展开大冒险！&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/95e6c113ab3425d51096336a9e5ab6e283911f101fbbcafcf3bfe4192349dbe5.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/149bb7ef715449aff3b9051cb17ff0226d74390d5cddb161af7071c46c0faff8.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;&lt;span&gt;【作品信息】　&lt;/span&gt;&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/4f1668fecf9bda34a17bffe3cf9ec43090dff42ffa87849aed694661252770a3.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/eb538eb213d82314d2814aef21d3f15a3f4e11523f21e1e3f4432948e8c3ceb1.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/1b5fcc3de441d1e2306b6ff66c4b2436a474f585adf42906cb8ad31ae2405919.png" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/62259032265804678280494f52469fa331b26d8078f143dc15e267b2f62debaa.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/3fb40a8263e30a9305351a7b390625fae26ed8d254f5138410c45d00e8db0ff8.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;全球累计销量超500万份的史上最凶SRPG《DISGAEA》系列第七作！“最高等级9999”“过亿伤害”理所当然！从角色跳出关卡实现“超”级巨化的“极魔化”，到可以做出能吃的剑？！&lt;/p&gt;&lt;p&gt;“道具转生”等打破常识的全新要素不胜枚举！！&lt;/p&gt;&lt;p&gt;以和风魔界“日之本魔界群”为舞台，流浪武士“富士”和日之本的阿宅少女“碧莉莉卡”为从侵略者手中夺回荒废已久的日之本魔界，将举起“打倒大僵户幕腐”的旗帜，大闹特闹！胸怀武士道精神，将无能的幕腐一刀两断！&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</content>
-    <source>
-      <title>机核 GCORES</title>
-      <link rel="self" href="https://www.gcores.com/rss"/>
-      <link rel="alternate" href="https://www.gcores.com"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:bb72d0a2-5c59-5a57-bf03-168dc6c389a3</id>
-    <title>像素冒险 RPG《爱氏物语》大型战斗更新伴随冬促折扣现已上线</title>
-    <updated>2026-12-18T06:33:00.000Z</updated>
-    <author>
-      <name>机核 GCORES</name>
-    </author>
-    <published>2026-12-18T06:33:00.000Z</published>
-    <link rel="alternate" href="https://www.gcores.com/articles/223694"/>
-    <category term="每日速览"/>
-    <content type="html">&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/64fdcf1df4434113773d1aa898f75ff1f7582047d743b99417276b5d829f1ffc.webp" /&gt;&lt;p&gt;由马来西亚独立开发者 Mas 打造的手绘像素冒险 RPG《爱氏物语》（Artis Impact）今日正式推出大型更新第 1 弹，并将同步参与 2026 年 Steam 冬季特卖（北京时间 2026 年 12 月 18 日凌晨 2:00 至 2027 年 1 月 5 日凌晨 2:00，活动期间享8折优惠，折后价54.4元）。&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/d44cd4d1b03618dc19c1a14d7f7666ec781ff7ebaf70e8b66f15c16aca755eef.png" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;本次更新聚焦战斗策略深度与日常养成体验，带来全新的战斗槽位与属性机制、能量系统、技能熟练度与序列模式、打工动态供需系统以及专属教学地图，并对游戏内多项 UI 界面进行了集中优化。玩家现可通过 Steam 客户端直接更新体验。&lt;/p&gt;&lt;h1&gt;游戏链接&lt;/h1&gt;&lt;ul&gt;
-&lt;li&gt;Steam 商店页：&lt;a href="https://store.steampowered.com/app/1864000/Artis_Impact/?l=schinese"&gt;https://store.steampowered.com/app/1864000/Artis_Impact/?l=schinese&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;简体中文官方网站：&lt;a href="https://artisimpact.happinet-games.com/sc/"&gt;https://artisimpact.happinet-games.com/sc/&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;&lt;h1&gt;更新核心内容&lt;/h1&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/6bdeec7053f4d5d6f7aba1997137aaa336b41b3f57ceda86b2805ca5631cdf1e.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;h2&gt;全新战斗与属性体系&lt;/h2&gt;&lt;p&gt;敌人现已实装 HP、MP、TP 三条独立槽位，不同技能可分别针对对应槽位造成伤害，战斗策略性显著提升：&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;
-&lt;span&gt;MP&lt;/span&gt; 现将与 &lt;span&gt;ATT&lt;/span&gt; 一同直接影响攻击力。&lt;/li&gt;
-&lt;li&gt;
-&lt;span&gt;TP&lt;/span&gt; 现将与 &lt;span&gt;DEF&lt;/span&gt; 一同直接影响防御力。&lt;/li&gt;
-&lt;/ul&gt;&lt;p&gt;由于战斗过程中 ATT 与 DEF 基本保持固定，玩家现在可以通过削减敌人的 MP 或 TP，直接压低其攻击力或防御力。每个技能均拥有专属的伤害类型（HP、MP 或 TP），根据战局合理搭配技能，将成为击破强敌的关键。&lt;/p&gt;&lt;p&gt;&lt;span&gt;新属性说明一览&lt;/span&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;
-&lt;span&gt;HP&lt;/span&gt;（生命值）：角色体力。&lt;/li&gt;
-&lt;li&gt;
-&lt;span&gt;MP&lt;/span&gt;（臂力值 / Arm Points）：影响攻击力。&lt;/li&gt;
-&lt;li&gt;
-&lt;span&gt;TP&lt;/span&gt;（腿力值 / Leg Points）：影响防御力。&lt;/li&gt;
-&lt;li&gt;
-&lt;span&gt;ATT&lt;/span&gt;：角色基础攻击力。&lt;/li&gt;
-&lt;li&gt;
-&lt;span&gt;DEF&lt;/span&gt;：针对 HP 伤害的防御力。&lt;/li&gt;
-&lt;li&gt;
-&lt;span&gt;ART&lt;/span&gt;：针对 MP 伤害的防御力。&lt;/li&gt;
-&lt;li&gt;
-&lt;span&gt;RES&lt;/span&gt;：针对 TP 伤害的防御力。&lt;/li&gt;
-&lt;li&gt;
-&lt;span&gt;AGI&lt;/span&gt;：决定战斗中的行动顺序。&lt;/li&gt;
-&lt;li&gt;
-&lt;span&gt;LUK&lt;/span&gt;：影响施加或抵抗异常状态的概率。&lt;/li&gt;
-&lt;/ul&gt;&lt;h2&gt;能量系统&lt;/h2&gt;&lt;p&gt;训练与战斗均会消耗角色能量。在能量较低的状态下进食或睡眠，有概率触发角色属性的永久提升，让用餐与休息成为角色成长循环中更具价值的环节。&lt;/p&gt;&lt;h2&gt;Skill-EX、砒霜中毒 HUD 显示与序列模式&lt;/h2&gt;&lt;ul&gt;
-&lt;li&gt;
-&lt;span&gt;Skill-EX（技能熟练度）&lt;/span&gt;：部分技能在战斗中反复使用后会积累熟练度，熟练度越高，越能解锁威力更强的 Skill-EX 版本（受技能等级/Rank 影响）。&lt;/li&gt;
-&lt;li&gt;
-&lt;span&gt;砒霜中毒状态常驻显示&lt;/span&gt;：无论在地图探索还是战斗中，砒霜中毒状态现均会常驻显示于画面 HUD，便于玩家随时掌控角色状态。&lt;/li&gt;
-&lt;li&gt;
-&lt;span&gt;新增序列模式（Sequence Mode）&lt;/span&gt;：为配合 HP、MP、TP 多类型伤害技能的切换需求，战斗技能选择界面新增序列模式。玩家只需按 &lt;span&gt;Shift&lt;/span&gt; 键即可切换，更顺畅地在各类技能之间浏览与选择。&lt;/li&gt;
-&lt;/ul&gt;&lt;h2&gt;打工收入与供需系统&lt;/h2&gt;&lt;p&gt;打工收益机制迎来重构，报酬现由主角"茜"的总等级与总属性共同决定：&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;茜的总等级越高，打工报酬越高。&lt;/li&gt;
-&lt;li&gt;茜的总属性将决定可获得报酬的上限。&lt;/li&gt;
-&lt;/ul&gt;&lt;p&gt;此外，更新新增了&lt;span&gt;供需系统（Supply and Demand System）&lt;/span&gt;，实时动态调整各项打工的薪资水平。长时间未接取的打工将提供更高报酬，而反复从事同一份打工则会使报酬逐步下降，鼓励玩家灵活规划日常路线。&lt;/p&gt;&lt;h2&gt;专属教学地图&lt;/h2&gt;&lt;p&gt;玩家现可通过存档机器人（SaveRoid）NPC 进入新增的专属教学地图，随时回顾本次实装的新系统以及此前游戏内说明较少的基础机制。&lt;/p&gt;&lt;h1&gt;关于《爱氏物语》&lt;/h1&gt;&lt;p&gt;《爱氏物语》（Artis Impact）是一款融合手绘像素美术、经典回合制战斗与轻松日常玩法的叙事冒险 RPG。玩家将扮演性格冷静又充满活力的少女特工"茜"，与理性毒舌的 AI 伙伴"Bot"结伴同行，在失控 AI 支配的末世世界中探索隐藏秘密、结识古怪居民，并体验打工、烹饪、升级家园等生活内容。本作曾获 BitSummit PUNCH 朱色奖（大奖）与 RPG Maker Award 2026 大奖。&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</content>
-    <source>
-      <title>机核 GCORES</title>
-      <link rel="self" href="https://www.gcores.com/rss"/>
-      <link rel="alternate" href="https://www.gcores.com"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:4ec2987b-500e-5f98-9e19-f60820dd407f</id>
-    <title>《人类守护者》实装「穿越计划」8.0更新</title>
-    <updated>2026-12-18T06:32:00.000Z</updated>
-    <author>
-      <name>机核 GCORES</name>
-    </author>
-    <published>2026-12-18T06:32:00.000Z</published>
-    <link rel="alternate" href="https://www.gcores.com/articles/223695"/>
-    <category term="每日速览"/>
-    <content type="html">&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/2a43e17f5d86f63cad8f0900fe8cfe12cec012108b028e4c49e9118e65f78c50.webp" /&gt;&lt;p&gt;芬兰独立游戏工作室 Channel37 今日宣布，旗下单人生存建造冒险游戏《人类守护者》正式推出 8.0 版本更新「穿越计划」。算上此前惊喜推出的 3.5 和 5.5 版本，这已是游戏进入抢先体验以来的第十次大型内容更新。自 2025 年 11 月上线以来，Steam 玩家累计游玩时长估计已达 2500 万小时，人均超过 55 小时。&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/063da66008b19dd9ca1e22ef9ab0505e37c80aca25f05930f6383e9d06c226c9.png" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;在被海水淹没的地球上，你是最后一台仍在运转的守护者机器人。你要四处打捞零件，维持船只运转，还要用人类种子培育出新一代人类，将他们送入太空轨道。从最初启航到今天，守护者的使命始终如一。随着十次大型更新陆续加入新的地点、载具、技术系统和委员会任务，玩家能探索的地方更多了，能动手建造的东西也越来越丰富。&lt;/p&gt;&lt;p&gt;如今，你亲手送上太空的人类开始给你派任务了。「穿越计划」引入了「场域延续」（Field Continuance）校准项目。玩家将深入偏远设施，回收校准立方体，推动皮顺（Pishon）的修复工作。你还可以在各个地点之间开辟新通道，设计自动化设备，巧用游戏中的物理机制解决难题。&lt;/p&gt;&lt;h2&gt;8.0 版本「穿越计划」更新亮点&lt;/h2&gt;&lt;ul&gt;
-&lt;li&gt;
-&lt;span&gt;委员会全新校准挑战&lt;/span&gt;　破解物理谜题，穿越迷宫，找到隐藏房间，回收校准立方体，为太空轨道上的研究提供支持，赢取修复种子。&lt;/li&gt;
-&lt;li&gt;
-&lt;span&gt;自建本地传送门&lt;/span&gt;　亲手制作、放置传送门并为其命名，打通各地之间的通道，前往远方的校准设施。&lt;/li&gt;
-&lt;li&gt;
-&lt;span&gt;信号、数据与自动化&lt;/span&gt;　将传感器、处理器、显示器和机械设备连接起来，利用 DataFreight 系统自动搬运资源。现在还能沿着墙面和地板铺设固定线缆。&lt;/li&gt;
-&lt;li&gt;
-&lt;span&gt;极地货运雪橇&lt;/span&gt;　驾着雪橇驰骋冰原。转向和碰撞都遵循物理规律，拐弯时可得当心！&lt;/li&gt;
-&lt;li&gt;
-&lt;span&gt;泰迪迎来升级&lt;/span&gt;　给泰迪换上新帽子，还能通过新增的控制选项调整它的行为。看样子，泰迪还在偷偷准备一份节日惊喜。&lt;/li&gt;
-&lt;/ul&gt;&lt;p&gt;Channel37 联合创始人兼创意总监 Antti Ilvessuo 表示：“最初，只有一个机器人，想方设法让一艘船继续航行。一年后，你亲手培育出来的人类，已经开始给你出工程难题了。我们希望这个世界能像这样一点点展开，让玩家总有新发现，碰上难题时也能想出更多解法。”&lt;/p&gt;&lt;p&gt;8.0 版本还优化了游戏性能，减少了制作物品时的卡顿，降低了内存占用，并修复了多个现有系统中的问题。&lt;/p&gt;&lt;h2&gt;试玩版更新，节日特惠开启&lt;/h2&gt;&lt;p&gt;&lt;a href="https://store.steampowered.com/app/1783560/The_Last_Caretaker/"&gt;《人类守护者》新版试玩版&lt;/a&gt;现已上线。玩家可以探索三处新地点和更广阔的水域，体验更流畅的游戏表现和新增的无障碍选项。&lt;/p&gt;&lt;p&gt;&lt;span&gt;2026 年 12 月 17 日至 2027 年 1 月 4 日，《人类守护者》限时七五折。&lt;/span&gt; 12 月 24 日至 27 日，游戏中还将迎来节日惊喜。&lt;/p&gt;&lt;p&gt;《人类守护者》计划于 2027 年春季推出 1.0 正式版。正式版上线后，团队仍将继续开发游戏。&lt;/p&gt;</content>
-    <source>
-      <title>机核 GCORES</title>
-      <link rel="self" href="https://www.gcores.com/rss"/>
-      <link rel="alternate" href="https://www.gcores.com"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:82f540fc-08a6-54db-81e3-6d2ebbbbcb60</id>
-    <title>《人类 2》发布最新加长版实机预告片</title>
-    <updated>2026-12-18T06:31:00.000Z</updated>
-    <author>
-      <name>机核 GCORES</name>
-    </author>
-    <published>2026-12-18T06:31:00.000Z</published>
-    <link rel="alternate" href="https://www.gcores.com/articles/223696"/>
-    <category term="每日速览"/>
-    <content type="html">&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/8a6b7415db8b8b7845190f8ef701b4fb3080a1c3c102d6e67264b002c365e407.jpg" /&gt;&lt;p&gt;继在游戏大奖（The Game Awards，简称 TGA）上首度公开「大自然」预告片后，Amplitude Studios 今日发布了这支预告片的加长版。《人类 2》是工作室即将推出的历史回合制策略新作。本片由游戏高级编剧 Bridget Behrmann 解说，深入介绍游戏的特色玩法系统之一「大自然」，展示动态气候如何影响各个时代的文明发展、扩张与适应。《人类 2》将于 2027 年 3 月 16 日在 PC 平台开启抢先体验。&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;p&gt;&amp;lt;内嵌内容，请前往机核查看&amp;gt;&lt;/p&gt;&lt;/figure&gt;&lt;/div&gt;&lt;h1&gt;因地制宜，适应环境&lt;/h1&gt;&lt;p&gt;预告片从中美洲的丛林讲起，跟随「无惧死亡者」，展开前哥伦布时期文明的首个故事。在全新的适应树系统中，八种生物群系各有独特习俗。玩家在同一生物群系内建立更多定居点，即可逐步解锁这些习俗。适应树的最高层级将解锁一项可在所有生物群系中提供增益的强力习俗。&lt;/p&gt;&lt;h1&gt;演变文明，拓展疆域&lt;/h1&gt;&lt;p&gt;几个世纪间，「无惧死亡者」先发展为奥尔梅克文明，随后演变为玛雅文明。为寻找新的资源，玛雅人向北扩张，进入蕴藏铁、铜和金的泰加林。玛雅的传承特性「迁居异土」能让他们在新的生物群系定居时获得食物产量加成。&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/50c5017d39623b8eceb628c06a4f3e6eea6d58f06f8019defcabad588d6e58b2.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;h1&gt;气候变迁，策略随之而变&lt;/h1&gt;&lt;p&gt;全新的「大气变化」机制让气候成为影响全局的战略因素。随着时间推移，整个地区可能变得更加干旱或湿润，进而影响食物产量、可用水资源和军队行动。玩家需要根据不断变化的环境调整计划。在《人类 2》中，能否适应环境变化关系到文明的生存与兴起，也为玩家改写历史进程提供了新的途径。&lt;/p&gt;&lt;p&gt;《人类 2》将于 2027 年 3 月 16 日在 PC 平台开启抢先体验。即日起，玩家可将游戏&lt;a href="https://store.steampowered.com/app/2581850/HUMANKIND_2/"&gt;加入 Steam 愿望单&lt;/a&gt;，并&lt;a href="https://community.amplitude-studios.com/amplitude-studios/humankind-2/blogs/1104-shaping-the-future-of-humankind-2-join-the-insiders-program"&gt;报名参加先行者计划&lt;/a&gt;（Insiders Program），争取参与后续封闭测试的机会，直接向开发团队反馈，共同见证游戏迈向抢先体验。&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</content>
-    <source>
-      <title>机核 GCORES</title>
-      <link rel="self" href="https://www.gcores.com/rss"/>
-      <link rel="alternate" href="https://www.gcores.com"/>
-    </source>
-  </entry>
-  <entry>
     <id>urn:uuid:4324a92c-4449-5f4e-b51b-60e70434cabc</id>
     <title>木白文笔平平｜哈尔滨“猪”事件，结局不该是媒体的稿子打不开</title>
     <updated>2026-12-18T06:00:43.000Z</updated>
@@ -854,7 +964,7 @@
     <published>2026-12-18T06:00:43.000Z</published>
     <link rel="alternate" href="https://chinadigitaltimes.net/chinese/735147.html"/>
     <category term="每日速览"/>
-    <content type="html">&lt;a href="https://chinadigitaltimes.net/chinese/735147.html"&gt;&lt;img width="564" height="240" src="https://yhqyangbin-crypto.github.io/rss-reader/media/1a3ba548c1dc26914bcda4bb3fb5698cd75465ad0f00908a58f683286813d974.jpg" alt="" /&gt;&lt;/a&gt;&lt;div&gt;
+    <content type="html">&lt;a href="https://chinadigitaltimes.net/chinese/735147.html"&gt;&lt;img width="564" height="240" src="https://yhqyangbin-crypto.github.io/rss-reader/media/1a3ba548c1dc26914bcda4bb3fb5698cd75465ad0f00908a58f683286813d974.jpg" alt="" loading="lazy" /&gt;&lt;/a&gt;&lt;div&gt;
 &lt;div&gt;&lt;div&gt;&lt;span&gt;&lt;/span&gt;CDT 档案卡&lt;/div&gt;&lt;div&gt;
 &lt;strong&gt;标题：&lt;/strong&gt;木白文笔平平｜哈尔滨“猪”事件，结局不该是媒体的稿子打不开&lt;br /&gt;
 &lt;strong&gt;作者：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E6%9C%A8%E7%99%BD%E6%96%87%E7%AC%94%E5%B9%B3%E5%B9%B3" target="_blank"&gt;写字的木白&lt;/a&gt;&lt;br /&gt;
@@ -1996,6 +2106,23 @@
     </source>
   </entry>
   <entry>
+    <id>urn:uuid:3d8358af-a68e-5e0f-91a1-7c9be50a3c34</id>
+    <title>中国的大多数民间张献忠为何杀人效率那么低？明明都下手屠支了，也杀不了几个人</title>
+    <updated>2026-12-18T00:00:00.000Z</updated>
+    <author>
+      <name>新·品葱</name>
+    </author>
+    <published>2026-12-18T00:00:00.000Z</published>
+    <link rel="alternate" href="/question/78290"/>
+    <category term="每日速览"/>
+    <content type="html">中国的大多数民间张献忠，杀人效率都很低，简直是过家家一样，明明都豁出去实施屠支了，结果总是杀不了几个人，全都是有勇无谋的老英雄，吃了没文化没策略的亏，kpi有时候甚至达不到1，不管给了多大的舞台，一点也不具备杀伤力可言，最起码得杀伤几百人，才算得上屠支大佐吧。</content>
+    <source>
+      <title>新·品葱</title>
+      <link rel="self" href="https://pincong.rocks/feed"/>
+      <link rel="alternate" href="/"/>
+    </source>
+  </entry>
+  <entry>
     <id>urn:uuid:42b97960-ee8a-539b-a5c9-c188b23add68</id>
     <title>為什麼小粉紅總要把自己的人生，跟黨國的宏大敘事綁在一起？</title>
     <updated>2026-12-18T00:00:00.000Z</updated>
@@ -2059,24 +2186,6 @@
       <title>新·品葱</title>
       <link rel="self" href="https://pincong.rocks/feed"/>
       <link rel="alternate" href="/"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:88765b87-026f-5e85-86b2-a1e9547e9169</id>
-    <title>每日一语 2026.12.16</title>
-    <updated>2026-12-17T22:25:27.000Z</updated>
-    <author>
-      <name>既要又要还要</name>
-    </author>
-    <published>2026-12-17T22:25:27.000Z</published>
-    <link rel="alternate" href="https://chinadigitaltimes.net/chinese/735103.html"/>
-    <category term="每日速览"/>
-    <content type="html">&lt;p&gt;“法外之猪。”&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/8cc46c4daaad2755514d1eb5258e20fd9d6c3ab9b742d5a01b23cfb86065a635.png" alt="image" /&gt;&lt;/p&gt;</content>
-    <source>
-      <title>中国数字时代 CDT 中文</title>
-      <link rel="self" href="https://chinadigitaltimes.net/chinese/feed/"/>
-      <link rel="alternate" href="https://chinadigitaltimes.net/chinese"/>
     </source>
   </entry>
   <entry>
@@ -2601,48 +2710,6 @@ https://cn.chinadaily.com. cn/a/202611/25/WS6b06bbede4b0e14252fcd803.html&lt;br 
     <link rel="alternate" href="/question/78273"/>
     <category term="每日速览"/>
     <content type="html">怎么就莫名其妙翻车了？</content>
-    <source>
-      <title>新·品葱</title>
-      <link rel="self" href="https://pincong.rocks/feed"/>
-      <link rel="alternate" href="/"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:fc1b015a-95ff-580c-96a3-6143cdccf221</id>
-    <title>中国互联网言论审查程序《花季护航》是谁做的？</title>
-    <updated>2026-12-15T00:00:00.000Z</updated>
-    <author>
-      <name>新·品葱</name>
-    </author>
-    <published>2026-12-15T00:00:00.000Z</published>
-    <link rel="alternate" href="/question/78274"/>
-    <category term="每日速览"/>
-    <content type="html">禁止大陆连接中国境外《防火长城》是方滨兴做的&lt;br /&gt;&#xD;
-言论审查程序《花季护航》是谁做的？&lt;br /&gt;&#xD;
-补充：&lt;br /&gt;&#xD;
-绿坝和花季护航，我觉得是两个不同的言论审查系统，绿坝做的很差已经被中共废除，不知道为什么维基百科统称为《绿坝花季护航》</content>
-    <source>
-      <title>新·品葱</title>
-      <link rel="self" href="https://pincong.rocks/feed"/>
-      <link rel="alternate" href="/"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:2200f503-c2c9-59ec-b96c-1a0fd209e3f4</id>
-    <title>2026年，知乎仍然是一个由粉红主导的网站吗？</title>
-    <updated>2026-12-14T00:00:00.000Z</updated>
-    <author>
-      <name>新·品葱</name>
-    </author>
-    <published>2026-12-14T00:00:00.000Z</published>
-    <link rel="alternate" href="/question/78266"/>
-    <category term="每日速览"/>
-    <content type="html">&lt;a href="https://pincong.rocks/question/69873"&gt;2024年的镜像问题&lt;/a&gt;&lt;br /&gt;&#xD;
-&lt;br /&gt;&#xD;
-&lt;br /&gt;&#xD;
-1.知乎现在仍然是由小粉红主导吗？&lt;br /&gt;&#xD;
-2.知乎反贼的生存现状如何？是否能在某些话题和问题下主导话题搞团建？&lt;br /&gt;&#xD;
-3.哪些话题下反贼浓度比较高？</content>
     <source>
       <title>新·品葱</title>
       <link rel="self" href="https://pincong.rocks/feed"/>
@@ -3715,6 +3782,23 @@ https://cn.chinadaily.com. cn/a/202611/25/WS6b06bbede4b0e14252fcd803.html&lt;br 
     <link rel="alternate" href="/question/78169"/>
     <category term="每日速览"/>
     <content type="html">就目前的开票结果来看，沈伯洋赢不了了。</content>
+    <source>
+      <title>新·品葱</title>
+      <link rel="self" href="https://pincong.rocks/feed"/>
+      <link rel="alternate" href="/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:0348d652-5545-5de6-bb78-e8078ef8a60d</id>
+    <title>如何评价陈吉宁落马？</title>
+    <updated>2026-11-24T00:00:00.000Z</updated>
+    <author>
+      <name>新·品葱</name>
+    </author>
+    <published>2026-11-24T00:00:00.000Z</published>
+    <link rel="alternate" href="/question/78156"/>
+    <category term="每日速览"/>
+    <content type="html"/>
     <source>
       <title>新·品葱</title>
       <link rel="self" href="https://pincong.rocks/feed"/>

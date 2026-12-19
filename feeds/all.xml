@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:uuid:70540a6e-bd40-5cb3-a250-4e27ad2687cc</id>
   <title>All Items — Feeds</title>
-  <updated>2026-12-18T11:35:55.000Z</updated>
+  <updated>2026-12-19T00:46:12.239Z</updated>
   <author>
     <name>Feeds</name>
   </author>
@@ -10,6 +10,822 @@
   <link rel="self" type="application/atom+xml" href="https://yhqyangbin-crypto.github.io/rss-reader/feeds/all.xml"/>
   <link rel="alternate" type="text/html" href="https://yhqyangbin-crypto.github.io/rss-reader/"/>
   <subtitle>All distinct items currently stored by the app</subtitle>
+  <entry>
+    <id>urn:uuid:b5f7ae60-b287-5b0f-8ca6-8f33dec050cb</id>
+    <title>我演洛奇</title>
+    <updated>2026-12-19T00:46:12.239Z</updated>
+    <author>
+      <name>豆瓣电影 一周口碑榜</name>
+    </author>
+    <published>2026-12-19T00:46:12.239Z</published>
+    <link rel="alternate" href="https://movie.douban.com/subject/36885904/"/>
+    <category term="每日速览"/>
+    <content type="html">&lt;p&gt;标题：我演洛奇&lt;/p&gt;&lt;p&gt;评分：7.7分&lt;/p&gt;&lt;p&gt;标签：2026 / 美国 / 剧情 传记 / 彼得·法雷里 / 安东尼·伊波利托 安娜索菲亚·罗伯&lt;/p&gt;&lt;p&gt;影片信息：&lt;/p&gt;&lt;p&gt;&lt;img src="https://img2.doubanio.com/view/photo/m_ratio_poster/public/p2938331801.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2937077817.webp" /&gt;&lt;img src="https://img2.doubanio.com/view/photo/m/public/p2926366591.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2932230599.webp" /&gt;&lt;/p&gt;</content>
+    <source>
+      <title>豆瓣电影 一周口碑榜</title>
+      <link rel="self" href="https://rsshub.rssforever.com/douban/movie/weekly"/>
+      <link rel="alternate" href="https://m.douban.com/subject_collection/movie_weekly_best"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:0e024274-59c4-5ac5-a4c5-4d44e8c01869</id>
+    <title>编个丈夫</title>
+    <updated>2026-12-19T00:46:12.238Z</updated>
+    <author>
+      <name>豆瓣电影 一周口碑榜</name>
+    </author>
+    <published>2026-12-19T00:46:12.238Z</published>
+    <link rel="alternate" href="https://movie.douban.com/subject/36618556/"/>
+    <category term="每日速览"/>
+    <content type="html">&lt;p&gt;标题：编个丈夫&lt;/p&gt;&lt;p&gt;评分：7.4分&lt;/p&gt;&lt;p&gt;标签：2026 / 美国 英国 / 剧情 爱情 奇幻 / 埃莉诺·威尔逊 亚历克斯·休斯顿·费希尔 / 奥利维娅·科尔曼 亚历山大·斯卡斯加德&lt;/p&gt;&lt;p&gt;影片信息：&lt;/p&gt;&lt;p&gt;&lt;img src="https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2937802985.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2934527879.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2934527190.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2934591718.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2937802967.webp" /&gt;&lt;/p&gt;</content>
+    <source>
+      <title>豆瓣电影 一周口碑榜</title>
+      <link rel="self" href="https://rsshub.rssforever.com/douban/movie/weekly"/>
+      <link rel="alternate" href="https://m.douban.com/subject_collection/movie_weekly_best"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:5e1fcbf7-b5b8-5dbe-bd4f-0473650dbaf1</id>
+    <title>故土</title>
+    <updated>2026-12-19T00:46:12.238Z</updated>
+    <author>
+      <name>豆瓣电影 一周口碑榜</name>
+    </author>
+    <published>2026-12-19T00:46:12.238Z</published>
+    <link rel="alternate" href="https://movie.douban.com/subject/37487816/"/>
+    <category term="每日速览"/>
+    <content type="html">&lt;p&gt;标题：故土&lt;/p&gt;&lt;p&gt;评分：7.6分&lt;/p&gt;&lt;p&gt;标签：2026 / 波兰 德国 意大利 法国 / 剧情 传记 / 帕维乌·帕夫利科夫斯基 / 桑德拉·惠勒 汉斯·齐施勒&lt;/p&gt;&lt;p&gt;影片信息：&lt;/p&gt;&lt;p&gt;&lt;img src="https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2935691855.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2932424333.webp" /&gt;&lt;img src="https://img9.doubanio.com/view/photo/m/public/p2935678485.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2931896249.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2935678492.webp" /&gt;&lt;/p&gt;</content>
+    <source>
+      <title>豆瓣电影 一周口碑榜</title>
+      <link rel="self" href="https://rsshub.rssforever.com/douban/movie/weekly"/>
+      <link rel="alternate" href="https://m.douban.com/subject_collection/movie_weekly_best"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:f04ec0a1-e59c-59ff-9861-62404914424a</id>
+    <title>错觉而已</title>
+    <updated>2026-12-19T00:46:12.238Z</updated>
+    <author>
+      <name>豆瓣电影 一周口碑榜</name>
+    </author>
+    <published>2026-12-19T00:46:12.238Z</published>
+    <link rel="alternate" href="https://movie.douban.com/subject/37296217/"/>
+    <category term="每日速览"/>
+    <content type="html">&lt;p&gt;标题：错觉而已&lt;/p&gt;&lt;p&gt;评分：7.8分&lt;/p&gt;&lt;p&gt;标签：2026 / 法国 / 剧情 喜剧 / 埃里克·托莱达诺 奥利维埃·纳卡什 / 西蒙·鲍伯利 路易·加瑞尔&lt;/p&gt;&lt;p&gt;影片信息：&lt;/p&gt;&lt;p&gt;&lt;img src="https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2936117847.webp" /&gt;&lt;img src="https://img9.doubanio.com/view/photo/m/public/p2935726586.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2935726583.webp" /&gt;&lt;img src="https://img9.doubanio.com/view/photo/m/public/p2929423485.webp" /&gt;&lt;img src="https://img9.doubanio.com/view/photo/m/public/p2935259796.webp" /&gt;&lt;/p&gt;</content>
+    <source>
+      <title>豆瓣电影 一周口碑榜</title>
+      <link rel="self" href="https://rsshub.rssforever.com/douban/movie/weekly"/>
+      <link rel="alternate" href="https://m.douban.com/subject_collection/movie_weekly_best"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:2d5f0f94-4b27-5e2c-a672-897dd5a23874</id>
+    <title>附带伤亡</title>
+    <updated>2026-12-19T00:46:12.237Z</updated>
+    <author>
+      <name>豆瓣电影 一周口碑榜</name>
+    </author>
+    <published>2026-12-19T00:46:12.237Z</published>
+    <link rel="alternate" href="https://movie.douban.com/subject/38617828/"/>
+    <category term="每日速览"/>
+    <content type="html">&lt;p&gt;标题：附带伤亡&lt;/p&gt;&lt;p&gt;评分：8.4分&lt;/p&gt;&lt;p&gt;标签：2026 / 英国 美国 / 纪录片 / 尤瓦尔·亚伯拉罕 拉谢尔·瑟尔 / 尤瓦尔·亚伯拉罕&lt;/p&gt;&lt;p&gt;影片信息：&lt;/p&gt;&lt;p&gt;&lt;img src="https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2936133407.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2935259862.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2937169007.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2938403779.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2937361919.webp" /&gt;&lt;/p&gt;</content>
+    <source>
+      <title>豆瓣电影 一周口碑榜</title>
+      <link rel="self" href="https://rsshub.rssforever.com/douban/movie/weekly"/>
+      <link rel="alternate" href="https://m.douban.com/subject_collection/movie_weekly_best"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:724ebf5e-4eab-5342-a831-263b9622ad27</id>
+    <title>峡湾</title>
+    <updated>2026-12-19T00:46:12.237Z</updated>
+    <author>
+      <name>豆瓣电影 一周口碑榜</name>
+    </author>
+    <published>2026-12-19T00:46:12.237Z</published>
+    <link rel="alternate" href="https://movie.douban.com/subject/37168181/"/>
+    <category term="每日速览"/>
+    <content type="html">&lt;p&gt;标题：峡湾&lt;/p&gt;&lt;p&gt;评分：8.0分&lt;/p&gt;&lt;p&gt;标签：2026 / 罗马尼亚 法国 挪威 丹麦 芬兰 瑞典 / 剧情 惊悚 / 克里斯蒂安·蒙吉 / 塞巴斯蒂安·斯坦 雷娜特·赖因斯夫&lt;/p&gt;&lt;p&gt;影片信息：&lt;/p&gt;&lt;p&gt;&lt;img src="https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2935830446.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2931864227.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2931864223.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2935830530.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2931446250.webp" /&gt;&lt;/p&gt;</content>
+    <source>
+      <title>豆瓣电影 一周口碑榜</title>
+      <link rel="self" href="https://rsshub.rssforever.com/douban/movie/weekly"/>
+      <link rel="alternate" href="https://m.douban.com/subject_collection/movie_weekly_best"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:796f4eed-0f28-5eb7-b0c4-feefd6753e54</id>
+    <title>泥面人</title>
+    <updated>2026-12-19T00:46:12.237Z</updated>
+    <author>
+      <name>豆瓣电影 一周口碑榜</name>
+    </author>
+    <published>2026-12-19T00:46:12.237Z</published>
+    <link rel="alternate" href="https://movie.douban.com/subject/37154591/"/>
+    <category term="每日速览"/>
+    <content type="html">&lt;p&gt;标题：泥面人&lt;/p&gt;&lt;p&gt;评分：7.5分&lt;/p&gt;&lt;p&gt;标签：2026 / 美国 / 科幻 惊悚 恐怖 犯罪 / 詹姆斯·瓦特金斯 / 汤姆·里斯·哈里斯 娜奥米·阿基&lt;/p&gt;&lt;p&gt;影片信息：&lt;/p&gt;&lt;p&gt;&lt;img src="https://img2.doubanio.com/view/photo/m_ratio_poster/public/p2937582871.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2934285127.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2934329237.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2936917438.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2936647618.webp" /&gt;&lt;/p&gt;</content>
+    <source>
+      <title>豆瓣电影 一周口碑榜</title>
+      <link rel="self" href="https://rsshub.rssforever.com/douban/movie/weekly"/>
+      <link rel="alternate" href="https://m.douban.com/subject_collection/movie_weekly_best"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:7bb4006b-5bc6-506f-8cec-f2569c1ad60d</id>
+    <title>一切如你所见</title>
+    <updated>2026-12-19T00:46:12.236Z</updated>
+    <author>
+      <name>豆瓣电影 一周口碑榜</name>
+    </author>
+    <published>2026-12-19T00:46:12.236Z</published>
+    <link rel="alternate" href="https://movie.douban.com/subject/38643086/"/>
+    <category term="每日速览"/>
+    <content type="html">&lt;p&gt;标题：一切如你所见&lt;/p&gt;&lt;p&gt;评分：8.4分&lt;/p&gt;&lt;p&gt;标签：2026 / 美国 / 纪录片 犯罪 / 内森·菲尔德 兰斯·奥本海姆 / 伊丽莎白·霍姆斯 内森·菲尔德&lt;/p&gt;&lt;p&gt;影片信息：&lt;/p&gt;&lt;p&gt;&lt;img src="https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2936729175.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2936880563.webp" /&gt;&lt;img src="https://img9.doubanio.com/view/photo/m/public/p2937018644.webp" /&gt;&lt;img src="https://img9.doubanio.com/view/photo/m/public/p2936880564.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2936729177.webp" /&gt;&lt;/p&gt;</content>
+    <source>
+      <title>豆瓣电影 一周口碑榜</title>
+      <link rel="self" href="https://rsshub.rssforever.com/douban/movie/weekly"/>
+      <link rel="alternate" href="https://m.douban.com/subject_collection/movie_weekly_best"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:f95b2b19-49b6-59c4-8aa5-e1936e7a5dfb</id>
+    <title>古宅老友记：巴顿庄园鬼上身</title>
+    <updated>2026-12-19T00:46:12.236Z</updated>
+    <author>
+      <name>豆瓣电影 一周口碑榜</name>
+    </author>
+    <published>2026-12-19T00:46:12.236Z</published>
+    <link rel="alternate" href="https://movie.douban.com/subject/37199698/"/>
+    <category term="每日速览"/>
+    <content type="html">&lt;p&gt;标题：古宅老友记：巴顿庄园鬼上身&lt;/p&gt;&lt;p&gt;评分：8.5分&lt;/p&gt;&lt;p&gt;标签：2026 / 英国 / 喜剧 奇幻 / 西蒙·海琳德 / 夏洛特·里奇 基尔·史密斯·拜诺&lt;/p&gt;&lt;p&gt;影片信息：&lt;/p&gt;&lt;p&gt;&lt;img src="https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2935822327.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2933493143.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2930800257.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2935845243.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2935858859.webp" /&gt;&lt;/p&gt;</content>
+    <source>
+      <title>豆瓣电影 一周口碑榜</title>
+      <link rel="self" href="https://rsshub.rssforever.com/douban/movie/weekly"/>
+      <link rel="alternate" href="https://m.douban.com/subject_collection/movie_weekly_best"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:ee8a31ec-a2c0-5d66-a9a1-b9ffdad76bcc</id>
+    <title>以他人之名</title>
+    <updated>2026-12-19T00:46:12.231Z</updated>
+    <author>
+      <name>豆瓣电影 一周口碑榜</name>
+    </author>
+    <published>2026-12-19T00:46:12.231Z</published>
+    <link rel="alternate" href="https://movie.douban.com/subject/37854570/"/>
+    <category term="每日速览"/>
+    <content type="html">&lt;p&gt;标题：以他人之名&lt;/p&gt;&lt;p&gt;评分：8.5分&lt;/p&gt;&lt;p&gt;标签：2026 / 西班牙 / 剧情 悬疑 惊悚 犯罪 / 奥里奥尔·保罗 / 爱德华·费尔南德斯 马里奥·卡萨斯&lt;/p&gt;&lt;p&gt;影片信息：&lt;/p&gt;&lt;p&gt;&lt;img src="https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2938352566.webp" /&gt;&lt;img src="https://img9.doubanio.com/view/photo/m/public/p2938261875.webp" /&gt;&lt;img src="https://img2.doubanio.com/view/photo/m/public/p2938261871.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2938261870.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2938261873.webp" /&gt;&lt;/p&gt;</content>
+    <source>
+      <title>豆瓣电影 一周口碑榜</title>
+      <link rel="self" href="https://rsshub.rssforever.com/douban/movie/weekly"/>
+      <link rel="alternate" href="https://m.douban.com/subject_collection/movie_weekly_best"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:b4265eea-dfca-530b-9ea5-29657e2f8899</id>
+    <title>川普揚言撤駐韓美軍　要求首爾多付軍費弭平順差</title>
+    <updated>2026-12-19T00:26:09.000Z</updated>
+    <author>
+      <name>中央社即時新聞 國際焦點</name>
+    </author>
+    <published>2026-12-19T00:26:09.000Z</published>
+    <link rel="alternate" href="https://www.cna.com.tw/news/aopl/202612190011.aspx"/>
+    <category term="墙外中文"/>
+    <content type="html">（中央社華盛頓18日綜合外電報導）美國總統川普今天威脅，除非韓國支付更多駐韓美軍費用並消除對美貿易順差，否則將撤出駐韓美軍。他在與韓國總統李在明舉行雙邊會談前，對這個關鍵盟友升高施壓。</content>
+    <source>
+      <title>中央社即時新聞 國際焦點</title>
+      <link rel="self" href="https://feeds.feedburner.com/rsscna/intworld"/>
+      <link rel="alternate" href="https://www.cna.com.tw/list/aopl.aspx"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:2e634951-71e1-5598-9973-378ab4f63f0c</id>
+    <title>乌鲁木齐出现三名中东呼吸综合征患者一人死亡</title>
+    <updated>2026-12-18T23:24:47.000Z</updated>
+    <author>
+      <name>联合早报</name>
+    </author>
+    <published>2026-12-18T23:24:47.000Z</published>
+    <link rel="alternate" href="https://www.zaobao.com.sg/news/china/story20261219-10177234"/>
+    <category term="墙外中文"/>
+    <content type="html">&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/bea0e6cfe29033e55b0566feb26f5f8f510b32eee7f800055b3838e23b1526f4.png" /&gt;&lt;figcaption&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;div&gt;&lt;div&gt;&lt;p&gt;中国新疆乌鲁木齐出现三名中东呼吸综合征患者，其中一人死亡。&lt;/p&gt;&lt;p&gt;据乌鲁木齐市政府网站消息，乌鲁木齐市疾病预防控制中心星期五（12月18日）发布通报称，11月30日起，乌鲁木齐先后发现三名原因不明肺炎患者，其样本经实验室检测，送中国疾控中心复核，由国家、自治区、乌鲁木齐市专家组诊断，12月17日确诊为中东呼吸综合征。&lt;/p&gt;&lt;p&gt;通报列明三名病例的情况，病例一为54岁男子，因肺部感染住院治疗，已临床治愈。病例二是79岁女子，因肺部重症感染住院治疗，患有自身免疫性肝病、冠心病、慢性阻塞性肺病等严重基础性疾病，出现多种严重并发症，经抢救无效死亡。病例三为83岁女子，因肺部重症感染住院治疗，目前病情有所好转。&lt;/p&gt;&lt;p&gt;乌鲁木齐市于11月30日起全面排查风险、强化监测评估、开展流行病学调查、落实预检分诊等工作，截至目前无新增病例，所有密切接触者健康监测均无异常。&lt;/p&gt;&lt;p&gt;中东呼吸综合征是由中东呼吸综合征冠状病毒引起的呼吸道疾病。世界卫生组织等发布的公开资料显示，2012年首次在沙特阿拉伯被确认，至今全球已有20多个国家报告2600余例实验室确诊病例。&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;</content>
+    <source>
+      <title>联合早报 中港台即时</title>
+      <link rel="self" href="https://plink.anyfeeder.com/zaobao/realtime/china"/>
+      <link rel="alternate" href="https://www.zaobao.com/realtime/china"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:e8bbe647-ab64-508e-98e3-522e5b9a50df</id>
+    <title>现场图集：梁杰财葬礼在纽约举行</title>
+    <updated>2026-12-18T23:11:44.000Z</updated>
+    <author>
+      <name>CAITLYN FREEMAN,LEXI PARRA</name>
+    </author>
+    <published>2026-12-18T23:11:44.000Z</published>
+    <link rel="alternate" href="https://cn.nytimes.com/usa/20261219/jacky-liang-funeral-photos/?utm_source=RSS"/>
+    <category term="墙外中文"/>
+    <content type="html">大批民众前来悼念，纽约市长和纽约州长等官员出席。市长马姆达尼在葬礼上致悼词，他形容梁杰财是一名努力打拼的移民，他身上体现了无数移民追求美好生活的梦想。&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/91e64c80161bb16223c535a3152b91944f3f7967e67c14d2ccd14e661ae6dc60.jpg" alt=" Lexi Parra/The New York Times" /&gt;&lt;/p&gt;                    &lt;p&gt;Lexi Parra/The New York Times&lt;/p&gt;                    &lt;p&gt;&lt;/p&gt;</content>
+    <source>
+      <title>纽约时报中文网 国际纵览</title>
+      <link rel="self" href="http://cn.nytimes.com/rss.html"/>
+      <link rel="alternate" href="https://cn.nytimes.com"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:dde2e4e4-682c-52a6-a0ad-922846878235</id>
+    <title>川普稱與金正恩關係良好　預計明年會面</title>
+    <updated>2026-12-18T22:09:58.000Z</updated>
+    <author>
+      <name>中央社即時新聞 國際焦點</name>
+    </author>
+    <published>2026-12-18T22:09:58.000Z</published>
+    <link rel="alternate" href="https://www.cna.com.tw/news/aopl/202612190008.aspx"/>
+    <category term="墙外中文"/>
+    <content type="html">（中央社美國棕櫚灘18日綜合外電報導）美國總統川普今天在佛羅里達州住處接待南韓總統李在明（Lee Jae Myung）時表示，他預期明年某個時間將與北韓領導人金正恩（Kim Jong Un）會面。</content>
+    <source>
+      <title>中央社即時新聞 國際焦點</title>
+      <link rel="self" href="https://feeds.feedburner.com/rsscna/intworld"/>
+      <link rel="alternate" href="https://www.cna.com.tw/list/aopl.aspx"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:8546d81b-2cd7-5cde-aa7a-7cfe40092c4b</id>
+    <title>美民主黨新國會鎖定AI監管　與川普科技政策分歧浮現</title>
+    <updated>2026-12-18T21:50:55.000Z</updated>
+    <author>
+      <name>中央社即時新聞 國際焦點</name>
+    </author>
+    <published>2026-12-18T21:50:55.000Z</published>
+    <link rel="alternate" href="https://www.cna.com.tw/news/aopl/202612190007.aspx"/>
+    <category term="墙外中文"/>
+    <content type="html">（中央社華盛頓18日綜合外電報導）美國聯邦參議院民主黨領袖舒默（Chuck Schumer）今天闡述新一屆國會優先要務時承諾，民主黨將致力減輕一般美國民眾的生活成本、遏止普遍不受歡迎的伊朗戰爭，並對人工智慧（AI）設限。</content>
+    <source>
+      <title>中央社即時新聞 國際焦點</title>
+      <link rel="self" href="https://feeds.feedburner.com/rsscna/intworld"/>
+      <link rel="alternate" href="https://www.cna.com.tw/list/aopl.aspx"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:54390a70-2198-5522-9668-d3db516e6f1f</id>
+    <title>【CDT关注】柴静｜蒋介石之子是斯大林的人质还是信徒？</title>
+    <updated>2026-12-18T21:10:55.000Z</updated>
+    <author>
+      <name>unknown</name>
+    </author>
+    <published>2026-12-18T21:10:55.000Z</published>
+    <link rel="alternate" href="https://chinadigitaltimes.net/chinese/735149.html"/>
+    <category term="每日速览"/>
+    <content type="html">&lt;a href="https://chinadigitaltimes.net/chinese/735149.html"&gt;&lt;img width="564" height="240" src="https://yhqyangbin-crypto.github.io/rss-reader/media/7b7ff0e3379878af874a3c86b03751f77f9362d09ce184c4e52f5d26b8d0aeeb.jpg" alt="" loading="lazy" /&gt;&lt;/a&gt;&lt;div&gt;
+&lt;div&gt;&lt;div&gt;&lt;span&gt;&lt;/span&gt;CDT 档案卡&lt;/div&gt;&lt;div&gt;
+&lt;strong&gt;标题：&lt;/strong&gt;蒋介石之子是斯大林的人质还是信徒？&lt;br /&gt;
+&lt;strong&gt;作者：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E6%9F%B4%E9%9D%99" target="_blank"&gt;柴静&lt;/a&gt;&lt;br /&gt;
+&lt;strong&gt;发表日期：&lt;/strong&gt;2026.12.13&lt;br /&gt;
+&lt;strong&gt;来源：&lt;/strong&gt;&lt;a href="https://www.youtube.com/watch?v=_EJ7LCsxJsY" target="_blank"&gt;柴静&lt;/a&gt;&lt;br /&gt;
+&lt;strong&gt;主题归类：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E8%92%8B%E7%BB%8F%E5%9B%BD" target="_blank"&gt;蒋经国&lt;/a&gt;&lt;br /&gt;
+&lt;strong&gt;CDS收藏：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E4%BA%BA%E7%89%A9%E9%A6%86" target="_blank"&gt;人物馆&lt;/a&gt;&lt;br /&gt;
+&lt;strong&gt;版权说明：&lt;/strong&gt;该作品版权归原作者所有。中国数字时代仅对原作进行存档，以对抗中国的网络审查。&lt;a href="https://chinadigitaltimes.net/chinese/copyright"&gt;详细版权说明&lt;/a&gt;。
+&lt;/div&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;p&gt;1978年蒋经国当选台湾总统，与邓小平隔海对峙。50年前在莫斯科他对蒋介石宣称：“今后我不再认你为父”，自称共产主义青年团之子，与邓小平并排而立。苏联12年，蒋经国是斯大林的人质还是信徒？如何活过大饥荒和大清洗？&lt;/p&gt;
+&lt;p&gt;在苏联人眼里，他是忠诚的信徒；美国人眼里，他是受迫害的人质；当年同学说他站在共产党一边；台湾学者说苏联经历让他反共。蒋经国向不同的人讲起这十二年，说法也不相同。这一期节目，柴静把各方档案，两蒋日记和历史当事人回忆并置，校验，在复杂的历史情境里寻找人性的真实。&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;h2&gt;赴苏留学：家族安排，也是现实需要&lt;/h2&gt;
+&lt;p&gt;1925年，16岁的蒋经国前往苏联。这个决定并不只是出于他个人的信仰。当时国民党的势力还主要局限在广东，北伐所需的武器、经费和军事顾问都要靠莫斯科提供。所以，蒋介石虽然对苏联和共产党心存戒备，还是同意儿子进入莫斯科中山大学。这所学校是苏联以孙中山的名义创办的，目的是为改造国民党和中国社会培养干部。&lt;/p&gt;
+&lt;p&gt;出发时，蒋经国身上还带着父亲要求的纪律观念和孝道。但在去苏联的船上，他换上了工人装，读起了共产主义书刊，渐渐把苏联看成锻造“革命新人”的中心。到了莫斯科，校内严密的组织生活深深吸引了他：学生要汇报思想、接受批评、互相监督，个人意志必须服从上级指示。这套秩序后来成为他理解政治、治理社会的重要底色。&lt;/p&gt;
+&lt;h2&gt;中大岁月：在组织中成长，与父亲决裂&lt;/h2&gt;
+&lt;p&gt;在莫斯科中山大学，蒋经国加入了共青团，和后来成为中国最高领导人的邓小平同班。邓小平擅长辩论，蒋经国也慢慢成了积极发言的学生。两人都接受组织对个人生活的严格约束，但蒋经国更敢公开表达不满。受到批评时，他会写信申辩，表明自己并不完全认同组织的指控。&lt;/p&gt;
+&lt;p&gt;这段时间里，蒋介石多次给儿子寄去《曾国藩家书》，叮嘱他用功读书、克制自己。蒋经国则用革命的语言追问民生主义和共产主义是什么关系，父亲有一阵也以“革命同志”的口吻回信。1927年“四一二”事变后，国民党在上海清洗共产党人，蒋经国公开称父亲是革命的叛徒，还在莫斯科的集会上批判他。柴静在节目中认为，这次公开决裂既是一种政治表态，也是一个长期在严父管教下长大的儿子对家庭权威的反抗。&lt;/p&gt;
+&lt;h2&gt;从批判蒋介石到质疑斯大林&lt;/h2&gt;
+&lt;p&gt;“四一二”事件使蒋经国陷入双重冲突：一方面，父亲镇压共产党让他感到羞耻。另一方面，他发现苏共高层早就在争论“蒋介石会不会背叛革命”：托洛茨基和拉狄克警告说国民党靠不住，斯大林却坚持继续利用蒋介石。后来国民党很快转向清党，证明了前者的判断，蒋经国也因此开始批评斯大林。&lt;/p&gt;
+&lt;p&gt;但这些批评并没有让他离开组织，反而让他更加努力地证明自己的忠诚。他和冯玉祥的女儿冯弗能谈恋爱，受到了政治审查，随后被要求分手。&lt;/p&gt;
+&lt;p&gt;蒋经国的导师拉狄克失势后，王明成了新的政治权威。失去了保护伞的蒋经国，不仅在校园内面临着愈发严苛的政治审查，更直接暴露在王明的锋芒之下。然而，蒋经国并没有选择一味顺从。面对王明借“江浙同乡会”案掀起的整风浪潮，他不仅在听证会上当众嘲讽这一莫须有的罪名，甚至在日后王明作为中共驻共产国际代表重返莫斯科、权倾一时之际，依然敢于在公开会议上旧事重提，直指王明当年制造冤案、排斥异己。&lt;/p&gt;
+&lt;p&gt;1929年以后，苏联对所谓托派、反革命与外国间谍的清查不断扩大。许多中国学生遭到审讯、流放或监禁，部分人后来被处决；蒋经国认识的导师、同学与曾经保护过他的干部，也陆续从政治生活中消失。节目引用的苏联统计显示，1937年至1938年约154万人被捕、68万人被枪决。&lt;/p&gt;
+&lt;p&gt;蒋经国没有像许多同学那样遭到最严厉的处置。节目提出一种解释：他的身份既是蒋介石之子，也是苏联可能用来与南京沟通的政治筹码。蒋经国持续提交入党申请、保证忠诚，并在文字中批判父亲，可能既有信仰成分，也有自我保护的需要。他在这段时期的日记留下许多空白，因此很难断定每一次表态究竟出于真心、恐惧，还是两者同时存在。&lt;/p&gt;
+&lt;h2&gt;集体化和饥荒改变了他的治理观&lt;/h2&gt;
+&lt;p&gt;1931年以后，蒋经国先是进工厂做工，后来又被派到农村参加集体化运动。他亲眼看到国家强行征收粮食、农民生活困苦，也看到基层的行政命令互相矛盾。&lt;/p&gt;
+&lt;p&gt;对这段经历，节目特别做了澄清。流传很广的“在阿尔泰金矿服苦役九个月”一说，现有档案无法证实。他的日记反而显示，1933年他在乌拉尔的一家重型机械厂工作。换句话说，他在西伯利亚的经历可以确认，但具体在哪里、是否服过苦役，不能全盘照收。&lt;/p&gt;
+&lt;p&gt;在工厂里，蒋经国强调纪律、技术和劳动效率，但也逐渐意识到，光靠惩罚提高不了生产。1934年的记录显示，他认为掌握技术、产品做得好的人应该拿更多报酬。可见他对计划经济的看法也在调整。多年后回顾自己在上海主持经济管制的经历时，他也承认，当年的做法太依赖意志和政治要求，很难长期维持。节目因此认为，苏联岁月对他来说更像一场复杂的历练，而不只是意识形态灌输。&lt;/p&gt;
+&lt;h2&gt;回国不是抹掉过去，而是把苏联经验重新组合&lt;/h2&gt;
+&lt;p&gt;1937年，大清洗进入高峰，蒋经国终于离开了苏联。在这之前，他的处境仍然非常危险：王明一再翻出旧案，他被撤掉了工厂的职务，还被牵扯进日本间谍的嫌疑。中方需要先确认，蒋介石是否愿意接纳这个长年留在苏联、公开批判过父亲的儿子。蒋经国自己也拿不准父亲是不是还想让他回家。走进中国大使馆时，他问的第一件事就是父亲是否真的希望他回国。十二年的分离，已经在父子之间留下了很深的不信任。&lt;/p&gt;
+&lt;p&gt;回到中国后，他向蒋介石提交报告，重新学习中文与传统经典，并以传统礼仪修复父子关系，但没有立刻否定苏联社会中关于平等、组织与群众动员的经验。&lt;/p&gt;
+&lt;p&gt;多年以后，蒋经国执掌台湾，邓小平也在中国大陆重新掌握最高权力。这对莫斯科的老同学，最终在海峡两岸形成了鲜明对照。对于蒋经国在苏联的十二年，节目没有给出非此即彼的结论。他可能曾经真诚地相信革命，也可能在关键时刻把信仰当作保护自己的工具。更准确的说法是：信徒、质疑者、人质和政治继承人，这几重身份长期交织在他一个人身上。&lt;/p&gt;</content>
+    <source>
+      <title>中国数字时代 CDT 中文</title>
+      <link rel="self" href="https://chinadigitaltimes.net/chinese/feed/"/>
+      <link rel="alternate" href="https://chinadigitaltimes.net/chinese"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:1c498cc8-d421-5df5-9b1c-8d968cf84d13</id>
+    <title>新闻人间：王菲能否唱回那个年代？</title>
+    <updated>2026-12-18T21:00:00.000Z</updated>
+    <author>
+      <name>李志扬</name>
+    </author>
+    <published>2026-12-18T21:00:00.000Z</published>
+    <link rel="alternate" href="https://www.zaobao.com.sg/news/china/story20261219-10170104"/>
+    <category term="墙外中文"/>
+    <content type="html">&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/818f1a9f17ee5c119e015db1543ba9dbb45e4c7e504c5d602df14b3e49b4ce71.webp" /&gt;&lt;figcaption&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;div&gt;&lt;div&gt;&lt;p&gt;几乎没有任何预告，中国知名歌手王菲星期二（12月15日）推出迷你专辑《是名王菲》，相关话题迅速登上微博热搜，专辑也在多个国家和地区的iTunes专辑榜登顶。这是她自2003年以来发行的首张专辑。&lt;/p&gt;&lt;p&gt;网上评价褒贬不一，有歌迷为乐坛天后更为从容的唱腔点赞；也有人认为，专辑延续了王菲一贯的音乐风格，却少了些新意。&lt;/p&gt;&lt;p&gt;王菲出生于北京，父亲是煤矿工程师，母亲是中国煤矿文工团的女高音歌唱演员。1987年，她移居香港，两年后正式出道。&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;</content>
+    <source>
+      <title>联合早报 中港台即时</title>
+      <link rel="self" href="https://plink.anyfeeder.com/zaobao/realtime/china"/>
+      <link rel="alternate" href="https://www.zaobao.com/realtime/china"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:e1cbe765-7725-5253-83b5-055a9fcb6636</id>
+    <title>吕爱丽：从“鸡排博士”到溪谷高材生</title>
+    <updated>2026-12-18T21:00:00.000Z</updated>
+    <author>
+      <name>吕爱丽</name>
+    </author>
+    <published>2026-12-18T21:00:00.000Z</published>
+    <link rel="alternate" href="https://www.zaobao.com.sg/news/china/story20261219-10176165"/>
+    <category term="墙外中文"/>
+    <content type="html">&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/febf6be04f0e866a7a1c160545601b398366cf7eb0820649fb5369b83a2a2632.webp" /&gt;&lt;figcaption&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;div&gt;&lt;div&gt;&lt;p&gt;一名台大电机系高材生放弃科技业的高薪前景，搬到台东山林。当昔日同窗在新竹科学园区或美国硅谷（台湾称矽谷）发展时，他却在溪谷旁过着种菜、捕鱼的简朴生活。&lt;/p&gt;&lt;p&gt;台湾公共电视节目《谁来晚餐》12月初播出的一集节目“同学进矽谷，我选择住溪谷”，两周内在YouTube累积超过370万次观看。&lt;/p&gt;&lt;p&gt;影片里，36岁的杨理博蓄长发、打赤膊，与妻子李绍瑜（昵称小鱼）住在台东延平乡鹿鸣溪畔一间月租3000元（新台币，下同，约118新元）的铁皮屋。夫妻俩平日种植木薯、芋头和地瓜叶，也到溪里捕鱼捉虾。杨理博从事山林教育、野外调查及写作，曾任英文教师的小鱼则通过代课及英语口译赚取收入。&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;</content>
+    <source>
+      <title>联合早报 中港台即时</title>
+      <link rel="self" href="https://plink.anyfeeder.com/zaobao/realtime/china"/>
+      <link rel="alternate" href="https://www.zaobao.com/realtime/china"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:15b126d5-d288-5146-9ed5-5ef6451c941c</id>
+    <title>輝達晶片走私風波擴大　Megaspeed印尼分支遭美列黑名單</title>
+    <updated>2026-12-18T20:10:52.000Z</updated>
+    <author>
+      <name>中央社即時新聞 國際焦點</name>
+    </author>
+    <published>2026-12-18T20:10:52.000Z</published>
+    <link rel="alternate" href="https://www.cna.com.tw/news/aopl/202612190006.aspx"/>
+    <category term="墙外中文"/>
+    <content type="html">（中央社華盛頓18日綜合外電報導）美國川普政府今天將數十家企業列入貿易黑名單，其中包括新加坡雲端服務公司Megaspeed的印尼子公司。這是美國在輝達（Nvidia）風波延燒之際，加強打擊先進晶片走私至中國的行動之一。</content>
+    <source>
+      <title>中央社即時新聞 國際焦點</title>
+      <link rel="self" href="https://feeds.feedburner.com/rsscna/intworld"/>
+      <link rel="alternate" href="https://www.cna.com.tw/list/aopl.aspx"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:864016a8-e223-5b04-9b22-9ebfe258673e</id>
+    <title>乌克兰袭击克里米亚大桥，导致铁路交通中断数小时</title>
+    <updated>2026-12-18T19:52:52.000Z</updated>
+    <author>
+      <name>美国之音中文 新闻</name>
+    </author>
+    <published>2026-12-18T19:52:52.000Z</published>
+    <link rel="alternate" href="https://www.voachinese.com/a/ukrainian-attack-on-crimea-bridge-halts-rail-traffic-for-hours-20261218/8237639.html"/>
+    <category term="墙外中文"/>
+    <content type="html">俄罗斯在克里米亚地区扶植的领导人谢尔盖·阿克肖诺夫(Sergei Aksyonov)表示，乌克兰星期五(12月18日)再次对连接俄罗斯与被占领的克里米亚之间大桥发动空袭，导致大桥的铁路运输停摆数小时。基辅方面尚未对此作出回应。</content>
+    <source>
+      <title>美国之音中文 新闻</title>
+      <link rel="self" href="https://www.voachinese.com/rss/?count=50&amp;zoneid=1739"/>
+      <link rel="alternate" href="https://www.voachinese.com/z/1739"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:cbd8aa36-7d0c-5fb6-818f-1308eaee93a9</id>
+    <title>紐約政要出席梁傑財告別式　民眾追思要求修法</title>
+    <updated>2026-12-18T19:52:49.000Z</updated>
+    <author>
+      <name>中央社即時新聞 國際焦點</name>
+    </author>
+    <published>2026-12-18T19:52:49.000Z</published>
+    <link rel="alternate" href="https://www.cna.com.tw/news/aopl/202612190005.aspx"/>
+    <category term="墙外中文"/>
+    <content type="html">（中央社記者廖漢原紐約18日專電）在紐約地鐵站遭青少年暴力攻擊身亡的中國移民梁傑財的親屬，今天在布魯克林舉行告別式。紐約州長與市長等政要出席，民眾在殯儀館路旁悼念，要求修改法律與推動族裔正義。</content>
+    <source>
+      <title>中央社即時新聞 國際焦點</title>
+      <link rel="self" href="https://feeds.feedburner.com/rsscna/intworld"/>
+      <link rel="alternate" href="https://www.cna.com.tw/list/aopl.aspx"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:92dafc23-a7d8-5a8b-aa31-d5fcef87b3a0</id>
+    <title>美參院通過跨黨派農業法案　食品補助改革延後2年實施</title>
+    <updated>2026-12-18T18:34:46.000Z</updated>
+    <author>
+      <name>中央社即時新聞 國際焦點</name>
+    </author>
+    <published>2026-12-18T18:34:46.000Z</published>
+    <link rel="alternate" href="https://www.cna.com.tw/news/aopl/202612190004.aspx"/>
+    <category term="墙外中文"/>
+    <content type="html">（中央社華盛頓18日綜合外電報導）美國聯邦參議院今天以壓倒性票數通過一項跨黨派農業法案，將農業相關計畫延長5年，並將食品補助制度部分改革延後2年實施，以減輕低收入家庭負擔。這項法案已送交總統川普簽署。</content>
+    <source>
+      <title>中央社即時新聞 國際焦點</title>
+      <link rel="self" href="https://feeds.feedburner.com/rsscna/intworld"/>
+      <link rel="alternate" href="https://www.cna.com.tw/list/aopl.aspx"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:6547dfb1-dd5e-57fa-b8ff-fd922cb7c0c6</id>
+    <title>北海道地震規模7.2　日本呼籲未來1週警戒</title>
+    <updated>2026-12-18T15:44:32.000Z</updated>
+    <author>
+      <name>中央社即時新聞 國際焦點</name>
+    </author>
+    <published>2026-12-18T15:44:32.000Z</published>
+    <link rel="alternate" href="https://www.cna.com.tw/news/aopl/202612180347.aspx"/>
+    <category term="墙外中文"/>
+    <content type="html">（中央社記者戴雅真東京19日專電）日本北海道東方外海18日晚間9時55分發生規模7.2地震，北海道別海町觀測到最大震度5強。日本氣象廳與防災廳19日凌晨發布「北海道、三陸外海後續地震注意情報」，呼籲北海道、東北及關東地區共7道縣、182個市町村，未來1週留意可能發生更大規模地震。</content>
+    <source>
+      <title>中央社即時新聞 國際焦點</title>
+      <link rel="self" href="https://feeds.feedburner.com/rsscna/intworld"/>
+      <link rel="alternate" href="https://www.cna.com.tw/list/aopl.aspx"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:53714782-04ca-51f1-9f34-780588d77943</id>
+    <title>特习峰会刚结束，美售台第三批F-16新型战机飞抵台湾</title>
+    <updated>2026-12-18T15:41:30.000Z</updated>
+    <author>
+      <name>美国之音中文 新闻</name>
+    </author>
+    <published>2026-12-18T15:41:30.000Z</published>
+    <link rel="alternate" href="https://www.voachinese.com/a/taiwan-receives-3-more-delayed-us-fighter-jets-20261218/8237541.html"/>
+    <category term="墙外中文"/>
+    <content type="html">三架由美国生产的最新型F-16战机星期五(12月18日)飞抵台湾空军台东志航基地。这三架被台湾称作F-16V型的Block 70战机是台湾今年接受的第三批此型战机。随着这三架战机的抵达，台湾目前已经拥有8架最先进的F-16战机。</content>
+    <source>
+      <title>美国之音中文 新闻</title>
+      <link rel="self" href="https://www.voachinese.com/rss/?count=50&amp;zoneid=1739"/>
+      <link rel="alternate" href="https://www.voachinese.com/z/1739"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:a0cd1d2b-06dc-57e5-bb31-417f58a89f22</id>
+    <title>中国民航高官梁潮平被开除中共党籍 涉搞迷信和违规放贷</title>
+    <updated>2026-12-18T15:24:52.000Z</updated>
+    <author>
+      <name>联合早报</name>
+    </author>
+    <published>2026-12-18T15:24:52.000Z</published>
+    <link rel="alternate" href="https://www.zaobao.com.sg/news/china/story20261218-10176838"/>
+    <category term="墙外中文"/>
+    <content type="html">&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/4aeb2b161468827085df6c914cca68c4b602a0c30bcd380b6a3fbf9276c98160.webp" /&gt;&lt;figcaption&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;div&gt;&lt;div&gt;&lt;p&gt;中国官方通报，今年7月官宣主动投案的中国民用航空局原中共党组成员、纪检组组长梁潮平，被开除中共党籍并移送司法。他被指搞迷信活动、违规通过民间借贷获取大额回报、无偿接受装修服务等。&lt;/p&gt;&lt;p&gt;中纪委官网星期五（12月18日）通报，经中共中央批准，中纪委对梁潮平严重违纪违法问题进行了立案审查调查。&lt;/p&gt;&lt;p&gt;官方称，经查，梁潮平丧失理想信念，背弃初心使命，搞迷信活动；违反中共八项规定精神，违规接受宴请和旅游活动安排；组织原则缺失，在干部选拔、职工录用工作中违规为他人谋取利益。&lt;/p&gt;&lt;p&gt;梁潮平还被只廉洁底线失守，违规收受礼金，违规通过民间借贷获取大额回报，利用职权为亲属谋利，无偿接受装修服务；执纪违纪，知法犯法，将组织赋予的权力当作收钱敛财的工具，利用职务便利为他人在项目承揽、土地获取等方面谋利，并非法收受巨额财物。&lt;/p&gt;&lt;p&gt;通报称，梁潮平严重违反中共的政治纪律、组织纪律、廉洁纪律和生活纪律，构成严重职务违法并涉嫌受贿、利用影响力受贿犯罪，且在中共十八大后不收敛、不收手，性质严重，影响恶劣，应予严肃处理。依据有关规定，经中央纪委常委会会议研究并报中共中央批准，决定给予梁潮平开除中共党籍处分；按规定取消他享受的待遇；收缴违纪违法所得；将他涉嫌犯罪问题移送检察机关审查起诉，所涉财物一并移送。&lt;/p&gt;
+    
+  &lt;p&gt;公开资料显示，今年71岁的梁潮平是江西南昌人，历任中办人民大会堂管理局工人、副科长，中办人事局、中办机关党委主任科员、副处长、处长、助理巡视员。&lt;/p&gt;&lt;p&gt;1997年8月，梁潮平任中直工委（全称中共中央直属机关工作委员会）研究室副主任；2000年10月，任中直工委办公室副主任；2002年4月，任中直纪工委办公室副主任（主持工作）、中直纪工委委员；2003年4月，任中直纪工委委员、办公室主任（正局级）（2005年11月起兼任中直工委机关党委副书记）；2007年5月，任中直纪工委副书记、办公室主任，中直工委机关党委副书记。&lt;/p&gt;&lt;p&gt;2012年6月，梁潮平任中国民用航空局党组纪检组组长、党组成员，后卸任，直至今年7月被官方宣布主动投案。&lt;/p&gt;&lt;p&gt;据财新网报道，梁潮平是今年第三名主动投案的中管干部，此前两人是哈尔滨电气集团原党委常委杨宏勇和华润集团副总经理韩嵩。&lt;/p&gt;&lt;p&gt;梁潮平也成为2012年中共十八大以来，继原副局长周来振、夏兴华之后，中国民航局第三名被查高官。2022年中共二十大后，民航系统反腐持续，已有多人落马。&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;</content>
+    <source>
+      <title>联合早报 中港台即时</title>
+      <link rel="self" href="https://plink.anyfeeder.com/zaobao/realtime/china"/>
+      <link rel="alternate" href="https://www.zaobao.com/realtime/china"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:dd4afdd9-bc12-57e0-872e-80e88499e061</id>
+    <title>日本通过新版“安保三文件”：大增国防预算，沿用中国为“最大战略挑战”表述</title>
+    <updated>2026-12-18T15:09:25.000Z</updated>
+    <author>
+      <name>美国之音中文 新闻</name>
+    </author>
+    <published>2026-12-18T15:09:25.000Z</published>
+    <link rel="alternate" href="https://www.voachinese.com/a/japan-approves-revised-three-strategic-security-documents-20261218/8237540.html"/>
+    <category term="墙外中文"/>
+    <content type="html">日本政府星期五(12月18日)在内阁会议上通过“国家安全保障战略”三份文件的修订，大幅增加未来五年的军事预算，制定有关引进核动力潜艇的决策时间表，并延续过去称中国为"前所未有最大战略挑战"的说法。首相高市早苗表示，随着安全局势改变，日本必须从根本上加强防卫。美国与中国都对此做出回应。</content>
+    <source>
+      <title>美国之音中文 新闻</title>
+      <link rel="self" href="https://www.voachinese.com/rss/?count=50&amp;zoneid=1739"/>
+      <link rel="alternate" href="https://www.voachinese.com/z/1739"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:d2ce97c1-d8d8-587c-955b-7eef258dddda</id>
+    <title>梁傑財紐約喪禮　民眾大排長龍送別、西裝遺照前獻白花</title>
+    <updated>2026-12-18T15:02:28.000Z</updated>
+    <author>
+      <name>中央社即時新聞 國際焦點</name>
+    </author>
+    <published>2026-12-18T15:02:28.000Z</published>
+    <link rel="alternate" href="https://www.cna.com.tw/news/aopl/202612180345.aspx"/>
+    <category term="墙外中文"/>
+    <content type="html">（中央社紐約18日綜合外電報導）中國移民廚師梁傑財最近在紐約地鐵遇害，引發社區強烈不滿，北京當局也予以譴責，紐約今天起舉行一系列梁傑財喪葬儀式，民眾大排長龍進入殯儀館，館外則有人留下各式花束。</content>
+    <source>
+      <title>中央社即時新聞 國際焦點</title>
+      <link rel="self" href="https://feeds.feedburner.com/rsscna/intworld"/>
+      <link rel="alternate" href="https://www.cna.com.tw/list/aopl.aspx"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:61f176cc-e578-565c-8b12-5cfbd15112ca</id>
+    <title>大众不喜欢，反而自己很喜欢的作品是？核市奇谭Vol.132</title>
+    <updated>2026-12-18T15:00:00.000Z</updated>
+    <author>
+      <name>机核 GCORES</name>
+    </author>
+    <published>2026-12-18T15:00:00.000Z</published>
+    <link rel="alternate" href="https://www.gcores.com/radios/223430"/>
+    <category term="每日速览"/>
+    <content type="html">&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/3633a91e63a4ed55944f929555eec90c68272be2bf1c05eaa4939ccd27dc8494.jpg" /&gt;&lt;p&gt;本期时间轴制作：佟和&lt;/p&gt;&lt;p&gt;看的作品多了，经常会有“逆风而行”的时候。大家喜欢的作品自己不喜欢，或者自己喜欢的作品评分并不高的，今天我们就想聊聊这个。同时也推荐了最近看的一些书影音作品，包括《名画无感太正常：艺术另一面》《流人》《青春共体》和《黑牢城》等。&lt;/p&gt;</content>
+    <source>
+      <title>机核 GCORES</title>
+      <link rel="self" href="https://www.gcores.com/rss"/>
+      <link rel="alternate" href="https://www.gcores.com"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:d6de9960-d605-5429-953b-2130904eabc7</id>
+    <title>《007》新作正式公开，继续由IOI开发并发行</title>
+    <updated>2026-12-18T14:59:38.000Z</updated>
+    <author>
+      <name>机核 GCORES</name>
+    </author>
+    <published>2026-12-18T14:59:38.000Z</published>
+    <link rel="alternate" href="https://www.gcores.com/articles/223737"/>
+    <category term="每日速览"/>
+    <content type="html">&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/a364b24226e5581ba78c063eadabdbe7510501c55d77d24ba2dc8061417c2d8a.jpg" /&gt;&lt;p&gt;《007》新作正式公开，新作依旧由IO Interactive开发并发行，并与亚马逊米高梅工作室合作打造。官方表示，詹姆斯·邦德将以一段全新冒险重返游戏世界。&lt;/p&gt;&lt;div&gt;
+&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/4cd5b218a859b307ac5a05ed474d64c47432044a8a09cecc511e927d1c3c33a5.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;&lt;/p&gt;</content>
+    <source>
+      <title>机核 GCORES</title>
+      <link rel="self" href="https://www.gcores.com/rss"/>
+      <link rel="alternate" href="https://www.gcores.com"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:88edcf25-4274-53c1-8b76-867fb2b8c511</id>
+    <title>从小给魔兽充点卡月卡终于轮到魔兽送我典藏版了</title>
+    <updated>2026-12-18T14:22:21.000Z</updated>
+    <author>
+      <name>机核 GCORES</name>
+    </author>
+    <published>2026-12-18T14:22:21.000Z</published>
+    <link rel="alternate" href="https://www.gcores.com/videos/223717"/>
+    <category term="每日速览"/>
+    <content type="html">&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/f41a74f62711ed35524d74c4736e12ca84dd0c0ef9320bfa6c444da71e506f4d.png" /&gt;&lt;p&gt;大家好，机核旗下新账号【核意味HYW】就这样跟大家见面了……这是一个围绕着游戏与生活进行视频更新的账号，也许会有人好奇“在游戏媒体上班”是什么感觉？这个账号会尽量记录，呈现这种生活和乐趣，希望你点个关注，只要不出长差会保证至少周更……&lt;/p&gt;</content>
+    <source>
+      <title>机核 GCORES</title>
+      <link rel="self" href="https://www.gcores.com/rss"/>
+      <link rel="alternate" href="https://www.gcores.com"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:de4a67db-49b9-54b8-a10c-ef57e0952858</id>
+    <title>《塞尔达传说》大电影直面会将于12月22日举行</title>
+    <updated>2026-12-18T14:17:42.000Z</updated>
+    <author>
+      <name>机核 GCORES</name>
+    </author>
+    <published>2026-12-18T14:17:42.000Z</published>
+    <link rel="alternate" href="https://www.gcores.com/articles/223735"/>
+    <category term="每日速览"/>
+    <content type="html">&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/f4dc3880eeb74c7e7775ea0744f59d4fd1fcd714a34f0200538cf0af84b3d521.jpg" /&gt;&lt;p&gt;任天堂于今日宣布，《塞尔达传说》真人电影专场直面会将于&lt;span&gt;北京时间2026年12月22日22时&lt;/span&gt;举行，届时将首次公开影片画面。官方此前确认电影无副标题，具体原因“在观看电影后就能明白”。&lt;/p&gt;&lt;div&gt;
+&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/4e2d519067522aa0d8af0725a2a30fb809c81583617435b24be264340ad5781a.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;&lt;/p&gt;</content>
+    <source>
+      <title>机核 GCORES</title>
+      <link rel="self" href="https://www.gcores.com/rss"/>
+      <link rel="alternate" href="https://www.gcores.com"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:a4e75032-8a78-54a7-a2c2-e799fd7fce35</id>
+    <title>南早：美中俄峰會爭辯二戰表述  美建議稱中華民國</title>
+    <updated>2026-12-18T14:13:14.000Z</updated>
+    <author>
+      <name>中央社即時新聞 國際焦點</name>
+    </author>
+    <published>2026-12-18T14:13:14.000Z</published>
+    <link rel="alternate" href="https://www.cna.com.tw/news/acn/202612180340.aspx"/>
+    <category term="墙外中文"/>
+    <content type="html">（中央社台北18日電）港媒揭露，11月在深圳舉行的美中俄三方會談，對二戰歷史表述出現爭論，美國建議使用各國當時的國名，即「中華民國」與「蘇聯」。3國在核武管制方面態度也不一致。顯示美中俄在全球重要議題上仍存在巨大分歧。</content>
+    <source>
+      <title>中央社即時新聞 國際焦點</title>
+      <link rel="self" href="https://feeds.feedburner.com/rsscna/intworld"/>
+      <link rel="alternate" href="https://www.cna.com.tw/list/aopl.aspx"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:4c149281-1608-5aed-ab10-c07f9bf5d070</id>
+    <title>梁傑財出殯前夕 紐約法官下令釋放15歲女孩</title>
+    <updated>2026-12-18T14:11:09.000Z</updated>
+    <author>
+      <name>BBC中文</name>
+    </author>
+    <published>2026-12-18T14:11:09.000Z</published>
+    <link rel="alternate" href="https://www.bbc.com/zhongwen/articles/cvn0ddp7wpx4o/trad?at_medium=RSS&amp;at_campaign=rss"/>
+    <category term="墙外中文"/>
+    <content type="html">該名女孩是梁傑財在紐約市地鐵被毆打致死案件中被起訴的三名青少年之一。</content>
+    <source>
+      <title>BBC中文</title>
+      <link rel="self" href="https://feeds.bbci.co.uk/zhongwen/trad/rss.xml"/>
+      <link rel="alternate" href="https://www.bbc.com/zhongwen/trad"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:84068674-4dc5-53ae-b84d-7fe843b099b6</id>
+    <title>中天前主播涉共谍案延烧 台法务部长与司法院秘书长爆激烈口角</title>
+    <updated>2026-12-18T14:09:56.000Z</updated>
+    <author>
+      <name>庄慧良</name>
+    </author>
+    <published>2026-12-18T14:09:56.000Z</published>
+    <link rel="alternate" href="https://www.zaobao.com.sg/news/china/story20261218-10176131"/>
+    <category term="墙外中文"/>
+    <content type="html">&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/91ae6ecfad36b9b0cd82f6b33fd52b73c0f97dc70b871f33a20b21d28a610901.webp" /&gt;&lt;figcaption&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;div&gt;&lt;div&gt;&lt;p&gt;&lt;a href="https://www.zaobao.com.sg/news/china/story20260117-8117107?ref=article-inline" target="_blank"&gt;卷入共谍案的台湾中天新闻前主播林宸佑&lt;/a&gt;（绰号马德），近日交保裁定两度遭撤销，最终被羁押禁见。这起案件意外引爆高雄桥头地方法院与桥头地检署连日隔空交锋，台湾法务部长郑铭谦与司法院秘书长高金枝也为该案是否应该交由国民法官审理，在立法院爆发口角。 &lt;/p&gt;&lt;p&gt;林宸佑今年1月因涉嫌收受中国大陆资金，制作播放反罢免节目并向六名军人行贿，遭检方声押禁见。检方今年5月以涉嫌违反《反渗透法》《贪污治罪条例》及《洗钱防制法》等罪起诉，&lt;a href="https://www.zaobao.com.sg/news/china/story20260506-9006413?ref=article-inline" target="_blank"&gt;求判处林宸佑12年监禁&lt;/a&gt;。 &lt;/p&gt;&lt;p&gt;高雄桥头地方法院12月3日裁定，林宸佑可以50万元（新台币，下同，约2万新元）交保，但被限制住居、出境和出海。检方不服裁决提出抗告，高等法院高雄分院星期一（12月14日）撤销原裁决，将案件发回地方法院重审。&lt;/p&gt;&lt;p&gt;地院星期二（15日）重新开庭，将保释金提高至70万元，并要求林宸佑佩戴电子脚环及定期报到。检方以林宸佑将形成国安破口为由二度抗告，高雄分院星期四（17日）再度撤销保释裁决，将案件发回重审。&lt;/p&gt;&lt;p&gt;桥头地院当天重新裁定延长羁押，但当晚罕见发布千字新闻稿，批评检方“侦查未达完备即起诉”，起诉书对于部分军人交付机密文件的时间、所获报酬，均以“略”字带过，之后又耗时近七个月才提出机密等级列表，几乎把一审九个月羁押上限耗尽。&lt;/p&gt;
+    
+  &lt;p&gt;郑铭谦星期四在立法院答询时，对地院先前裁定林宸佑保释深表遗憾，指这会造成重大国安破口。在回应案件是否应该交由国民法官（指普通民众加入职业法官共同审判）审理时，郑铭谦指此案涉及机密，不适合让民众进入法庭旁听。&lt;/p&gt;&lt;p&gt;不过，高金枝反驳，国民法官审不审此案与法官裁定羁押与否是两回事，检察官应该提供资料让法官了解，“不是在卷面上写国安，它就一定是国安”，“不能只有理由，没有证据”。&lt;/p&gt;&lt;p&gt;郑铭谦则坚称，检方在5月19日申请该案不适用国民法官审理时已阐明理由，高金枝闻言欲再反驳时，两人随后爆发激烈语言冲突，高金枝当场指责郑铭谦说谎。&lt;/p&gt;&lt;p&gt;法务部当晚发声明，指高金枝混淆视听，对此甚表遗憾。&lt;/p&gt;&lt;p&gt;民众党主席黄国昌星期五（18日）在脸书指，高金枝戳破郑铭谦的谎言后，引发后续一连串院检争执，撇开个案，争议的核心在于双方都站在各自立场、相互卸责，这也是为何台湾司法普遍不受到人民信任的关键原因之一。&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;</content>
+    <source>
+      <title>联合早报 中港台即时</title>
+      <link rel="self" href="https://plink.anyfeeder.com/zaobao/realtime/china"/>
+      <link rel="alternate" href="https://www.zaobao.com/realtime/china"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:3aa30736-8e0d-5fe9-910a-91c4021a4996</id>
+    <title>美媒：以色列女接觸白宮年輕幕僚　FBI示警慎防美人計</title>
+    <updated>2026-12-18T13:50:03.000Z</updated>
+    <author>
+      <name>中央社即時新聞 國際焦點</name>
+    </author>
+    <published>2026-12-18T13:50:03.000Z</published>
+    <link rel="alternate" href="https://www.cna.com.tw/news/aopl/202612180335.aspx"/>
+    <category term="墙外中文"/>
+    <content type="html">（中央社華盛頓17日綜合外電報導）「紐約郵報」報導，美國總統川普去年到訪以色列期間，一名被視為以色列間諜的火辣女子遭人目睹對一名白宮年輕幕僚施展魅力，引發聯邦調查局示警白宮幕僚慎防海外美人計。</content>
+    <source>
+      <title>中央社即時新聞 國際焦點</title>
+      <link rel="self" href="https://feeds.feedburner.com/rsscna/intworld"/>
+      <link rel="alternate" href="https://www.cna.com.tw/list/aopl.aspx"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:0b890b78-bb2d-5863-b6e7-3a43ae3694b2</id>
+    <title>高通證實正在全球裁員　反映手機晶片業績差衝擊</title>
+    <updated>2026-12-18T13:34:54.000Z</updated>
+    <author>
+      <name>中央社即時新聞 國際焦點</name>
+    </author>
+    <published>2026-12-18T13:34:54.000Z</published>
+    <link rel="alternate" href="https://www.cna.com.tw/news/aopl/202612180332.aspx"/>
+    <category term="墙外中文"/>
+    <content type="html">（中央社倫敦18日綜合外電報導）美國晶片業巨擘高通（Qualcomm）今天在向倫敦證券交易所遞交有關收購英國同業Alphawave的監管文件中揭露，其正在全球進行裁員，但未說明集團有多少職位會受影響。</content>
+    <source>
+      <title>中央社即時新聞 國際焦點</title>
+      <link rel="self" href="https://feeds.feedburner.com/rsscna/intworld"/>
+      <link rel="alternate" href="https://www.cna.com.tw/list/aopl.aspx"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:dc303c33-9cb5-5b88-98c0-8f16d59675b0</id>
+    <title>以色列新總理：以軍將續留加薩　哈瑪斯仍未瓦解</title>
+    <updated>2026-12-18T13:28:50.000Z</updated>
+    <author>
+      <name>中央社即時新聞 國際焦點</name>
+    </author>
+    <published>2026-12-18T13:28:50.000Z</published>
+    <link rel="alternate" href="https://www.cna.com.tw/news/aopl/202612180331.aspx"/>
+    <category term="墙外中文"/>
+    <content type="html">（中央社耶路撒冷18日綜合外電報導）以色列新總理艾森科特（Gadi Eisenkot）今天表示，以軍在「可預見的未來」將繼續留在加薩，這場歷時3年的大規模戰爭仍未實現瓦解哈瑪斯（Hamas）的目標。</content>
+    <source>
+      <title>中央社即時新聞 國際焦點</title>
+      <link rel="self" href="https://feeds.feedburner.com/rsscna/intworld"/>
+      <link rel="alternate" href="https://www.cna.com.tw/list/aopl.aspx"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:8c449a99-7e9c-57bb-8b26-0f420cdc9636</id>
+    <title>解放军暂停中国移动设计院和北京永辉超市参加全军采购</title>
+    <updated>2026-12-18T13:23:41.000Z</updated>
+    <author>
+      <name>联合早报</name>
+    </author>
+    <published>2026-12-18T13:23:41.000Z</published>
+    <link rel="alternate" href="https://www.zaobao.com.sg/news/china/story20261218-10176437"/>
+    <category term="墙外中文"/>
+    <content type="html">&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/974f2c7d920c8cd26fe54da871e2003c76e9097e84a82305d7ca27b7f9d1df70.webp" /&gt;&lt;figcaption&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;div&gt;&lt;div&gt;&lt;p&gt;中国军方公布，中国移动通信集团设计院和北京永辉超市分别因“围标串标”和“投标提供虚假材料”，被被暂停参加全军采购。&lt;/p&gt;&lt;p&gt;据中国中央电视台军事频道报道，中共中央军委后勤保障部运营的军队采购网，在星期三（12月16日）发布一批军队采购暂停名单，中国移动通信集团设计院有限公司、北京永辉超市有限公司均在名单中。&lt;/p&gt;&lt;p&gt;根据官方说明，中国移动设计院的主要违规行为是“围标串标”，此次处理由网络空间部队采购管理部门作出，暂停处理生效范围为全军。&lt;/p&gt;&lt;p&gt;北京永辉超市的主要违规行为则是“投标提供虚假材料”，由军委机关事务管理总局采购管理部门作出处理，暂停处理生效范围同样为全军。&lt;/p&gt;&lt;p&gt;官方称，自暂停发布之日起，暂停供应商法定代表人、自然人控股股东和其他关联人员控股或管理的其他企业参加相应范围军队物资工程服务采购活动资格，暂停授权代表代理其他供应商参加相应范围军队物资工程服务采购活动资格。&lt;/p&gt;
+    
+  &lt;p&gt;据中国能源网报道，这已是中国移动设计院短期内第二次在军队采购领域被暂停资格。&lt;/p&gt;&lt;p&gt;去年6月，中国移动设计院曾因“无正当理由未按照约定时间履行合同”等问题，被暂停参加联勤保障部队范围的物资工程服务采购活动。与上次仅限联勤保障部队范围相比，此次“围标串标”的处罚范围扩大至全军，处罚层级与影响面均显著上升。&lt;/p&gt;&lt;p&gt;报道称，军队采购对围标串标设有明确的制度红线。根据中国相关规定，供应商存在围标、串标等情形的，可面临三年内禁止参加军队采购活动的处罚。此次公告虽未明确暂停期限，但所涉违规行为的定性在军采违规类别中属于较重情形。&lt;/p&gt;&lt;p&gt;公开资料显示，中国移动设计院是中国移动通信集团旗下直属设计企业，历史可追溯至1952年，2001年正式划归中国移动通信集团公司，业务覆盖信息通信工程、通信信息网络集成、通信局房建筑及民用建筑工程等领域，可提供规划、勘察设计、咨询、项目总承包及工程监理等服务。&lt;/p&gt;&lt;p&gt;永辉超市则是中国知名度的大型连锁商超企业，成立于2001年4月。山东媒体《经济导报》报道，这也并非永辉体系首次在军队采购领域被处理。&lt;/p&gt;&lt;p&gt;今年3月，永辉超市旗下生鲜采购平台“永辉彩食鲜供应链管理有限公司”，因“投标提供虚假材料”被暂停全军物资工程服务采购活动资格。2023年6月，福建永辉超市有限公司等15家供应商，被处三年内禁止参加部队物资工程服务采购活动。&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;</content>
+    <source>
+      <title>联合早报 中港台即时</title>
+      <link rel="self" href="https://plink.anyfeeder.com/zaobao/realtime/china"/>
+      <link rel="alternate" href="https://www.zaobao.com/realtime/china"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:605712b7-0ed9-563c-b4b4-a9c12901070c</id>
+    <title>日本北海道外海規模7.2地震　最大震度5強</title>
+    <updated>2026-12-18T13:14:44.000Z</updated>
+    <author>
+      <name>中央社即時新聞 國際焦點</name>
+    </author>
+    <published>2026-12-18T13:14:44.000Z</published>
+    <link rel="alternate" href="https://www.cna.com.tw/news/aopl/202612180328.aspx"/>
+    <category term="墙外中文"/>
+    <content type="html">（中央社記者戴雅真東京18日專電）日本北海道東方外海今天晚間發生規模7.2地震，震源深度40公里，北海道別海町觀測到最大震度5強，搖晃範圍遍及北海道、東北及關東部分地區。日本氣象廳指出，日本沿岸可能出現些微海面變動，但無須擔心海嘯造成災害。</content>
+    <source>
+      <title>中央社即時新聞 國際焦點</title>
+      <link rel="self" href="https://feeds.feedburner.com/rsscna/intworld"/>
+      <link rel="alternate" href="https://www.cna.com.tw/list/aopl.aspx"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:058849c9-d9db-5a5e-9bea-0ac80bbb601d</id>
+    <title>美國人口成長率創有紀錄以來最低 遷出移民首次超過遷入</title>
+    <updated>2026-12-18T13:06:20.000Z</updated>
+    <author>
+      <name>BBC中文</name>
+    </author>
+    <published>2026-12-18T13:06:20.000Z</published>
+    <link rel="alternate" href="https://www.bbc.com/zhongwen/articles/cm1wrrx3138go/trad?at_medium=RSS&amp;at_campaign=rss"/>
+    <category term="墙外中文"/>
+    <content type="html">美國人口普查局最新數據顯示，白宮打壓移民的12個月期間，美人口成長率創有紀錄以來最低，出境人數首度超越入境。</content>
+    <source>
+      <title>BBC中文</title>
+      <link rel="self" href="https://feeds.bbci.co.uk/zhongwen/trad/rss.xml"/>
+      <link rel="alternate" href="https://www.bbc.com/zhongwen/trad"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:349d1ae0-c3c1-50d2-90ba-bb93b0fc646b</id>
+    <title>共同社：日中關係僵局難解　對美傾斜日益明顯</title>
+    <updated>2026-12-18T12:52:35.000Z</updated>
+    <author>
+      <name>中央社即時新聞 國際焦點</name>
+    </author>
+    <published>2026-12-18T12:52:35.000Z</published>
+    <link rel="alternate" href="https://www.cna.com.tw/news/aopl/202612180324.aspx"/>
+    <category term="墙外中文"/>
+    <content type="html">（中央社台北18日電）日本首相高市早苗今年秋季以來配合出席各項國際會議展開的一系列外交行程落幕。日本共同社撰文分析，綜觀這段期間的外交表現，日中關係仍看不到改善前景，日本外交重心不得不繼續向美國傾斜。</content>
+    <source>
+      <title>中央社即時新聞 國際焦點</title>
+      <link rel="self" href="https://feeds.feedburner.com/rsscna/intworld"/>
+      <link rel="alternate" href="https://www.cna.com.tw/list/aopl.aspx"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:c6ea2d96-db16-5398-b601-e219504eef4c</id>
+    <title>下午察：病死猪肉与经济下行</title>
+    <updated>2026-12-18T12:51:33.000Z</updated>
+    <author>
+      <name>察客</name>
+    </author>
+    <published>2026-12-18T12:51:33.000Z</published>
+    <link rel="alternate" href="https://www.zaobao.com.sg/news/china/story20261218-10175952"/>
+    <category term="墙外中文"/>
+    <content type="html">&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/d9479565384cbef89046af41ff7683396d5e6e84d88e1d0ddd72f976a5ae3dbd.webp" /&gt;&lt;figcaption&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;div&gt;&lt;div&gt;&lt;p&gt;一头瘦得皮包骨、浑身长满红斑的病猪，经过正规屠宰厂的一番加工，竟也能盖上检验合格的印章，堂而皇之地流入市场。&lt;/p&gt;&lt;p&gt;中国媒体澎湃新闻上星期公布一项暗访调查，揭开黑龙江哈尔滨一条低价收购、屠宰、销售濒死病猪的产业链。中国国务院食安办星期四（12月17日）宣布，已对这起事件的查处挂牌督办。&lt;/p&gt;&lt;p&gt;从3月的漂白鸡爪、5月的泡药杨梅、8月的甲醛白菜、10月的硫磺桂花，到12月的病猪肉，中国今年的食品安全风波几乎贯穿全年。几起看似毫不相干的食安事件，背后却都有一笔相似的经济账。&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;</content>
+    <source>
+      <title>联合早报 中港台即时</title>
+      <link rel="self" href="https://plink.anyfeeder.com/zaobao/realtime/china"/>
+      <link rel="alternate" href="https://www.zaobao.com/realtime/china"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:1385e392-72ae-5189-893b-dca15105cf32</id>
+    <title>日本新版安保3文書出爐　中國仍是最大戰略挑戰</title>
+    <updated>2026-12-18T12:49:30.000Z</updated>
+    <author>
+      <name>中央社即時新聞 國際焦點</name>
+    </author>
+    <published>2026-12-18T12:49:30.000Z</published>
+    <link rel="alternate" href="https://www.cna.com.tw/news/aopl/202612180322.aspx"/>
+    <category term="墙外中文"/>
+    <content type="html">（中央社記者戴雅真東京18日專電）日本政府今天通過新版「國家安全保障戰略」等安保3文書，除了維持「非核三原則」、仍將中國定位為「前所未有的最大戰略挑戰」，也強調與美國深化包括核武在內的嚇阻合作，並針對中國在台灣周邊軍事活動及實戰能力的提升加強警戒。</content>
+    <source>
+      <title>中央社即時新聞 國際焦點</title>
+      <link rel="self" href="https://feeds.feedburner.com/rsscna/intworld"/>
+      <link rel="alternate" href="https://www.cna.com.tw/list/aopl.aspx"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:4600c983-5401-5f40-b113-f0499267a846</id>
+    <title>《冰汽时代 2》终章「激流」现已正式推出</title>
+    <updated>2026-12-18T12:46:51.000Z</updated>
+    <author>
+      <name>机核 GCORES</name>
+    </author>
+    <published>2026-12-18T12:46:51.000Z</published>
+    <link rel="alternate" href="https://www.gcores.com/articles/223733"/>
+    <category term="每日速览"/>
+    <content type="html">&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/0e77fd38212e7e82c467e25d1953ecbf7732145b1ebc10182c1492fc0a10004f.webp" /&gt;&lt;p&gt;《冰汽时代2》的第三个，也是最后一个DLC——「激流」现已登陆PC、PlayStation 5 和 Xbox Series X｜S 平台。&lt;/p&gt;&lt;div&gt;
+&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/08aebf3d8f24af53a1de4cfe7bcb1475d8187656e43488dc2942f020d8b7621c.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;在泰坦上度过漫长岁月后，你的民众终于抵达特斯拉山谷，拼尽一切寻找深埋于冰层之下的答案。在这个史诗般的全新剧情场景中，城市将围绕特斯拉能量塔而建，而你的抉择也将引向截然不同的结局。&lt;/p&gt;&lt;div&gt;
+&lt;figure&gt;&lt;p&gt;&amp;lt;内嵌内容，请前往机核查看&amp;gt;&lt;/p&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;
+如何驾驭全新的电力基础设施，将是玩家面临的核心挑战。你需要建造发电厂、风力涡轮机和蓄电池枢纽，架设以铜线导电的特斯拉输电塔，还要学会驾驭致命的白幕，将风暴中蕴藏的巨大能量转化为电能并储存起来。深入山谷地下，你将发现冰封的废墟、特斯拉遗弃的实验，还有一个神秘的地下群体——狞笑者。各派系围绕机器的用途争执不休，而要揭开山谷的秘密你就必须有所牺牲。&lt;/p&gt;&lt;p&gt;&lt;span&gt;「激流」为《冰汽时代 2》的故事画上了句点，但冰雪消融之日依然遥遥无期。接下来，重新演绎系列初代作品的《冰汽时代 1886》将与大家见面。此外，还有一个尚未公布的全新项目，将继续开拓《冰汽时代》宇宙。&lt;/span&gt;&lt;/p&gt;&lt;p&gt;为庆祝《冰汽时代2》最终篇章的正式推出，&lt;span&gt;游戏现已在Steam平台开启限时特惠活动！游戏本体享受55%的折扣（4.5折），包含最新DLC「激流」在内的豪华版更享58%的折扣（4.2折）。&lt;/span&gt;本次优惠将持续至北京时间2027年1月5日凌晨2点。现在正是踏入冰封世界、体验《冰汽时代2》完整篇章的绝佳时机！&lt;/p&gt;&lt;div&gt;
+&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/2ecb02844000ac87cfe29dd3552771ff9013191afe30c5d9c68716d8c2190e4b.png" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;&lt;span&gt;核心特色&lt;/span&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;
+&lt;span&gt;特斯拉山谷史诗战役&lt;/span&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;多结局、多分支的叙事，交织着社会裂痕、科学奇迹、道德抉择与末日白幕，其结局将决定人类文明的下一个篇章。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;
+&lt;span&gt;电气基础设施&lt;/span&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;部署特斯拉能量塔与先进的电网系统。掌控发电厂、风力涡轮机、电池枢纽与铜导管电线杆，解锁各类电气强化科技。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;
+&lt;span&gt;驾驭白幕风暴&lt;/span&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;风力涡轮机将致命风暴转化为可再生能源，把大自然最恐怖的威胁化为可收集、可存储的战略优势。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;
+&lt;span&gt;探索地下遗迹&lt;/span&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;全新的洞穴挖掘行动将揭开冰封地底的城市、特斯拉遗留的废弃实验，以及神秘的“狞笑者”族群。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;
+&lt;span&gt;机器持续进化&lt;/span&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;与特斯拉的造物展开互动，解锁全新科研分支与剧情真相。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;
+&lt;span&gt;理想国建设者扩展&lt;/span&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;新增两张地图与诸多内容，通过社会权力与治理体系的无限组合，带来极高的重玩价值。&lt;/p&gt;</content>
+    <source>
+      <title>机核 GCORES</title>
+      <link rel="self" href="https://www.gcores.com/rss"/>
+      <link rel="alternate" href="https://www.gcores.com"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:8ce1cd0f-21ff-57da-b118-48bf40463b44</id>
+    <title>日本送酵母升空挑戰宇宙釀酒　盼太空啤酒商品化</title>
+    <updated>2026-12-18T12:34:20.000Z</updated>
+    <author>
+      <name>中央社即時新聞 國際焦點</name>
+    </author>
+    <published>2026-12-18T12:34:20.000Z</published>
+    <link rel="alternate" href="https://www.cna.com.tw/news/aopl/202612180317.aspx"/>
+    <category term="墙外中文"/>
+    <content type="html">（中央社伊勢18日綜合外電報導）日本正嘗試在太空釀造啤酒，並期望有朝一日將其商品化。國際太空站（ISS）一名太空人上週轉開一個塑膠瓶的瓶蓋，接著搖晃瓶身，展開日本首款太空釀造啤酒的製作過程。</content>
+    <source>
+      <title>中央社即時新聞 國際焦點</title>
+      <link rel="self" href="https://feeds.feedburner.com/rsscna/intworld"/>
+      <link rel="alternate" href="https://www.cna.com.tw/list/aopl.aspx"/>
+    </source>
+  </entry>
   <entry>
     <id>urn:uuid:dc0bca7e-127a-5475-a095-bf806d289ee9</id>
     <title>CNN：美國正為可能對古巴採取軍事行動進行高層級規劃</title>
@@ -62,7 +878,7 @@
 &lt;a href="http://sports.sina.com.cn/g/pl/2012-09-27/10226241059.shtml"&gt;12年球童变首发！阿森纳中国男孩亮相 接过亚当斯队旗&lt;/a&gt;&lt;/p&gt;&lt;p&gt;我甚至还记得当时和老编辑讨论这篇的标题，我想的是球童变首发、亚当斯队旗这个传承，然后再带上中国血统，老编辑说，中国男孩四个字当然是最重要的，并且由于字数限制，最后也拒绝了我给中国男孩加上双引号的建议。&lt;/p&gt;&lt;p&gt;不论是新闻点还是纯流量，甚至这篇本身的文字规范，当时初出茅庐的我还是太嫩了，放14年后的我看到这篇稿子，有好多地方都是需要修改的。不过当时，老编辑还是给了我这个实习生很大的自主权，很多时候都是“事后再复盘”。&lt;/p&gt;&lt;div&gt;
 &lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/9aa1f9b66b5ddff051a1dcce97370a7bf02ca4356c936d4c346bbaa7e381f59e.png" alt="有点怀念的界面" /&gt;&lt;figcaption&gt;(有点怀念的界面)&lt;/figcaption&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;另一方面，很有趣的是，刚刚冒头的时候，“阿森纳小将有望为国足效力”这种话其实很多人是当笑话来看的。当时既没有这种先例，互联网的舆论也和今天截然不同，评论区里很多都是“人家为什么要来”，“小编有病得治”这种话。我当然也知道，所以文章末尾还说，几无可能为国足效力。&lt;/p&gt;&lt;p&gt;谁能想到，几年之后，中国足球就这样迎来了归化政策，作为更名正言顺的“血缘归化”，尼科·延纳里斯在2019年1月从当时还在英冠的布伦特福德加盟北京国安，然后完成国足的首秀、成为历史首位“归化球员”，从此，“延纳里斯”变成了“李可”。&lt;/p&gt;&lt;p&gt;其实在那时，当时在另一家媒体当足球编辑的同事们，就调侃过我的“率先报道”推动了这事儿。我当然知道这不可能，当时的政策、人选，是很多专业的人筛查做出的，哪怕归化这件事本身，后面的利弊还是有很大的争议。&lt;/p&gt;&lt;p&gt;从足球的角度，延纳里斯的职业生涯远不能算有多成功，最开始，人们认为英格兰次级联赛的队长，应付中超和亚洲足球国家队比赛应该算得上游刃有余，然而亚洲足球的进步以及自己的伤病体质，让李可的国家队和俱乐部生涯都谈不上达到预期，事实上，李可最终也就代表中国队出场了12次，0球，0助攻。&lt;/p&gt;&lt;div&gt;
 &lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/a647d63fd9585ff42f6d1e0df8e8ad959c31cc755b11f4f1f91a20de30b5525c.png" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;有人觉得归化到最后一地鸡毛，有人觉得像蒋光太这样的案例终究是成功的，但整体上，谈及那一批归化，不论是血缘还是非血缘，都会心照不宣地用利益交换当做底色。不过理论上，李可也确实是一个很职业的人，生涯后期，他又来到了中国的另一个大城市上海，加盟申花后还收获了职业生涯唯一的正式比赛冠军，中国超级杯。&lt;/p&gt;&lt;p&gt;看李可的退役小作文，还是有些感慨，如果将足球生涯比作生命，那每个人的墓志铭将各有特色，对每个人来说，都是一段神奇之旅的结束，我也很喜欢英语交际当中，退役的祝贺语是Congratulations，很难直译成祝贺，但又带着一丝特殊的情感。&lt;/p&gt;&lt;p&gt;而我，也趁机回忆了一下14年前的自己，也算是一种满足。&lt;/p&gt;&lt;h1&gt;搞搞：留不住算不出牛年&lt;/h1&gt;&lt;p&gt;我不打算说很多，因为我很懒，也因为我不习惯对非面对面的对象说话。我只打算打上一些字，把脑子里的想法尽可能快地胡噜出去。以解决眼下的问题。&lt;/p&gt;&lt;p&gt;今年是牛年。今年据说是马年，但实际是牛年——对我来说是这样。&lt;/p&gt;&lt;p&gt;比如今年最标志性的文化作品是《牛来》，想想它包含了多少东西并且是以电影市场的衰亡为背景、而电影市场的衰亡又有自己的背景。历史就是诸背景的背景（这是我在某个书上看到过的阐释）。另外还有《奥德赛》，它直接展示了马变成牛的过程：从代表着权力者、侵略者智谋的木马到招致暴力神罚的牛群。谁能成为那个旁观的幽灵呢？还有其他可以成为的东西么？&lt;/p&gt;&lt;p&gt;牛让我想到牲祭。想到基拉尔。想到彼得·蒂尔、尼克·兰德。两年前黑暗启蒙和科技封建主义还只是奇怪的meme，如今它至少已经变成舞台上的现实。&lt;/p&gt;&lt;p&gt;当然也有拜金牛犊，其重点是拜金。全面的资本主义和金融化在危机当中显现出来。与之相反的是以伊朗为显著和极端代表的传统，比如马尔蒂亚的母亲得知他要去Vice City后说那里的人没有道德、迷失了方向（大意如此吧）。我给杰森注册的第一辆车叫奔牛，从一个据点偷来的，我选择注册因为它操控性很好，还是夸耀式的撞色。后来我偷了一些跑车，在改装上花了十几万几十万。真是一个享受型资本主义模拟器，可以就这样简单的坠入一个迷宫般的符号系统中，去玩味那些图案、材质的感官差异。&lt;/p&gt;&lt;p&gt;还有儒家，因为最近看了《东亚的王权与思想》——是一本历史学文集，其中一大主题是儒学在中韩日三国不同社会和历史情况下不同的样态——感到有很多被我忽视甚或完全视而不见的历史的踪迹。&lt;/p&gt;&lt;p&gt;还买了烤牛馍给同事们。&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/d55ff57f7ca72390e4b8f0c5c52dc8955c9ba88e710caaaaf9c3a5c05cc49b5c.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;&lt;/p&gt;&lt;h1&gt;&lt;/h1&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</content>
+&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/d55ff57f7ca72390e4b8f0c5c52dc8955c9ba88e710caaaaf9c3a5c05cc49b5c.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</content>
     <source>
       <title>机核 GCORES</title>
       <link rel="self" href="https://www.gcores.com/rss"/>
@@ -406,23 +1222,6 @@
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:e98c69c0-367c-5f70-9828-80f7aab4d308</id>
-    <title>涉嫌訓練中國飛官　美前陸戰隊軍官自澳洲引渡返美</title>
-    <updated>2026-12-18T09:50:35.000Z</updated>
-    <author>
-      <name>中央社即時新聞 國際焦點</name>
-    </author>
-    <published>2026-12-18T09:50:35.000Z</published>
-    <link rel="alternate" href="https://www.cna.com.tw/news/aopl/202612180269.aspx"/>
-    <category term="墙外中文"/>
-    <content type="html">（中央社華盛頓17日綜合外電報導）美國司法部今天表示，前美國陸戰隊軍官杜甘（Daniel Duggan）已從澳洲引渡至美國，將面臨涉嫌非法訓練中國軍方飛行員的指控。</content>
-    <source>
-      <title>中央社即時新聞 國際焦點</title>
-      <link rel="self" href="https://feeds.feedburner.com/rsscna/intworld"/>
-      <link rel="alternate" href="https://www.cna.com.tw/list/aopl.aspx"/>
-    </source>
-  </entry>
-  <entry>
     <id>urn:uuid:a2d4ce60-afef-5089-9f57-6990c42f1752</id>
     <title>台立院通过动支普发1万台币预算 民众有望农历年前领红包</title>
     <updated>2026-12-18T09:45:24.000Z</updated>
@@ -456,40 +1255,6 @@
       <title>少数派</title>
       <link rel="self" href="https://sspai.com/feed"/>
       <link rel="alternate" href="https://sspai.com"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:db6934ff-6e66-591a-9285-1199a9c78a59</id>
-    <title>日本新版安保3文書拍板　5年防衛費增至13兆</title>
-    <updated>2026-12-18T09:38:25.000Z</updated>
-    <author>
-      <name>中央社即時新聞 國際焦點</name>
-    </author>
-    <published>2026-12-18T09:38:25.000Z</published>
-    <link rel="alternate" href="https://www.cna.com.tw/news/aopl/202612180264.aspx"/>
-    <category term="墙外中文"/>
-    <content type="html">（中央社記者戴雅真東京18日專電）日本政府今天在內閣會議上通過「國家安全保障戰略」等新版安保3文書，未來5年防衛費將增至約66兆3000億日圓（約新台幣13兆4500億元），是現行的1.5倍。此外，為強化反擊能力，文件明載將研議是否引進核動力潛艦，並以在2027年度內得出結論為目標。</content>
-    <source>
-      <title>中央社即時新聞 國際焦點</title>
-      <link rel="self" href="https://feeds.feedburner.com/rsscna/intworld"/>
-      <link rel="alternate" href="https://www.cna.com.tw/list/aopl.aspx"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:058849c9-d9db-5a5e-9bea-0ac80bbb601d</id>
-    <title>美國人口成長率創有紀錄以來最低 遷出移民首次超過遷入</title>
-    <updated>2026-12-18T09:26:22.000Z</updated>
-    <author>
-      <name>BBC中文</name>
-    </author>
-    <published>2026-12-18T09:26:22.000Z</published>
-    <link rel="alternate" href="https://www.bbc.com/zhongwen/articles/cm1wrrx3138go/trad?at_medium=RSS&amp;at_campaign=rss"/>
-    <category term="墙外中文"/>
-    <content type="html">美國人口普查局最新數據顯示，白宮打壓移民的12個月期間，美人口成長率創有紀錄以來最低，出境人數首度超越入境。</content>
-    <source>
-      <title>BBC中文</title>
-      <link rel="self" href="https://feeds.bbci.co.uk/zhongwen/trad/rss.xml"/>
-      <link rel="alternate" href="https://www.bbc.com/zhongwen/trad"/>
     </source>
   </entry>
   <entry>
@@ -550,23 +1315,6 @@
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:3bd3e649-0f97-52c3-8496-d1ad44befaad</id>
-    <title>義大利外海移民船遇難　14人溺斃、32人生還</title>
-    <updated>2026-12-18T09:16:45.000Z</updated>
-    <author>
-      <name>中央社即時新聞 國際焦點</name>
-    </author>
-    <published>2026-12-18T09:16:45.000Z</published>
-    <link rel="alternate" href="https://www.cna.com.tw/news/aopl/202612180245.aspx"/>
-    <category term="墙外中文"/>
-    <content type="html">（中央社羅馬18日綜合外電報導）義大利紅十字會表示，一艘載運移民的小艇今天摸黑航行時撞上蘭佩杜薩島（Lampedusa Island）外海岩石，至少14人溺斃。</content>
-    <source>
-      <title>中央社即時新聞 國際焦點</title>
-      <link rel="self" href="https://feeds.feedburner.com/rsscna/intworld"/>
-      <link rel="alternate" href="https://www.cna.com.tw/list/aopl.aspx"/>
-    </source>
-  </entry>
-  <entry>
     <id>urn:uuid:881dec95-2ba9-53c0-b412-26818ddf5bad</id>
     <title>南京地铁车厢冒烟乘客敲碎玻璃疏散 官方：排查故障原因</title>
     <updated>2026-12-18T09:13:39.000Z</updated>
@@ -600,23 +1348,6 @@
       <title>联合早报 中港台即时</title>
       <link rel="self" href="https://plink.anyfeeder.com/zaobao/realtime/china"/>
       <link rel="alternate" href="https://www.zaobao.com/realtime/china"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:4b890bdc-efed-598f-8e2f-5e5bc5854948</id>
-    <title>挺川普帳戶為兒童投資　馬斯克與SpaceX將加碼捐股</title>
-    <updated>2026-12-18T09:04:26.000Z</updated>
-    <author>
-      <name>中央社即時新聞 國際焦點</name>
-    </author>
-    <published>2026-12-18T09:04:26.000Z</published>
-    <link rel="alternate" href="https://www.cna.com.tw/news/aopl/202612180237.aspx"/>
-    <category term="墙外中文"/>
-    <content type="html">（中央社洛杉磯17日綜合外電報導）美國科技富豪馬斯克（Elon Musk）今天表示，隨著越來越多家長為子女啟用川普帳戶，他與旗下美國太空探索科技公司（SpaceX）將每月捐贈額外股份。</content>
-    <source>
-      <title>中央社即時新聞 國際焦點</title>
-      <link rel="self" href="https://feeds.feedburner.com/rsscna/intworld"/>
-      <link rel="alternate" href="https://www.cna.com.tw/list/aopl.aspx"/>
     </source>
   </entry>
   <entry>
@@ -687,23 +1418,6 @@
       <title>机核 GCORES</title>
       <link rel="self" href="https://www.gcores.com/rss"/>
       <link rel="alternate" href="https://www.gcores.com"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:c7b55c7e-70b8-52e0-bda8-9737b4ddc898</id>
-    <title>韓國副總理盼出口自研AI產品　稱正與部分國家洽談</title>
-    <updated>2026-12-18T08:59:19.000Z</updated>
-    <author>
-      <name>中央社即時新聞 國際焦點</name>
-    </author>
-    <published>2026-12-18T08:59:19.000Z</published>
-    <link rel="alternate" href="https://www.cna.com.tw/news/aopl/202612180234.aspx"/>
-    <category term="墙外中文"/>
-    <content type="html">（中央社首爾18日綜合外電報導）韓國副總理裴慶勳表示，期盼出口自研人工智慧（AI）基礎設施、模型及應用程式，指出若干國家正關注韓國國家級AI服務進展，一些國家對本國AI產品感興趣、正和部分國家洽談中。</content>
-    <source>
-      <title>中央社即時新聞 國際焦點</title>
-      <link rel="self" href="https://feeds.feedburner.com/rsscna/intworld"/>
-      <link rel="alternate" href="https://www.cna.com.tw/list/aopl.aspx"/>
     </source>
   </entry>
   <entry>
@@ -822,40 +1536,6 @@
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:e9a6f19a-8b5a-58d1-adcb-cb6a4866f72f</id>
-    <title>俄官員稱克里米亞大橋再遭烏克蘭攻擊　交通中斷</title>
-    <updated>2026-12-18T08:41:02.000Z</updated>
-    <author>
-      <name>中央社即時新聞 國際焦點</name>
-    </author>
-    <published>2026-12-18T08:41:02.000Z</published>
-    <link rel="alternate" href="https://www.cna.com.tw/news/aopl/202612180226.aspx"/>
-    <category term="墙外中文"/>
-    <content type="html">（中央社莫斯科18日綜合外電報導）俄羅斯任命的克里米亞地區首長阿克瑟諾夫今天表示，連接克里米亞半島與俄國的大橋再度遭到烏克蘭打擊擊中，導致橋上交通中斷。</content>
-    <source>
-      <title>中央社即時新聞 國際焦點</title>
-      <link rel="self" href="https://feeds.feedburner.com/rsscna/intworld"/>
-      <link rel="alternate" href="https://www.cna.com.tw/list/aopl.aspx"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:d84d58dc-420a-5d4c-8143-a202c4573835</id>
-    <title>日銀利率升至31年新高　植田和男任內7度升息創戰後紀錄</title>
-    <updated>2026-12-18T08:33:41.000Z</updated>
-    <author>
-      <name>中央社即時新聞 國際焦點</name>
-    </author>
-    <published>2026-12-18T08:33:41.000Z</published>
-    <link rel="alternate" href="https://www.cna.com.tw/news/aopl/202612180216.aspx"/>
-    <category term="墙外中文"/>
-    <content type="html">（中央社記者戴雅真東京18日專電）日本銀行今天決定升息1碼，將政策利率由1.25%調升至1.5%，創1995年以來新高，這也是日銀總裁植田和男上任以來第7次升息，創二戰結束以來日銀總裁最多次升息紀錄。他預期，日本經濟將持續溫和成長。</content>
-    <source>
-      <title>中央社即時新聞 國際焦點</title>
-      <link rel="self" href="https://feeds.feedburner.com/rsscna/intworld"/>
-      <link rel="alternate" href="https://www.cna.com.tw/list/aopl.aspx"/>
-    </source>
-  </entry>
-  <entry>
     <id>urn:uuid:03698eab-dd8f-5c8f-b6ee-6e1fc95ea008</id>
     <title>稳定机场推荐，高速稳定，油管36万+，稳定4k，解锁流媒体，节点订阅，V2ray节点，手机电脑V2ray clash通用（最萌的云）</title>
     <updated>2026-12-18T08:27:06.000Z</updated>
@@ -945,23 +1625,6 @@
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:991ad6c7-b8d9-5379-b2f6-67bb0376ccf3</id>
-    <title>強勁聖嬰現象發威　泰國暖冬高溫飆36度</title>
-    <updated>2026-12-18T07:45:45.000Z</updated>
-    <author>
-      <name>中央社即時新聞 國際焦點</name>
-    </author>
-    <published>2026-12-18T07:45:45.000Z</published>
-    <link rel="alternate" href="https://www.cna.com.tw/news/aopl/202612180190.aspx"/>
-    <category term="墙外中文"/>
-    <content type="html">（中央社曼谷18日綜合外電報導）泰國今年冬天異常炎熱，白天氣溫高達攝氏35至36度，比往年高出約2度；政府氣象專家指出，強烈的聖嬰現象是一大主因。</content>
-    <source>
-      <title>中央社即時新聞 國際焦點</title>
-      <link rel="self" href="https://feeds.feedburner.com/rsscna/intworld"/>
-      <link rel="alternate" href="https://www.cna.com.tw/list/aopl.aspx"/>
-    </source>
-  </entry>
-  <entry>
     <id>urn:uuid:3aa725cc-59ad-5d09-a888-4f7f105050c7</id>
     <title>取締上議院、權力下放與火車票價：英國十年計劃都有哪些內容</title>
     <updated>2026-12-18T07:45:32.000Z</updated>
@@ -1036,23 +1699,6 @@
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:33701530-edd1-5e7e-860a-92a1f3d22a57</id>
-    <title>馬來西亞首相：大馬每天面臨網路攻擊　將加強跨國合作因應</title>
-    <updated>2026-12-18T07:21:29.000Z</updated>
-    <author>
-      <name>中央社即時新聞 國際焦點</name>
-    </author>
-    <published>2026-12-18T07:21:29.000Z</published>
-    <link rel="alternate" href="https://www.cna.com.tw/news/aopl/202612180183.aspx"/>
-    <category term="墙外中文"/>
-    <content type="html">（中央社記者黃自強吉隆坡18日專電）馬來西亞首相安華指出，大馬的政府部門與金融機構每天都面臨網路攻擊，有時甚至偵測到數十次或數百次攻擊企圖。網路安全已成區域重大挑戰，大馬正加強與鄰國及其他友好國家合作，共同因應網路犯罪及詐騙威脅。</content>
-    <source>
-      <title>中央社即時新聞 國際焦點</title>
-      <link rel="self" href="https://feeds.feedburner.com/rsscna/intworld"/>
-      <link rel="alternate" href="https://www.cna.com.tw/list/aopl.aspx"/>
-    </source>
-  </entry>
-  <entry>
     <id>urn:uuid:7858dca3-5c14-5006-bf0c-e5db566c3877</id>
     <title>卢特尼克怪经贸团队搁置将中企列入黑名单</title>
     <updated>2026-12-18T07:18:15.000Z</updated>
@@ -1091,74 +1737,6 @@
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:d151b315-0d84-5927-b1f1-39462a8222db</id>
-    <title>印度煤礦場爆炸增至42死　外界憂失蹤工人可能更多</title>
-    <updated>2026-12-18T07:16:23.000Z</updated>
-    <author>
-      <name>中央社即時新聞 國際焦點</name>
-    </author>
-    <published>2026-12-18T07:16:23.000Z</published>
-    <link rel="alternate" href="https://www.cna.com.tw/news/aopl/202612180180.aspx"/>
-    <category term="墙外中文"/>
-    <content type="html">（中央社印度阿散索爾18日綜合外電報導）印度東部西孟加拉邦一座煤礦場13日晚間發生爆炸後，最新統計資料顯示罹難人數今天增加6人至42人，救難人員在充斥有毒氣體的高溫地下坑道內持續搜救。</content>
-    <source>
-      <title>中央社即時新聞 國際焦點</title>
-      <link rel="self" href="https://feeds.feedburner.com/rsscna/intworld"/>
-      <link rel="alternate" href="https://www.cna.com.tw/list/aopl.aspx"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:3155345c-8e70-5848-b98c-01364f294601</id>
-    <title>菲副總統薩拉杜特蒂出局　同情票有助家族2028勝出</title>
-    <updated>2026-12-18T07:11:10.000Z</updated>
-    <author>
-      <name>中央社即時新聞 國際焦點</name>
-    </author>
-    <published>2026-12-18T07:11:10.000Z</published>
-    <link rel="alternate" href="https://www.cna.com.tw/news/aopl/202612180174.aspx"/>
-    <category term="墙外中文"/>
-    <content type="html">（中央社馬尼拉18日綜合外電報導）菲律賓副總統薩拉．杜特蒂（Sara Duterte）昨天遭到彈劾免職，她今天表示對於彈劾法庭定罪並不意外，而且她既未遊說參議員爭取支持，也未向政客低頭。</content>
-    <source>
-      <title>中央社即時新聞 國際焦點</title>
-      <link rel="self" href="https://feeds.feedburner.com/rsscna/intworld"/>
-      <link rel="alternate" href="https://www.cna.com.tw/list/aopl.aspx"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:4b8387a5-fd44-5a71-86a6-be3d091856f1</id>
-    <title>維爾紐斯推「最慢耶誕馬拉松」　邀遊客放慢腳步細賞城市風情</title>
-    <updated>2026-12-18T07:08:04.000Z</updated>
-    <author>
-      <name>中央社即時新聞 國際焦點</name>
-    </author>
-    <published>2026-12-18T07:08:04.000Z</published>
-    <link rel="alternate" href="https://www.cna.com.tw/news/aopl/202612180171.aspx"/>
-    <category term="墙外中文"/>
-    <content type="html">（中央社記者游堯茹維爾紐斯18日專電）立陶宛首都維爾紐斯近日推出「最慢耶誕馬拉松」活動，邀請民眾放慢腳步，以步行取代慢跑，沿途欣賞耶誕裝飾、歷史街區及城市景點，探索城市中容易被忽略的風景與細節。</content>
-    <source>
-      <title>中央社即時新聞 國際焦點</title>
-      <link rel="self" href="https://feeds.feedburner.com/rsscna/intworld"/>
-      <link rel="alternate" href="https://www.cna.com.tw/list/aopl.aspx"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:d597b4be-17c7-5670-a359-b7e97ae2381f</id>
-    <title>日本自衛隊員遭虐死案延燒　防相坦承3次通報全靠電郵未獲充分資訊</title>
-    <updated>2026-12-18T07:07:02.000Z</updated>
-    <author>
-      <name>中央社即時新聞 國際焦點</name>
-    </author>
-    <published>2026-12-18T07:07:02.000Z</published>
-    <link rel="alternate" href="https://www.cna.com.tw/news/aopl/202612180170.aspx"/>
-    <category term="墙外中文"/>
-    <content type="html">（中央社記者戴雅真東18京日專電）日本一名陸上自衛隊員參加「私人訓練」後死亡，警方昨天逮捕5人。最新調查顯示，死者疑似連續數天不分晝夜遭輪流施虐，包括使用電擊槍。日本防衛大臣小泉進次郎今天在國會答詢時透露，事件被媒體曝光前，他曾接獲3次相關報告，全透過電子郵件，未能獲得充分資訊。</content>
-    <source>
-      <title>中央社即時新聞 國際焦點</title>
-      <link rel="self" href="https://feeds.feedburner.com/rsscna/intworld"/>
-      <link rel="alternate" href="https://www.cna.com.tw/list/aopl.aspx"/>
-    </source>
-  </entry>
-  <entry>
     <id>urn:uuid:7e6e3539-4c52-531b-8b51-d67a3552e4dc</id>
     <title>《零秒：时光的归途》全新终局模式“ZERO次元”正式上线</title>
     <updated>2026-12-18T07:00:00.000Z</updated>
@@ -1172,55 +1750,6 @@
 &lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/3f75b82e8acf40e7415877f4416f1d1af7519e942602647bb60162f3b69927ad.png" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;完成主线剧情后，玩家即可解锁全新终局模式“ZERO次元”。这里是时光机成功创造新时间线后遗留下来的破碎时空。与原有的冒险体验不同，进入新模式后，玩家将无法携带此前获得的武器、防具或设备，每次探索都必须从零开始。玩家需要在探索过程中重新建立装备配置，并在30分钟倒计时结束前完成挑战。&lt;/p&gt;&lt;p&gt;除了构筑装备，“ZERO次元”还采用随机生成机制，给每次探索带来不同的挑战。穿梭于不断变化的地图布局，玩家需应对随机出现的敌人与Boss，并灵活运用“时间停止”这一战斗机制，及时调整策略以应对探索过程中遇到的挑战。&lt;/p&gt;&lt;div&gt;
 &lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/bd0e9439b4b5438c968e43f1e4e0556d34db0f4dce64c2ba1bafba3d202aca79.png" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;本次更新还将加入神秘向导——次元管理者艾恩，协助时间之子深入“ZERO次元”，收集其中残存的力量。玩家还可以借助艾恩的商店与装备强化服务，进一步调整自身装备配置，为战斗做好准备。&lt;/p&gt;&lt;div&gt;
 &lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/132813fa81b6bf38adcaac00c533fbc90e961abefe04bb182affdde14eaff572.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;《零秒：时光的归途》是一款以时间操控为核心的动作Roguelike游戏，每一秒都可能成为制胜关键。玩家将扮演时间之子，运用时间操控能力，在敌人发动攻击时冻结其行动，穿梭于密集且难以预测的弹幕之间，并衔接出强力连击。游戏采用鲜明的体素风格画面，结合丰富的芯片与技能搭配系统，以及高速紧凑的战斗体验。面对势不可挡的机械军团，玩家必须善用时间，将其化为制胜武器。&lt;/p&gt;</content>
-    <source>
-      <title>机核 GCORES</title>
-      <link rel="self" href="https://www.gcores.com/rss"/>
-      <link rel="alternate" href="https://www.gcores.com"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:4a9e2c9f-e9f1-500e-b6c6-4071801aab64</id>
-    <title>黃循財重申續調查Megaspeed案　確保新加坡經商信譽</title>
-    <updated>2026-12-18T06:57:00.000Z</updated>
-    <author>
-      <name>中央社即時新聞 國際焦點</name>
-    </author>
-    <published>2026-12-18T06:57:00.000Z</published>
-    <link rel="alternate" href="https://www.cna.com.tw/news/aopl/202612180169.aspx"/>
-    <category term="墙外中文"/>
-    <content type="html">（中央社記者吳昇鴻新加坡18日專電）新加坡資料中心業者Megaspeed涉晶片採購爭議，新加坡總理黃循財本週出訪加拿大，他在當地受訪表示，將持續對Megaspeed及任何可能觸犯新加坡法律的相關公司展開調查，確保新加坡是受信賴的經商之地。</content>
-    <source>
-      <title>中央社即時新聞 國際焦點</title>
-      <link rel="self" href="https://feeds.feedburner.com/rsscna/intworld"/>
-      <link rel="alternate" href="https://www.cna.com.tw/list/aopl.aspx"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:ee2a3d9b-8426-5fed-9c3f-7b37fd453916</id>
-    <title>《魔女：终末旅途》25%新史低，开启人格解体联动</title>
-    <updated>2026-12-18T06:54:38.000Z</updated>
-    <author>
-      <name>机核 GCORES</name>
-    </author>
-    <published>2026-12-18T06:54:38.000Z</published>
-    <link rel="alternate" href="https://www.gcores.com/articles/223701"/>
-    <category term="每日速览"/>
-    <content type="html">&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/8ada32c474fda6d0c1b03ee0297383bebce7e33c5ef3384c4a8471dcdbb0c601.webp" /&gt;&lt;p&gt;多人联机卡牌 Roguelite《魔女：终末旅途》已在 Steam 上线一段时间，商店页目前保持「特别好评」。北京时间 12 月 18 日，游戏将随 Steam 冬季特卖推出一次重大内容更新：四位新魔女、三套新卡包，以及界面换新、对话方式改变以及各种卡包补充新物品，并开启最新史低25%折扣！&lt;/p&gt;&lt;p&gt;&lt;span&gt;新版本更新内容：&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span&gt;四位新魔女&lt;/span&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;
-&lt;span&gt;魔王 · 罪业原体&lt;/span&gt;：围绕罪业层数作战的魔王，层数与伤害成正比，判定成功会让地方灭亡&lt;/li&gt;
-&lt;li&gt;
-&lt;span&gt;主天使 克莉斯娜&lt;/span&gt;：用契约给全队降费、抬本源的主天使，就算倒下也会化作小克莉斯娜，等两回合再回来。&lt;/li&gt;
-&lt;li&gt;
-&lt;span&gt;教皇 格莉斯菲尔&lt;/span&gt;：以骑士为战的指挥官 —— 骑士附身友方起防御，附身敌方补输出，随时都能换位。&lt;/li&gt;
-&lt;li&gt;
-&lt;span&gt;万物归一者 犹格索托斯&lt;/span&gt;：抽取三阶牌与更换牌序的外神，也是这次与《人格解体》联动的角色。&lt;/li&gt;
-&lt;/ul&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/f94bde5efe340fd28e2a6ceed69636d50da69c890ebef36db6425918ecb619fc.png" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;&lt;span&gt;两套DLC里的新卡包&lt;/span&gt;&lt;/p&gt;&lt;p&gt;「万物归一者」围绕血线与「越界」做文章：状态占比跨过 50% 边界，触发越界效果；「帷幕」牌按当前形态免费触发后再翻面，每回合限一次；一半以上是「朦胧」，跌到一半以下是「真知」，形态切换本身就是收益。&lt;/p&gt;&lt;p&gt;「影魔集群」核心是「饕餮」：吞掉手牌换养分，一、二、三阶牌分别给 10、20、30 点，诅咒牌与生成的牌减半；被吞的牌永久离开牌组，养分则永久保存，喂过阈值就进化并继承。&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/b0383f73c76b07048d9ff44a8756047700d4d7fddfb524c26b9389fd4fa665e6.png" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;&lt;span&gt;界面重置，对话换新&lt;/span&gt;&lt;/p&gt;&lt;p&gt;主界面整体重置为横版场景式布局，主界面 UI 与对话逻辑一并翻新，剧情推进改为对话框呈现；标题界面加入 L2D 动效，赛琳妮新增一整套像素表情包。&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/53da5cdf7e2cb6e692e83351d405ae99246e4c1a5f9e5ca62c3152b36d9e3a40.png" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;&lt;span&gt;与《人格解体》的内容联动&lt;/span&gt;&lt;/p&gt;&lt;p&gt;角色「万物归一者 犹格索托斯」，以及卡包「万物归一者」，围绕门与星之钥的设定做了对应设计。联动以内容形式落地，随 6 元 DLC 一同解锁。&lt;/p&gt;&lt;p&gt;&lt;span&gt;联动捆绑包&lt;/span&gt;&lt;/p&gt;&lt;p&gt;本次联动捆绑包在本体已有的折扣上折上折，捆绑包20%折扣。&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/7c9e684ccb5852bcbdf6912ada7eebc6532630c532daf24e2d4f094d9d65341f.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;&lt;span&gt;关于游戏介绍：&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span&gt;魔女即是灾厄，而你执掌其命运&lt;/span&gt;&lt;/p&gt;&lt;p&gt;她们是末路之花，是世界终结的象征。你为每位魔女排好日程、安排因果，带她们一程一程走向终末；是成为毁灭的执行者，还是在绝境里留下一点微光，全在抉择之间。&lt;/p&gt;&lt;p&gt;&lt;span&gt;自由卡牌构筑，造出属于你的【超级卡牌】&lt;/span&gt;&lt;/p&gt;&lt;p&gt;消耗真理之晶，按规则自造「超级卡牌」，再自由剔除不需要的牌 —— 卡组完全按个人打法搭，没有固定套路。&lt;/p&gt;&lt;p&gt;并且可以围绕&lt;span&gt;卡牌、遗物、祝福：&lt;/span&gt;三维养成来让对局变得更加游刃有余&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/60b646fd95cb4796f6a3bae657daf0208528631b15c601929a9248ebe596215f.png" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;&lt;span&gt;最多四人联机，组建魔女小队&lt;/span&gt;&lt;/p&gt;&lt;p&gt;支持最多 4 人联机，与好友组队应对愈发危险的敌人。不同魔女的配合能拼出更多流派，给队友堆满 BUFF，或者故意坑上一把，各有各的乐趣。&lt;/p&gt;&lt;p&gt;&lt;span&gt;抽取命运牌，自定义这趟旅途&lt;/span&gt;&lt;/p&gt;&lt;p&gt;在地图界面抽取命运牌，排进时间轴，自定义她们每日的遭遇；巧妙的事件组合，会打开意想不到的剧情与奖励。&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/9432a12ea52826a216ae91f9937a35a0152142b8aa58afa1a5e56fd556924b91.png" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;&lt;span&gt;创意工坊已开放，终末世界持续生长&lt;/span&gt;&lt;/p&gt;&lt;p&gt;Steam 创意工坊现已开放，玩家可以创作新的魔女形象、卡牌、剧情与美术模组，为这个终末世界持续注入新内容。游戏同时支持 Steam 云存档、成就与集换式卡牌。&lt;/p&gt;&lt;p&gt;一场关于毁灭与拯救的卡牌史诗仍在继续。12 月 18 日，就在 Steam 搜索《魔女：终末旅途》，踏入奥尔德林，执笔写下魔女与世界的终末诗篇。&lt;/p&gt;&lt;p&gt;商店页：https://store.steampowered.com/app/3709430/&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</content>
     <source>
       <title>机核 GCORES</title>
       <link rel="self" href="https://www.gcores.com/rss"/>
@@ -1245,23 +1774,6 @@
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:863720b2-c365-5a21-a5f3-5408cf8f5d1a</id>
-    <title>美國務院傳潛在資安事件　部分系統下線</title>
-    <updated>2026-12-18T06:49:51.000Z</updated>
-    <author>
-      <name>中央社即時新聞 國際焦點</name>
-    </author>
-    <published>2026-12-18T06:49:51.000Z</published>
-    <link rel="alternate" href="https://www.cna.com.tw/news/aopl/202612180165.aspx"/>
-    <category term="墙外中文"/>
-    <content type="html">（中央社華盛頓17日綜合外電報導）路透社今天取得的一份內部備忘錄顯示，美國國務院在發生一起「潛在資安事件」後，已將部分系統下線。</content>
-    <source>
-      <title>中央社即時新聞 國際焦點</title>
-      <link rel="self" href="https://feeds.feedburner.com/rsscna/intworld"/>
-      <link rel="alternate" href="https://www.cna.com.tw/list/aopl.aspx"/>
-    </source>
-  </entry>
-  <entry>
     <id>urn:uuid:62106987-bbb9-5599-a651-5a2d700a1126</id>
     <title>消息：华为明年拟出货逾200万颗AI晶片 内存短缺或添变数</title>
     <updated>2026-12-18T06:43:22.000Z</updated>
@@ -1281,77 +1793,6 @@
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:3e652e21-52a8-51cc-8f44-b2cd75c57ba9</id>
-    <title>《魔界战记DISGAEA 7》全新DLC、《Nintendo Switch 2 Edition》、Steam版免费更新及DLC开始发布公告</title>
-    <updated>2026-12-18T06:38:00.000Z</updated>
-    <author>
-      <name>机核 GCORES</name>
-    </author>
-    <published>2026-12-18T06:38:00.000Z</published>
-    <link rel="alternate" href="https://www.gcores.com/articles/223693"/>
-    <category term="每日速览"/>
-    <content type="html">&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/72063a5e32f98b8c90b341bb0ffa84452221d2b2f7e51f0b3f931bec3d177e76.jpg" /&gt;&lt;p&gt;日本一宣布，史上最凶SRPG《DISGAEA 7》已于2026年12月17日（周四）开始发布全新DLC、Nintendo Switch 2 Edition，以及Steam版免费更新与DLC。&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/422ca29690f1101c2d9506be64a9e5a093ee2659eb7da152f2446571dfd16189.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;&lt;span&gt;【日本一的人气角色参战！新DLC加入全新剧情】&lt;/span&gt;&lt;/p&gt;&lt;p&gt;《DISGAEA 7》新DLC已于今日12月17日（周四）起在PlayStation®5、PlayStation®4、Nintendo Switch™、Steam®平台发布！新DLC将打破《DISGAEA》系列的边界，带来日本一的各种人气角色！新DLC中更有跌宕起伏的全新原创剧情，粉丝不容错过！各平台玩家可在Nintendo eShop、PlayStation Store或Steam上购买。敬请亲身体验进一步扩展的《DISGAEA 7》世界！&lt;/p&gt;&lt;p&gt;&lt;span&gt;▼可于此处查看《DISGAEA 7》新DLC的相关详情！&lt;/span&gt;&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;p&gt;&amp;lt;内嵌内容，请前往机核查看&amp;gt;&lt;/p&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/b2eb437851be1464d28495f9aee8ae9dbcd3bd177555bba6f3a352d54fc5b72b.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;&lt;span&gt;登场角色&lt;/span&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;比由里（《魔界战记 DISGAEA6》）&lt;/li&gt;
-&lt;li&gt;玛裘蕾努（《魔界战记 DISGAEA6》）&lt;/li&gt;
-&lt;li&gt;暴君瓦尔巴特杰（《魔界战记DISGAEA４》）&lt;/li&gt;
-&lt;/ul&gt;&lt;p&gt;&lt;span&gt;故事简介&lt;/span&gt;&lt;/p&gt;&lt;p&gt;孩子们的声援会化为力量！“新伙伴彩虹武士道参战？”富士接到了来自彩虹战队虹野比由里的热情邀请，魔法少女玛裘蕾努也跑来凑热闹，现场顿时乱成一团。&lt;/p&gt;&lt;p&gt;更有孤高的恶魔——暴君瓦尔巴特杰现身，难道这下要陷入绝境了？！最终成为彩虹战队新成员的究竟会是……？&lt;/p&gt;&lt;p&gt;&lt;span&gt;游戏画面&lt;/span&gt;&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/4928273feb501a32543f68b452a23099dff9e745de40979e4051e16338fd3be5.png" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/ac51c64b7bfccf53ba5251d8c4c23570d66dc680299ae2992c27a538a6787f27.png" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;新剧情：代理人与幽灵与黑暗圣母篇&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/b2b2b057c0c099d99d73f1bf19e4f328c6dc1eed98622199900302a71f029e6b.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;&lt;span&gt;登场角色&lt;/span&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;玛萝妮（《Phantom Brave:The Lost Hero》）&lt;/li&gt;
-&lt;li&gt;魔王普莉耶（《La Pucelle: Ragnarok》）&lt;/li&gt;
-&lt;/ul&gt;&lt;p&gt;&lt;span&gt;故事简介&lt;/span&gt;&lt;/p&gt;&lt;p&gt;想赚钱的话，直接从海盗身上搜刮不就行了！富士带着这套完美的理论去袭击海盗，却被扣上无中生有的罪名，被当成了坏人。不仅遭到心地善良的少女玛萝妮和幽灵青年亚修怀疑，&lt;/p&gt;&lt;p&gt;甚至还被人称“黑暗圣母”的魔王普莉耶当成绑架犯。富士究竟能否解开误会，无罪获释呢？！&lt;/p&gt;&lt;p&gt;&lt;span&gt;游戏画面&lt;/span&gt;&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/f4eb26960aa65eadde6437b36fa65a3776c0dbcaf313ecd15bdd1c24fa125472.png" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/6563119ad50377ef6006dcff1525726704aeef38146581c0f7519cff54611ac5.png" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;新剧情：平行世界的主角们篇&lt;/p&gt;&lt;p&gt;预计发布日期2026年12月17日（四）&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/71ebea67dfa16cff10f7163410536885b396ad03cbab120111734d711d5e6a21.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;&lt;span&gt;登场角色&lt;/span&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;雷帝拉哈尔（《魔界战记DISGAEA RPG》）&lt;/li&gt;
-&lt;li&gt;圣女艾特娜（《魔界战记DISGAEA RPG》）&lt;/li&gt;
-&lt;li&gt;冰帝罗莎琳德（《魔界战记DISGAEA RPG》）&lt;/li&gt;
-&lt;li&gt;西西莉XENO（《魔界战记DISGAEA RPG》）&lt;/li&gt;
-&lt;/ul&gt;&lt;p&gt;&lt;span&gt;故事简介&lt;/span&gt;&lt;/p&gt;&lt;p&gt;如果当初稍有那么一点不同，未来就会大不相同……众人将与来自不同于原本历史的世界线的角色们相遇。&lt;/p&gt;&lt;p&gt;为了寻找拥有强大力量的邪剑，雷帝拉哈尔与圣女艾特娜来到了日之本魔界。而觊觎那把邪剑的刺客——冰帝罗莎琳德也被派往此处。&lt;/p&gt;&lt;p&gt;富士一行人被卷入这场争夺战当中，最后挡在他们面前的幕后黑手竟是西西莉XENO。围绕着邪剑展开、赌上世界命运的故事，那令人意外的结局究竟是……！&lt;/p&gt;&lt;p&gt;&lt;span&gt;游戏画面&lt;/span&gt;&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/13727c6bf47dccb730176c61c63f3d86b8dc11d671f7d498260f7311123aeab6.png" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/b0a267c9652a8d8607e587af7126fb447547098870a1c0757d90f8a82ce61820.png" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;&lt;span&gt;新剧情：复仇老鼠与迷路女孩篇&lt;/span&gt;&lt;/p&gt;&lt;p&gt;预计发布日期 2026年12月17日（四）&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/796a2775505d3535112e49c06fc592fbfb2a9841d13d38686567789d2eef83e5.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;登场角色&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;MAD RAT（《MAD RAT DEAD》）&lt;/li&gt;
-&lt;li&gt;少女（《夜回》）&lt;/li&gt;
-&lt;/ul&gt;&lt;p&gt;故事简介&lt;/p&gt;&lt;p&gt;“你相信这世上有鬼怪存在吗？”富士和碧莉莉卡听说了怪谈后，来到了灵异地点。结果那座小镇周围空无一人，连鬼怪都不见踪影，显得诡异至极。他们唯一遇到的，是一只与富士完全合不来的凶暴老鼠MAD RAT。&lt;/p&gt;&lt;p&gt;为了揭开小镇的谜团，富士一行人不断向更深处探索。就在这时，一名神秘少女突然现身……？！以这座诡异的小镇为中心，一连串奇妙遭遇接连降临在富士和碧莉莉卡身上。&lt;/p&gt;&lt;p&gt;游戏画面&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/417c721b7cd85308d232a3d1c6f6b8c5e933fa99c133d782fc8070aed4a47b49.png" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/29a0dbcaf0b2fec7bb31983f13ef8e2fdf9dd8181dd076121083c8e21746d7e1.png" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;《DISGAEA 7》第二季礼包&lt;/p&gt;&lt;p&gt;预计发布日期2026年12月17日（四）&lt;/p&gt;&lt;p&gt;本礼包包含以下DLC：&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;·英雄与魔法少女与暴君篇&lt;/li&gt;
-&lt;li&gt;·代理人与幽灵与黑暗圣母篇&lt;/li&gt;
-&lt;li&gt;·平行世界的主角们篇&lt;/li&gt;
-&lt;li&gt;·复仇老鼠与迷路女孩篇&lt;/li&gt;
-&lt;/ul&gt;&lt;p&gt;&lt;span&gt;【画面更加清晰流畅 《DISGAEA 7》 Nintendo Switch 2 Edition登场！】&lt;/span&gt;&lt;/p&gt;&lt;p&gt;正在Nintendo Switch 2上游玩Nintendo Switch版《魔界战记DISGAEA 7 完整收入，点击就玩》或《DISGAEA 7》的玩家，好消息！购买“升级通行证”可将游戏升级至“Nintendo Switch 2 Edition”！“Nintendo Switch 2 Edition”不仅拥有更高的分辨率，游戏画面更加清晰细腻，同时也拥有更高的帧率，游戏体验更加流畅。“升级通行证”可在Nintendo eShop购买！&lt;/p&gt;&lt;p&gt;&lt;span&gt;■分辨率提升&lt;/span&gt;&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/6e836eeebbcf5df80145dc828ac9d1ee87fa72670a1ab1053a4f99d282fd970a.png" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/20b02b671a5f9b9321d8bc28e48567cf0cc5ed7bd95a24b2c80368784f3aa958.png" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;高分辨率使画面更加清晰细腻。&lt;/p&gt;&lt;p&gt;&lt;span&gt;■帧率提升&lt;/span&gt;&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/2e4d677de0b4ed584e09229c07a7d0cdf0636e2e1b86b5fb4d7a8c8c780b3fde.png" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/12e801744344685bbd2638658a6b4da9e8d9c51285a7096c8d86950356ea7100.png" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/88c5383ca0f5aff92bdfdf5f7fdcbf1e6e706b882b6917b2040d58ffec98eb3b.png" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/b180834a90ae6bc8ac696457089e8f138a52d95a8bb3a3824b90981d1fef372c.png" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/1369839cf36bfe07f0f1b001942b83de7f33d1771d1a8f25d9241851b3debac8.png" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;高帧率带来更加流畅的游戏体验！。&lt;/p&gt;&lt;p&gt;&lt;span&gt;＜凭持有者折扣可优惠购买升级通行证！＞&lt;/span&gt;&lt;/p&gt;&lt;p&gt;已购买Nintendo Switch 版《DISGAEA 7》并想升级到Nintendo Switch 2 Edition的玩家敬请注意！现能够以优惠价格188HKD，购买包含升级通行证在内的《魔界战记DISGAEA 7 Nintendo Switch 2 Edition 完整收入，点击就玩》。&lt;/p&gt;&lt;p&gt;对《魔界战记DISGAEA 7 完整收入，点击就玩》中包含的DLC感兴趣的玩家，千万不要错过本次机会！&lt;/p&gt;&lt;p&gt;&lt;span&gt;【Steam版《DISGAEA 7》免费更新与付费·免费DLC确定发布】&lt;/span&gt;&lt;/p&gt;&lt;p&gt;在Nintendo Switch/PlayStation5/PlayStation4版中作为免费扩展包发布的“新增伐神继承”“解锁能力值上限”“新增罗刹巴尔”等内容，也可在Steam平台通过免费更新获得！此外，讲述《DISGAEA 7》的角色挑战DISGAEA系列各个魔界的“界援队篇”将作为付费DLC登陆Steam平台；包含“葱”“气球”等在内的Comic Market 104 商品购买特典“趣味武器套装”则将作为免费DLC在Steam平台登场。正在Steam平台游玩《DISGAEA 7》的玩家欢迎借此机会，尝试各种新内容！&lt;/p&gt;&lt;p&gt;&lt;span&gt;＜新增伐神继承＞&lt;/span&gt;&lt;/p&gt;&lt;p&gt;可在主线剧情通关后通过议题“想要自由使用魔改神器！”解锁。议题通过后，所有角色均可发动“伐神模式”。&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/36c31c9eedef1118941a01378838fed4ad3abe9ceb10b81adafcc118c3727a29.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/e10b8d0f0d93d7c686f3010c98bfbc7157c66e2faa13cd7d72a21a50bd7d2a95.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;&lt;span&gt;＜解锁能力值上限＞&lt;/span&gt;&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/70aec630f8dc1fc15a725eec5ab47ec2a7a0ed41294fcd074bb6f91356764c33.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/2dbcf08f592ae78850a272c8e1bc431b27353a59be47a78243022327a590d114.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;可在完成“修罗巴尔降临篇”后通过议题“想要突破能力极限！”解锁。突破能力值上限，尽情培养自己心仪的角色吧！&lt;/p&gt;&lt;p&gt;&lt;span&gt;＜新增罗刹巴尔＞&lt;/span&gt;&lt;/p&gt;&lt;p&gt;可在完成“修罗巴尔降临篇”后通过议题“想要与突破极限的超魔王战斗！”解锁。挑战拥有异次元级强大力量，战胜实力远超最终头目的强敌“罗刹巴尔”吧！&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/9587db9a28642c09fbab33b9035a5db6b74df5a784c531818b7b55182f67ad4b.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/0655fc85f873ed053b5e5bf8c0245c227df72bb8638c719d8ee807aa047bcd43.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;&lt;span&gt;＜界援队篇＞&lt;/span&gt;&lt;/p&gt;&lt;p&gt;「可在主线剧情通关后游玩“界援队篇”。在完成“界援队篇”后，新角色“浅葱”将加入队伍。敬请关注富士一行冲出大僵户魔界，与“DISGAEA”系列历代人气角色同台展开大冒险！&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/95e6c113ab3425d51096336a9e5ab6e283911f101fbbcafcf3bfe4192349dbe5.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/149bb7ef715449aff3b9051cb17ff0226d74390d5cddb161af7071c46c0faff8.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;&lt;span&gt;【作品信息】　&lt;/span&gt;&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/4f1668fecf9bda34a17bffe3cf9ec43090dff42ffa87849aed694661252770a3.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/eb538eb213d82314d2814aef21d3f15a3f4e11523f21e1e3f4432948e8c3ceb1.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/1b5fcc3de441d1e2306b6ff66c4b2436a474f585adf42906cb8ad31ae2405919.png" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/62259032265804678280494f52469fa331b26d8078f143dc15e267b2f62debaa.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/3fb40a8263e30a9305351a7b390625fae26ed8d254f5138410c45d00e8db0ff8.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;全球累计销量超500万份的史上最凶SRPG《DISGAEA》系列第七作！“最高等级9999”“过亿伤害”理所当然！从角色跳出关卡实现“超”级巨化的“极魔化”，到可以做出能吃的剑？！&lt;/p&gt;&lt;p&gt;“道具转生”等打破常识的全新要素不胜枚举！！&lt;/p&gt;&lt;p&gt;以和风魔界“日之本魔界群”为舞台，流浪武士“富士”和日之本的阿宅少女“碧莉莉卡”为从侵略者手中夺回荒废已久的日之本魔界，将举起“打倒大僵户幕腐”的旗帜，大闹特闹！胸怀武士道精神，将无能的幕腐一刀两断！&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</content>
-    <source>
-      <title>机核 GCORES</title>
-      <link rel="self" href="https://www.gcores.com/rss"/>
-      <link rel="alternate" href="https://www.gcores.com"/>
-    </source>
-  </entry>
-  <entry>
     <id>urn:uuid:2ea270dc-21fd-53f1-85dd-9a9ec555fd25</id>
     <title>《复仇者联盟5》在华口碑下滑 豆瓣评分比《牛来》还低</title>
     <updated>2026-12-18T06:33:30.000Z</updated>
@@ -1368,127 +1809,6 @@
       <title>联合早报 中港台即时</title>
       <link rel="self" href="https://plink.anyfeeder.com/zaobao/realtime/china"/>
       <link rel="alternate" href="https://www.zaobao.com/realtime/china"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:bb72d0a2-5c59-5a57-bf03-168dc6c389a3</id>
-    <title>像素冒险 RPG《爱氏物语》大型战斗更新伴随冬促折扣现已上线</title>
-    <updated>2026-12-18T06:33:00.000Z</updated>
-    <author>
-      <name>机核 GCORES</name>
-    </author>
-    <published>2026-12-18T06:33:00.000Z</published>
-    <link rel="alternate" href="https://www.gcores.com/articles/223694"/>
-    <category term="每日速览"/>
-    <content type="html">&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/64fdcf1df4434113773d1aa898f75ff1f7582047d743b99417276b5d829f1ffc.webp" /&gt;&lt;p&gt;由马来西亚独立开发者 Mas 打造的手绘像素冒险 RPG《爱氏物语》（Artis Impact）今日正式推出大型更新第 1 弹，并将同步参与 2026 年 Steam 冬季特卖（北京时间 2026 年 12 月 18 日凌晨 2:00 至 2027 年 1 月 5 日凌晨 2:00，活动期间享8折优惠，折后价54.4元）。&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/d44cd4d1b03618dc19c1a14d7f7666ec781ff7ebaf70e8b66f15c16aca755eef.png" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;本次更新聚焦战斗策略深度与日常养成体验，带来全新的战斗槽位与属性机制、能量系统、技能熟练度与序列模式、打工动态供需系统以及专属教学地图，并对游戏内多项 UI 界面进行了集中优化。玩家现可通过 Steam 客户端直接更新体验。&lt;/p&gt;&lt;h1&gt;游戏链接&lt;/h1&gt;&lt;ul&gt;
-&lt;li&gt;Steam 商店页：&lt;a href="https://store.steampowered.com/app/1864000/Artis_Impact/?l=schinese"&gt;https://store.steampowered.com/app/1864000/Artis_Impact/?l=schinese&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;简体中文官方网站：&lt;a href="https://artisimpact.happinet-games.com/sc/"&gt;https://artisimpact.happinet-games.com/sc/&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;&lt;h1&gt;更新核心内容&lt;/h1&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/6bdeec7053f4d5d6f7aba1997137aaa336b41b3f57ceda86b2805ca5631cdf1e.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;h2&gt;全新战斗与属性体系&lt;/h2&gt;&lt;p&gt;敌人现已实装 HP、MP、TP 三条独立槽位，不同技能可分别针对对应槽位造成伤害，战斗策略性显著提升：&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;
-&lt;span&gt;MP&lt;/span&gt; 现将与 &lt;span&gt;ATT&lt;/span&gt; 一同直接影响攻击力。&lt;/li&gt;
-&lt;li&gt;
-&lt;span&gt;TP&lt;/span&gt; 现将与 &lt;span&gt;DEF&lt;/span&gt; 一同直接影响防御力。&lt;/li&gt;
-&lt;/ul&gt;&lt;p&gt;由于战斗过程中 ATT 与 DEF 基本保持固定，玩家现在可以通过削减敌人的 MP 或 TP，直接压低其攻击力或防御力。每个技能均拥有专属的伤害类型（HP、MP 或 TP），根据战局合理搭配技能，将成为击破强敌的关键。&lt;/p&gt;&lt;p&gt;&lt;span&gt;新属性说明一览&lt;/span&gt;&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;
-&lt;span&gt;HP&lt;/span&gt;（生命值）：角色体力。&lt;/li&gt;
-&lt;li&gt;
-&lt;span&gt;MP&lt;/span&gt;（臂力值 / Arm Points）：影响攻击力。&lt;/li&gt;
-&lt;li&gt;
-&lt;span&gt;TP&lt;/span&gt;（腿力值 / Leg Points）：影响防御力。&lt;/li&gt;
-&lt;li&gt;
-&lt;span&gt;ATT&lt;/span&gt;：角色基础攻击力。&lt;/li&gt;
-&lt;li&gt;
-&lt;span&gt;DEF&lt;/span&gt;：针对 HP 伤害的防御力。&lt;/li&gt;
-&lt;li&gt;
-&lt;span&gt;ART&lt;/span&gt;：针对 MP 伤害的防御力。&lt;/li&gt;
-&lt;li&gt;
-&lt;span&gt;RES&lt;/span&gt;：针对 TP 伤害的防御力。&lt;/li&gt;
-&lt;li&gt;
-&lt;span&gt;AGI&lt;/span&gt;：决定战斗中的行动顺序。&lt;/li&gt;
-&lt;li&gt;
-&lt;span&gt;LUK&lt;/span&gt;：影响施加或抵抗异常状态的概率。&lt;/li&gt;
-&lt;/ul&gt;&lt;h2&gt;能量系统&lt;/h2&gt;&lt;p&gt;训练与战斗均会消耗角色能量。在能量较低的状态下进食或睡眠，有概率触发角色属性的永久提升，让用餐与休息成为角色成长循环中更具价值的环节。&lt;/p&gt;&lt;h2&gt;Skill-EX、砒霜中毒 HUD 显示与序列模式&lt;/h2&gt;&lt;ul&gt;
-&lt;li&gt;
-&lt;span&gt;Skill-EX（技能熟练度）&lt;/span&gt;：部分技能在战斗中反复使用后会积累熟练度，熟练度越高，越能解锁威力更强的 Skill-EX 版本（受技能等级/Rank 影响）。&lt;/li&gt;
-&lt;li&gt;
-&lt;span&gt;砒霜中毒状态常驻显示&lt;/span&gt;：无论在地图探索还是战斗中，砒霜中毒状态现均会常驻显示于画面 HUD，便于玩家随时掌控角色状态。&lt;/li&gt;
-&lt;li&gt;
-&lt;span&gt;新增序列模式（Sequence Mode）&lt;/span&gt;：为配合 HP、MP、TP 多类型伤害技能的切换需求，战斗技能选择界面新增序列模式。玩家只需按 &lt;span&gt;Shift&lt;/span&gt; 键即可切换，更顺畅地在各类技能之间浏览与选择。&lt;/li&gt;
-&lt;/ul&gt;&lt;h2&gt;打工收入与供需系统&lt;/h2&gt;&lt;p&gt;打工收益机制迎来重构，报酬现由主角"茜"的总等级与总属性共同决定：&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;茜的总等级越高，打工报酬越高。&lt;/li&gt;
-&lt;li&gt;茜的总属性将决定可获得报酬的上限。&lt;/li&gt;
-&lt;/ul&gt;&lt;p&gt;此外，更新新增了&lt;span&gt;供需系统（Supply and Demand System）&lt;/span&gt;，实时动态调整各项打工的薪资水平。长时间未接取的打工将提供更高报酬，而反复从事同一份打工则会使报酬逐步下降，鼓励玩家灵活规划日常路线。&lt;/p&gt;&lt;h2&gt;专属教学地图&lt;/h2&gt;&lt;p&gt;玩家现可通过存档机器人（SaveRoid）NPC 进入新增的专属教学地图，随时回顾本次实装的新系统以及此前游戏内说明较少的基础机制。&lt;/p&gt;&lt;h1&gt;关于《爱氏物语》&lt;/h1&gt;&lt;p&gt;《爱氏物语》（Artis Impact）是一款融合手绘像素美术、经典回合制战斗与轻松日常玩法的叙事冒险 RPG。玩家将扮演性格冷静又充满活力的少女特工"茜"，与理性毒舌的 AI 伙伴"Bot"结伴同行，在失控 AI 支配的末世世界中探索隐藏秘密、结识古怪居民，并体验打工、烹饪、升级家园等生活内容。本作曾获 BitSummit PUNCH 朱色奖（大奖）与 RPG Maker Award 2026 大奖。&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</content>
-    <source>
-      <title>机核 GCORES</title>
-      <link rel="self" href="https://www.gcores.com/rss"/>
-      <link rel="alternate" href="https://www.gcores.com"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:4ec2987b-500e-5f98-9e19-f60820dd407f</id>
-    <title>《人类守护者》实装「穿越计划」8.0更新</title>
-    <updated>2026-12-18T06:32:00.000Z</updated>
-    <author>
-      <name>机核 GCORES</name>
-    </author>
-    <published>2026-12-18T06:32:00.000Z</published>
-    <link rel="alternate" href="https://www.gcores.com/articles/223695"/>
-    <category term="每日速览"/>
-    <content type="html">&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/2a43e17f5d86f63cad8f0900fe8cfe12cec012108b028e4c49e9118e65f78c50.webp" /&gt;&lt;p&gt;芬兰独立游戏工作室 Channel37 今日宣布，旗下单人生存建造冒险游戏《人类守护者》正式推出 8.0 版本更新「穿越计划」。算上此前惊喜推出的 3.5 和 5.5 版本，这已是游戏进入抢先体验以来的第十次大型内容更新。自 2025 年 11 月上线以来，Steam 玩家累计游玩时长估计已达 2500 万小时，人均超过 55 小时。&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/063da66008b19dd9ca1e22ef9ab0505e37c80aca25f05930f6383e9d06c226c9.png" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;在被海水淹没的地球上，你是最后一台仍在运转的守护者机器人。你要四处打捞零件，维持船只运转，还要用人类种子培育出新一代人类，将他们送入太空轨道。从最初启航到今天，守护者的使命始终如一。随着十次大型更新陆续加入新的地点、载具、技术系统和委员会任务，玩家能探索的地方更多了，能动手建造的东西也越来越丰富。&lt;/p&gt;&lt;p&gt;如今，你亲手送上太空的人类开始给你派任务了。「穿越计划」引入了「场域延续」（Field Continuance）校准项目。玩家将深入偏远设施，回收校准立方体，推动皮顺（Pishon）的修复工作。你还可以在各个地点之间开辟新通道，设计自动化设备，巧用游戏中的物理机制解决难题。&lt;/p&gt;&lt;h2&gt;8.0 版本「穿越计划」更新亮点&lt;/h2&gt;&lt;ul&gt;
-&lt;li&gt;
-&lt;span&gt;委员会全新校准挑战&lt;/span&gt;　破解物理谜题，穿越迷宫，找到隐藏房间，回收校准立方体，为太空轨道上的研究提供支持，赢取修复种子。&lt;/li&gt;
-&lt;li&gt;
-&lt;span&gt;自建本地传送门&lt;/span&gt;　亲手制作、放置传送门并为其命名，打通各地之间的通道，前往远方的校准设施。&lt;/li&gt;
-&lt;li&gt;
-&lt;span&gt;信号、数据与自动化&lt;/span&gt;　将传感器、处理器、显示器和机械设备连接起来，利用 DataFreight 系统自动搬运资源。现在还能沿着墙面和地板铺设固定线缆。&lt;/li&gt;
-&lt;li&gt;
-&lt;span&gt;极地货运雪橇&lt;/span&gt;　驾着雪橇驰骋冰原。转向和碰撞都遵循物理规律，拐弯时可得当心！&lt;/li&gt;
-&lt;li&gt;
-&lt;span&gt;泰迪迎来升级&lt;/span&gt;　给泰迪换上新帽子，还能通过新增的控制选项调整它的行为。看样子，泰迪还在偷偷准备一份节日惊喜。&lt;/li&gt;
-&lt;/ul&gt;&lt;p&gt;Channel37 联合创始人兼创意总监 Antti Ilvessuo 表示：“最初，只有一个机器人，想方设法让一艘船继续航行。一年后，你亲手培育出来的人类，已经开始给你出工程难题了。我们希望这个世界能像这样一点点展开，让玩家总有新发现，碰上难题时也能想出更多解法。”&lt;/p&gt;&lt;p&gt;8.0 版本还优化了游戏性能，减少了制作物品时的卡顿，降低了内存占用，并修复了多个现有系统中的问题。&lt;/p&gt;&lt;h2&gt;试玩版更新，节日特惠开启&lt;/h2&gt;&lt;p&gt;&lt;a href="https://store.steampowered.com/app/1783560/The_Last_Caretaker/"&gt;《人类守护者》新版试玩版&lt;/a&gt;现已上线。玩家可以探索三处新地点和更广阔的水域，体验更流畅的游戏表现和新增的无障碍选项。&lt;/p&gt;&lt;p&gt;&lt;span&gt;2026 年 12 月 17 日至 2027 年 1 月 4 日，《人类守护者》限时七五折。&lt;/span&gt; 12 月 24 日至 27 日，游戏中还将迎来节日惊喜。&lt;/p&gt;&lt;p&gt;《人类守护者》计划于 2027 年春季推出 1.0 正式版。正式版上线后，团队仍将继续开发游戏。&lt;/p&gt;</content>
-    <source>
-      <title>机核 GCORES</title>
-      <link rel="self" href="https://www.gcores.com/rss"/>
-      <link rel="alternate" href="https://www.gcores.com"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:82f540fc-08a6-54db-81e3-6d2ebbbbcb60</id>
-    <title>《人类 2》发布最新加长版实机预告片</title>
-    <updated>2026-12-18T06:31:00.000Z</updated>
-    <author>
-      <name>机核 GCORES</name>
-    </author>
-    <published>2026-12-18T06:31:00.000Z</published>
-    <link rel="alternate" href="https://www.gcores.com/articles/223696"/>
-    <category term="每日速览"/>
-    <content type="html">&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/8a6b7415db8b8b7845190f8ef701b4fb3080a1c3c102d6e67264b002c365e407.jpg" /&gt;&lt;p&gt;继在游戏大奖（The Game Awards，简称 TGA）上首度公开「大自然」预告片后，Amplitude Studios 今日发布了这支预告片的加长版。《人类 2》是工作室即将推出的历史回合制策略新作。本片由游戏高级编剧 Bridget Behrmann 解说，深入介绍游戏的特色玩法系统之一「大自然」，展示动态气候如何影响各个时代的文明发展、扩张与适应。《人类 2》将于 2027 年 3 月 16 日在 PC 平台开启抢先体验。&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;p&gt;&amp;lt;内嵌内容，请前往机核查看&amp;gt;&lt;/p&gt;&lt;/figure&gt;&lt;/div&gt;&lt;h1&gt;因地制宜，适应环境&lt;/h1&gt;&lt;p&gt;预告片从中美洲的丛林讲起，跟随「无惧死亡者」，展开前哥伦布时期文明的首个故事。在全新的适应树系统中，八种生物群系各有独特习俗。玩家在同一生物群系内建立更多定居点，即可逐步解锁这些习俗。适应树的最高层级将解锁一项可在所有生物群系中提供增益的强力习俗。&lt;/p&gt;&lt;h1&gt;演变文明，拓展疆域&lt;/h1&gt;&lt;p&gt;几个世纪间，「无惧死亡者」先发展为奥尔梅克文明，随后演变为玛雅文明。为寻找新的资源，玛雅人向北扩张，进入蕴藏铁、铜和金的泰加林。玛雅的传承特性「迁居异土」能让他们在新的生物群系定居时获得食物产量加成。&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/50c5017d39623b8eceb628c06a4f3e6eea6d58f06f8019defcabad588d6e58b2.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;h1&gt;气候变迁，策略随之而变&lt;/h1&gt;&lt;p&gt;全新的「大气变化」机制让气候成为影响全局的战略因素。随着时间推移，整个地区可能变得更加干旱或湿润，进而影响食物产量、可用水资源和军队行动。玩家需要根据不断变化的环境调整计划。在《人类 2》中，能否适应环境变化关系到文明的生存与兴起，也为玩家改写历史进程提供了新的途径。&lt;/p&gt;&lt;p&gt;《人类 2》将于 2027 年 3 月 16 日在 PC 平台开启抢先体验。即日起，玩家可将游戏&lt;a href="https://store.steampowered.com/app/2581850/HUMANKIND_2/"&gt;加入 Steam 愿望单&lt;/a&gt;，并&lt;a href="https://community.amplitude-studios.com/amplitude-studios/humankind-2/blogs/1104-shaping-the-future-of-humankind-2-join-the-insiders-program"&gt;报名参加先行者计划&lt;/a&gt;（Insiders Program），争取参与后续封闭测试的机会，直接向开发团队反馈，共同见证游戏迈向抢先体验。&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</content>
-    <source>
-      <title>机核 GCORES</title>
-      <link rel="self" href="https://www.gcores.com/rss"/>
-      <link rel="alternate" href="https://www.gcores.com"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:668021f8-d24f-54aa-8916-a3c0ea720723</id>
-    <title>菲律賓副總統遭彈劾出局　學者：經濟壓力仍可牽動對中政策</title>
-    <updated>2026-12-18T06:23:32.000Z</updated>
-    <author>
-      <name>中央社即時新聞 國際焦點</name>
-    </author>
-    <published>2026-12-18T06:23:32.000Z</published>
-    <link rel="alternate" href="https://www.cna.com.tw/news/aopl/202612180156.aspx"/>
-    <category term="墙外中文"/>
-    <content type="html">（中央社記者林行健馬尼拉18日專電）菲律賓副總統薩拉．杜特蒂遭參議院彈劾定罪，一名學者告訴中央社，這項發展雖然可能降低被視為親中的杜特蒂家族重返執政的機會，卻沒有消除菲律賓與中國維持和緩關係的經濟誘因。</content>
-    <source>
-      <title>中央社即時新聞 國際焦點</title>
-      <link rel="self" href="https://feeds.feedburner.com/rsscna/intworld"/>
-      <link rel="alternate" href="https://www.cna.com.tw/list/aopl.aspx"/>
     </source>
   </entry>
   <entry>
@@ -1520,7 +1840,7 @@
     <published>2026-12-18T06:00:43.000Z</published>
     <link rel="alternate" href="https://chinadigitaltimes.net/chinese/735147.html"/>
     <category term="每日速览"/>
-    <content type="html">&lt;a href="https://chinadigitaltimes.net/chinese/735147.html"&gt;&lt;img width="564" height="240" src="https://yhqyangbin-crypto.github.io/rss-reader/media/1a3ba548c1dc26914bcda4bb3fb5698cd75465ad0f00908a58f683286813d974.jpg" alt="" /&gt;&lt;/a&gt;&lt;div&gt;
+    <content type="html">&lt;a href="https://chinadigitaltimes.net/chinese/735147.html"&gt;&lt;img width="564" height="240" src="https://yhqyangbin-crypto.github.io/rss-reader/media/1a3ba548c1dc26914bcda4bb3fb5698cd75465ad0f00908a58f683286813d974.jpg" alt="" loading="lazy" /&gt;&lt;/a&gt;&lt;div&gt;
 &lt;div&gt;&lt;div&gt;&lt;span&gt;&lt;/span&gt;CDT 档案卡&lt;/div&gt;&lt;div&gt;
 &lt;strong&gt;标题：&lt;/strong&gt;木白文笔平平｜哈尔滨“猪”事件，结局不该是媒体的稿子打不开&lt;br /&gt;
 &lt;strong&gt;作者：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E6%9C%A8%E7%99%BD%E6%96%87%E7%AC%94%E5%B9%B3%E5%B9%B3" target="_blank"&gt;写字的木白&lt;/a&gt;&lt;br /&gt;
@@ -1877,23 +2197,6 @@
     <content type="html">&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/bea0e6cfe29033e55b0566feb26f5f8f510b32eee7f800055b3838e23b1526f4.png" /&gt;&lt;figcaption&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;div&gt;&lt;div&gt;&lt;p&gt;台湾在野的国民党立法院党团要求党中央尽早确定2028年总统候选人，引发架空党主席郑丽文的猜测。针对郑丽文批评党内相互攻击的风气，国民党团总召傅崐萁反驳说，尽早推出总统候选人是顺应民意，并非党内互打。&lt;/p&gt;&lt;p&gt;综合台湾《联合报》《风传媒》报道，国民党立法院党团星期三（12月16日）发表共同声明，要求党中央推动蓝白合作、在明年3月中旬前确定总统提名人选，并让总统候选人参与决定不分区立委名单。此举被外界解读为试图削弱郑丽文的提名权。&lt;/p&gt;&lt;p&gt;郑丽文星期四（12月17日）在宜兰出席活动时说，团结是国民党的必修课，不能每逢选举就因内部矛盾付出代价，必须改变党内相互攻击的文化。&lt;/p&gt;&lt;p&gt;傅崐萁同日受访时则说，赢得2028年大选、重返执政是国民党的目标。他引述一项全台民调称，多达74%的台湾民众希望国民党尽快推出总统候选人，不少国民党中常委也表达了类似期望。&lt;/p&gt;&lt;p&gt;傅崐萁强调，“国民党是进步的政党，而不是逆潮流的政党”，民主的声音不应被淹没，顺应民意并非党内互打，党内应立即就相关提名机制展开民主讨论，不应遮遮掩掩。&lt;/p&gt;
     
   &lt;p&gt;他还说：“国民党必须开大门走大路，宫廷文化不能再留在国民党内。”&lt;/p&gt;&lt;p&gt;傅崐萁也指出，国民党在2016年、2020年和2024年总统大选中，均因自身问题拖垮候选人，党团绝不容许类似情况再次发生，“没有任何人的利益可以凌驾于党、国家和人民之上”。&lt;/p&gt;&lt;p&gt;至于不分区立委名单，傅崐萁说，应由总统提名人与党主席共同协商决定。&lt;/p&gt;&lt;p&gt;国民党在上月底九合一地方选举中失利后，郑丽文面对的下台呼声不断，党内围绕2028年总统大选提名权及两岸路线的角力也持续升温。&lt;/p&gt;&lt;p&gt;《联合报》引述国民党人士指出，党团声明对郑丽文并无约束力，但反映党内反郑势力试图展现在立法院的实力，反而不利于郑丽文与台中市长卢秀燕早前会面时寻求化解党内矛盾的努力。&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;</content>
-    <source>
-      <title>联合早报 中港台即时</title>
-      <link rel="self" href="https://plink.anyfeeder.com/zaobao/realtime/china"/>
-      <link rel="alternate" href="https://www.zaobao.com/realtime/china"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:98e3ded5-41d0-5a04-af30-bce5e04c17a6</id>
-    <title>中国人在智利遇劫被枪击身亡</title>
-    <updated>2026-12-18T05:10:00.000Z</updated>
-    <author>
-      <name>联合早报</name>
-    </author>
-    <published>2026-12-18T05:10:00.000Z</published>
-    <link rel="alternate" href="https://www.zaobao.com.sg/news/china/story20261218-10172894"/>
-    <category term="墙外中文"/>
-    <content type="html">&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/bea0e6cfe29033e55b0566feb26f5f8f510b32eee7f800055b3838e23b1526f4.png" /&gt;&lt;figcaption&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;div&gt;&lt;div&gt;&lt;p&gt;中国官方证实，一名中国人在智利遇劫，被枪击身亡。&lt;/p&gt;&lt;p&gt;中国驻智利大使馆星期五（12月18日）在微信公号通报，智利首都大区当地时间星期四（12月17日）上午发生一起歹徒持枪抢劫并致中国同胞死亡事件。&lt;/p&gt;&lt;p&gt;中使馆已第一时间启动领事保护应急机制，向智有关部门提出交涉，要求对方加大侦查力度，尽快将凶手缉拿归案，切实保护在智中国公民生命财产安全。同时使馆已同受害者家属取得联系，将按规定协助开展善后工作。&lt;/p&gt;&lt;p&gt;中使馆再次提醒在智中国公民密切关注当地治安形势，循正规渠道入智，提高安全防范意识，尽量避免现金交易或随身携带大量现金。如遇紧急情况，请及时报警。&lt;/p&gt;&lt;p&gt;据中国侨网引述智利媒体报道，一名中国商人星期四上午10时30分在智利首都圣地亚哥大都会区驾车时，被骑着摩托车的歹徒拦截枪杀，车上2亿智利比索（25万6807新元）现金被抢。&lt;/p&gt;&lt;p&gt;报道称，中国商人当时正与两名中国籍同伴一起前往银行存款，警方怀疑他们被歹徒跟踪。三名歹徒分乘两辆摩托车，其中两人直接向商人开枪，将其当场杀害，第三人则负责把风。歹徒在逃跑过程中发生车祸，丢失部分赃款。&lt;/p&gt;&lt;p&gt;遇害中国商人来自浙江青田，2023年前往智利，在当地长期从事百货零售行业。&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;</content>
     <source>
       <title>联合早报 中港台即时</title>
       <link rel="self" href="https://plink.anyfeeder.com/zaobao/realtime/china"/>
@@ -2331,25 +2634,6 @@
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:f728c744-1b3d-528e-85f0-96b0695813ab</id>
-    <title>西安网红谎称捐款百万人民币赈灾 实捐0.1元被拘</title>
-    <updated>2026-12-18T04:47:00.000Z</updated>
-    <author>
-      <name>联合早报</name>
-    </author>
-    <published>2026-12-18T04:47:00.000Z</published>
-    <link rel="alternate" href="https://www.zaobao.com.sg/news/china/story20261218-10173189"/>
-    <category term="墙外中文"/>
-    <content type="html">&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/f686d10075b81bf0685de4ea9dafb372ec8dc10f82dd28302eac01fa199b5312.webp" /&gt;&lt;figcaption&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;div&gt;&lt;div&gt;&lt;p&gt;中国甘肃会宁县发生地震后，一名网红在社交平台晒出向灾区捐款100万元（人民币，下同，19万4000新元）的转账截图，却被揭发实际仅捐款0.1元。西安警方通报，涉事男子为博取关注伪造捐款凭证，已被行政拘留。&lt;/p&gt;&lt;p&gt;西安市公安局经济技术开发区分局星期四（12月17日）晚发布警情通报称，有网民在社交平台上传向甘肃灾区捐款100万元的截图，经核实，同名捐款人实际仅捐款0.1元，引发舆论关注。&lt;/p&gt;&lt;p&gt;警方调查发现，36岁宋姓无业男子为博取关注，编造个人年龄、身份、职业、存款及居住地等虚假信息，并利用图片编辑软件伪造向灾区捐款100万元的转账凭证，通过网络账号发布，引发网民关注和转发，造成不良社会影响。&lt;/p&gt;&lt;p&gt;警方已依法对宋姓男子实施行政拘留，并强调借灾情编造、传播虚假信息扰乱公共秩序的，公安机关将依法处理。&lt;/p&gt;&lt;p&gt;中共中央机关报《人民日报》星期五（18日）发表评论称，涉事博主网名为“阿飞”，目前这个账号已无法在平台上搜到。&lt;/p&gt;
-    
-  &lt;p&gt;评论指出，捐多捐少都是心意，金额不是问题，但不能造假。将0.1元捐款伪造成100万元，“让善行成了表演，沽名钓誉，目的是利用人们对善举的赞美和支持博取流量”。&lt;/p&gt;&lt;p&gt;评论也列举多起类似事件，包括今年9月一名博主晒出捐款百万元的截图，粉丝数量迅速增至3万1000人，实际却只捐款1元。&lt;/p&gt;&lt;p&gt;《人民日报》批评，诈捐消耗了本应属于灾区的关注度，浪费了注意力资源，更严重的是消耗了社会的善意与信任，并呼吁网络平台加大审核和处罚力度，提高造假成本。&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;</content>
-    <source>
-      <title>联合早报 中港台即时</title>
-      <link rel="self" href="https://plink.anyfeeder.com/zaobao/realtime/china"/>
-      <link rel="alternate" href="https://www.zaobao.com/realtime/china"/>
-    </source>
-  </entry>
-  <entry>
     <id>urn:uuid:cc3bd5d8-6e61-5726-9928-f83dc23059de</id>
     <title>台湾“造芯”奇迹背后：商业眼光与政府扶持的结合</title>
     <updated>2026-12-18T04:44:37.000Z</updated>
@@ -2364,63 +2648,6 @@
       <title>纽约时报中文网 国际纵览</title>
       <link rel="self" href="http://cn.nytimes.com/rss.html"/>
       <link rel="alternate" href="https://cn.nytimes.com"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:d0ea1950-24e1-5cec-8a13-db0750e44f4d</id>
-    <title>港媒以国台办为例：华春莹再任发言人未必常主持记者会</title>
-    <updated>2026-12-18T04:34:43.000Z</updated>
-    <author>
-      <name>联合早报</name>
-    </author>
-    <published>2026-12-18T04:34:43.000Z</published>
-    <link rel="alternate" href="https://www.zaobao.com.sg/news/china/story20261218-10173286"/>
-    <category term="墙外中文"/>
-    <content type="html">&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/bea0e6cfe29033e55b0566feb26f5f8f510b32eee7f800055b3838e23b1526f4.png" /&gt;&lt;figcaption&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;div&gt;&lt;div&gt;&lt;p&gt;中国副外长华春莹将再度出任外交部新闻发言人。香港媒体分析，参照国台办副主任吴玺的情况，华春莹作为省部级发言人，或将更多承担“挂帅”角色，未必经常主持例行记者会。&lt;/p&gt;&lt;p&gt;中国国务院新闻办公室星期三（12月16日）公布最新中央国家机关和地方新闻发言人名录，其中多个中央部委增设省部级新闻发言人，多由副部长担任。其中包括重返外交部发言人行列的中国副外长华春莹。&lt;/p&gt;&lt;p&gt;不过，香港《星岛头条》“中国观察”栏目分析指出，华春莹重返发言人行列，不意味着她会经常主持外交部例行记者会。&lt;/p&gt;&lt;p&gt;文章对比2026年与2027年新闻发言人名录指出，此次调整并非外交部个例，而是多个中央部委普遍增设省部级发言人的一部分。文章认为，这些新增发言人更多承担“挂帅”角色，日常记者会仍由司局级发言人主持。&lt;/p&gt;&lt;p&gt;文章以国台办副主任吴玺为例，指出吴玺2026年已列入国台办新闻发言人名单，但国台办官网公开的例行新闻发布会记录中，未见她主持记者会。&lt;/p&gt;
-    
-  &lt;p&gt;2027年的名录显示，外交部原有的三名新闻发言人毛宁、林剑和郭嘉昆继续留任。&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;</content>
-    <source>
-      <title>联合早报 中港台即时</title>
-      <link rel="self" href="https://plink.anyfeeder.com/zaobao/realtime/china"/>
-      <link rel="alternate" href="https://www.zaobao.com/realtime/china"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:bb5153f2-800c-5cc0-adbd-88e57c5f3c17</id>
-    <title>旅法双胞胎大熊猫返回中国</title>
-    <updated>2026-12-18T04:10:31.000Z</updated>
-    <author>
-      <name>联合早报</name>
-    </author>
-    <published>2026-12-18T04:10:31.000Z</published>
-    <link rel="alternate" href="https://www.zaobao.com.sg/news/china/story20261218-10173133"/>
-    <category term="墙外中文"/>
-    <content type="html">&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/f0b328cd69ab211627987115e33ebe7663734edca397c347912ef87f12fb7aee.webp" /&gt;&lt;figcaption&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;div&gt;&lt;div&gt;&lt;p&gt;旅法五年的双胞胎大熊猫“欢黎黎”和“圆嘟嘟”当地时间星期四（12月17日）从法国巴黎戴高乐机场启程返回中国。在新一对大熊猫下月抵步前，法国境内自2012年以来首次没有大熊猫。&lt;/p&gt;&lt;p&gt;综合新华社和法新社报道，“欢黎黎”和“圆嘟嘟”2021年8月2日在法国博瓦勒野生动物园出生，是首对在法国出生长大的双胞胎大熊猫。姐妹俩这次回国将与父母“圆仔”“欢欢”以及哥哥“圆梦”团聚。&lt;/p&gt;&lt;p&gt;数十名公众漏夜赶赴博瓦勒野生动物园，与“欢黎黎”和“圆嘟嘟”话别。它们过后被装入箱子，外头附上“祝旅途平安”的留言。&lt;/p&gt;&lt;p&gt;两只熊猫星期四中午启程前往机场，当天下午2时搭乘中国国航班机飞往成都，之后回到大熊猫繁育研究基地。中法饲养员与它们同行，动物园也提供180公斤竹料和饮用水。&lt;/p&gt;&lt;p&gt;动物园园长鲁道夫·德洛尔在机场送别仪式上说，这对大熊猫姐妹在法国公众心中占据着特殊位置。&lt;/p&gt;
-    
-  &lt;p&gt;德洛尔说，近15年来，博瓦勒野生动物园与中国合作伙伴共同经历了一段精彩的人文与科学合作历程。从2012年“欢欢”和“圆仔”抵达法国，到2017年“圆梦”出生，再到2021年“欢黎黎”和“圆嘟嘟”降生，这些都见证了双方合作的成功。&lt;/p&gt;&lt;p&gt;“欢欢”和“圆仔”在2025年回国，“圆梦”在2023年回国。&lt;/p&gt;&lt;p&gt;2025年12月，法国总统马克龙对中国进行国事访问期间，中法双方签署延续大熊猫保护国际合作的意向书。根据新一轮合作安排，雄性大熊猫“子羽”和雌性大熊猫“星运”将于2027年1月赴法。&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;</content>
-    <source>
-      <title>联合早报 中港台即时</title>
-      <link rel="self" href="https://plink.anyfeeder.com/zaobao/realtime/china"/>
-      <link rel="alternate" href="https://www.zaobao.com/realtime/china"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:61b3d97b-3e9e-5cb0-8382-6ff2b2d41a65</id>
-    <title>中共农村工作会议强调千方百计促进农民增收 防规模性返贫</title>
-    <updated>2026-12-18T04:09:39.000Z</updated>
-    <author>
-      <name>联合早报</name>
-    </author>
-    <published>2026-12-18T04:09:39.000Z</published>
-    <link rel="alternate" href="https://www.zaobao.com.sg/news/china/story20261218-10173126"/>
-    <category term="墙外中文"/>
-    <content type="html">&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/bea0e6cfe29033e55b0566feb26f5f8f510b32eee7f800055b3838e23b1526f4.png" /&gt;&lt;figcaption&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;div&gt;&lt;div&gt;&lt;p&gt;中共中央农村工作会议部署明年农业、农村和农民（“三农”）工作，强调要千方百计促进农民增收，稳定农民工就业、拓展就业岗位，并防止出现规模性返贫致贫。&lt;/p&gt;&lt;p&gt;据新华社报道，中央农村工作会议星期四至五（12月17日至18日）在北京召开。中共总书记习近平对做好“三农”工作作出重要指示，中国国务院总理李强出席会议并讲话。&lt;/p&gt;&lt;p&gt;习近平指出，明年要持续筑牢农业农村发展基础，扎实推进乡村全面振兴；抓好粮食等重要农产品稳产保供，增强农业防灾减灾救灾能力。&lt;/p&gt;&lt;p&gt;习近平还要求持续巩固拓展脱贫攻坚成果，提高常态化帮扶质效，落实强农惠农富农政策，多渠道促进农民稳定增收；加强农村基层党组织建设，深化党建引领乡村治理，保持农村社会和谐稳定。&lt;/p&gt;&lt;p&gt;会议传达学习了习近平重要指示。会议强调，要毫不放松地巩固拓展脱贫攻坚成果，加强常态化监测和精准识别，落实各项帮扶举措，守牢不发生规模性返贫致贫的底线。&lt;/p&gt;
-    
-  &lt;p&gt;会议还要求“千方百计促进农民增收”，强化农民工稳岗拓岗，挖掘农业全产业链增收潜力，建立健全联农带农机制，规范有序盘活利用农村闲置资源资产。&lt;/p&gt;&lt;p&gt;粮食安全方面，会议提出要着力保障粮食等重要农产品稳定供给，统筹保障农产品数量、多样性及质量，做好农资保供稳价，切实抓好农业防灾减灾，并强化农产品质量安全监管，严厉打击各类违法违规行为。&lt;/p&gt;&lt;p&gt;会议也提出，要加强和改善乡村治理，坚持和发展新时代“枫桥经验”，加强矛盾纠纷源头治理和综合治理，维护农村社会稳定。&lt;/p&gt;&lt;p&gt;会议强调，要落实持之以恒推进全面从严治党要求，牢固树立和践行正确政绩观，求真务实地做好“三农”工作，同时强化责任落实，注重因地制宜，发挥农民主体作用，提高强农惠农富农政策效能。&lt;/p&gt;&lt;p&gt;会议还讨论了《中共中央、国务院关于持续筑牢农业农村发展基础扎实推进乡村全面振兴的意见（讨论稿）》。&lt;/p&gt;&lt;p&gt;中共中央政治局委员、国务院副总理刘国中主持第一次全体会议并作总结讲话。国务委员兼国务院秘书长吴政隆出席会议。&lt;/p&gt;&lt;p&gt;中央农村工作领导小组成员、各省区市及有关部门负责人等参加会议。会议以电视电话会议形式召开，各省区市设分会场。&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;</content>
-    <source>
-      <title>联合早报 中港台即时</title>
-      <link rel="self" href="https://plink.anyfeeder.com/zaobao/realtime/china"/>
-      <link rel="alternate" href="https://www.zaobao.com/realtime/china"/>
     </source>
   </entry>
   <entry>
@@ -2441,42 +2668,6 @@
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:8fdffccc-6edc-5cfd-a63c-4dc266cac84e</id>
-    <title>中国斯里兰卡举行首轮海上合作对话 同意加强涉海部门沟通</title>
-    <updated>2026-12-18T03:27:37.000Z</updated>
-    <author>
-      <name>联合早报</name>
-    </author>
-    <published>2026-12-18T03:27:37.000Z</published>
-    <link rel="alternate" href="https://www.zaobao.com.sg/news/china/story20261218-10172846"/>
-    <category term="墙外中文"/>
-    <content type="html">&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/c4a3ee3a320e5a17430f292a481e12302a6b28dc29e53e4f65d21ad135aa7b8b.webp" /&gt;&lt;figcaption&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;div&gt;&lt;div&gt;&lt;p&gt;中国与斯里兰卡举行首轮海上合作对话，双方同意加强涉海部门沟通对接，探讨加强蓝色经济、防灾减灾等领域合作。&lt;/p&gt;&lt;p&gt;中国外交部网站星期五（12月18日）发布，首轮中斯海上合作对话星期二（15日）在斯里兰卡科伦坡举行。中国外交部边界与海洋事务司司长侯艳琪与斯里兰卡外交、外国就业和旅游部辅秘希玛丽·阿鲁纳提拉克（Himalee Subhashini Arunatilaka）共同主持对话。&lt;/p&gt;&lt;p&gt;中方通稿指出，双方在亲切友好的氛围中，就各自涉海洋政策进行沟通，探讨加强蓝色经济、环保合作、防灾减灾、能力建设等领域互利合作。&lt;/p&gt;&lt;p&gt;双方同意加强两国涉海部门沟通对接，积极推动相关领域合作交流。&lt;/p&gt;&lt;p&gt;双方也同意明年在中国举行第二轮海上合作对话。&lt;/p&gt;
-    
-  &lt;p&gt;在斯期间，中国代表团还拜会了斯里兰卡外交、外国就业和旅游部代理部长阿隆·赫马钱德拉（Arun Hemachandra）。&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;</content>
-    <source>
-      <title>联合早报 中港台即时</title>
-      <link rel="self" href="https://plink.anyfeeder.com/zaobao/realtime/china"/>
-      <link rel="alternate" href="https://www.zaobao.com/realtime/china"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:9b5702b3-d32b-57f5-a429-381bcd842acb</id>
-    <title>深圳多所中学开设AI自习室 学生形容犹如学霸陪读</title>
-    <updated>2026-12-18T03:27:21.000Z</updated>
-    <author>
-      <name>联合早报</name>
-    </author>
-    <published>2026-12-18T03:27:21.000Z</published>
-    <link rel="alternate" href="https://www.zaobao.com.sg/news/china/story20261218-10172844"/>
-    <category term="墙外中文"/>
-    <content type="html">&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/0529fbf8ce79232c58f09e0de17e01a94a01fa6216da5221dda2cd094d58c7e3.webp" /&gt;&lt;figcaption&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;div&gt;&lt;div&gt;&lt;p&gt;中国深圳多所中学引入人工智能（AI）自习室，让学生在课余时间借助AI答疑解惑、分析错题，并针对学习短板进行个性化练习。有学生形容，这就像身边多了一名学霸陪自己学习。&lt;/p&gt;&lt;p&gt;据《深圳特区报》星期四（12月17日）报道，参与校园AI学习空间建设的码隆科技称，目前已协助深圳30多所学校建设AI学习空间。&lt;/p&gt;&lt;p&gt;深圳市第七高级中学近期建成两个AI自习室，分别面向不同年级的学生开放。&lt;/p&gt;&lt;p&gt;其中一个自习室供高一、高二学生课后自主使用，学生可通过平板电脑向AI提问、复习知识点及开展针对性练习。另一个则面向高三学生，学校选取50名学生开展试点，让他们在晚自习期间针对各自两门薄弱学科进行个性化学习。&lt;/p&gt;&lt;p&gt;深圳外国语学校初中部则将AI学习空间与学校的外语教学特色相结合，除了提供错题分析、同类题型练习等功能，也提供英语及小语种口语陪练服务。学有余力的学生还可借助AI开展专题拓展和跨学科探究。&lt;/p&gt;&lt;p&gt;深圳龙岗文理学校则引入多模态AI技术，让学生通过语音、文字及图像等方式与AI互动，并可反复追问解题思路及错误原因。&lt;/p&gt;&lt;p&gt;一名初二学生说，以往课后复习遇到不会的题目，往往要等到第二天才能向老师请教，如今则可随时向AI提问。AI不仅会讲解题目，还会追问学生的解题思路，“就像有个学霸坐在旁边陪我一起琢磨”。&lt;/p&gt;&lt;p&gt;不过，教育工作者也提醒，AI辅导不能取代学生自主思考和教师指导。&lt;/p&gt;&lt;p&gt;深圳市第七高级中学党委书记梁清泉说，学生须学会辨别、理解和消化AI提供的解题思路及答案，遇到复杂问题或需要深入探究的内容时，教师的指导仍不可或缺。&lt;/p&gt;&lt;p&gt;深圳外国语学校初中部也要求学生带着明确的学习目标使用AI，重视解题思路，而非直接索取答案，让AI承担基础性和重复性的辅助工作，教师则继续发挥引导作用。&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;</content>
-    <source>
-      <title>联合早报 中港台即时</title>
-      <link rel="self" href="https://plink.anyfeeder.com/zaobao/realtime/china"/>
-      <link rel="alternate" href="https://www.zaobao.com/realtime/china"/>
-    </source>
-  </entry>
-  <entry>
     <id>urn:uuid:9953b684-9486-566a-8a58-7bbd3b83e776</id>
     <title>11月音乐精选：听这6张专辑，开启新的缘分</title>
     <updated>2026-12-18T02:48:49.000Z</updated>
@@ -2491,23 +2682,6 @@
       <title>少数派</title>
       <link rel="self" href="https://sspai.com/feed"/>
       <link rel="alternate" href="https://sspai.com"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:4c149281-1608-5aed-ab10-c07f9bf5d070</id>
-    <title>梁傑財出殯前夕 紐約法官下令釋放15歲女孩</title>
-    <updated>2026-12-18T02:31:07.000Z</updated>
-    <author>
-      <name>BBC中文</name>
-    </author>
-    <published>2026-12-18T02:31:07.000Z</published>
-    <link rel="alternate" href="https://www.bbc.com/zhongwen/articles/cvn0ddp7wpx4o/trad?at_medium=RSS&amp;at_campaign=rss"/>
-    <category term="墙外中文"/>
-    <content type="html">該名女孩是梁傑財在紐約市地鐵被毆打致死案件中被起訴的三名青少年之一。</content>
-    <source>
-      <title>BBC中文</title>
-      <link rel="self" href="https://feeds.bbci.co.uk/zhongwen/trad/rss.xml"/>
-      <link rel="alternate" href="https://www.bbc.com/zhongwen/trad"/>
     </source>
   </entry>
   <entry>
@@ -2984,6 +3158,23 @@
     </source>
   </entry>
   <entry>
+    <id>urn:uuid:3d8358af-a68e-5e0f-91a1-7c9be50a3c34</id>
+    <title>中国的大多数民间张献忠为何杀人效率那么低？明明都下手屠支了，也杀不了几个人</title>
+    <updated>2026-12-18T00:00:00.000Z</updated>
+    <author>
+      <name>新·品葱</name>
+    </author>
+    <published>2026-12-18T00:00:00.000Z</published>
+    <link rel="alternate" href="/question/78290"/>
+    <category term="每日速览"/>
+    <content type="html">中国的大多数民间张献忠，杀人效率都很低，简直是过家家一样，明明都豁出去实施屠支了，结果总是杀不了几个人，全都是有勇无谋的老英雄，吃了没文化没策略的亏，kpi有时候甚至达不到1，不管给了多大的舞台，一点也不具备杀伤力可言，最起码得杀伤几百人，才算得上屠支大佐吧。</content>
+    <source>
+      <title>新·品葱</title>
+      <link rel="self" href="https://pincong.rocks/feed"/>
+      <link rel="alternate" href="/"/>
+    </source>
+  </entry>
+  <entry>
     <id>urn:uuid:42b97960-ee8a-539b-a5c9-c188b23add68</id>
     <title>為什麼小粉紅總要把自己的人生，跟黨國的宏大敘事綁在一起？</title>
     <updated>2026-12-18T00:00:00.000Z</updated>
@@ -3064,24 +3255,6 @@
       <title>美国之音中文 新闻</title>
       <link rel="self" href="https://www.voachinese.com/rss/?count=50&amp;zoneid=1739"/>
       <link rel="alternate" href="https://www.voachinese.com/z/1739"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:88765b87-026f-5e85-86b2-a1e9547e9169</id>
-    <title>每日一语 2026.12.16</title>
-    <updated>2026-12-17T22:25:27.000Z</updated>
-    <author>
-      <name>既要又要还要</name>
-    </author>
-    <published>2026-12-17T22:25:27.000Z</published>
-    <link rel="alternate" href="https://chinadigitaltimes.net/chinese/735103.html"/>
-    <category term="每日速览"/>
-    <content type="html">&lt;p&gt;“法外之猪。”&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/8cc46c4daaad2755514d1eb5258e20fd9d6c3ab9b742d5a01b23cfb86065a635.png" alt="image" /&gt;&lt;/p&gt;</content>
-    <source>
-      <title>中国数字时代 CDT 中文</title>
-      <link rel="self" href="https://chinadigitaltimes.net/chinese/feed/"/>
-      <link rel="alternate" href="https://chinadigitaltimes.net/chinese"/>
     </source>
   </entry>
   <entry>
@@ -4426,23 +4599,6 @@ https://cn.chinadaily.com. cn/a/202611/25/WS6b06bbede4b0e14252fcd803.html&lt;br 
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:5bf8d342-acdd-5371-b5ae-5539931dac28</id>
-    <title>“双11”也不再买买买，中国国内消费持续低迷</title>
-    <updated>2026-12-15T04:41:34.000Z</updated>
-    <author>
-      <name>MURPHY ZHAO,艾莎</name>
-    </author>
-    <published>2026-12-15T04:41:34.000Z</published>
-    <link rel="alternate" href="https://cn.nytimes.com/business/20261215/china-retail-sales-slump/?utm_source=RSS"/>
-    <category term="墙外中文"/>
-    <content type="html">数据显示，11月社会消费品零售总额同比仅增长0.5%，低于预期。这反映出中国经济的日益分化，出口继续高涨的同时，国内经济持续疲软，政府提振内需的努力效果减弱。&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/45b1798fcc3151786993d45d97fe4747d6cfbe0d088def30a4435afc75c50330.jpg" alt="预计中国将再次录得创纪录的贸易顺差，但国内经济持续疲软。 The New York Times" /&gt;&lt;/p&gt;                    &lt;p&gt;The New York Times&lt;/p&gt;                    &lt;p&gt;预计中国将再次录得创纪录的贸易顺差，但国内经济持续疲软。&lt;/p&gt;</content>
-    <source>
-      <title>纽约时报中文网 国际纵览</title>
-      <link rel="self" href="http://cn.nytimes.com/rss.html"/>
-      <link rel="alternate" href="https://cn.nytimes.com"/>
-    </source>
-  </entry>
-  <entry>
     <id>urn:uuid:0510300d-25a4-5d72-857f-7f34cbaffe4b</id>
     <title>2026年12月15日最新高速稳定节点，稳定4k，最高8k，免费节点，节点分享，clash节点，V2ray节点，节点订阅，免费机场，clash订阅，机场节点，小火箭节点</title>
     <updated>2026-12-15T02:22:09.000Z</updated>
@@ -4558,26 +4714,6 @@ https://cn.chinadaily.com. cn/a/202611/25/WS6b06bbede4b0e14252fcd803.html&lt;br 
     <link rel="alternate" href="/question/78273"/>
     <category term="每日速览"/>
     <content type="html">怎么就莫名其妙翻车了？</content>
-    <source>
-      <title>新·品葱</title>
-      <link rel="self" href="https://pincong.rocks/feed"/>
-      <link rel="alternate" href="/"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:fc1b015a-95ff-580c-96a3-6143cdccf221</id>
-    <title>中国互联网言论审查程序《花季护航》是谁做的？</title>
-    <updated>2026-12-15T00:00:00.000Z</updated>
-    <author>
-      <name>新·品葱</name>
-    </author>
-    <published>2026-12-15T00:00:00.000Z</published>
-    <link rel="alternate" href="/question/78274"/>
-    <category term="每日速览"/>
-    <content type="html">禁止大陆连接中国境外《防火长城》是方滨兴做的&lt;br /&gt;&#xD;
-言论审查程序《花季护航》是谁做的？&lt;br /&gt;&#xD;
-补充：&lt;br /&gt;&#xD;
-绿坝和花季护航，我觉得是两个不同的言论审查系统，绿坝做的很差已经被中共废除，不知道为什么维基百科统称为《绿坝花季护航》</content>
     <source>
       <title>新·品葱</title>
       <link rel="self" href="https://pincong.rocks/feed"/>
@@ -4752,28 +4888,6 @@ https://cn.chinadaily.com. cn/a/202611/25/WS6b06bbede4b0e14252fcd803.html&lt;br 
       <title>BBC中文</title>
       <link rel="self" href="https://feeds.bbci.co.uk/zhongwen/trad/rss.xml"/>
       <link rel="alternate" href="https://www.bbc.com/zhongwen/trad"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:2200f503-c2c9-59ec-b96c-1a0fd209e3f4</id>
-    <title>2026年，知乎仍然是一个由粉红主导的网站吗？</title>
-    <updated>2026-12-14T00:00:00.000Z</updated>
-    <author>
-      <name>新·品葱</name>
-    </author>
-    <published>2026-12-14T00:00:00.000Z</published>
-    <link rel="alternate" href="/question/78266"/>
-    <category term="每日速览"/>
-    <content type="html">&lt;a href="https://pincong.rocks/question/69873"&gt;2024年的镜像问题&lt;/a&gt;&lt;br /&gt;&#xD;
-&lt;br /&gt;&#xD;
-&lt;br /&gt;&#xD;
-1.知乎现在仍然是由小粉红主导吗？&lt;br /&gt;&#xD;
-2.知乎反贼的生存现状如何？是否能在某些话题和问题下主导话题搞团建？&lt;br /&gt;&#xD;
-3.哪些话题下反贼浓度比较高？</content>
-    <source>
-      <title>新·品葱</title>
-      <link rel="self" href="https://pincong.rocks/feed"/>
-      <link rel="alternate" href="/"/>
     </source>
   </entry>
   <entry>
@@ -5754,57 +5868,6 @@ https://cn.chinadaily.com. cn/a/202611/25/WS6b06bbede4b0e14252fcd803.html&lt;br 
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:1d477916-5941-5b04-a73f-9d8c829e2bb7</id>
-    <title>卢比奥告诉VOA：美国与伊朗人民“没有争端”，批评德黑兰的政策</title>
-    <updated>2026-12-09T23:03:00.000Z</updated>
-    <author>
-      <name>美国之音中文 新闻</name>
-    </author>
-    <published>2026-12-09T23:03:00.000Z</published>
-    <link rel="alternate" href="https://www.voachinese.com/a/rubio-tells-voa-us-has-no-quarrel-with-iranian-people-criticizes-tehran-s-policies-20261209/8233068.html"/>
-    <category term="墙外中文"/>
-    <content type="html">美国国务卿马尔科·卢比奥(Marco Rubio)星期三对美国之音波斯语部表示，华盛顿“与伊朗人民没有争端”。他将伊朗人民与该国执政当局区分开来，并强调伊朗当局正试图破坏地区稳定。</content>
-    <source>
-      <title>美国之音中文 新闻</title>
-      <link rel="self" href="https://www.voachinese.com/rss/?count=50&amp;zoneid=1739"/>
-      <link rel="alternate" href="https://www.voachinese.com/z/1739"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:b1c68b59-7b53-58f0-8b49-ab8d5c82a53f</id>
-    <title>美太平洋司令部：注意到朝鲜发射导弹，不会对美国或盟友“构成迫在眉睫的威胁”</title>
-    <updated>2026-12-09T21:28:19.000Z</updated>
-    <author>
-      <name>美国之音中文 新闻</name>
-    </author>
-    <published>2026-12-09T21:28:19.000Z</published>
-    <link rel="alternate" href="https://www.voachinese.com/a/u-s-pacific-command-dprk-missile-launch-poses-no-immediate-threat-to-u-s-or-allies-20261209/8233051.html"/>
-    <category term="墙外中文"/>
-    <content type="html">美军太平洋司令部美国东部时间星期三(12月9日)下午就朝鲜发射导弹发表声明说，注意到朝鲜当天的导弹发射，并正与盟友和伙伴密切磋。声明还说根据目前的评估，此次事件不会对美国人员或领土，以及美国的盟友构成“迫在眉睫的威胁”。</content>
-    <source>
-      <title>美国之音中文 新闻</title>
-      <link rel="self" href="https://www.voachinese.com/rss/?count=50&amp;zoneid=1739"/>
-      <link rel="alternate" href="https://www.voachinese.com/z/1739"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:fcab69c7-9b31-5e0d-bdc5-454e229df7aa</id>
-    <title>特朗普总统计划在G20峰会期间向习近平提及美华裔科学家陈友麟被中国秘密审判案</title>
-    <updated>2026-12-09T21:17:11.000Z</updated>
-    <author>
-      <name>美国之音中文 新闻</name>
-    </author>
-    <published>2026-12-09T21:17:11.000Z</published>
-    <link rel="alternate" href="https://www.voachinese.com/a/trump-plans-to-raise-chen-youlin-case-with-xi-jinping-at-the-g20-summit-20261209/8233037.html"/>
-    <category term="墙外中文"/>
-    <content type="html">美国之音（VOA)星期二(12月8日)获悉，中国在10月20日对美国华裔地震学家陈友麟进行了秘密审判。美国国务院告诉美国之音，华盛顿一直在与中国当局高层交涉此案。陈友麟的妻子及营救机构负责人告诉美国之音，唐纳德·特朗普总统计划在下星期的20国集团(G20)峰会期间，向中国国家主席习近平提起陈友麟的案子。</content>
-    <source>
-      <title>美国之音中文 新闻</title>
-      <link rel="self" href="https://www.voachinese.com/rss/?count=50&amp;zoneid=1739"/>
-      <link rel="alternate" href="https://www.voachinese.com/z/1739"/>
-    </source>
-  </entry>
-  <entry>
     <id>urn:uuid:f86b260b-2a55-5127-a299-1239a1e4c05d</id>
     <title>專訪前中國官媒主播成蕾：「我在國安牢獄的1154天」</title>
     <updated>2026-12-09T11:44:27.000Z</updated>
@@ -6579,6 +6642,23 @@ https://cn.chinadaily.com. cn/a/202611/25/WS6b06bbede4b0e14252fcd803.html&lt;br 
       <title>BBC中文</title>
       <link rel="self" href="https://feeds.bbci.co.uk/zhongwen/trad/rss.xml"/>
       <link rel="alternate" href="https://www.bbc.com/zhongwen/trad"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:0348d652-5545-5de6-bb78-e8078ef8a60d</id>
+    <title>如何评价陈吉宁落马？</title>
+    <updated>2026-11-24T00:00:00.000Z</updated>
+    <author>
+      <name>新·品葱</name>
+    </author>
+    <published>2026-11-24T00:00:00.000Z</published>
+    <link rel="alternate" href="/question/78156"/>
+    <category term="每日速览"/>
+    <content type="html"/>
+    <source>
+      <title>新·品葱</title>
+      <link rel="self" href="https://pincong.rocks/feed"/>
+      <link rel="alternate" href="/"/>
     </source>
   </entry>
   <entry>
