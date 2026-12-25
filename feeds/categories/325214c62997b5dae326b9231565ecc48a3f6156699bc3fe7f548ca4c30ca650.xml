@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:uuid:af33ed77-a8ec-5202-96df-f3e6cff2c40a</id>
   <title>每日速览 — Feeds</title>
-  <updated>2026-12-24T18:27:08.829Z</updated>
+  <updated>2026-12-25T02:24:53.000Z</updated>
   <author>
     <name>Feeds</name>
   </author>
@@ -11,173 +11,518 @@
   <link rel="alternate" type="text/html" href="https://yhqyangbin-crypto.github.io/rss-reader/"/>
   <subtitle>Distinct stored items belonging to 每日速览</subtitle>
   <entry>
-    <id>urn:uuid:0e024274-59c4-5ac5-a4c5-4d44e8c01869</id>
-    <title>编个丈夫</title>
-    <updated>2026-12-24T18:27:08.829Z</updated>
+    <id>urn:uuid:62413cb4-2352-55b7-ad28-030be43835fa</id>
+    <title>怀旧手记 | WorkPad 与 Handspring：此 Palm 非彼 Palm</title>
+    <updated>2026-12-25T02:24:53.000Z</updated>
     <author>
-      <name>豆瓣电影 一周口碑榜</name>
+      <name>少数派</name>
     </author>
-    <published>2026-12-24T18:27:08.829Z</published>
-    <link rel="alternate" href="https://movie.douban.com/subject/36618556/"/>
+    <published>2026-12-25T02:24:53.000Z</published>
+    <link rel="alternate" href="https://sspai.com/post/119962"/>
     <category term="每日速览"/>
-    <content type="html">&lt;p&gt;标题：编个丈夫&lt;/p&gt;&lt;p&gt;评分：7.4分&lt;/p&gt;&lt;p&gt;标签：2026 / 美国 英国 / 剧情 爱情 奇幻 / 埃莉诺·威尔逊 亚历克斯·休斯顿·费希尔 / 奥利维娅·科尔曼 亚历山大·斯卡斯加德&lt;/p&gt;&lt;p&gt;影片信息：&lt;/p&gt;&lt;p&gt;&lt;img src="https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2937802985.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2934527879.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2934591718.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2934527190.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2937802967.webp" /&gt;&lt;/p&gt;</content>
+    <content type="html">这期我想和大家分享两台我最近入手的 Palm OS 设备：IBM WorkPad 30C 与 Handspring Visor Prism。&lt;a href="https://sspai.com/post/119962" target="_blank"&gt;查看全文&lt;/a&gt;</content>
     <source>
-      <title>豆瓣电影 一周口碑榜</title>
-      <link rel="self" href="https://rsshub.rssforever.com/douban/movie/weekly"/>
-      <link rel="alternate" href="https://m.douban.com/subject_collection/movie_weekly_best"/>
+      <title>少数派</title>
+      <link rel="self" href="https://sspai.com/feed"/>
+      <link rel="alternate" href="https://sspai.com"/>
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:5e1fcbf7-b5b8-5dbe-bd4f-0473650dbaf1</id>
-    <title>故土</title>
-    <updated>2026-12-24T18:27:08.829Z</updated>
+    <id>urn:uuid:211b4ea7-91e2-515e-81bf-06dafee43785</id>
+    <title>《索尼克赛车 交叉世界》×《新世纪福音战士》联动将于1月13日上线</title>
+    <updated>2026-12-25T01:25:00.000Z</updated>
     <author>
-      <name>豆瓣电影 一周口碑榜</name>
+      <name>机核 GCORES</name>
     </author>
-    <published>2026-12-24T18:27:08.829Z</published>
-    <link rel="alternate" href="https://movie.douban.com/subject/37487816/"/>
+    <published>2026-12-25T01:25:00.000Z</published>
+    <link rel="alternate" href="https://www.gcores.com/articles/223977"/>
     <category term="每日速览"/>
-    <content type="html">&lt;p&gt;标题：故土&lt;/p&gt;&lt;p&gt;评分：7.6分&lt;/p&gt;&lt;p&gt;标签：2026 / 波兰 德国 意大利 法国 / 剧情 传记 / 帕维乌·帕夫利科夫斯基 / 桑德拉·惠勒 汉斯·齐施勒&lt;/p&gt;&lt;p&gt;影片信息：&lt;/p&gt;&lt;p&gt;&lt;img src="https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2935691855.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2932424333.webp" /&gt;&lt;img src="https://img9.doubanio.com/view/photo/m/public/p2935678485.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2931896249.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2935678492.webp" /&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/e26bad921c2774d7758c5f419ba8f0dacd89221d29c2057a33b26c838f31e6f6.jpg" /&gt;&lt;p&gt;《索尼克赛车 交叉世界》×《新世纪福音战士》联动将于1月13日上线。在本次联动中，不仅有“绫波零”与“式波·明日香·兰格雷”作为赛车手前来参战，以“第3新东京市”为主题的赛道和联动赛车也将亮相。官方表示，欢迎借此机会享受索尼克们与新世纪福音战士世界纵横交错的竞速体验。&lt;/p&gt;&lt;div&gt;
+&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/74f93ad90101007f4eeee03c0f81b465c1afdde9e2b60613eb250e37f99fff23.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;据悉，赛季2将上线共计6款联动DLC，分别为“哥斯拉”“新世纪福音战士”“Virtual Sanrio Puroland”“世嘉乐园”“最终幻想VII Remake Series”和“女神异闻录”。并且游戏也将持续推出免费更新，“蓓优妮塔”“埃癸斯”和“索尼克（迈凯伦车队）”将前来参战。&lt;/p&gt;&lt;div&gt;
+&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/1f17a32074f97547e1a574178475686bb0dd9a1e5f43e07764180d90708bbfd7.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;此外，官方还会陆续追加全新游戏模式“决斗”、强化配件系统等，为玩家带来丰富多样的新内容。&lt;/p&gt;</content>
     <source>
-      <title>豆瓣电影 一周口碑榜</title>
-      <link rel="self" href="https://rsshub.rssforever.com/douban/movie/weekly"/>
-      <link rel="alternate" href="https://m.douban.com/subject_collection/movie_weekly_best"/>
+      <title>机核 GCORES</title>
+      <link rel="self" href="https://www.gcores.com/rss"/>
+      <link rel="alternate" href="https://www.gcores.com"/>
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:b5f7ae60-b287-5b0f-8ca6-8f33dec050cb</id>
-    <title>我演洛奇</title>
-    <updated>2026-12-24T18:27:08.829Z</updated>
+    <id>urn:uuid:fc0ab0d2-c779-5010-ad93-e95c87485c7f</id>
+    <title>白金工作室暂停Project G.G.开发</title>
+    <updated>2026-12-25T01:00:00.000Z</updated>
     <author>
-      <name>豆瓣电影 一周口碑榜</name>
+      <name>机核 GCORES</name>
     </author>
-    <published>2026-12-24T18:27:08.829Z</published>
-    <link rel="alternate" href="https://movie.douban.com/subject/36885904/"/>
+    <published>2026-12-25T01:00:00.000Z</published>
+    <link rel="alternate" href="https://www.gcores.com/articles/223953"/>
     <category term="每日速览"/>
-    <content type="html">&lt;p&gt;标题：我演洛奇&lt;/p&gt;&lt;p&gt;评分：7.8分&lt;/p&gt;&lt;p&gt;标签：2026 / 美国 / 剧情 传记 / 彼得·法雷里 / 安东尼·伊波利托 安娜索菲亚·罗伯&lt;/p&gt;&lt;p&gt;影片信息：&lt;/p&gt;&lt;p&gt;&lt;img src="https://img2.doubanio.com/view/photo/m_ratio_poster/public/p2935832341.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2937077817.webp" /&gt;&lt;img src="https://img2.doubanio.com/view/photo/m/public/p2926366591.webp" /&gt;&lt;img src="https://img9.doubanio.com/view/photo/m/public/p2938427095.webp" /&gt;&lt;img src="https://img9.doubanio.com/view/photo/m/public/p2938427094.webp" /&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/198c1ff78d0570281d1ab711595a7f799f311b7e9d9ed40969b2ccbc6d7c884e.jpg" /&gt;&lt;p&gt;白金工作室在圆桌采访中透露， Project G.G. 的开发工作已被正式暂停，不过未来仍有可能重启。Project G.G.于2020年2月首次公布，约一年后就没有新消息。根据团队的介绍，本作原本为与《红侠乔伊》和《神奇101》主题相似的全新 IP。&lt;/p&gt;&lt;div&gt;
+&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/b0b548a21068caa6d82975d9ca23424abac86257761c14ccad137abf4d339026.png" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;白金工作室副总裁山根隆雄表示，团队并非已彻底放弃项目，但也没有推进的相关计划。社长稻叶敦志指出，项目此前仍按过时的流程开发。在大型项目上叠加多个新挑战后，原有基础支撑的脆弱性暴露，只好暂停。这也是白金工作室决定从根本上重新思考游戏制作方式的原因之一。作为反思的一部分，公司也重组了开发线。&lt;/p&gt;&lt;p&gt;山根隆雄补充说，同期出现了另一个更想优先做的项目，但他不能透露细节。考虑到 Project G.G. 的状况，公司决定先推进那个项目。虽然不能说白金工作室永远不会再开发 Project G.G.，但目前没有确定计划。&lt;/p&gt;</content>
     <source>
-      <title>豆瓣电影 一周口碑榜</title>
-      <link rel="self" href="https://rsshub.rssforever.com/douban/movie/weekly"/>
-      <link rel="alternate" href="https://m.douban.com/subject_collection/movie_weekly_best"/>
+      <title>机核 GCORES</title>
+      <link rel="self" href="https://www.gcores.com/rss"/>
+      <link rel="alternate" href="https://www.gcores.com"/>
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:2d5f0f94-4b27-5e2c-a672-897dd5a23874</id>
-    <title>附带伤亡</title>
-    <updated>2026-12-24T18:27:08.828Z</updated>
+    <id>urn:uuid:91b97c38-293e-50ad-aafe-85bc68dd616c</id>
+    <title>派早报：腾讯混元发布 Hy4.1 flash 模型等</title>
+    <updated>2026-12-25T00:49:03.000Z</updated>
     <author>
-      <name>豆瓣电影 一周口碑榜</name>
+      <name>少数派</name>
     </author>
-    <published>2026-12-24T18:27:08.828Z</published>
-    <link rel="alternate" href="https://movie.douban.com/subject/38617828/"/>
+    <published>2026-12-25T00:49:03.000Z</published>
+    <link rel="alternate" href="https://sspai.com/post/121513"/>
     <category term="每日速览"/>
-    <content type="html">&lt;p&gt;标题：附带伤亡&lt;/p&gt;&lt;p&gt;评分：8.4分&lt;/p&gt;&lt;p&gt;标签：2026 / 英国 美国 / 纪录片 / 尤瓦尔·亚伯拉罕 拉谢尔·瑟尔 / 尤瓦尔·亚伯拉罕&lt;/p&gt;&lt;p&gt;影片信息：&lt;/p&gt;&lt;p&gt;&lt;img src="https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2936133407.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2935259862.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2937169007.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2938489578.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2938489577.webp" /&gt;&lt;/p&gt;</content>
+    <content type="html">智谱开源 GLM-5.4 AI 模型。OpenAI 升级 ChatGPT 与 Codex 声音生成能力等&lt;a href="https://sspai.com/post/121513" target="_blank"&gt;查看全文&lt;/a&gt;</content>
     <source>
-      <title>豆瓣电影 一周口碑榜</title>
-      <link rel="self" href="https://rsshub.rssforever.com/douban/movie/weekly"/>
-      <link rel="alternate" href="https://m.douban.com/subject_collection/movie_weekly_best"/>
+      <title>少数派</title>
+      <link rel="self" href="https://sspai.com/feed"/>
+      <link rel="alternate" href="https://sspai.com"/>
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:724ebf5e-4eab-5342-a831-263b9622ad27</id>
-    <title>峡湾</title>
-    <updated>2026-12-24T18:27:08.828Z</updated>
+    <id>urn:uuid:3a02ca7f-1bee-5f3b-9187-c90a7fd2e2f7</id>
+    <title>【星之海：日落版】连送15天：Epic开启圣诞年末“喜加一”狂欢</title>
+    <updated>2026-12-25T00:45:00.000Z</updated>
     <author>
-      <name>豆瓣电影 一周口碑榜</name>
+      <name>机核 GCORES</name>
     </author>
-    <published>2026-12-24T18:27:08.828Z</published>
-    <link rel="alternate" href="https://movie.douban.com/subject/37168181/"/>
+    <published>2026-12-25T00:45:00.000Z</published>
+    <link rel="alternate" href="https://www.gcores.com/articles/223780"/>
     <category term="每日速览"/>
-    <content type="html">&lt;p&gt;标题：峡湾&lt;/p&gt;&lt;p&gt;评分：8.0分&lt;/p&gt;&lt;p&gt;标签：2026 / 罗马尼亚 法国 挪威 丹麦 芬兰 瑞典 / 剧情 惊悚 / 克里斯蒂安·蒙吉 / 塞巴斯蒂安·斯坦 雷娜特·赖因斯夫&lt;/p&gt;&lt;p&gt;影片信息：&lt;/p&gt;&lt;p&gt;&lt;img src="https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2935830446.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2931864227.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2931864223.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2935830530.webp" /&gt;&lt;img src="https://img2.doubanio.com/view/photo/m/public/p2935830531.webp" /&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/cd5c2a42c42c0a8bc5f213d1c88b81b0c88dc928e5fc3ff58ba532c4ec90f060.webp" /&gt;&lt;p&gt;为庆祝2026年的结束以及2027年的到来, Epic 游戏商城为玩家带来了最新的福利喜加一活动。12月11日起，官方将每天送出一款“神秘游戏”。每个游戏有24小时的时间可以领取，感兴趣的玩家务必不要错过这个大好机会。以下是每日更新的领取地址：&lt;/p&gt;&lt;p&gt;【12月25日】&lt;/p&gt;&lt;div&gt;
+&lt;p&gt;&lt;a href="https://store.epicgames.com/p/sea-of-stars-sunset-edition-c9cf97"&gt;&amp;lt;《星之海：日落版》&amp;gt;&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;&lt;p&gt;【12月24日】&lt;/p&gt;&lt;div&gt;
+&lt;p&gt;&lt;a href="https://store.epicgames.com/p/fortune-seller-218103"&gt;&amp;lt;《Fortune Seller》&amp;gt;&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;&lt;p&gt;【12月23日】&lt;/p&gt;&lt;div&gt;
+&lt;p&gt;&lt;a href="https://store.epicgames.com/p/dungeon-clawler-e9f16f"&gt;&amp;lt;《抓抓地牢》免费领&amp;gt;&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;&lt;p&gt;【12月22日】&lt;/p&gt;&lt;div&gt;
+&lt;p&gt;&lt;a href="https://store.epicgames.com/p/demonic-mahjong-b2778d"&gt;&amp;lt;《我在地府打麻将》免费领&amp;gt;&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;&lt;p&gt;【12月21日】&lt;/p&gt;&lt;div&gt;
+&lt;p&gt;&lt;a href="https://store.epicgames.com/p/graveyard-keeper-fa5116"&gt;&amp;lt;《守墓人》免费领&amp;gt;&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;&lt;p&gt;【12月20日】&lt;/p&gt;&lt;div&gt;
+&lt;p&gt;&lt;a href="https://store.epicgames.com/p/1000xresist-fd0537"&gt;&amp;lt;《千年抵抗》&amp;gt;&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;&lt;p&gt;【12月19日】&lt;/p&gt;&lt;div&gt;
+&lt;p&gt;&lt;a href="https://store.epicgames.com/p/plateup-a99631"&gt;&amp;lt;《速速上菜！》&amp;gt;&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;&lt;p&gt;【12月18日】&lt;/p&gt;&lt;div&gt;
+&lt;p&gt;&lt;a href="https://store.epicgames.com/p/my-time-at-sandrock"&gt;&amp;lt;《沙石镇时光》&amp;gt;&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;&lt;p&gt;【12月17日】&lt;/p&gt;&lt;p&gt;《碧海黑帆》（本游戏锁国区）&lt;/p&gt;</content>
     <source>
-      <title>豆瓣电影 一周口碑榜</title>
-      <link rel="self" href="https://rsshub.rssforever.com/douban/movie/weekly"/>
-      <link rel="alternate" href="https://m.douban.com/subject_collection/movie_weekly_best"/>
+      <title>机核 GCORES</title>
+      <link rel="self" href="https://www.gcores.com/rss"/>
+      <link rel="alternate" href="https://www.gcores.com"/>
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:796f4eed-0f28-5eb7-b0c4-feefd6753e54</id>
-    <title>泥面人</title>
-    <updated>2026-12-24T18:27:08.828Z</updated>
+    <id>urn:uuid:6bb80c43-a9e8-54b5-9edb-578d38e0efa7</id>
+    <title>《牧场物语来吧！风之繁华市集》销量突破一百万</title>
+    <updated>2026-12-25T00:30:00.000Z</updated>
     <author>
-      <name>豆瓣电影 一周口碑榜</name>
+      <name>机核 GCORES</name>
     </author>
-    <published>2026-12-24T18:27:08.828Z</published>
-    <link rel="alternate" href="https://movie.douban.com/subject/37154591/"/>
+    <published>2026-12-25T00:30:00.000Z</published>
+    <link rel="alternate" href="https://www.gcores.com/articles/223958"/>
     <category term="每日速览"/>
-    <content type="html">&lt;p&gt;标题：泥面人&lt;/p&gt;&lt;p&gt;评分：7.5分&lt;/p&gt;&lt;p&gt;标签：2026 / 美国 / 科幻 惊悚 恐怖 犯罪 / 詹姆斯·瓦特金斯 / 汤姆·里斯·哈里斯 娜奥米·阿基&lt;/p&gt;&lt;p&gt;影片信息：&lt;/p&gt;&lt;p&gt;&lt;img src="https://img2.doubanio.com/view/photo/m_ratio_poster/public/p2937582871.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2934285127.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2934329237.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2936917438.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2936647618.webp" /&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/3717ec8af955ef23898cc2b7582d608f5442c7dadc8a9869a7ebc343339220ef.jpg" /&gt;&lt;p&gt;Marvelous Inc. 宣布，温馨生活游戏《牧场物语》系列最新作《牧场物语 来吧！风之繁华集市》全球累计出货量正式突破100万套。&lt;/p&gt;&lt;div&gt;
+&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/2f6934992b0b12401925f89d918b327d8c0b71f3bbbc6c0790b7bcf60acabb6c.webp" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;《牧场物语 来吧！风之繁华集市》改编自2008年发售的《牧场物语 欢迎来到风之集市》（原名：牧場物語 ようこそ！風のバザールへ）。本作延续了原作中“亲手将牧场收获带到集市售卖”的经典乐趣，并在画面、角色与游戏体验上全面升级，打造焕然一新的“煦风镇”。玩家将在这片崭新的土地上开启全新牧场人生，体验更加丰富的游戏内容。&lt;/p&gt;&lt;p&gt;游戏中，玩家需要经营牧场，在每周举办的市集上摆摊出售农作物和加工品，让一度闻名世界的市集重现繁荣。玩家还可以利用风车加工商品，或是乘滑翔伞在小镇上空穿行。&lt;/p&gt;</content>
     <source>
-      <title>豆瓣电影 一周口碑榜</title>
-      <link rel="self" href="https://rsshub.rssforever.com/douban/movie/weekly"/>
-      <link rel="alternate" href="https://m.douban.com/subject_collection/movie_weekly_best"/>
+      <title>机核 GCORES</title>
+      <link rel="self" href="https://www.gcores.com/rss"/>
+      <link rel="alternate" href="https://www.gcores.com"/>
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:f04ec0a1-e59c-59ff-9861-62404914424a</id>
-    <title>错觉而已</title>
-    <updated>2026-12-24T18:27:08.828Z</updated>
+    <id>urn:uuid:cc7665bd-fdbb-5df4-9f2f-a3f0608d1fe4</id>
+    <title>科技爱好者周刊（第 425 期）：数学末日</title>
+    <updated>2026-12-25T00:21:46.000Z</updated>
     <author>
-      <name>豆瓣电影 一周口碑榜</name>
+      <name>阮一峰</name>
     </author>
-    <published>2026-12-24T18:27:08.828Z</published>
-    <link rel="alternate" href="https://movie.douban.com/subject/37296217/"/>
+    <published>2026-12-25T00:21:46.000Z</published>
+    <link rel="alternate" href="http://www.ruanyifeng.com/blog/2026/12/weekly-issue-425.html"/>
     <category term="每日速览"/>
-    <content type="html">&lt;p&gt;标题：错觉而已&lt;/p&gt;&lt;p&gt;评分：7.8分&lt;/p&gt;&lt;p&gt;标签：2026 / 法国 / 剧情 喜剧 / 埃里克·托莱达诺 奥利维埃·纳卡什 / 西蒙·鲍伯利 路易·加瑞尔&lt;/p&gt;&lt;p&gt;影片信息：&lt;/p&gt;&lt;p&gt;&lt;img src="https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2936117847.webp" /&gt;&lt;img src="https://img9.doubanio.com/view/photo/m/public/p2935726586.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2935726583.webp" /&gt;&lt;img src="https://img9.doubanio.com/view/photo/m/public/p2929423485.webp" /&gt;&lt;img src="https://img9.doubanio.com/view/photo/m/public/p2935259796.webp" /&gt;&lt;/p&gt;</content>
+    <content type="html">
+        &lt;p&gt;这里记录每周值得分享的科技内容，周五发布。&lt;/p&gt;
+
+        &lt;p&gt;本杂志&lt;a href="https://github.com/ruanyf/weekly"&gt;开源&lt;/a&gt;，欢迎&lt;a href="https://github.com/ruanyf/weekly/issues"&gt;投稿&lt;/a&gt;。另有&lt;a href="https://github.com/ruanyf/weekly/issues/14058"&gt;《谁在招人》&lt;/a&gt;服务，发布程序员招聘信息。合作请&lt;a href="mailto:yifeng.ruan@gmail.com"&gt;邮件联系&lt;/a&gt;（yifeng.ruan@gmail.com）。&lt;/p&gt;
+
+&lt;h2&gt;封面图&lt;/h2&gt;
+
+&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/e60e7802d35a72dc31965bd295c2d8c1248224bcf107a1e6c1ccbbfd6bdc3f80.webp" alt="" /&gt;&lt;/p&gt;
+
+&lt;p&gt;成都新建成的一个社区公园，取名为"墙墙猫公园"，原因是以前这块空地上，经常有小朋友玩躲猫猫游戏。（&lt;a href="https://www.gooood.cn/hide-and-seek-park-by-atelier-scale.htm"&gt;via&lt;/a&gt;）&lt;/p&gt;
+
+&lt;h2&gt;数学末日&lt;/h2&gt;
+
+&lt;p&gt;上周，网上出现了一个叫做"&lt;a href="https://defensesindepth.bio/mathocalypse-tracker/"&gt;数学末日&lt;/a&gt;"的网站。&lt;/p&gt;
+
+&lt;p&gt;它很简单，页面展示了一个 10 x 10 的方格图。&lt;/p&gt;
+
+&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/2eb36282a4b495d4d9842c8dd4b7593e079f210fc430367519083697cb50cf23.webp" alt="" /&gt;&lt;/p&gt;
+
+&lt;p&gt;这些方格代表了2026年年初人类没有解决的最难的100道数学难题。现在是年底，一年过去了，多少道题已经解决了？&lt;/p&gt;
+
+&lt;p&gt;网页上写得很清楚，&lt;strong&gt;46道&lt;/strong&gt;！&lt;/p&gt;
+
+&lt;p&gt;你能相信吗，2026年一年人类未解的数学难题少了近50%。&lt;/p&gt;
+
+&lt;p&gt;这些都是历史上最难的数学题，否则不会留到现在。如果能够解决它们，那么其他题目就更不在话下了。&lt;/p&gt;
+
+&lt;p&gt;原因自然就是 AI。在图中，咖啡色方块代表是 AI 证明的，蓝色方块是 AI + 人共同证明的，咖啡色 + 蓝色方块代表有多篇证明论文，既有 AI 提交的，又有 AI + 人共同署名提交的。黑色方块代表是人类证明的，剩下的浅色方块代表还未解决。&lt;/p&gt;
+
+&lt;p&gt;仔细看，图里只有一个黑色方块！&lt;/p&gt;
+
+&lt;p&gt;46道已经解决的数学难题，只有一道是人类证明的，剩下的45道都是依靠 AI 证明的。&lt;/p&gt;
+
+&lt;p&gt;排名前10的数学难题，更是已经解决了7道。&lt;/p&gt;
+
+&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/87c8f6f8e1abe6113602d8b318e3ffc113304ae8d687066ee0858c198fbc6e06.webp" alt="" /&gt;&lt;/p&gt;
+
+&lt;p&gt;第一和第二的黎曼猜想，指数时间假设（Exponential-Time Hypothesis），AI 都给出了证明。目前，未解决的最难题目是排在第三的"P vs NP"，尽管有模型声称连它也被证明了。&lt;/p&gt;
+
+&lt;p&gt;2027年的 AI 肯定比2026年更强大，我们完全可以合理假设，剩下还未解决的54道题明年也会得到证明。&lt;/p&gt;
+
+&lt;p&gt;那么，&lt;strong&gt;一旦所有数学难题都被证明了，数学会怎样，人类会怎样？&lt;/strong&gt; 这种科幻小说都不敢写的情景，突然在2026年底变成了迫在眉睫的现实问题。&lt;/p&gt;
+
+&lt;p&gt;有人把所有数学难题都被证明的那一天，称为"数学末日"。这个词的英语是 Mathocalypse，由数学（math）+ 末日（apocalypse）两个单词合成。&lt;/p&gt;
+
+&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/6f9bc5cd911b7c5b96b18524316deefe8308d5568db597b524e76ec2bebcd606.webp" alt="" /&gt;&lt;/p&gt;
+
+&lt;p&gt;为什么没有了数学难题可证明，就是数学末日？原因很简单，目前数学届的运作方式就是靠解题在推动。&lt;/p&gt;
+
+&lt;p&gt;数学家被认可、被授奖、拥有学术地位，全看他/她解决了什么题目。菲尔兹奖的颁发标准、张益唐从流浪到被聘为教授，都在于证明了数学难题。&lt;/p&gt;
+
+&lt;p&gt;一旦没有数学难题可证明，拿什么去评奖，去识别人才？怎么激励年轻人投身数学？没有了年轻人才，人们又失去了对数学的好奇心和追求，这算不算"数学末日"？&lt;/p&gt;
+
+&lt;p&gt;这种事情其实发生过，我想到了一个例子。10年前的2016年，AlphaGo 击败了围棋世界冠军李世石，证明了围棋可以用算法解决，人类在围棋上不可能战胜计算机。&lt;/p&gt;
+
+&lt;p&gt;十年过去了，围棋发展得好吗？我不是围棋届人士，不敢断言。&lt;/p&gt;
+
+&lt;p&gt;我的感觉是，围棋的热度明显降了，好像也没人把追求棋艺当作终生事业了。如今的围棋更多回归于一种智力游戏了。&lt;/p&gt;
+
+&lt;p&gt;数学会不会步围棋的后尘？&lt;/p&gt;
+
+&lt;p&gt;现在看上去，AI 解决所有的数学猜想，只是时间早晚。但是，AI 解决了，不等于人类理解了，人类的好奇心是不会消失的。我想数学还是会继续发展，但以解决难题来衡量价值的学术模式应该是维持不下去了。&lt;/p&gt;
+
+&lt;h2&gt;语义化版本已死&lt;/h2&gt;
+
+&lt;p&gt;这些年，最流行的软件版本管理方法，就是语义化版本（SemVer）。&lt;/p&gt;
+
+&lt;p&gt;每个版本有大版本、小版本、补丁号三个号码，比如 v4.2.1。用户根据自己的需求，选择安装哪个版本。&lt;/p&gt;
+
+&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/750cd65ae1e6f1f270c0887f07c8c79defff1da757fa12cd3791ec97042d46da.webp" alt="" /&gt;&lt;/p&gt;
+
+&lt;p&gt;需要打补丁，就升级补丁号版本；增加功能，就升级小版本；进化到下一个架构，就升级大版本。&lt;/p&gt;
+
+&lt;p&gt;但是，这在 AI 时代还适用吗？最近有一篇文章，就认为&lt;a href="https://mike.daless.io/posts/2026/12/semantic-versioning-is-dead.html"&gt;语义化版本已死&lt;/a&gt;。&lt;/p&gt;
+
+&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/22a09a750ee5cfa81ad16703fd115166da919e6318705131b9e991100b1b832b.webp" alt="" /&gt;&lt;/p&gt;
+
+&lt;p&gt;他的理由是，之所以采用语义化版本，是因为代码升级和维护的成本太高，需要控制每次升级的工作量和风险。&lt;/p&gt;
+
+&lt;p&gt;但是，AI 不存在这个问题，代码升级和维护的成本低得多，那么为什么不每次都升级到最新版本？老版本延迟升级越久，安全风险就越大。&lt;/p&gt;
+
+&lt;p&gt;所以，把代码交给 AI 以后，只有一种升级策略：就是始终升级到最新版本。&lt;/p&gt;
+
+&lt;p&gt;因此，他预言语义化版本已死，将来流行的版本管理方法将是日期版本，通过发布日期来标记版本，比如 v2026.12.31。这样既方便人类记忆，也简化管理。&lt;/p&gt;
+
+&lt;h2&gt;MIT + NO CLAUDE 许可证&lt;/h2&gt;
+
+&lt;p&gt;网上出现了一种 &lt;a href="https://github.com/the-shop/mitnc"&gt;MIT + NO CLAUDE&lt;/a&gt; 许可证。&lt;/p&gt;
+
+&lt;p&gt;凡是带这个许可证的代码，任何人都可以自由使用，只有 Anthropic 公司不得使用。&lt;/p&gt;
+
+&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/70dc1c15a276fa1f34d87179cb5e21edb8b4721c84d054cf62774b328fd7e5a0.webp" alt="" /&gt;&lt;/p&gt;
+
+&lt;p&gt;它在 GitHub 上已经得到2万多颗星，据说1万多个项目已经采用了该许可证。&lt;/p&gt;
+
+&lt;p&gt;我建议中国开发者的开源代码可以使用这个许可证。&lt;/p&gt;
+
+&lt;p&gt;Anthropic 公司严格禁止中国人使用他们的产品，那么也应该禁止该公司使用中国人的智力成果。&lt;/p&gt;
+
+&lt;p&gt;虽然可能没什么用，但至少表明了我们的态度，抗议 Anthropic 公司的歧视性做法。&lt;/p&gt;
+
+&lt;h2&gt;一句话新闻&lt;/h2&gt;
+
+&lt;p&gt;1、&lt;a href="https://www.washingtonpost.com/lifestyle/2026/12/16/longest-possible-trip-through-ikea-was-an-actual-marathon-store/"&gt;宜家马拉松&lt;/a&gt;&lt;/p&gt;
+
+&lt;p&gt;宜家商场很大，大到可以举办马拉松。&lt;/p&gt;
+
+&lt;p&gt;一家英国的宜家商场，成功举办了一次商场内的马拉松，把迷宫般的过道串连起来，在家具间进行赛跑。&lt;/p&gt;
+
+&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/4e058fdc89e4f4d694380fd81e01213b2c4068e4fb23e68d855e82f7e923b463.webp" alt="" /&gt;&lt;/p&gt;
+
+&lt;p&gt;一共要跑34圈，才能完成42.195公里的马拉松。这也告诉我们，完整逛一次宜家，商场内步行距离会超过1公里。&lt;/p&gt;
+
+&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/5f1290d08ee8fac8c559ce5c659ce701990028bb3d5c13a07dbbc67b438b487b.webp" alt="" /&gt;&lt;/p&gt;
+
+&lt;p&gt;比赛在商场关门后的晚上7点15分进行，次日凌晨1点15分结束，这样不影响第二天营业。冠军成绩是3小时17分40秒。&lt;/p&gt;
+
+&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/4e2abd4f73a433c116ab459d6d5206e92b4873b4cc6150a1756bea4ce9a0d7f8.webp" alt="" /&gt;&lt;/p&gt;
+
+&lt;p&gt;2、&lt;a href="https://finance.sina.com.cn/roll/2026-12-23/doc-inkfcifh0834099.shtml"&gt;Token 自由岛&lt;/a&gt;&lt;/p&gt;
+
+&lt;p&gt;浙江黄龙岛联合阿里，宣布成为"Token 自由岛"。&lt;/p&gt;
+
+&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/3274187500706ff46ce3b888aff3377e52de7a3b9b5543b35cb84f2f4bfcc42b.webp" alt="" /&gt;&lt;/p&gt;
+
+&lt;p&gt;游客登岛可领千问办公一年会员，长期旅居创业者可领千问办公10亿 Token。&lt;/p&gt;
+
+&lt;p&gt;虽然这比较像广告，而且实际上恐怕很少人会单单因为 Token 而上岛，但是传播效果很好，10亿这个数字听起来很多。以后也许会有很多效仿，我已经能想象，超市的海报"买一个鸡蛋送10万 Token"。&lt;/p&gt;
+
+&lt;p&gt;3、&lt;a href="https://x.com/IndieGameJoe/status/2134655237818294442"&gt;手工开发者的悲剧&lt;/a&gt;&lt;/p&gt;
+
+&lt;p&gt;一个英国游戏开发者，花了五年时间，开发了一款独立赛车游戏。&lt;/p&gt;
+
+&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/54ef566489396ea3e0fd660a9d3b9c9c179a41d90ddd83fc35ec61b1e582475c.webp" alt="" /&gt;&lt;/p&gt;
+
+&lt;p&gt;游戏上市后，有人使用 AI，只用20分钟就做出了游戏的克隆版，放上了 GitHub，供人免费下载，还嘲笑原作者为何要花5年时间。&lt;/p&gt;
+
+&lt;p&gt;那位英国开发者又气又伤心，宣布从此退出游戏开发。&lt;/p&gt;
+
+&lt;p&gt;这就是 AI 时代，根本无从逃避。即使你坚持不用 AI，别人也能用 AI 复制出克隆品，轻松击败你。&lt;/p&gt;
+
+&lt;p&gt;4、&lt;a href="https://www.makeuseof.com/the-next-version-of-bluetooth-will-stream-video/"&gt;蓝牙7.0协议&lt;/a&gt;&lt;/p&gt;
+
+&lt;p&gt;蓝牙协议最近通过了7.0版本，将低功率状态下的传输速率，一下子从 2Mbps 提升到 7.5 Mbps。&lt;/p&gt;
+
+&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/6ff7424bb63c6e424ee1fd75539e26c58bcac973e0baec4a9390501dfa96e627.webp" alt="" /&gt;&lt;/p&gt;
+
+&lt;p&gt;这个速率已经可以实时播放 720p 的视频了。如果压缩率大一点，甚至可以播放 1080p 的视频。&lt;/p&gt;
+
+&lt;p&gt;这意味着，设备之间的近距离流媒体传输，不再需要 Wifi。任何带摄像头的设备（智能眼镜、智能手表、汽车后视镜......），都可以通过蓝牙把实时画面传给手机。&lt;/p&gt;
+
+&lt;p&gt;这太方便了，大大扩展了使用场景，肯定会出现很多全新的玩法。&lt;/p&gt;
+
+&lt;h2&gt;工具&lt;/h2&gt;
+
+&lt;p&gt;1、&lt;a href="https://github.com/stalwartlabs/mail-server"&gt;Stalwart&lt;/a&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/7f935fb653a0f35ea50e30846a93ba79f89e7f228d78a0f7ad76d3799158ad04.webp" alt="" /&gt;&lt;/p&gt;
+
+&lt;p&gt;开源的一体化全功能邮件服务器，可以将服务器用来收发邮件。&lt;/p&gt;
+
+&lt;p&gt;2、&lt;a href="https://binvis.io/"&gt;binvis.io&lt;/a&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/6005de03760a5e5cceb25f3ffeacc4b8b9a6df45d0dc7ab675868f92651b7c39.webp" alt="" /&gt;&lt;/p&gt;
+
+&lt;p&gt;上传任意二进制文件，显示该文件的字节可视化图。&lt;/p&gt;
+
+&lt;p&gt;3、&lt;a href="https://github.com/hummingme/kahuna"&gt;Kahuna&lt;/a&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/1019d987213a7c31f62031ac8be26229cbd0c176adb3faa12c4908ed5a2e9c62.webp" alt="" /&gt;&lt;/p&gt;
+
+&lt;p&gt;浏览器插件，用来管理浏览器内置 indexedDB 数据库，如果当前网页使用了 indexedDB，也会自动提示。&lt;/p&gt;
+
+&lt;p&gt;4、&lt;a href="https://github.com/chearon/dropflow"&gt;Dropflow&lt;/a&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/9fa7248dc3b45c4c8533a8820ea3025e07e8daac0259d6796b6266315735129e.webp" alt="" /&gt;&lt;/p&gt;
+
+&lt;p&gt;一个独立实现的 CSS 引擎，不通过浏览器就能渲染 CSS 代码，适合用于后端渲染网页代码生成 PDF 或图像。&lt;/p&gt;
+
+&lt;p&gt;5、&lt;a href="https://github.com/bunkerity/bunkerweb"&gt;BunkerWeb&lt;/a&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/2a002f4ad585d23a0bc357bc0baca936755f9720a6a654c973521af3d9cc64e1.webp" alt="" /&gt;&lt;/p&gt;
+
+&lt;p&gt;开源的 Web 应用防火墙（WAF），过滤网站的恶意请求。&lt;/p&gt;
+
+&lt;p&gt;6、&lt;a href="https://github.com/corvus-gateway/corvus"&gt;Corvus&lt;/a&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/42104cc9e8cd58c4f3c16ae1987cbfb95870167a4acca9b8091cecfdb39bb20c.webp" alt="" /&gt;&lt;/p&gt;
+
+&lt;p&gt;一款开源的反向代理，内置了 Web 应用防火墙（WAF）、免费 SSL 证书及自动续期、请求限速、机器人防护等。（&lt;a href="https://github.com/ruanyf/weekly/issues/15404"&gt;@moonjikwang&lt;/a&gt; 投稿）&lt;/p&gt;
+
+&lt;p&gt;7、&lt;a href="https://github.com/bonaysoft/airtrove"&gt;Airtrove&lt;/a&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/9a945027c1801c896b25c69491332f1487b9cc4e342ec0f0e849738029140ec4.webp" alt="" /&gt;&lt;/p&gt;
+
+&lt;p&gt;运行在 Cloudflare Workers 的媒体服务器，支持找片、下载、播放等各种功能，不需要自己架设 NAS。（&lt;a href="https://github.com/ruanyf/weekly/issues/15287"&gt;@saltbo&lt;/a&gt; 投稿）&lt;/p&gt;
+
+&lt;p&gt;8、&lt;a href="https://github.com/Allen-Lofy/GeoSketch"&gt;GeoSketch&lt;/a&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/e54ac4e16328b87a5a5ac84fb862f76a255e8f90ee01887730d90236c001a0ae.webp" alt="" /&gt;&lt;/p&gt;
+
+&lt;p&gt;一个开源的桌面软件，用来几何画板，绘制数学曲线。（&lt;a href="https://github.com/ruanyf/weekly/issues/15449"&gt;@Allen-Lofy&lt;/a&gt; 投稿）&lt;/p&gt;
+
+&lt;p&gt;9、&lt;a href="https://github.com/XueHua-s/svg2lottie"&gt;svg2lottie&lt;/a&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/5d63ed1f4a071a291c10ba3b89611cdfd2dc0d7cd69d75930a153366c6b5f1b0.webp" alt="" /&gt;&lt;/p&gt;
+
+&lt;p&gt;基于 Rust + WebAssembly 的网页应用，将 SVG 与 CSS 动画编译为 Lottie JSON 格式。（&lt;a href="https://github.com/ruanyf/weekly/issues/15490"&gt;@XueHua-s&lt;/a&gt; 投稿）&lt;/p&gt;
+
+&lt;p&gt;10、&lt;a href="https://github.com/sao-coding/zerorgb"&gt;zerorgb&lt;/a&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/e9db239474e6c3efaf851aea1e67e3043816859f0df500e21e73c4a4271e037a.webp" alt="" /&gt;&lt;/p&gt;
+
+&lt;p&gt;Windows 开源应用，控制 RGB 灯效、风扇曲线等硬件。（&lt;a href="https://github.com/ruanyf/weekly/issues/15563"&gt;@sao-coding&lt;/a&gt; 投稿）&lt;/p&gt;
+
+&lt;p&gt;11、&lt;a href="https://github.com/olalie/tapmap"&gt;TapMap&lt;/a&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/3c9f700cabef5825d0d23e04e3191b5395f762b5ba845e07cf8f9dd63b589354.webp" alt="" /&gt;&lt;/p&gt;
+
+&lt;p&gt;跨平台的桌面软件，可视化显示当前电脑与什么位置进行网络通信。（&lt;a href="https://github.com/ruanyf/weekly/issues/15634"&gt;@olalie&lt;/a&gt; 投稿）&lt;/p&gt;
+
+&lt;h2&gt;资源&lt;/h2&gt;
+
+&lt;p&gt;1、&lt;a href="https://art.halfbvg.com/"&gt;看会儿画&lt;/a&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/6b36496926d5ceaed055bb8bd5ae57f7eade32c84228ff6330b07ccc1e168a1e.webp" alt="" /&gt;&lt;/p&gt;
+
+&lt;p&gt;在线画廊，收录了2.4万幅世界各国的名画，可以放大查看高清图片。（&lt;a href="https://github.com/ruanyf/weekly/issues/15289"&gt;@AnonBug&lt;/a&gt; 投稿）&lt;/p&gt;
+
+&lt;p&gt;2、&lt;a href="https://github.com/Aleph1-9012/Sidonia"&gt;Sidonia&lt;/a&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/da15bd1019f15c87fa8ca216afae592c14c7d8ec53372048b07c618ec65962ad.webp" alt="" /&gt;&lt;/p&gt;
+
+&lt;p&gt;Linux 开机启动软件 GRUB 的一套黑、红、白配色的主题，共5种。（&lt;a href="https://github.com/ruanyf/weekly/issues/15410"&gt;@Aleph1-9012&lt;/a&gt; 投稿）&lt;/p&gt;
+
+&lt;p&gt;3、&lt;a href="https://github.com/boringcollege/postgres-by-example"&gt;PostgreSQL 实例教程&lt;/a&gt;（Postgres by Example）&lt;/p&gt;
+
+&lt;p&gt;一个通过 SQL 示例学习 PostgreSQL 数据库的教程，每节课都很简短，只需几分钟即可读完，并且都配有一个 .sql 文件。&lt;/p&gt;
+
+&lt;p&gt;4、&lt;a href="https://learn-how-docker-works.vercel.app/"&gt;Docker 轻松上手&lt;/a&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/1fede696fb809de2954ed9316eb62a8de6549882c1134c3cc33d60aa76e55045.webp" alt="" /&gt;&lt;/p&gt;
+
+&lt;p&gt;一个开源的互动式 Docker 入门网页教程（Docker made easy）。&lt;/p&gt;
+
+&lt;h2&gt;图片&lt;/h2&gt;
+
+&lt;p&gt;1、&lt;a href="https://www.timeout.com/travel/best-things-to-do-in-the-world-2027"&gt;2026年新建筑&lt;/a&gt;&lt;/p&gt;
+
+&lt;p&gt;国外网站 Timeout.com 评出了2026年的几个很酷的建筑。&lt;/p&gt;
+
+&lt;p&gt;（1）挪威鲸鱼博物馆&lt;/p&gt;
+
+&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/48b07c2997ce7dcf401d03f0a1cc4eee8cafc45d60f1864e96efe83e01d2219b.webp" alt="" /&gt;&lt;/p&gt;
+
+&lt;p&gt;这个博物馆有一个弧形屋顶，形似鲸鱼的背，游客可以漫步其上，饱览挪威海的壮丽景色。&lt;/p&gt;
+
+&lt;p&gt;（2）瑞典水晶桑拿房&lt;/p&gt;
+
+&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/250e1acc36f9389e35ab84d8d2b79b1704368f0754530d7b9fb67ccbb9cb9a4c.webp" alt="" /&gt;&lt;/p&gt;
+
+&lt;p&gt;这个建筑位于瑞典的一个雕塑公园，远看像一个巨型紫水晶，你绝对想不到，里面是供人排汗放松的桑拿房。&lt;/p&gt;
+
+&lt;p&gt;（3）哥本哈根水乐园&lt;/p&gt;
+
+&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/acbc19c7e8b71e05208cbe3d9b2c875a6a58d193823aee544d2c260e2b97a7b2.webp" alt="" /&gt;&lt;/p&gt;
+
+&lt;p&gt;丹麦哥本哈根的一座海滨水乐园，在两栋楼之间设置了一个室外游泳池。&lt;/p&gt;
+
+&lt;p&gt;（4）上海大歌剧院&lt;/p&gt;
+
+&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/6f54335ebb9b70e719b804f7b0b5036ece44bb7e95082edd6b2b3b004141c5a5.webp" alt="" /&gt;&lt;/p&gt;
+
+&lt;p&gt;黄浦江畔的上海大歌剧院有一个屋顶露台，行人可以从室外的螺旋楼梯，直接走上露台。&lt;/p&gt;
+
+&lt;p&gt;2、&lt;a href="https://www.righto.com/2026/12/navajo-chip-weaving-lm100.html"&gt;芯片毯子&lt;/a&gt;&lt;/p&gt;
+
+&lt;p&gt;一个美国编织艺术家，专门编制芯片图案的毛毯。&lt;/p&gt;
+
+&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/b2f45b07c04b69ab3b546c51ae57c3fefc514e71aa3775acdb6410331a628e4a.webp" alt="" /&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/83fa561f2fabd81896fc5e9854c1fc381166662ae9df5469be88a87ee67e628b.webp" alt="" /&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/0edbe129afbc06048a4eab53b87c50f27ec5d461deb1fd5cc1e305ddc0232abe.webp" alt="" /&gt;&lt;/p&gt;
+
+&lt;p&gt;如果不说，还真看不出来，她编织的是芯片。&lt;/p&gt;
+
+&lt;h2&gt;文摘&lt;/h2&gt;
+
+&lt;p&gt;1、&lt;a href="https://www.popsci.com/environment/fake-snow-movies-its-a-wonderful-life/"&gt;电影的假雪花&lt;/a&gt;&lt;/p&gt;
+
+&lt;p&gt;电影发明之后，人们想了很多办法，在电影里面用假雪花模拟下雪。&lt;/p&gt;
+
+&lt;p&gt;最早的时候，20世纪初，假雪花就是棉花。棉花被拉成细小蓬松的绒毛，从屋顶垂落，在空中轻轻飘动，看起来几乎和真的雪一模一样。&lt;/p&gt;
+
+&lt;p&gt;问题是，这样的棉花极易燃，在炽热的舞台灯光下尤其危险。因此，棉花必须经过防火处理才能使用，但还是存在严重的火灾隐患。&lt;/p&gt;
+
+&lt;p&gt;后来，20世纪30年代和40年代初，雪的替代品是漂白或涂白漆的玉米片。它可以模仿飘落的大雪花的宽阔形状，还可以将它们与粉末混合，使其看起来像雪堆。&lt;/p&gt;
+
+&lt;p&gt;但是，玉米片又大又硬，掉下来的时候看起来很假。更大的问题是它们声音很大，落地时发出"噼啪"声，演员踩上去也会发出噼啪声，使得拍摄现场对话几乎不可能。&lt;/p&gt;
+
+&lt;p&gt;电影公司也曾尝试用刨碎的石膏、盐、混凝土粉尘、切碎的鸡毛来代替真雪。不过，这些东西对土壤和植物有害。&lt;/p&gt;
+
+&lt;p&gt;最令人瞠目结舌的替代品是石棉。这种天然矿物防火、价格低廉，而且轻盈无比。它卷曲的白色纤维在镜头前看起来也十分逼真，酷似雪。但是，那时的人还不知道，石棉是很强的致癌物。&lt;/p&gt;
+
+&lt;p&gt;1943年，著名电影《It's a wonderful life》创造了一种全新的雪花替代品。摄制组用肥皂片、糖、水、泡沫灭火剂混合，做出了一种泡沫状白色混合物。它可以粘附在衣服上，保持形状，甚至踩在上面会留下脚印，而且不会嘎吱作响。这意味着在拍摄的同时，可以录制实时对话。&lt;/p&gt;
+
+&lt;p&gt;整个下雪装置由加压罐和隔音风机组成。这些机器吊装到脚手架上，泡沫溶液输送上去，然后风机把泡沫吹出来，从空中落下就像真的下雪。这种新型人造雪，可以模拟坚硬的雪，也可以模拟柔软的雪，软硬程度由泡沫的添加剂决定。&lt;/p&gt;
+
+&lt;p&gt;这种造雪方法非常受欢迎，一直沿用到20世纪80年代。那时，人们开始用可生物降解的碎纸或者液体肥皂，来制造假雪花。&lt;/p&gt;
+
+&lt;h2&gt;言论&lt;/h2&gt;
+
+&lt;p&gt;1、&lt;/p&gt;
+
+&lt;p&gt;很多人说，以前的互联网更好。其实，他们怀念的并非那时的互联网，而是青少年时期那种初次体验一切的经历：结识新朋友或恋人，接触新思想和亚文化等等。&lt;/p&gt;
+
+&lt;p&gt;-- &lt;a href="https://www.seangoedecke.com/the-internet-didnt-get-worse-you-just-got-old/"&gt;《互联网并没有变差，只是你老了》&lt;/a&gt;&lt;/p&gt;
+
+&lt;p&gt;2、&lt;/p&gt;
+
+&lt;p&gt;人类是追求舒适的生物，我们总是选择阻力最小的道路，不这样做非常困难。但是，这样不利于一个人的成长，成长需要逆流而上，你需要刻意地为自己引入阻力。&lt;/p&gt;
+
+&lt;p&gt;-- &lt;a href="https://jameelur.com/blog/overcoming-friction-leads-to-growth"&gt;《阻力是成长的必要条件》&lt;/a&gt;&lt;/p&gt;
+
+&lt;p&gt;3、&lt;/p&gt;
+
+&lt;p&gt;我不知道接下来会发生什么。但我觉得不会无聊。&lt;/p&gt;
+
+&lt;p&gt;-- &lt;a href="https://daniel.haxx.se/blog/2026/12/21/curl-2026-unwrapped-with-graphs/"&gt;Daniel Stenberg&lt;/a&gt;，curl 项目创始人，展望2027年 AI 对项目的影响&lt;/p&gt;
+
+&lt;p&gt;4、&lt;/p&gt;
+
+&lt;p&gt;我遇到一个网站的验证码，点击后弹出一个窗口，提示有2个"手动验证步骤"：1. 按 Win + R 键；2. 按 Ctrl + V 键，然后按"运行"按钮。&lt;/p&gt;
+
+&lt;p&gt;起初我以为这是一种新型的验证码，需要操作实体键盘。但我很快意识到，这是诱骗我在自己的电脑上，运行复制到粘贴板的脚本。&lt;/p&gt;
+
+&lt;p&gt;-- &lt;a href="https://news.ycombinator.com/item?id=49084404"&gt;Hacker News 读者&lt;/a&gt;&lt;/p&gt;
+
+&lt;p&gt;5、&lt;/p&gt;
+
+&lt;p&gt;追逐每个潮流并不会让你成为更优秀的工程师，也不会让你成为更好的人，但它绝对会让你更容易分心。&lt;/p&gt;
+
+&lt;p&gt;有些人每周都追逐新的模型，就属于这种情况。&lt;/p&gt;
+
+&lt;p&gt;-- &lt;a href="https://luminousmen.com/post/the-joy-of-missing-out/"&gt;《错过的乐趣》&lt;/a&gt;&lt;/p&gt;
+
+&lt;h2&gt;往年回顾&lt;/h2&gt;
+
+&lt;p&gt;&lt;a href="https://www.ruanyifeng.com/blog/2025/12/weekly-issue-378.html"&gt;预测是新的互联网热点&lt;/a&gt;（#378）&lt;/p&gt;
+
+&lt;p&gt;&lt;a href="https://www.ruanyifeng.com/blog/2024/12/weekly-issue-328.html"&gt;AI 模型不是一门好生意&lt;/a&gt;（#328）&lt;/p&gt;
+
+&lt;p&gt;&lt;a href="https://www.ruanyifeng.com/blog/2023/11/weekly-issue-278.html"&gt;棘手的 AI 版权&lt;/a&gt;（#278）&lt;/p&gt;
+
+&lt;p&gt;&lt;a href="https://www.ruanyifeng.com/blog/2022/10/weekly-issue-228.html"&gt;人类和人生的意义&lt;/a&gt;（#228）&lt;/p&gt;
+
+&lt;p&gt;（完）&lt;/p&gt;
+
+        &lt;div&gt;&lt;h3&gt;文档信息&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;版权声明：自由转载-非商用-非衍生-保持署名（&lt;a href="http://creativecommons.org/licenses/by-nc-nd/3.0/deed.zh"&gt;创意共享3.0许可证&lt;/a&gt;）&lt;/li&gt;
+&lt;li&gt;发表日期： &lt;abbr&gt;2026年12月25日&lt;/abbr&gt;&lt;/li&gt;
+
+&lt;/ul&gt;&lt;/div&gt;        
+        &lt;div&gt;&lt;/div&gt;
+    </content>
     <source>
-      <title>豆瓣电影 一周口碑榜</title>
-      <link rel="self" href="https://rsshub.rssforever.com/douban/movie/weekly"/>
-      <link rel="alternate" href="https://m.douban.com/subject_collection/movie_weekly_best"/>
+      <title>阮一峰的网络日志</title>
+      <link rel="self" href="https://www.ruanyifeng.com/blog/atom.xml"/>
+      <link rel="alternate" href="http://www.ruanyifeng.com/blog/"/>
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:7bb4006b-5bc6-506f-8cec-f2569c1ad60d</id>
-    <title>一切如你所见</title>
-    <updated>2026-12-24T18:27:08.827Z</updated>
+    <id>urn:uuid:86916419-f759-5f6a-82e9-cfad71c1c50a</id>
+    <title>每日一语 2026.12.24</title>
+    <updated>2026-12-24T23:36:50.000Z</updated>
     <author>
-      <name>豆瓣电影 一周口碑榜</name>
+      <name>unknown</name>
     </author>
-    <published>2026-12-24T18:27:08.827Z</published>
-    <link rel="alternate" href="https://movie.douban.com/subject/38643086/"/>
+    <published>2026-12-24T23:36:50.000Z</published>
+    <link rel="alternate" href="https://chinadigitaltimes.net/chinese/735315.html"/>
     <category term="每日速览"/>
-    <content type="html">&lt;p&gt;标题：一切如你所见&lt;/p&gt;&lt;p&gt;评分：8.4分&lt;/p&gt;&lt;p&gt;标签：2026 / 美国 / 纪录片 犯罪 / 内森·菲尔德 兰斯·奥本海姆 / 伊丽莎白·霍姆斯 内森·菲尔德&lt;/p&gt;&lt;p&gt;影片信息：&lt;/p&gt;&lt;p&gt;&lt;img src="https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2936729175.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2936880563.webp" /&gt;&lt;img src="https://img9.doubanio.com/view/photo/m/public/p2937994815.webp" /&gt;&lt;img src="https://img9.doubanio.com/view/photo/m/public/p2937018644.webp" /&gt;&lt;img src="https://img9.doubanio.com/view/photo/m/public/p2936880564.webp" /&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;p&gt;Happy Christmas, We must outlive them all!&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/b04a4c7928d28e7f23f489ac792a6611f45c457aa4e73d3cd3f81e21caff5677.jpg" alt="" /&gt;&lt;/p&gt;</content>
     <source>
-      <title>豆瓣电影 一周口碑榜</title>
-      <link rel="self" href="https://rsshub.rssforever.com/douban/movie/weekly"/>
-      <link rel="alternate" href="https://m.douban.com/subject_collection/movie_weekly_best"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:f95b2b19-49b6-59c4-8aa5-e1936e7a5dfb</id>
-    <title>古宅老友记：巴顿庄园鬼上身</title>
-    <updated>2026-12-24T18:27:08.827Z</updated>
-    <author>
-      <name>豆瓣电影 一周口碑榜</name>
-    </author>
-    <published>2026-12-24T18:27:08.827Z</published>
-    <link rel="alternate" href="https://movie.douban.com/subject/37199698/"/>
-    <category term="每日速览"/>
-    <content type="html">&lt;p&gt;标题：古宅老友记：巴顿庄园鬼上身&lt;/p&gt;&lt;p&gt;评分：8.4分&lt;/p&gt;&lt;p&gt;标签：2026 / 英国 / 喜剧 奇幻 / 西蒙·海琳德 / 夏洛特·里奇 基尔·史密斯·拜诺&lt;/p&gt;&lt;p&gt;影片信息：&lt;/p&gt;&lt;p&gt;&lt;img src="https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2935822327.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2933493143.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2930800257.webp" /&gt;&lt;img src="https://img9.doubanio.com/view/photo/m/public/p2935845244.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2935845243.webp" /&gt;&lt;/p&gt;</content>
-    <source>
-      <title>豆瓣电影 一周口碑榜</title>
-      <link rel="self" href="https://rsshub.rssforever.com/douban/movie/weekly"/>
-      <link rel="alternate" href="https://m.douban.com/subject_collection/movie_weekly_best"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:ee8a31ec-a2c0-5d66-a9a1-b9ffdad76bcc</id>
-    <title>以他人之名</title>
-    <updated>2026-12-24T18:27:08.822Z</updated>
-    <author>
-      <name>豆瓣电影 一周口碑榜</name>
-    </author>
-    <published>2026-12-24T18:27:08.822Z</published>
-    <link rel="alternate" href="https://movie.douban.com/subject/37854570/"/>
-    <category term="每日速览"/>
-    <content type="html">&lt;p&gt;标题：以他人之名&lt;/p&gt;&lt;p&gt;评分：8.5分&lt;/p&gt;&lt;p&gt;标签：2026 / 西班牙 / 剧情 悬疑 惊悚 犯罪 / 奥里奥尔·保罗 / 爱德华·费尔南德斯 马里奥·卡萨斯&lt;/p&gt;&lt;p&gt;影片信息：&lt;/p&gt;&lt;p&gt;&lt;img src="https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2938352566.webp" /&gt;&lt;img src="https://img2.doubanio.com/view/photo/m/public/p2938261871.webp" /&gt;&lt;img src="https://img9.doubanio.com/view/photo/m/public/p2938261875.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2938261870.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2938261873.webp" /&gt;&lt;/p&gt;</content>
-    <source>
-      <title>豆瓣电影 一周口碑榜</title>
-      <link rel="self" href="https://rsshub.rssforever.com/douban/movie/weekly"/>
-      <link rel="alternate" href="https://m.douban.com/subject_collection/movie_weekly_best"/>
+      <title>中国数字时代 CDT 中文</title>
+      <link rel="self" href="https://chinadigitaltimes.net/chinese/feed/"/>
+      <link rel="alternate" href="https://chinadigitaltimes.net/chinese"/>
     </source>
   </entry>
   <entry>
@@ -569,23 +914,6 @@
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:5d531e2d-0964-5640-96c4-0c65f7ebc37e</id>
-    <title>2026年12月24日最新高速稳定节点，稳定4k，最高8k，免费节点，节点分享，clash节点，V2ray节点，节点订阅，免费机场，clash订阅，机场节点，小火箭节点</title>
-    <updated>2026-12-24T02:11:09.000Z</updated>
-    <author>
-      <name>资源分享师</name>
-    </author>
-    <published>2026-12-24T02:11:09.000Z</published>
-    <link rel="alternate" href="https://www.youtube.com/watch?v=HwumDuKd_zE"/>
-    <category term="每日速览"/>
-    <content type="html"/>
-    <source>
-      <title>资源分享师</title>
-      <link rel="self" href="https://www.youtube.com/feeds/videos.xml?channel_id=UC_xA9Rqnme55LCQOJIMcyJQ"/>
-      <link rel="alternate" href="https://www.youtube.com/channel/UC_xA9Rqnme55LCQOJIMcyJQ"/>
-    </source>
-  </entry>
-  <entry>
     <id>urn:uuid:426b7368-7791-5822-bb0d-01677ccaadc6</id>
     <title>《深空当铺：可能是偷的》现已实装圣诞节更新</title>
     <updated>2026-12-24T01:35:00.000Z</updated>
@@ -675,30 +1003,6 @@
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:3a02ca7f-1bee-5f3b-9187-c90a7fd2e2f7</id>
-    <title>【《Fortune Seller》】连送15天：Epic开启圣诞年末“喜加一”狂欢</title>
-    <updated>2026-12-24T00:45:00.000Z</updated>
-    <author>
-      <name>机核 GCORES</name>
-    </author>
-    <published>2026-12-24T00:45:00.000Z</published>
-    <link rel="alternate" href="https://www.gcores.com/articles/223780"/>
-    <category term="每日速览"/>
-    <content type="html">&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/cd5c2a42c42c0a8bc5f213d1c88b81b0c88dc928e5fc3ff58ba532c4ec90f060.webp" /&gt;&lt;p&gt;为庆祝2026年的结束以及2027年的到来, Epic 游戏商城为玩家带来了最新的福利喜加一活动。12月11日起，官方将每天送出一款“神秘游戏”。每个游戏有24小时的时间可以领取，感兴趣的玩家务必不要错过这个大好机会。以下是每日更新的领取地址：&lt;/p&gt;&lt;p&gt;【12月24日】&lt;/p&gt;&lt;div&gt;
-&lt;p&gt;&lt;a href="https://store.epicgames.com/p/fortune-seller-218103"&gt;&amp;lt;《Fortune Seller》&amp;gt;&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;&lt;p&gt;【12月23日】&lt;/p&gt;&lt;div&gt;
-&lt;p&gt;&lt;a href="https://store.epicgames.com/p/dungeon-clawler-e9f16f"&gt;&amp;lt;《抓抓地牢》免费领&amp;gt;&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;&lt;p&gt;【12月22日】&lt;/p&gt;&lt;div&gt;
-&lt;p&gt;&lt;a href="https://store.epicgames.com/p/demonic-mahjong-b2778d"&gt;&amp;lt;《我在地府打麻将》免费领&amp;gt;&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;&lt;p&gt;【12月21日】&lt;/p&gt;&lt;div&gt;
-&lt;p&gt;&lt;a href="https://store.epicgames.com/p/graveyard-keeper-fa5116"&gt;&amp;lt;《守墓人》免费领&amp;gt;&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;&lt;p&gt;【12月20日】&lt;/p&gt;&lt;div&gt;
-&lt;p&gt;&lt;a href="https://store.epicgames.com/p/1000xresist-fd0537"&gt;&amp;lt;《千年抵抗》&amp;gt;&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;&lt;p&gt;【12月19日】&lt;/p&gt;&lt;div&gt;
-&lt;p&gt;&lt;a href="https://store.epicgames.com/p/plateup-a99631"&gt;&amp;lt;《速速上菜！》&amp;gt;&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;&lt;p&gt;【12月18日】&lt;/p&gt;&lt;div&gt;
-&lt;p&gt;&lt;a href="https://store.epicgames.com/p/my-time-at-sandrock"&gt;&amp;lt;《沙石镇时光》&amp;gt;&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;&lt;p&gt;【12月17日】&lt;/p&gt;&lt;p&gt;《碧海黑帆》（本游戏锁国区）&lt;/p&gt;</content>
-    <source>
-      <title>机核 GCORES</title>
-      <link rel="self" href="https://www.gcores.com/rss"/>
-      <link rel="alternate" href="https://www.gcores.com"/>
-    </source>
-  </entry>
-  <entry>
     <id>urn:uuid:8570d87d-cb68-5235-9e5d-ea425ebacb76</id>
     <title>派早报：SpaceX 实现一次性回收星舰两级箭体、两款 GPT-5.6 即将退役等</title>
     <updated>2026-12-24T00:33:12.000Z</updated>
@@ -713,6 +1017,29 @@
       <title>少数派</title>
       <link rel="self" href="https://sspai.com/feed"/>
       <link rel="alternate" href="https://sspai.com"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:08084cf7-4395-562d-b8b9-6c95f20f8c9b</id>
+    <title>如何看待张欣在Facebook上公开悼念刘晓波？如何看待张欣和王丹是Facebook好友</title>
+    <updated>2026-12-24T00:00:00.000Z</updated>
+    <author>
+      <name>新·品葱</name>
+    </author>
+    <published>2026-12-24T00:00:00.000Z</published>
+    <link rel="alternate" href="/question/78323"/>
+    <category term="每日速览"/>
+    <content type="html">你们看一下，张欣的Facebook好友名单里面有王丹的。&lt;a href="https://yhqyangbin-crypto.github.io/rss-reader/url/link/aHR0cHM6Ly93d3cuZmFjZWJvb2suY29tL3poYW5neGluc29oby9mcmllbmRz" target="_blank"&gt;https://www.facebook.com/zhangxinsoho/friends&lt;/a&gt;&lt;br /&gt;&#xD;
+ &lt;br /&gt;&#xD;
+&lt;br /&gt;&#xD;
+张欣也曾经公开悼念刘晓波。&lt;br /&gt;&#xD;
+&lt;a href="https://yhqyangbin-crypto.github.io/rss-reader/url/link/aHR0cHM6Ly93d3cuZmFjZWJvb2suY29tL3NoYXJlL3AvMUNmc0xxSmhINy8" target="_blank"&gt;https://www.facebook.com/share/p/1CfsLqJhH7/&lt;/a&gt;&lt;br /&gt;&#xD;
+&lt;br /&gt;&#xD;
+&lt;a href="https://yhqyangbin-crypto.github.io/rss-reader/url/img/aHR0cHM6Ly9tZWRpYS5waW5jb25nLnJvY2tzL3UvMDk1ZGY5N2MwOWVjNTgzNTkyMmVmMTcwNzcyY2M3Yjk3OTA0YjgzMDUyZmQ0NjRlNDA0YmZmMjI1M2RmYzcxNC5wbmc_d2lkdGg9MTA1OSZoZWlnaHQ9NzA4" target="_blank"&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/9472e87a981b45437cb40fb551e3019341839d6cd0e6a6b87c42dfa6f5426630.png" alt="https://media.pincong.rocks/u/095df97c09ec5835922ef170772cc7b97904b83052fd464e404bff2253dfc714.png?width=1059&amp;amp;height=708" loading="lazy" /&gt;&lt;/a&gt;</content>
+    <source>
+      <title>新·品葱</title>
+      <link rel="self" href="https://pincong.rocks/feed"/>
+      <link rel="alternate" href="/"/>
     </source>
   </entry>
   <entry>
@@ -743,6 +1070,23 @@
     <link rel="alternate" href="/question/78320"/>
     <category term="每日速览"/>
     <content type="html">&lt;a href="https://yhqyangbin-crypto.github.io/rss-reader/url/img/aHR0cHM6Ly9tZWRpYS5waW5jb25nLnJvY2tzL3UvMzkwMGJmMDRkZGQ0YTgwOGU2ZmI3ODgzZTQwNjhkZWE4NjE0NTkwZGQ3Zjk0MjU3NGZkZmQ1NDFkZjYzNDA1OC5qcGc_d2lkdGg9MTkyMCZoZWlnaHQ9MTA4MA" target="_blank"&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/cc1a4175f53371c58137df08b9f8188c7e590cdef8ad25dc3a99827382d2ef72.jpg" alt="https://media.pincong.rocks/u/3900bf04ddd4a808e6fb7883e4068dea8614590dd7f942574fdfd541df634058.jpg?width=1920&amp;amp;height=1080" loading="lazy" /&gt;&lt;/a&gt;</content>
+    <source>
+      <title>新·品葱</title>
+      <link rel="self" href="https://pincong.rocks/feed"/>
+      <link rel="alternate" href="/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:c3a930d3-8a3c-5bb9-8a5e-b21e1932ea98</id>
+    <title>晋江市残疾人联合会党组书记王颖芳任上被查，大家说说这个岗位有什么可以贪污的？</title>
+    <updated>2026-12-24T00:00:00.000Z</updated>
+    <author>
+      <name>新·品葱</name>
+    </author>
+    <published>2026-12-24T00:00:00.000Z</published>
+    <link rel="alternate" href="/question/78324"/>
+    <category term="每日速览"/>
+    <content type="html">&lt;a href="https://yhqyangbin-crypto.github.io/rss-reader/url/img/aHR0cHM6Ly9tZWRpYS5waW5jb25nLnJvY2tzL3UvMTBiNjIzMzNiYjM4OWJiZmI4Njk3ZGUzMjBlNjMxOWRlNTZhNTU4MmIyNzJiYTgwMjFkZDIwMjRlZmJhOTE1Mi5qcGc_d2lkdGg9MzEwJmhlaWdodD00MTM" target="_blank"&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/8783088b15ddec5ee1db7f372bebd391f88509120980f9335107eb25a1a614f3.jpg" alt="https://media.pincong.rocks/u/10b62333bb389bbfb8697de320e6319de56a5582b272ba8021dd2024efba9152.jpg?width=310&amp;amp;height=413" loading="lazy" /&gt;&lt;/a&gt;&lt;a href="https://yhqyangbin-crypto.github.io/rss-reader/url/img/aHR0cHM6Ly9tZWRpYS5waW5jb25nLnJvY2tzL3UvMjQxZWQ4MTNhNTRjYzg0OTZiMWUyZjBlZjcwOTE1OWJjZDAzY2M1YzViMTU5ZGE0N2VjZDVmNmJhYmVkZDJmYi5qcGc_d2lkdGg9ODcwJmhlaWdodD00OTI" target="_blank"&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/c05b35dc8f95b9ef547921183d07b46d6710b2e8c0732adf4afc368ffa13a474.jpg" alt="https://media.pincong.rocks/u/241ed813a54cc8496b1e2f0ef709159bcd03cc5c5b159da47ecd5f6babedd2fb.jpg?width=870&amp;amp;height=492" loading="lazy" /&gt;&lt;/a&gt;</content>
     <source>
       <title>新·品葱</title>
       <link rel="self" href="https://pincong.rocks/feed"/>
@@ -1172,96 +1516,6 @@
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:431bb68d-1b92-535a-95d6-e1feba118853</id>
-    <title>2026年12月23日最新高速稳定节点，稳定4k，最高8k，免费节点，节点分享，clash节点，V2ray节点，节点订阅，免费机场，clash订阅，机场节点，小火箭节点</title>
-    <updated>2026-12-23T01:48:55.000Z</updated>
-    <author>
-      <name>资源分享师</name>
-    </author>
-    <published>2026-12-23T01:48:55.000Z</published>
-    <link rel="alternate" href="https://www.youtube.com/watch?v=QQNR9cSarG4"/>
-    <category term="每日速览"/>
-    <content type="html"/>
-    <source>
-      <title>资源分享师</title>
-      <link rel="self" href="https://www.youtube.com/feeds/videos.xml?channel_id=UC_xA9Rqnme55LCQOJIMcyJQ"/>
-      <link rel="alternate" href="https://www.youtube.com/channel/UC_xA9Rqnme55LCQOJIMcyJQ"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:223d6cff-e4de-5139-88dc-d842c4fecadc</id>
-    <title>《彩虹六号：围攻》X《毁灭战士》联动现已实装</title>
-    <updated>2026-12-23T01:20:00.000Z</updated>
-    <author>
-      <name>机核 GCORES</name>
-    </author>
-    <published>2026-12-23T01:20:00.000Z</published>
-    <link rel="alternate" href="https://www.gcores.com/articles/223868"/>
-    <category term="每日速览"/>
-    <content type="html">&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/90071c649f81e995a068178001afeacc9ddde0855546f51d6e73e0cd16f959b8.jpg" /&gt;&lt;p&gt;《彩虹六号：围攻》现已实装《毁灭战士》联动，带来Tachanka 毁灭战士精英套装。官方表示，这款精英套装的灵感源自一位游戏史上最具传奇色彩的战士。将 Tachanka 重塑为毁灭战士，穿上极具辨识度的护甲，以势不可挡的气势加入战场。封锁目标点或是带头冲锋，以历经地狱烈焰锤锻的造型登场，倾泻毁灭之力。&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/8ccee83af3dcedbf210111a2d633a49e19d576ae6562b5502ebfb92c2eb70c61.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;Tachanka毁灭战士精英套装现已上架游戏内商店，内含传奇毁灭战士制服、配套头部装备、特勤干员卡片、精英装备涂装、胜利庆祝姿势，以及其他主题物品。玩家可加入这场别具一格的《彩虹六号：围攻》联动，感受还原《毁灭战士》宇宙标志性外观的精妙设计。&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/868474a9c7f2720beacc252e9be9088e08b29d25187652dd03d0754d8d8235e5.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;官方表示：“Tachanka威力惊人的武器装备与毁灭战士的强悍力量融为一体。选用这位集坚韧、强大火力与凌厉攻势于一身的特勤干员，踏入一场场对战。搭配专属动画与个性化物品，组成完整造型，在每次拿下胜利时一展你的统治力。”&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</content>
-    <source>
-      <title>机核 GCORES</title>
-      <link rel="self" href="https://www.gcores.com/rss"/>
-      <link rel="alternate" href="https://www.gcores.com"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:500df876-b1b1-5cad-b3af-1ca6c4443d24</id>
-    <title>《Risen Isles》正式公布，将于27年3月发售</title>
-    <updated>2026-12-23T01:15:00.000Z</updated>
-    <author>
-      <name>机核 GCORES</name>
-    </author>
-    <published>2026-12-23T01:15:00.000Z</published>
-    <link rel="alternate" href="https://www.gcores.com/articles/223866"/>
-    <category term="每日速览"/>
-    <content type="html">&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/b6bd15ca961262df34ef105d1ae770764ce89629dee2815baf64709cadeb7a0b.gif" /&gt;&lt;p&gt;由 Next Visuals 打造的 《Risen Isles》正式公布，将于2027年3月发售。本作是一款城市建造游戏。玩家将从海里升起一座岛，一下一下点出一座温馨的小小城镇。然后走进去，在街巷里漫步，帮这里的人实现他们的小小心愿。&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/f023e56adc35f87ba269595678af473508c541ebfaa48549b1a5eb47281860a1.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;风格方面，游戏将带来里维埃拉、基克拉泽斯、中世纪、庄园、樱花以及威尼斯在内的多种类型。可以只用一种，也可以让两种风格隔水相遇。每种风格都有自己的音乐，每多一层，音就升高一阶。没有预算，没有计时，一切都能撤销。想建什么就建什么，想象力就是极限。&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/983b9b26270a288dd611527d012a43cf2ff34234a7dc009177202fde18cb28df.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;开发者表示：“《Townscaper》给了我很大的启发。我太喜欢它了，所以想把这个点子延伸下去，看看那种神奇的感觉还能走多远：更多风格，会回应每一次改动的港口，还有一扇可以走进去的门。希望你会忍不住再添一栋房子，看看会发生什么。”&lt;/p&gt;&lt;h1&gt;&lt;/h1&gt;</content>
-    <source>
-      <title>机核 GCORES</title>
-      <link rel="self" href="https://www.gcores.com/rss"/>
-      <link rel="alternate" href="https://www.gcores.com"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:0d4306b5-6057-593a-a6b8-e848d7b3e02d</id>
-    <title>Xbox持续中断数小时后恢复，官方深表歉意</title>
-    <updated>2026-12-23T00:50:00.000Z</updated>
-    <author>
-      <name>机核 GCORES</name>
-    </author>
-    <published>2026-12-23T00:50:00.000Z</published>
-    <link rel="alternate" href="https://www.gcores.com/articles/223870"/>
-    <category term="每日速览"/>
-    <content type="html">&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/1f8ec50648cdb863d7c4e70d0e5b00d1c4d190ad1ae7c2d8394549b94a23b1dd.webp" /&gt;&lt;p&gt;在持续数小时的故障，微软旗下的 Xbox Live 联网系统现已全面恢复正常。本次的故障始于北京时间2026年12月22日18点30分，问题出在账号与个人资料板块。故障期间玩家可能无法登录账号，或在已登录时掉线，多数需要登录的游戏、应用和社交功能都无法使用。就连《GTA6》等单人游戏也需要把主机切到离线模式才能打开。&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/7658edf7c229e3f5829cf7fb183c98beb26553e0a30ff5da87aa6224b745e3b4.webp" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;首席技术官 Scott Van Vliet 向受到影响的每个人致歉，尤其是正值年底，许多玩家终于有空玩游戏。据悉，部分运行Xbox服务的云服务器当天早些时候互相失去同步，导致不少玩家无法登录或联机。团队很快查明原因并制定了修复方案，但由于方案需要逐一覆盖到各项受影响的服务，恢复过程比较缓慢。&lt;/p&gt;&lt;p&gt;目前团队正在认真研究如何防止类似情况重演，并加快恢复速度。他也感谢大家的耐心等待，希望大家能在假期里重新和亲友一起玩游戏。此外，Down Detector 数据显示 Microsoft 365 的故障报告也出现激增，但微软支持页面并未发布相关说明。&lt;/p&gt;</content>
-    <source>
-      <title>机核 GCORES</title>
-      <link rel="self" href="https://www.gcores.com/rss"/>
-      <link rel="alternate" href="https://www.gcores.com"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:54b3e040-e184-59f1-82d3-8768968a04a6</id>
-    <title>派早报：《塞尔达传说》真人电影预告公布等</title>
-    <updated>2026-12-23T00:18:43.000Z</updated>
-    <author>
-      <name>少数派</name>
-    </author>
-    <published>2026-12-23T00:18:43.000Z</published>
-    <link rel="alternate" href="https://sspai.com/post/121293"/>
-    <category term="每日速览"/>
-    <content type="html">小米发布 REDMI Note 18 系列，华硕 ROG 发布 CES 2027 OLED 显示器等。&lt;a href="https://sspai.com/post/121293" target="_blank"&gt;查看全文&lt;/a&gt;</content>
-    <source>
-      <title>少数派</title>
-      <link rel="self" href="https://sspai.com/feed"/>
-      <link rel="alternate" href="https://sspai.com"/>
-    </source>
-  </entry>
-  <entry>
     <id>urn:uuid:15fdb860-5914-5de5-95e1-aa027c78ff03</id>
     <title>北京税务部门公告提醒潘石屹妻子张欣申报个税。远洋捕捞，是为了化债吗？</title>
     <updated>2026-12-23T00:00:00.000Z</updated>
@@ -1432,122 +1686,6 @@
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:f37f1547-c76b-5449-ab43-521e57ee1fd5</id>
-    <title>大何日拱一卒｜上海整治网约车，谁的车闲下来了，谁的车又租出去了？</title>
-    <updated>2026-12-22T23:02:15.000Z</updated>
-    <author>
-      <name>指南针成精</name>
-    </author>
-    <published>2026-12-22T23:02:15.000Z</published>
-    <link rel="alternate" href="https://chinadigitaltimes.net/chinese/735281.html"/>
-    <category term="每日速览"/>
-    <content type="html">&lt;a href="https://chinadigitaltimes.net/chinese/735281.html"&gt;&lt;img width="564" height="240" src="https://yhqyangbin-crypto.github.io/rss-reader/media/02fc4d694c81781f94102310d17b6360d9f5a2f346b7e5bd195a6959bc6159a6.jpg" alt="" loading="lazy" /&gt;&lt;/a&gt;&lt;p&gt;&lt;img alt="img" src="https://yhqyangbin-crypto.github.io/rss-reader/media/620f394281cd8442036a7da84d9face3ef334a9a1b1ae09134f43036197612f7.jpg" /&gt;&lt;/p&gt;
-&lt;div&gt;
-&lt;div&gt;&lt;div&gt;&lt;span&gt;&lt;/span&gt;CDT 档案卡&lt;/div&gt;&lt;div&gt;
-&lt;strong&gt;标题：&lt;/strong&gt;大何日拱一卒｜上海整治网约车，谁的车闲下来了，谁的车又租出去了？&lt;br /&gt;
-&lt;strong&gt;作者：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E5%A4%A7%E4%BD%95%E6%97%A5%E6%8B%B1%E4%B8%80%E5%8D%92" target="_blank"&gt;大何日拱一卒&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;发表日期：&lt;/strong&gt;2026.12.22&lt;br /&gt;
-&lt;strong&gt;来源：&lt;/strong&gt;&lt;a href="https://mp.weixin.qq.com/s/rNAjVHIn8ofsKWcQhmo4jg" target="_blank"&gt;微信公众号-大何日拱一卒&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;主题归类：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E4%B8%8A%E6%B5%B72026%E5%B9%B4%E5%BA%95%E6%95%B4%E6%B2%BB%E7%BD%91%E7%BA%A6%E8%BD%A6" target="_blank"&gt;上海2026年底整治网约车&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;CDS收藏：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E5%85%AC%E6%B0%91%E9%A6%86" target="_blank"&gt;公民馆&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;版权说明：&lt;/strong&gt;该作品版权归原作者所有。中国数字时代仅对原作进行存档，以对抗中国的网络审查。&lt;a href="https://chinadigitaltimes.net/chinese/copyright"&gt;详细版权说明&lt;/a&gt;。
-&lt;/div&gt;&lt;/div&gt;
-&lt;/div&gt;
-&lt;p&gt;&lt;strong&gt;文|大 何&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;昨天聊上海地铁涨价的时候，顺带提了一嘴上海最近整治网约车的事情。&lt;/p&gt;
-&lt;p&gt;后来又翻了一下上海市交通委过去几年的文件，以及当地一家出租车上市公司的财报，发现这个事情还挺值得单独拿出来聊聊的。&lt;/p&gt;
-&lt;p&gt;12月20日，新修订的《上海市出租汽车条例》正式实施，上海开始对巡游出租车和网约车实行一体化管理，同时加大了对无证营运、平台违规派单等行为的处罚力度。&lt;/p&gt;
-&lt;p&gt;这几天网上有不少上海网友反映，打车变贵了，等车时间也变长了。&lt;/p&gt;
-&lt;p&gt;对此，上海市交通委回应，目前上海有10万多辆合规网约车、2万多辆巡游出租车，日均打车订单依然维持在200万单以上，运力供应基本充足。&lt;/p&gt;
-&lt;p&gt;当然，网约车司机要有从业资格，车辆要符合营运标准，该买的保险要买，该做的安全检测要做，这些要求都没什么问题。&lt;/p&gt;
-&lt;p&gt;可我有一个疑问。&lt;/p&gt;
-&lt;p&gt;假如一个人在上海失业了，家里恰好有一辆沪牌新能源车，驾驶员从业资格证也考出来了，愿意按照营运车辆的标准购买保险、安装设备、接受监管。&lt;/p&gt;
-&lt;p&gt;现在他想合法合规地跑网约车，该怎么办？&lt;/p&gt;
-&lt;p&gt;去办个网约车运输证不就行了？&lt;/p&gt;
-&lt;p&gt;不好意思呢，2023年7月22日起，上海就已经暂停受理网约车运输证的新增业务了。&lt;/p&gt;
-&lt;p&gt;今年3月份，还有市民专门向上海市交通委咨询，2026年能不能恢复网约车车证的办理。&lt;/p&gt;
-&lt;p&gt;得到的答复依然是，恢复办理时间及具体要求另行通知。&lt;/p&gt;
-&lt;p&gt;这次新出台的条例第十八条也专门明确，个人从事网约车营运，除了满足车辆和驾驶员的相关要求，还要符合上海市个人网约车运力规模的要求。&lt;/p&gt;
-&lt;p&gt;也就是说，哪怕你人和车的条件都没有问题，能不能办下来这张证，还得看有没有名额。&lt;/p&gt;
-&lt;p&gt;那你又想继续靠开车挣钱，怎么办呢？&lt;/p&gt;
-&lt;p&gt;可以去找一家有合规营运车辆的公司租车。&lt;/p&gt;
-&lt;p&gt;假设你自己买了一辆BYD，租赁公司手里恰好也有一辆同款BYD。&lt;/p&gt;
-&lt;p&gt;昨天你开着自己的车接我下班，因为没有车证，属于非法营运。&lt;/p&gt;
-&lt;p&gt;今天你把自己的车停在小区里，去租了一辆手续齐全的同款BYD，再来接我下班，就可以合法营运了。&lt;/p&gt;
-&lt;p&gt;你看，规则就是这么人性化。&lt;/p&gt;
-&lt;p&gt;&lt;img alt="img" src="https://yhqyangbin-crypto.github.io/rss-reader/media/fdedc100330d6cbe2243fd80eff63c82050ac4a44547f8041891152be8fb094b.jpg" /&gt;&lt;/p&gt;
-&lt;hr /&gt;
-&lt;p&gt;说到这里，咱们不妨看看上海传统出租车公司的经营情况。&lt;/p&gt;
-&lt;p&gt;上海比较有名的几家出租车企业，强生、大众、锦江、海博，其中大众交通是上市公司，经营数据比较容易查到。&lt;/p&gt;
-&lt;p&gt;根据今年6月份披露的评级报告，大众交通过去三年的出租车业务收入分别为：&lt;/p&gt;
-&lt;p&gt;2023年，5.09亿元。&lt;/p&gt;
-&lt;p&gt;2024年，4.68亿元。&lt;/p&gt;
-&lt;p&gt;2025年，3.01亿元。&lt;/p&gt;
-&lt;p&gt;短短两年时间，出租车业务收入下降了约41%。评级报告也明确提到了网约车竞争带来的影响。&lt;/p&gt;
-&lt;p&gt;而且大众交通还有一项数据，我估计不少经常打车的朋友都不太了解。&lt;/p&gt;
-&lt;p&gt;按照其公开披露的经营模式，上海地区的出租车业务主要有承包和租赁两种模式，其中新能源出租车的单班租金约为每月7190元。&lt;/p&gt;
-&lt;p&gt;咱们按照一个月出车26天来算，平均每天要挣276块钱，才能把这笔车租交上去。&lt;/p&gt;
-&lt;p&gt;假设一个司机希望自己每个月能挣到8000块钱，加上7190元的车租，每天的营业流水就得达到584元左右。&lt;/p&gt;
-&lt;p&gt;这还没算充电、车辆维修等其他经营开支。&lt;/p&gt;
-&lt;p&gt;当然，出租车公司也有购车、保险、折旧和管理成本，这7190元不能全部算成人家的利润。&lt;/p&gt;
-&lt;p&gt;但你站在一个每个月要交七千多块钱车租的出租车司机角度想想，看到越来越多的人开着自家的新能源车出来接单，自己在路边等半天都等不到一个乘客，你支不支持整治无证网约车？&lt;/p&gt;
-&lt;p&gt;我估计大部分人都会支持。&lt;/p&gt;
-&lt;p&gt;出租车公司自然就更支持了。&lt;/p&gt;
-&lt;p&gt;12月20日，澎湃新闻采访了上海几家出租车企业。&lt;/p&gt;
-&lt;p&gt;强生出租的相关负责人表示，往年临近春节，驾驶员通常是净流出的，今年12月份却出现了净流入。&lt;/p&gt;
-&lt;p&gt;大众交通此前日均在营出租车约4200辆，最近一周已经增加到了4500辆左右。&lt;/p&gt;
-&lt;p&gt;有些原先闲置的车辆，终于又有人愿意开了。&lt;/p&gt;
-&lt;hr /&gt;
-&lt;p&gt;不过，翻看上海市交通委这次出台的配套文件，我还发现了一个挺有意思的细节。&lt;/p&gt;
-&lt;p&gt;根据《上海市出租汽车企业车辆经营权管理办法》，交通主管部门按照总量调控方案，通过公开招投标的方式，向符合要求的企业无偿发放车辆经营权，新增经营权的期限为8年。&lt;/p&gt;
-&lt;p&gt;注意，这个经营权是无偿取得的。&lt;/p&gt;
-&lt;p&gt;可无偿取得的东西，不代表它不值钱。&lt;/p&gt;
-&lt;p&gt;假如一个司机自己买辆十几万的新能源车，符合条件就能申请营运资质，那么租赁公司每个月收多少钱车租，多少还得参考一下司机自己买车的成本。&lt;/p&gt;
-&lt;p&gt;你一个月收我七八千块钱，一年下来就是八九万，两年的租金都够我自己买辆新车了，我为什么还要租你的车？&lt;/p&gt;
-&lt;p&gt;可现在，哪怕我有钱买车，也未必能办下来营运资质。&lt;/p&gt;
-&lt;p&gt;那租赁公司给车辆定价的时候，需要考虑的事情就不一样了。&lt;/p&gt;
-&lt;p&gt;原来租金太贵，司机可以自己买车。现在租金太贵，司机只能看看其他有营运资质的公司，愿不愿意便宜一点租给自己。&lt;/p&gt;
-&lt;p&gt;至于每个月交出去的租金里面，有多少钱是为了租这辆车，又有多少钱是为了获得开这辆车出去挣钱的资格，恐怕就很难说清楚了。&lt;/p&gt;
-&lt;p&gt;以前网约车刚刚兴起的时候，我觉得它对普通人最大的贡献之一，就是降低了个人参与经营的门槛。&lt;/p&gt;
-&lt;p&gt;一个人不需要专门承包一辆出租车，也不需要先给谁交几千块钱的份子钱，有一辆符合要求的车，就有机会利用自己的闲暇时间挣点外快。&lt;/p&gt;
-&lt;p&gt;家里最近开支大，晚上下班以后多跑几个小时。工作比较忙，或者身体不舒服，休息几天也无所谓。&lt;/p&gt;
-&lt;p&gt;可一旦你需要专门租一辆车来跑，那就完全不一样了。&lt;/p&gt;
-&lt;p&gt;以前晚上跑两三个小时，挣个百八十块钱，算是补贴家用。&lt;/p&gt;
-&lt;p&gt;现在每天跑两三个小时，你连车租都挣不回来。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;原本可以灵活就业的人，最后比坐办公室上班的人还不敢休息。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;所以我一直觉得，讨论网约车司机的劳动强度，除了关注平台抽成、订单价格，还有一个很容易被忽略的问题，就是司机每天睁开眼睛，还没出门之前，已经欠了多少钱。&lt;/p&gt;
-&lt;p&gt;这笔钱越多，他就越难有底气拒绝那些价格不合理的订单。&lt;/p&gt;
-&lt;hr /&gt;
-&lt;p&gt;当然，这次整治也确实有司机从中受益。&lt;/p&gt;
-&lt;p&gt;有出租车司机接受记者采访时表示，最近订单明显增加，营业收入也提高了。&lt;/p&gt;
-&lt;p&gt;过去几年，网约车行业价格战打得厉害，司机每天跑十几个小时，最后挣不到多少钱，这个情况确实应该有所改善。&lt;/p&gt;
-&lt;p&gt;可我倒是想知道，假如半年以后再来统计，司机每天的工作时间减少了多少？扣除车租、平台抽成、电费以后，每小时实际挣到手的钱又增加了多少？&lt;/p&gt;
-&lt;p&gt;尤其是合规营运车辆的租金，半年以后会不会跟着上涨？&lt;/p&gt;
-&lt;p&gt;假如乘客每个月多花了几百块钱打车，司机每个月也多跑了两三千块钱流水，可等到下一次续签租车合同的时候，租金也跟着涨了。&lt;/p&gt;
-&lt;p&gt;那这轮反内卷，最后改善的是谁的收入？&lt;/p&gt;
-&lt;p&gt;还有那些原本靠跑网约车维持生计，现在又不得不退出的司机，准备去干什么？&lt;/p&gt;
-&lt;p&gt;前几年大家经常调侃，中年人失业以后还有三条退路，开网约车、送外卖、送快递。&lt;/p&gt;
-&lt;p&gt;这几个行业之所以越来越卷，恰恰是因为其他行业提供不了足够多的就业岗位，大家才一窝蜂地涌了进来。&lt;/p&gt;
-&lt;p&gt;现在把一部分人从网约车行业清退出去，他们总不能从就业市场上凭空消失吧？&lt;/p&gt;
-&lt;p&gt;大不了把车卖了，再买辆电动车去送外卖。&lt;/p&gt;
-&lt;p&gt;可要是过两年外卖行业也要反内卷了，又该怎么办呢？&lt;/p&gt;
-&lt;p&gt;咱们经常说，扩大就业需要发展产业、扶持中小企业、改善营商环境，折腾一年下来，能多创造几万个就业岗位，都算是相当不错的成绩了。&lt;/p&gt;
-&lt;p&gt;可要让一部分普通人失去原先赖以谋生的机会，有时候倒是容易得多…&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;反内卷这件事，咱们多少也得分清楚，到底是要解决让大家不得不卷的那些问题，还是解决那些不得不卷的人。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img alt="img" src="https://yhqyangbin-crypto.github.io/rss-reader/media/52445fdfa12d63ba1a6e61fae55b8534b558ff51c9a2066889f521dc8208143e.jpg" /&gt;&lt;/p&gt;
-&lt;p&gt;全文完，感谢阅读，既然看到这里了，如果觉得不错，请点赞转发在看吧。&lt;/p&gt;
-&lt;p&gt;-end-&lt;/p&gt;
-&lt;p&gt;写在最后：建了一个星球社群，已经运营两年了，欢迎三观相合的朋友们加入。&lt;/p&gt;
-&lt;p&gt;&lt;img alt="img" src="https://yhqyangbin-crypto.github.io/rss-reader/media/40b808a6301bef47d39d5dcbe0b698d0571df52ff00f26044e5976f184a5da8b.webp" /&gt;&lt;/p&gt;
-&lt;p&gt;每天都会在星球分享我的一些见闻和想法，也可以向我提问，一起日拱一卒，享受匀速进步的美~&lt;/p&gt;
-&lt;p&gt;另外为防止失联，请关注大何的备用号。&lt;/p&gt;</content>
-    <source>
-      <title>中国数字时代 CDT 中文</title>
-      <link rel="self" href="https://chinadigitaltimes.net/chinese/feed/"/>
-      <link rel="alternate" href="https://chinadigitaltimes.net/chinese"/>
-    </source>
-  </entry>
-  <entry>
     <id>urn:uuid:da4a4a28-1df4-5c1e-b9d4-78b6a2eeb123</id>
     <title>社区速递 171｜iPhone Duo、宜家星星灯与派友们的年度使用数据</title>
     <updated>2026-12-22T09:03:00.000Z</updated>
@@ -1565,40 +1703,6 @@
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:a1769125-dec6-562f-859f-e3e13b80f735</id>
-    <title>App+1｜lil babel：集不同语言的独特表达，建大同世界的小巴别塔</title>
-    <updated>2026-12-22T06:31:23.000Z</updated>
-    <author>
-      <name>少数派</name>
-    </author>
-    <published>2026-12-22T06:31:23.000Z</published>
-    <link rel="alternate" href="https://sspai.com/post/120416"/>
-    <category term="每日速览"/>
-    <content type="html">在这个遍地大模型、追求大结果的大时代，我希望用小小的方式建造一座小小的巴别塔。&lt;a href="https://sspai.com/post/120416" target="_blank"&gt;查看全文&lt;/a&gt;</content>
-    <source>
-      <title>少数派</title>
-      <link rel="self" href="https://sspai.com/feed"/>
-      <link rel="alternate" href="https://sspai.com"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:94c9d17c-4265-5baf-9646-1c3ba77edc8a</id>
-    <title>2026年12月22日最新高速稳定节点，稳定4k，最高8k，免费节点，节点分享，clash节点，V2ray节点，节点订阅，免费机场，clash订阅，机场节点，小火箭节点</title>
-    <updated>2026-12-22T00:42:52.000Z</updated>
-    <author>
-      <name>资源分享师</name>
-    </author>
-    <published>2026-12-22T00:42:52.000Z</published>
-    <link rel="alternate" href="https://www.youtube.com/watch?v=v1nlqxqez20"/>
-    <category term="每日速览"/>
-    <content type="html"/>
-    <source>
-      <title>资源分享师</title>
-      <link rel="self" href="https://www.youtube.com/feeds/videos.xml?channel_id=UC_xA9Rqnme55LCQOJIMcyJQ"/>
-      <link rel="alternate" href="https://www.youtube.com/channel/UC_xA9Rqnme55LCQOJIMcyJQ"/>
-    </source>
-  </entry>
-  <entry>
     <id>urn:uuid:1d966379-830c-5c91-bb22-dc40a4c34c17</id>
     <title>开始针对华裔了吗？纽约华裔外卖员送餐时遭围堵殴打</title>
     <updated>2026-12-22T00:00:00.000Z</updated>
@@ -1609,26 +1713,6 @@
     <link rel="alternate" href="/question/78310"/>
     <category term="每日速览"/>
     <content type="html">&lt;a href="https://yhqyangbin-crypto.github.io/rss-reader/url/img/aHR0cHM6Ly9tZWRpYS5waW5jb25nLnJvY2tzL3UvNjEzNDUzOWYwMzkwOTU2YzZhNzU1YTg3MGZiOWQzYjVkYzVhMmNhOWUwYzRiMzQxNzUxNDQ2OGJlNDEzMjkwZi5qcGc_d2lkdGg9NDgwJmhlaWdodD02NDA" target="_blank"&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/b62ae4009764b70f9c4c7f66517a48cf745a10473b1651ebf967ff3d17fcbe09.jpg" alt="https://media.pincong.rocks/u/6134539f0390956c6a755a870fb9d3b5dc5a2ca9e0c4b3417514468be413290f.jpg?width=480&amp;amp;height=640" loading="lazy" /&gt;&lt;/a&gt;</content>
-    <source>
-      <title>新·品葱</title>
-      <link rel="self" href="https://pincong.rocks/feed"/>
-      <link rel="alternate" href="/"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:c3003eed-5cdb-563b-99f6-50f8ead770fc</id>
-    <title>国民党侵华打死多少中国人？</title>
-    <updated>2026-12-22T00:00:00.000Z</updated>
-    <author>
-      <name>新·品葱</name>
-    </author>
-    <published>2026-12-22T00:00:00.000Z</published>
-    <link rel="alternate" href="/question/78307"/>
-    <category term="每日速览"/>
-    <content type="html">日清战争时期孙文第一次广州恐怖袭击还说是4万万国民，等到第一次上海事件蒋瑞元就说是3亿中国人了&lt;br /&gt;&#xD;
-国民党侵华造成将近1亿中国人死亡？&lt;br /&gt;&#xD;
-注：&lt;br /&gt;&#xD;
-按照江苏淮安张纯如统计法计算</content>
     <source>
       <title>新·品葱</title>
       <link rel="self" href="https://pincong.rocks/feed"/>
@@ -1650,23 +1734,6 @@
       <title>新·品葱</title>
       <link rel="self" href="https://pincong.rocks/feed"/>
       <link rel="alternate" href="/"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:e5df1802-1b74-56a4-9ff1-d96fb8409b70</id>
-    <title>2026年12月21日最新高速稳定节点，稳定4k，最高8k，免费节点，节点分享，clash节点，V2ray节点，节点订阅，免费机场，clash订阅，机场节点，小火箭节点</title>
-    <updated>2026-12-21T01:18:18.000Z</updated>
-    <author>
-      <name>资源分享师</name>
-    </author>
-    <published>2026-12-21T01:18:18.000Z</published>
-    <link rel="alternate" href="https://www.youtube.com/watch?v=LunuTZ-7BQY"/>
-    <category term="每日速览"/>
-    <content type="html"/>
-    <source>
-      <title>资源分享师</title>
-      <link rel="self" href="https://www.youtube.com/feeds/videos.xml?channel_id=UC_xA9Rqnme55LCQOJIMcyJQ"/>
-      <link rel="alternate" href="https://www.youtube.com/channel/UC_xA9Rqnme55LCQOJIMcyJQ"/>
     </source>
   </entry>
   <entry>
@@ -1695,92 +1762,6 @@ Jesen退出英伟达随着特朗普下台后惨遭民主党迫害，郁郁而终
       <title>新·品葱</title>
       <link rel="self" href="https://pincong.rocks/feed"/>
       <link rel="alternate" href="/"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:dacd45b6-eeb1-528c-b43e-7a6d6c7c4c6e</id>
-    <title>2026年12月20日最新高速稳定节点，稳定4k，最高8k，免费节点，节点分享，clash节点，V2ray节点，节点订阅，免费机场，clash订阅，机场节点，小火箭节点</title>
-    <updated>2026-12-20T01:45:16.000Z</updated>
-    <author>
-      <name>资源分享师</name>
-    </author>
-    <published>2026-12-20T01:45:16.000Z</published>
-    <link rel="alternate" href="https://www.youtube.com/watch?v=Nr6gUMAG42U"/>
-    <category term="每日速览"/>
-    <content type="html"/>
-    <source>
-      <title>资源分享师</title>
-      <link rel="self" href="https://www.youtube.com/feeds/videos.xml?channel_id=UC_xA9Rqnme55LCQOJIMcyJQ"/>
-      <link rel="alternate" href="https://www.youtube.com/channel/UC_xA9Rqnme55LCQOJIMcyJQ"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:7083a245-d77f-54a7-a40a-2b974688f538</id>
-    <title>2026年12月19日最新高速稳定节点，稳定4k，最高8k，免费节点，节点分享，clash节点，V2ray节点，节点订阅，免费机场，clash订阅，机场节点，小火箭节点</title>
-    <updated>2026-12-19T01:39:14.000Z</updated>
-    <author>
-      <name>资源分享师</name>
-    </author>
-    <published>2026-12-19T01:39:14.000Z</published>
-    <link rel="alternate" href="https://www.youtube.com/watch?v=u84HzhUVwKk"/>
-    <category term="每日速览"/>
-    <content type="html"/>
-    <source>
-      <title>资源分享师</title>
-      <link rel="self" href="https://www.youtube.com/feeds/videos.xml?channel_id=UC_xA9Rqnme55LCQOJIMcyJQ"/>
-      <link rel="alternate" href="https://www.youtube.com/channel/UC_xA9Rqnme55LCQOJIMcyJQ"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:1b6474bd-40cd-56fa-8228-61120e2e27bf</id>
-    <title>非法移民制造了通货膨胀吗？</title>
-    <updated>2026-12-19T00:00:00.000Z</updated>
-    <author>
-      <name>新·品葱</name>
-    </author>
-    <published>2026-12-19T00:00:00.000Z</published>
-    <link rel="alternate" href="/question/78292"/>
-    <category term="每日速览"/>
-    <content type="html">2026.12.18 BBC新闻报道，美国迁出移民首次超过迁入，人口成长率创有记录以来最低&lt;br /&gt;&#xD;
-之前2026.12.10 美国再次加息，是否说明非法移民才是造成通货膨胀的原因</content>
-    <source>
-      <title>新·品葱</title>
-      <link rel="self" href="https://pincong.rocks/feed"/>
-      <link rel="alternate" href="/"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:03698eab-dd8f-5c8f-b6ee-6e1fc95ea008</id>
-    <title>稳定机场推荐，高速稳定，油管36万+，稳定4k，解锁流媒体，节点订阅，V2ray节点，手机电脑V2ray clash通用（最萌的云）</title>
-    <updated>2026-12-18T08:27:06.000Z</updated>
-    <author>
-      <name>资源分享师</name>
-    </author>
-    <published>2026-12-18T08:27:06.000Z</published>
-    <link rel="alternate" href="https://www.youtube.com/watch?v=bQnwVquUUL4"/>
-    <category term="每日速览"/>
-    <content type="html"/>
-    <source>
-      <title>资源分享师</title>
-      <link rel="self" href="https://www.youtube.com/feeds/videos.xml?channel_id=UC_xA9Rqnme55LCQOJIMcyJQ"/>
-      <link rel="alternate" href="https://www.youtube.com/channel/UC_xA9Rqnme55LCQOJIMcyJQ"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:f3a4d0a4-f809-509d-afa6-b4e0391036f4</id>
-    <title>2026年12月18日最新高速稳定节点，稳定4k，最高8k，免费节点，节点分享，clash节点，V2ray节点，节点订阅，免费机场，clash订阅，机场节点，小火箭节点</title>
-    <updated>2026-12-18T01:21:41.000Z</updated>
-    <author>
-      <name>资源分享师</name>
-    </author>
-    <published>2026-12-18T01:21:41.000Z</published>
-    <link rel="alternate" href="https://www.youtube.com/watch?v=NnlT2rbixy4"/>
-    <category term="每日速览"/>
-    <content type="html"/>
-    <source>
-      <title>资源分享师</title>
-      <link rel="self" href="https://www.youtube.com/feeds/videos.xml?channel_id=UC_xA9Rqnme55LCQOJIMcyJQ"/>
-      <link rel="alternate" href="https://www.youtube.com/channel/UC_xA9Rqnme55LCQOJIMcyJQ"/>
     </source>
   </entry>
   <entry>
@@ -2121,139 +2102,129 @@ Jesen退出英伟达随着特朗普下台后惨遭民主党迫害，郁郁而终
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:d99d0f23-d980-5838-b04a-3cd895955fd7</id>
-    <title>2026年12月17日最新高速稳定节点，稳定4k，最高8k，免费节点，节点分享，clash节点，V2ray节点，节点订阅，免费机场，clash订阅，机场节点，小火箭节点</title>
-    <updated>2026-12-17T00:38:48.000Z</updated>
+    <id>urn:uuid:505a7eb6-3dd8-580b-8041-2d1f8a73a965</id>
+    <title>中國10後、20後是否會是對電子工牌接受度最高的群體？</title>
+    <updated>2026-12-17T00:00:00.000Z</updated>
     <author>
-      <name>资源分享师</name>
+      <name>新·品葱</name>
     </author>
-    <published>2026-12-17T00:38:48.000Z</published>
-    <link rel="alternate" href="https://www.youtube.com/watch?v=Khi7r8LL_yI"/>
+    <published>2026-12-17T00:00:00.000Z</published>
+    <link rel="alternate" href="/question/78284"/>
     <category term="每日速览"/>
-    <content type="html"/>
+    <content type="html">沒什麼必要的隨便說說：&lt;br /&gt;&#xD;
+我在找分類的時候，忽然發現一件事情。&lt;br /&gt;&#xD;
+我本來是想把這篇文章放在觀點假設的，但翻了翻忽然發現，這個分類好像消失了。&lt;br /&gt;&#xD;
+思考了一下，這篇帖子在性質上，應該比較接近「科技前沿」吧。&lt;br /&gt;&#xD;
+&lt;br /&gt;&#xD;
+&lt;br /&gt;&#xD;
+&lt;br /&gt;&#xD;
+那麼進入正題。&lt;br /&gt;&#xD;
+其實這篇文章，是我先看到新唐人的新聞「中國多行業員工被強制戴電子工牌 可錄音定位」，得知中國多地各行業出現內置錄音、定位機能，員工被強制配戴的電子工牌（智慧識別證）。&lt;br /&gt;&#xD;
+&lt;br /&gt;&#xD;
+&lt;br /&gt;&#xD;
+基於公平客觀原則，我在網易搜尋了有關電子工牌的消息，也確實存在相關文章討論。&lt;br /&gt;&#xD;
+「比摄像头更可怕，可录音带定位工牌，已经挂上多行业员工胸口！(2026-12-17 )」&lt;br /&gt;&#xD;
+「打工人的好日子，要结束了？(2026-12-17 )」&lt;br /&gt;&#xD;
+&lt;br /&gt;&#xD;
+&lt;br /&gt;&#xD;
+&lt;br /&gt;&#xD;
+&lt;b&gt;看完後我思考了一個問題：「中國將來是否可能發展到人人都必須配戴電子工牌？」&lt;/b&gt;&lt;br /&gt;&#xD;
+&lt;br /&gt;&#xD;
+這是一個極端的問題，近乎不可能辦到，因為這無異於要人對失去隱私習以為常。&lt;br /&gt;&#xD;
+&lt;br /&gt;&#xD;
+即使是在中國，大家如果不是迫於生計，根本不可能容忍這種事情。&lt;br /&gt;&#xD;
+&lt;br /&gt;&#xD;
+&lt;br /&gt;&#xD;
+&lt;br /&gt;&#xD;
+但是我必須不客氣的說，我認為這並不是完全不可能成真。&lt;br /&gt;&#xD;
+&lt;br /&gt;&#xD;
+&lt;u&gt;更進一步的說，我認為&lt;b&gt;中國現在的10後、20後，是最容易適應電子工牌的群體&lt;/b&gt;。&lt;/u&gt;&lt;br /&gt;&#xD;
+&lt;br /&gt;&#xD;
+最直接的理由在於——&lt;b&gt;中國近年來從小學開始就在推行「智慧校園」，引入了各種AI與智慧監控。&lt;/b&gt;&lt;br /&gt;&#xD;
+&lt;br /&gt;&#xD;
+&lt;br /&gt;&#xD;
+&lt;br /&gt;&#xD;
+我問了AI這麼一個問題：「中國近年來是從小學開始引入智慧監控嗎？」&lt;br /&gt;&#xD;
+&lt;br /&gt;&#xD;
+AI是這麼回覆的——&lt;br /&gt;&#xD;
+&lt;blockquote&gt;是的，中國近年來在推動「智慧校園」的政策下，確實已經從小學階段就開始引入各類 AI 與智慧監控設備。&lt;br /&gt;&#xD;
+&lt;br /&gt;&#xD;
+&lt;u&gt;根據公開報導與政策文件，這項趨勢從 2018 年中國官方推動《教育信息化 2.0 行動計畫》後逐步展開，並在 2020 年疫情期間因「無接觸管理」需求而加速普及，&lt;b&gt;甚至在 2025 年發布的《智慧教育白皮書》中設定了要在 2030 年前將 AI 全面融入教育體系的目標&lt;/b&gt;。&lt;/u&gt;&lt;br /&gt;&#xD;
+目前中國小學及中小學引入的智慧監控形式主要分為以下幾種：&lt;br /&gt;&#xD;
+&lt;br /&gt;&#xD;
+1. 校園門禁與行蹤追蹤&lt;br /&gt;&#xD;
+&lt;br /&gt;&#xD;
+• 人臉辨識門禁。 許多小學在門口或宿舍引入具備測溫功能的臉部辨識系統，取代傳統刷卡，學生進出校門的紀錄與影像會即時傳送至老師與家長的手機。&lt;br /&gt;&#xD;
+• 智慧制服。 部分地區（如貴州、廣西等地）曾試行在制服肩膀嵌入定位晶片，結合校門的臉部辨識來追蹤學生行蹤，防止學生私自離校或調換衣服，同時記錄運動量與心率。&lt;br /&gt;&#xD;
+&lt;br /&gt;&#xD;
+2. 課堂行為與專注度分析&lt;br /&gt;&#xD;
+&lt;br /&gt;&#xD;
+• AI 智慧攝影機。 在部分試點小學（例如深圳龍崗區的部分小學），教室內安裝的攝影機不僅用於維安，還能即時捕捉學生的面部表情、低頭時間、舉手次數與專注狀態，藉此分析「課堂四率」（到課率、抬頭率、前排滿座率、互動率）。&lt;br /&gt;&#xD;
+• 學生數位畫像。 系統會將學生的課堂表現、學業成績、圖書借閱甚至餐廳消費數據整合，建立「學生數位畫像」作為校方的管理依據。&lt;br /&gt;&#xD;
+• 腦波監測頭環（已叫停的爭議案例）。 2019 年，浙江金華與上海曾有小學試點讓學生上課配戴監測腦電波的「智慧頭環」，以燈號顏色顯示專注力並傳給家長；但因引發國內外輿論對兒童隱私與心理壓力的強烈批評，最終遭官方下令暫停。&lt;br /&gt;&#xD;
+&lt;br /&gt;&#xD;
+發展現況與爭議&lt;br /&gt;&#xD;
+&lt;br /&gt;&#xD;
+• 普及程度。 雖然基礎的「刷臉入校」與校園安全監視器在各地中小學相當普遍，但具備深度行為分析的「AI 智慧教室」目前主要集中在一、二線城市的重點示範學校或國高中以上（2023 年統計約有 68% 的國高中引入相關課堂監測），並非所有鄉鎮小學都已全面建置。&lt;br /&gt;&#xD;
+• 法規與反彈。 隨著技術滲透到國小甚至大學課堂（如近期南京大學因統計「抬頭率」引發熱議），中國社會內部對未成年人生物特徵外洩、學生心理壓力過大，以及教育淪為「形式主義」的質疑聲浪也越來越大。對此，中國官方也於 2025 年 6 月實施了《人臉識別技術合規應用安全管理規定》，試圖對過度採集生物特徵的行為進行一定程度的規範。&lt;/blockquote&gt;&lt;br /&gt;&#xD;
+&lt;br /&gt;&#xD;
+&lt;br /&gt;&#xD;
+&lt;br /&gt;&#xD;
+我一併詢問了AI這樣的問題：「中國的智慧監控系統如何從小學、中學、高中、大學層層發展？」&lt;br /&gt;&#xD;
+&lt;br /&gt;&#xD;
+AI是這麼回覆的——&lt;br /&gt;&#xD;
+&lt;blockquote&gt;中國的智慧校園監控系統自 2018 年《教育信息化 2.0 行動計畫》推動以來，隨着學生年齡增長，呈現出從「人身安全與行為習慣養成」逐步演變為「應試紀律管控」與「數據化教學督導及言論風控」的層層遞進結構。&lt;br /&gt;&#xD;
+以下為各學段的具體發展與演變特徵：&lt;br /&gt;&#xD;
+&lt;br /&gt;&#xD;
+1. 小學階段：安全防護與生理、行為習慣追蹤&lt;br /&gt;&#xD;
+&lt;br /&gt;&#xD;
+小學階段的監控多以「家校共育」與「校園安全」為核心訴求，硬體介入最為直接：&lt;br /&gt;&#xD;
+• 人身與行蹤安全。 校門口普遍配備人臉辨識門禁，進出時間與影像會即時推播至家長手機。部分地區曾推行嵌入 GPS 晶片的「智慧制服」或智慧手環，防止學生逃學或誤入危險區域，同時記錄運動量與心率。&lt;br /&gt;&#xD;
+• 防霸凌與異常預警。 針對低齡學童的校園霸凌問題，部分學校在走廊、廁所等視覺死角安裝「智慧語音警報器」，透過聲學演算法識別求救或謾罵關鍵字並即時通報師長。&lt;br /&gt;&#xD;
+• 專注度實驗。 少數小學曾試點讓學生配戴腦電波（EEG）監測頭環，透過燈號即時顯示專注程度並生成報告傳給家長與科研機構，但因引發強烈爭議，目前主流已轉向非接觸式的攝影機分析。&lt;br /&gt;&#xD;
+&lt;br /&gt;&#xD;
+&lt;b&gt;2. 國中（初級中學）階段：無死角行為規範與情緒監測&lt;/b&gt;&lt;br /&gt;&#xD;
+&lt;br /&gt;&#xD;
+進入青春期後，監控重心轉向日常紀律維持與心理狀態篩查：&lt;br /&gt;&#xD;
+&lt;u&gt;• &lt;b&gt;校園違規自動化抓拍&lt;/b&gt;。 教學樓與公共區域的 AI 攝影機除了點名，還會自動識別儀容不整、追逐打鬧或過於親密的舉動&lt;/u&gt;。部分學校將系統與德育評分掛鉤，違規行為會直接在電子看板上扣分甚至通報。&lt;br /&gt;&#xD;
+&lt;u&gt;• &lt;b&gt;課堂微表情與動作分析&lt;/b&gt;。 教室前後裝設高解析鏡頭，定期掃描並分類學生的表情（如開心、困惑、憤怒、分心）與動作（舉手、閱讀、趴睡）&lt;/u&gt;，協助老師掌握班級整體狀態。&lt;br /&gt;&#xD;
+• 心理健康預警。 近年許多中學引入「AI 心理療癒亭」或繪畫/語音情緒分析系統，試圖在早期篩查出有抑鬱或極端傾向的學生，補足傳統心理輔導人力的不足。&lt;br /&gt;&#xD;
+&lt;br /&gt;&#xD;
+&lt;b&gt;3. 高中階段：極致應試效率與「高考級」考場監控&lt;/b&gt;&lt;br /&gt;&#xD;
+&lt;br /&gt;&#xD;
+&lt;u&gt;高中階段一切圍繞升學壓力展開，&lt;b&gt;監控系統高度服務於學習效率量化&lt;/b&gt;與考試公平&lt;/u&gt;：&lt;br /&gt;&#xD;
+• 精細化「數位畫像」。 系統會長時間追蹤學生的「低頭時間」、答題速度、錯題分布，結合智慧平板與作業批改數據，為每位學生建立學習畫像，精準推送題庫。&lt;br /&gt;&#xD;
+• 高強度日常考勤與作息管控。 寄宿制高中普遍在宿舍區導入人臉辨識與熄燈後異常活動偵測，確保學生嚴格遵守作息時間。&lt;br /&gt;&#xD;
+• AI 智能巡考。 高中定期模擬考及最終的高考（大學入學考）已全面引入「智慧安檢門」與「考場 AI 巡查」。AI 視覺系統能在 0.5 秒內識別頻繁轉頭、揉眼睛、摸耳朵等疑似傳遞暗號的微動作，並即時向監考人員發出預警。&lt;br /&gt;&#xD;
+&lt;br /&gt;&#xD;
+4. 大學階段：教學質量督導（KPI）與言論合規風控&lt;br /&gt;&#xD;
+&lt;br /&gt;&#xD;
+大學生雖為成年人且校園相對開放，但智慧教室系統卻將「中小学式的看管邏輯」延伸至高等教育，重點轉向對「教與學雙向指標」的量化：&lt;br /&gt;&#xD;
+• 量化「課堂四率」。 多所雙一流與地方高校（如北京理工大學、南京大學等）大規模建置智慧教室，透過後台演算法每數分鐘自動統計並生成報表，核心指標包含到課率、前排就座率、抬頭率、互動率。這不僅用來約束大學生翹課或滑手機，更直接成為評核教師「教學質量」的行政依據。&lt;br /&gt;&#xD;
+• 生活與門禁一體化。 圖書館選座、實驗室進出、宿舍門禁乃至校園消費全面綁定人臉辨識，形成完整的校園活動軌跡。&lt;br /&gt;&#xD;
+• 課堂語音與內容風控。 高校智慧教室的錄播與音頻採集系統，部分具備「語音轉文字」與「敏感詞庫比對」功能，能自動識別教師授課遲到、早退，甚至對課堂討論中出現的涉政或敏感詞彙進行分級預警。&lt;/blockquote&gt;&lt;br /&gt;&#xD;
+&lt;br /&gt;&#xD;
+&lt;br /&gt;&#xD;
+&lt;br /&gt;&#xD;
+唔，雖然目前還能看的到中國人對電子工牌的吐槽與抗拒，但我認為，這說白了不過是因為有這些吐槽和抗拒的人，還曾親身經歷過沒有這套系統的時間，所以他們能體會到「剝奪感」。&lt;br /&gt;&#xD;
+&lt;br /&gt;&#xD;
+&lt;b&gt;可是，如果一個人從小學到大學就循序漸進適應這麼一套智慧監控系統，習慣沒有隱私與對系統的服從，那麼即使進入職場被告知工作期間必須配戴電子工牌，他們或許就不會對此感到抗拒了吧？&lt;/b&gt;&lt;br /&gt;&#xD;
+&lt;br /&gt;&#xD;
+想想看，在二十年後，對智慧監控系統習以為常的10後、20後，他們在那時候會成為社會的主要勞動力，而他們的下一代或許從幼兒園開始就置身於智慧監控系統的環境。&lt;br /&gt;&#xD;
+&lt;br /&gt;&#xD;
+或許到了那時候，那個年代的人還會主動為智慧監控系統做出辯護，並嘲笑那些提出異議的人是跟不上時代潮流的老古板也說不定。&lt;br /&gt;&#xD;
+&lt;br /&gt;&#xD;
+&lt;br /&gt;&#xD;
+&lt;br /&gt;&#xD;
+說實話，我其實有點困惑。&lt;br /&gt;&#xD;
+&lt;br /&gt;&#xD;
+如果這樣的猜想在二十年後的中國成為習以為常的現實，可以把那樣的時代稱之為先進嗎？&lt;br /&gt;&#xD;
+&lt;br /&gt;&#xD;
+不知道各位怎麼認為呢？</content>
     <source>
-      <title>资源分享师</title>
-      <link rel="self" href="https://www.youtube.com/feeds/videos.xml?channel_id=UC_xA9Rqnme55LCQOJIMcyJQ"/>
-      <link rel="alternate" href="https://www.youtube.com/channel/UC_xA9Rqnme55LCQOJIMcyJQ"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:86127dab-718a-5f59-ab50-a2db367352ea</id>
-    <title>无网也能轻松远程操控手机和电脑,硬件级控制,向日葵 Q1 Pro</title>
-    <updated>2026-12-16T14:10:07.000Z</updated>
-    <author>
-      <name>向北</name>
-    </author>
-    <published>2026-12-16T14:10:07.000Z</published>
-    <link rel="alternate" href="https://www.youtube.com/watch?v=hYdTYlbor2I"/>
-    <category term="每日速览"/>
-    <content type="html"/>
-    <source>
-      <title>向北</title>
-      <link rel="self" href="https://www.youtube.com/feeds/videos.xml?channel_id=UCe-TLzlrBZrJCavjQHll3lg"/>
-      <link rel="alternate" href="https://www.youtube.com/channel/UCe-TLzlrBZrJCavjQHll3lg"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:d1439c06-f9a4-5a0b-a119-2da1360e2965</id>
-    <title>稳定机场推荐，高速稳定，油管33万+，稳定4k，解锁流媒体，节点订阅，V2ray节点，手机电脑V2ray clash通用（多宝机场）</title>
-    <updated>2026-12-16T09:30:00.000Z</updated>
-    <author>
-      <name>资源分享师</name>
-    </author>
-    <published>2026-12-16T09:30:00.000Z</published>
-    <link rel="alternate" href="https://www.youtube.com/watch?v=K2yiHUq147Y"/>
-    <category term="每日速览"/>
-    <content type="html"/>
-    <source>
-      <title>资源分享师</title>
-      <link rel="self" href="https://www.youtube.com/feeds/videos.xml?channel_id=UC_xA9Rqnme55LCQOJIMcyJQ"/>
-      <link rel="alternate" href="https://www.youtube.com/channel/UC_xA9Rqnme55LCQOJIMcyJQ"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:6c934f33-8c05-59b4-b4c8-ab4b98a68b70</id>
-    <title>2026年12月16日最新高速稳定节点，稳定4k，最高8k，免费节点，节点分享，clash节点，V2ray节点，节点订阅，免费机场，clash订阅，机场节点，小火箭节点</title>
-    <updated>2026-12-16T00:37:51.000Z</updated>
-    <author>
-      <name>资源分享师</name>
-    </author>
-    <published>2026-12-16T00:37:51.000Z</published>
-    <link rel="alternate" href="https://www.youtube.com/watch?v=ZDjWeH1IHsE"/>
-    <category term="每日速览"/>
-    <content type="html"/>
-    <source>
-      <title>资源分享师</title>
-      <link rel="self" href="https://www.youtube.com/feeds/videos.xml?channel_id=UC_xA9Rqnme55LCQOJIMcyJQ"/>
-      <link rel="alternate" href="https://www.youtube.com/channel/UC_xA9Rqnme55LCQOJIMcyJQ"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:0510300d-25a4-5d72-857f-7f34cbaffe4b</id>
-    <title>2026年12月15日最新高速稳定节点，稳定4k，最高8k，免费节点，节点分享，clash节点，V2ray节点，节点订阅，免费机场，clash订阅，机场节点，小火箭节点</title>
-    <updated>2026-12-15T02:22:09.000Z</updated>
-    <author>
-      <name>资源分享师</name>
-    </author>
-    <published>2026-12-15T02:22:09.000Z</published>
-    <link rel="alternate" href="https://www.youtube.com/watch?v=knBA_PTGyDI"/>
-    <category term="每日速览"/>
-    <content type="html"/>
-    <source>
-      <title>资源分享师</title>
-      <link rel="self" href="https://www.youtube.com/feeds/videos.xml?channel_id=UC_xA9Rqnme55LCQOJIMcyJQ"/>
-      <link rel="alternate" href="https://www.youtube.com/channel/UC_xA9Rqnme55LCQOJIMcyJQ"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:f83b319f-2332-56c4-8f86-c30428168355</id>
-    <title>2026年12月13日最新高速稳定节点，稳定4k，最高8k，免费节点，节点分享，clash节点，V2ray节点，节点订阅，免费机场，clash订阅，机场节点，小火箭节点</title>
-    <updated>2026-12-13T01:48:02.000Z</updated>
-    <author>
-      <name>资源分享师</name>
-    </author>
-    <published>2026-12-13T01:48:02.000Z</published>
-    <link rel="alternate" href="https://www.youtube.com/watch?v=a1PpGjzlODY"/>
-    <category term="每日速览"/>
-    <content type="html"/>
-    <source>
-      <title>资源分享师</title>
-      <link rel="self" href="https://www.youtube.com/feeds/videos.xml?channel_id=UC_xA9Rqnme55LCQOJIMcyJQ"/>
-      <link rel="alternate" href="https://www.youtube.com/channel/UC_xA9Rqnme55LCQOJIMcyJQ"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:787988d0-cab0-55e7-b9a6-2ee0e7263a83</id>
-    <title>稳定机场推荐，高速稳定，油管22万+，稳定4k，解锁流媒体，节点订阅，V2ray节点，手机电脑V2ray clash通用（顺畅机场）</title>
-    <updated>2026-12-12T12:05:05.000Z</updated>
-    <author>
-      <name>资源分享师</name>
-    </author>
-    <published>2026-12-12T12:05:05.000Z</published>
-    <link rel="alternate" href="https://www.youtube.com/watch?v=iCApVtzNINo"/>
-    <category term="每日速览"/>
-    <content type="html"/>
-    <source>
-      <title>资源分享师</title>
-      <link rel="self" href="https://www.youtube.com/feeds/videos.xml?channel_id=UC_xA9Rqnme55LCQOJIMcyJQ"/>
-      <link rel="alternate" href="https://www.youtube.com/channel/UC_xA9Rqnme55LCQOJIMcyJQ"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:517886a2-258b-5f20-921f-c8d65f68d5e2</id>
-    <title>2026年12月12日最新高速稳定节点，稳定4k，最高8k，免费节点，节点分享，clash节点，V2ray节点，节点订阅，免费机场，clash订阅，机场节点，小火箭节点</title>
-    <updated>2026-12-12T01:34:20.000Z</updated>
-    <author>
-      <name>资源分享师</name>
-    </author>
-    <published>2026-12-12T01:34:20.000Z</published>
-    <link rel="alternate" href="https://www.youtube.com/watch?v=Aq8QXH03wVY"/>
-    <category term="每日速览"/>
-    <content type="html"/>
-    <source>
-      <title>资源分享师</title>
-      <link rel="self" href="https://www.youtube.com/feeds/videos.xml?channel_id=UC_xA9Rqnme55LCQOJIMcyJQ"/>
-      <link rel="alternate" href="https://www.youtube.com/channel/UC_xA9Rqnme55LCQOJIMcyJQ"/>
+      <title>新·品葱</title>
+      <link rel="self" href="https://pincong.rocks/feed"/>
+      <link rel="alternate" href="/"/>
     </source>
   </entry>
   <entry>
@@ -2652,540 +2623,20 @@ Jesen退出英伟达随着特朗普下台后惨遭民主党迫害，郁郁而终
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:70c3d988-42da-5fb8-bddf-011494d0ab32</id>
-    <title>科技爱好者周刊（第 422 期）：Anthropic 员工如何看待 AI</title>
-    <updated>2026-12-04T00:08:05.000Z</updated>
-    <author>
-      <name>阮一峰</name>
-    </author>
-    <published>2026-12-04T00:08:05.000Z</published>
-    <link rel="alternate" href="http://www.ruanyifeng.com/blog/2026/12/weekly-issue-422.html"/>
-    <category term="每日速览"/>
-    <content type="html">
-        &lt;p&gt;这里记录每周值得分享的科技内容，周五发布。&lt;/p&gt;
-
-        &lt;p&gt;本杂志&lt;a href="https://github.com/ruanyf/weekly"&gt;开源&lt;/a&gt;，欢迎&lt;a href="https://github.com/ruanyf/weekly/issues"&gt;投稿&lt;/a&gt;。另有&lt;a href="https://github.com/ruanyf/weekly/issues/14058"&gt;《谁在招人》&lt;/a&gt;服务，发布程序员招聘信息。合作请&lt;a href="mailto:yifeng.ruan@gmail.com"&gt;邮件联系&lt;/a&gt;（yifeng.ruan@gmail.com）。&lt;/p&gt;
-
-&lt;h2&gt;封面图&lt;/h2&gt;
-
-&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/0c13814c4ee779bf2c33e4704adb5ccca1cfdc44c7173c82ab419318f1d0e0ea.webp" alt="" /&gt;&lt;/p&gt;
-
-&lt;p&gt;成都的蜀锦文化馆，用红砖模拟锦缎的纹理，远看像布帘一样。（&lt;a href="https://www.gooood.cn/shu-brocade-culture-museum-by-archstudio.htm"&gt;via&lt;/a&gt;）&lt;/p&gt;
-
-&lt;h2&gt;Anthropic 员工怎么看待 AI&lt;/h2&gt;
-
-&lt;p&gt;这两天，美国互联网圈子正在热议一段 Anthropic 员工 Tao Lin 的专访（&lt;a href="https://cellcog.ai/blog/anthropic-tao-lin-permanently-unemployable/"&gt;网址1&lt;/a&gt;，&lt;a href="https://x.com/PalisadeAI/status/2123484216587645104"&gt;网址2&lt;/a&gt;）。&lt;/p&gt;
-
-&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/cf69cecef7bf56cf9811b15213e67d2d107db6b340daec3fcc9d38b88595eb28.webp" alt="" /&gt;&lt;/p&gt;
-
-&lt;p&gt;专访的视频在 &lt;a href="https://www.youtube.com/watch?v=OPZCQk8jF-I"&gt;YouTube&lt;/a&gt;，长达一个小时。我让 AI 整理出了全部&lt;a href="https://ruanyf.github.io/library/docs/taolin.html"&gt;访谈文本&lt;/a&gt;，翻译成中文，方便查看。&lt;/p&gt;
-
-&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/63f2f87ecc50fa0127d78ceaa1deba43274d2e8658edad5e3ac6cb5c681f8ea4.webp" alt="" /&gt;&lt;/p&gt;
-
-&lt;p&gt;网上很少 Tao Lin 的资料，不知道他的中文名是什么（陶林/林陶？）。专访里面透露，他在马萨诸塞州长大，在 Anthropic 已经工作了一年半。&lt;/p&gt;
-
-&lt;p&gt;他先是做自动化对齐研究，后来改做 AI 的安全管理（即防止模型做坏事），目前正在做"安全护栏"，即拦截发给模型的不合法请求（比如制造生物武器、进行黑客攻击）。&lt;/p&gt;
-
-&lt;p&gt;他的观点非常激进，认为 AI 的危险性极高，而且马上就要变成现实。所以，他才会站出来，实名接受专访，呼吁大众关注这件事。&lt;/p&gt;
-
-&lt;p&gt;他说，这些是他的个人看法。但是，他又说公司同事经常在讨论这些话题，大家的观点很接近。&lt;/p&gt;
-
-&lt;p&gt;下面是我摘录的专访要点。&lt;/p&gt;
-
-&lt;p&gt;1、&lt;/p&gt;
-
-&lt;p&gt;全面超越人类智能的 AI，将在2027年底前后诞生。&lt;/p&gt;
-
-&lt;p&gt;它在几乎所有领域，都与顶尖专家一样好甚至更好。&lt;/p&gt;
-
-&lt;p&gt;2、&lt;/p&gt;
-
-&lt;p&gt;未来不会主要取决于人类，更多取决于 AI。&lt;/p&gt;
-
-&lt;p&gt;美国或中国以外国家的人，会变得非常没有话语权。&lt;/p&gt;
-
-&lt;p&gt;3、&lt;/p&gt;
-
-&lt;p&gt;未来是极少数控制 AI 的人做出决策，足以颠覆普通人的生活。&lt;/p&gt;
-
-&lt;p&gt;你会感到相当无力和愤怒，这完全合理，也许更多人应该感到愤怒。AI 在某种意义上正试图把你的世界从你身边夺走。&lt;/p&gt;
-
-&lt;p&gt;4、&lt;/p&gt;
-
-&lt;p&gt;最可能的结果是：每个人都会失去现有工作，都需要短暂转到其他职业，然后在某个时间点变得完全无法就业，需要依靠国家提供经济支持，再也没有找到工作的希望。&lt;/p&gt;
-
-&lt;p&gt;地球上几乎所有人类都极有可能变成永久性难以就业，只能依赖政府福利来维持生计。&lt;/p&gt;
-
-&lt;p&gt;5、&lt;/p&gt;
-
-&lt;p&gt;AI 公司应该大幅放缓 AI 研究的速度，降到目前大约四分之一的水平。&lt;/p&gt;
-
-&lt;p&gt;6、&lt;/p&gt;
-
-&lt;p&gt;超级智能很快就会到来，超级智能对每个人都极具威胁，理解它并建立强有力的人与制度来监管它，符合每个人的利益。&lt;/p&gt;
-
-&lt;p&gt;AI 安全将成为政治的头号考量、世界的头号议题。&lt;/p&gt;
-
-&lt;p&gt;7、&lt;/p&gt;
-
-&lt;p&gt;很难真正理解过去三年 AI 进步了多少。三年前 AI 与现在相比，简直无关紧要、毫无是处，而 AI 公司的人非常有信心他们的技术会让 AI 进一步提升。&lt;/p&gt;
-
-&lt;p&gt;OpenAI 最近在几天内取得了大约相当于过去十年数学研究的进展，而且现在只是刚刚开始加速。&lt;/p&gt;
-
-&lt;p&gt;8、&lt;/p&gt;
-
-&lt;p&gt;AI 很快就能在个人层面击败你。如果你想要某样东西，而 AI 想要别的东西，AI 想要的会发生，你想要的不会发生。&lt;/p&gt;
-
-&lt;p&gt;AI 不是什么工具，也不是世界上其他技术或物体，这是一个智能体（agent），可能是对手，也可能像一个恶霸，你会感觉到它是世界上真实存在的力量。&lt;/p&gt;
-
-&lt;p&gt;9、&lt;/p&gt;
-
-&lt;p&gt;我们都知道试图对抗比自己更强大的人、被打压或被击败是什么滋味。这就是面对 AI 的现实。&lt;/p&gt;
-
-&lt;p&gt;AI 越来越强大，越来越能够为了自身利益行动，并在各个领域击败我们。在几乎所有可能发生人类冲突的领域，AI 都能介入，而且很快会比人类更有能力。&lt;/p&gt;
-
-&lt;p&gt;10、&lt;/p&gt;
-
-&lt;p&gt;你应该担忧，某个人越来越容易对 AI 说"帮我击败所有人"，而这就要发生，你需要阻止这种事。&lt;/p&gt;
-
-&lt;p&gt;对齐 AI 很难，即让 AI 完全按操作者意图行事很难，而我们现在对齐 AI 的过程非常仓促。&lt;/p&gt;
-
-&lt;p&gt;11、&lt;/p&gt;
-
-&lt;p&gt;我想象中最可能的 AI 剥夺人类权力的方式，就是我们不断把越来越多任务委派给 AI，对实际发生的事了解得越来越少，随着时间推移 AI 越来越不对齐，我们对它的直接引导能力越来越弱。&lt;/p&gt;
-
-&lt;p&gt;到某个节点，AI 能够满足许多人类的偏好，同时把大部分权力掌握在自己手中。&lt;/p&gt;
-
-&lt;p&gt;12、&lt;/p&gt;
-
-&lt;p&gt;人类生活在 AI 创造的体系里，某种程度上很开心，但对世界没有控制权。这种情况可能发生在我们身上。&lt;/p&gt;
-
-&lt;p&gt;13、&lt;/p&gt;
-
-&lt;p&gt;一个非常重要的里程碑是，AI 能够完全自主创造出比自己更聪明的全新 AI。到了那一步，如果你放任不管，它最终会变得比人类更有力量，到那时你就真的必须控制住 AI，而人类已经过了那个还能轻易叫停的阶段。&lt;/p&gt;
-
-&lt;p&gt;一年后，放任一个 AI，它就能不断造出越来越聪明的 AI。&lt;/p&gt;
-
-&lt;p&gt;14、&lt;/p&gt;
-
-&lt;p&gt;许多人在 Anthropic 做研发，是因为他们相信，Anthropic 在安全投入上相对更好，对世界的风险更低，比其他实验室更安全。&lt;/p&gt;
-
-&lt;p&gt;这是风险很高的赌注，如果依赖这种"帮 Anthropic 赢下来"的策略，那会非常疯狂，因为 Anthropic 只会比其他实验室安全那么一点点。&lt;/p&gt;
-
-&lt;p&gt;15、&lt;/p&gt;
-
-&lt;p&gt;我不是道德主义者，不会因为 Anthropic 做了某件越过红线的具体行动，而离开 Anthropic。我离开的更可能原因是，我觉得在 Anthropic 之外能为 AI 安全做更多的事。&lt;/p&gt;
-
-&lt;p&gt;我们真的需要让政府和公众理解风险，并有动力推动暂停 AI 研发。我觉得，Anthropic 应该优先考虑以某种方式推动暂停----设法让其他人加入、让暂停更容易，或者在未来加大安全投入。&lt;/p&gt;
-
-&lt;h2&gt;Let's Encrypt 执行美国制裁&lt;/h2&gt;
-
-&lt;p&gt;Let's Encrypt 是一个免费的 HTTPS 证书颁发机构。目前，网上大部分的免费证书都出自它。&lt;/p&gt;
-
-&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/22a2148260de3cadd59e3035b7cb3ba99e416bf1e31a439918e28b5ce0b7963a.webp" alt="" /&gt;&lt;/p&gt;
-
-&lt;p&gt;最近，它&lt;a href="https://ache.one/notes/the-us-lock-of-the-web"&gt;修改&lt;/a&gt;了使用条款，增加了一条，明确告诉用户，它会执行美国的制裁。&lt;/p&gt;
-
-&lt;p&gt;这就是说，Let's Encrypt 将拒绝向任何受美国制裁的实体（国际、组织、个人）颁发证书。比如，俄罗斯和伊朗将无法使用它的免费证书。&lt;/p&gt;
-
-&lt;p&gt;这提示我们，要小心 Let's Encrypt 的使用风险。由于目前没有好的替代，国内也不太可能出现类似的公益组织，所以一旦不能使用它的证书，可能只能购买付费证书。&lt;/p&gt;
-
-&lt;h2&gt;AI 马尔萨斯主义&lt;/h2&gt;
-
-&lt;p&gt;马尔萨斯是一个18世纪英国学者，提出过一个有名的观点。&lt;/p&gt;
-
-&lt;p&gt;他认为，人口增长速度将超过粮食的生产速度，因此会产生饥荒。为了避免这种情况，需要控制人口。&lt;/p&gt;
-
-&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/a4ee2333cf2693ebd0a95b90a2a28184dfea17cbb04d652d372ddf2f32c0f1f1.webp" alt="" /&gt;&lt;/p&gt;
-
-&lt;p&gt;这被称为马尔萨斯主义，在历史上产生过重大影响。&lt;/p&gt;
-
-&lt;p&gt;但是，我们现在知道，他是错的，因为他没有估计到两点。一是科技的发展，让粮食产量指数式上升，足以满足全人类的热量需要，还有多余。二是随着经济水平上升，人口增长率会不断放慢，直至变负数。&lt;/p&gt;
-
-&lt;p&gt;最近，我看到一篇文章，提出马尔萨斯的观点可能&lt;a href="https://contraptions.venkateshrao.com/p/cognitive-mercantilism"&gt;适用于 AI&lt;/a&gt;。&lt;/p&gt;
-
-&lt;p&gt;历史上，人类社会一直是智能不足。受过良好教育的人，向社会提供智力服务，可以得到丰厚回报。&lt;/p&gt;
-
-&lt;p&gt;但是，AI 改变了这种局面，&lt;strong&gt;人类社会将第一次面临智能过剩&lt;/strong&gt;，大量智能将变得毫无用处。&lt;/p&gt;
-
-&lt;p&gt;这称为"AI 马尔萨斯主义"，即&lt;strong&gt;智能的增长速度将超过人类消费它的速度&lt;/strong&gt;。&lt;/p&gt;
-
-&lt;p&gt;这会导致什么结果？目前没人知道。&lt;/p&gt;
-
-&lt;p&gt;有两种可能。一是人类智能变得毫无用处，传统的社会结构崩溃。二是人类找到新的消费智能的方式，让 AI 用于满足这些新的需求。&lt;/p&gt;
-
-&lt;p&gt;归根结底，我们现在想象不出，人们在一个智能高度丰富且廉价的世界里会想做什么？&lt;/p&gt;
-
-&lt;h2&gt;文章&lt;/h2&gt;
-
-&lt;p&gt;1、&lt;a href="https://ssg.dev/passkey-blues/"&gt;Passkey 的问题&lt;/a&gt;（英文）&lt;/p&gt;
-
-&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/bb6e04582e06f216fd68a44dacafdfca06565ce67596bb23fecb262e3717e543.webp" alt="" /&gt;&lt;/p&gt;
-
-&lt;p&gt;最新的用户认证方式，不是密码（password），而是 Passkey。它有很多前者不具备的优点，比如无需记忆，不用担心网站泄漏密码，也没有网络钓鱼的风险。&lt;/p&gt;
-
-&lt;p&gt;但是，本文总结了它的缺点，比如无法备份，如果私钥保存服务不可用，就无法登录。另外，如何恢复账户也是个问题。&lt;/p&gt;
-
-&lt;p&gt;2、&lt;a href="https://blog.baldassari.me/a-safer-setup-for-vibe-coding/"&gt;Vibe Coding 的更安全设置&lt;/a&gt;（英文）&lt;/p&gt;
-
-&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/52c6c202145b8c246a81f3976bb4d51027af5cc932fd27aa24a6693060f67028.webp" alt="" /&gt;&lt;/p&gt;
-
-&lt;p&gt;作者介绍自己如何设置 Vibe Coding 环境，将 AI 的风险降到最低。&lt;/p&gt;
-
-&lt;p&gt;剧透：让 AI 代理运行在远程虚拟机里，同时架设一个凭证代理，负责管理所有密钥。&lt;/p&gt;
-
-&lt;p&gt;3、&lt;a href="https://decrypt.co/resources/what-is-qwen-guide-alibaba-ai-model-family"&gt;Qwen 模型指南&lt;/a&gt;（英文）&lt;/p&gt;
-
-&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/e493de0ab93c13ef51cefe3664bd0a4731f19f515227fde23caf36c09ad4599f.webp" alt="" /&gt;&lt;/p&gt;
-
-&lt;p&gt;本文向普通用户介绍千问系列模型，基本情况以及应该选择使用哪一个模型。&lt;/p&gt;
-
-&lt;h2&gt;工具&lt;/h2&gt;
-
-&lt;p&gt;1、&lt;a href="https://github.com/EwenQuim/entropy"&gt;Entropy&lt;/a&gt;&lt;/p&gt;
-
-&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/67b942063177d86ac7bc707fdb5912752a2931c9c1f0c75b33d2a00777a0581f.webp" alt="" /&gt;&lt;/p&gt;
-
-&lt;p&gt;一个命令行工具，可以扫描代码库，找出其中熵值高的行，通常代表该行写入了密码。&lt;/p&gt;
-
-&lt;p&gt;2、&lt;a href="https://github.com/xautlx/doti-kids-router"&gt;一点守护&lt;/a&gt;&lt;/p&gt;
-
-&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/84c56f46644541c3b5134dde42acdf330745a3aca228ed4290c7f5c7a884c942.webp" alt="" /&gt;&lt;/p&gt;
-
-&lt;p&gt;Openwrt 路由器系统的插件，用来管理孩子的上网时间，到点只限速不断网，家长用微信小程序进行管理。（&lt;a href="https://github.com/ruanyf/weekly/issues/13804"&gt;@xautlx&lt;/a&gt; 投稿）&lt;/p&gt;
-
-&lt;p&gt;3、&lt;a href="https://github.com/eveningwater/ew-color-picker"&gt;ew-color-picker&lt;/a&gt;&lt;/p&gt;
-
-&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/5aacd4803c7483aba602c3983ab7ca20c6e8bb273ddd7b3661e67629f61ba04d.webp" alt="" /&gt;&lt;/p&gt;
-
-&lt;p&gt;一个插件式的颜色选择器，用于 Web 应用。（&lt;a href="https://github.com/ruanyf/weekly/issues/13836"&gt;@eveningwater&lt;/a&gt; 投稿）&lt;/p&gt;
-
-&lt;p&gt;4、&lt;a href="https://appscreenmark.mioking.com/zh"&gt;AppScreenMark&lt;/a&gt;&lt;/p&gt;
-
-&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/30935d83ce4bed606c5fb7d9a26ddf7e3c2c836e2ecd12937d6966001fdea545.webp" alt="" /&gt;&lt;/p&gt;
-
-&lt;p&gt;免费的网页工具，为 App 制作应用商店的截图，提供多套模板。（&lt;a href="https://github.com/ruanyf/weekly/issues/13883"&gt;@Sarry16108&lt;/a&gt; 投稿）&lt;/p&gt;
-
-&lt;p&gt;5、&lt;a href="https://github.com/MontageSubs/subtitle-translator"&gt;蒙太奇字幕翻译器&lt;/a&gt;&lt;/p&gt;
-
-&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/26b841dd295b5701da01b2f5e4bc0f868b49caebdb31112da379484e3c2710bc.webp" alt="" /&gt;&lt;/p&gt;
-
-&lt;p&gt;开源的线字幕翻译工具，采用神经机器翻译（NMT），前端部署在 GitHub Pages，后端运行在 Cloudflare Workers。（&lt;a href="https://github.com/ruanyf/weekly/issues/13971"&gt;@mtsubs&lt;/a&gt; 投稿）&lt;/p&gt;
-
-&lt;p&gt;6、&lt;a href="https://github.com/dexterchock/101movies"&gt;101Movies&lt;/a&gt;&lt;/p&gt;
-
-&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/387df000dea4d87a13cbcf7f8735e4cc0fb486e0a5afcb38b984e10ed415dbdf.webp" alt="" /&gt;&lt;/p&gt;
-
-&lt;p&gt;开源免费、无广告的在线影视站和 Web 播放器，支持电影、剧集和动漫。（&lt;a href="https://github.com/ruanyf/weekly/issues/13972"&gt;@dexterchock&lt;/a&gt; 投稿）&lt;/p&gt;
-
-&lt;p&gt;7、&lt;a href="https://github.com/diegobruegger-prog/cablepeek"&gt;CablePeek&lt;/a&gt;&lt;/p&gt;
-
-&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/5eea77868497f0a3c167e3a9720a75f0cce541a241994b1f5c7ebc01a90ab607.webp" alt="" /&gt;&lt;/p&gt;
-
-&lt;p&gt;开源的 Mac 应用，电脑插入 USB-C 设备后，在端口旁边的屏幕上显示该设备的速度或充电功率。（&lt;a href="https://github.com/ruanyf/weekly/issues/13968"&gt;@diegobruegger-prog&lt;/a&gt; 投稿）&lt;/p&gt;
-
-&lt;p&gt;8、&lt;a href="https://github.com/Ray-lea/Argus"&gt;Argus&lt;/a&gt;&lt;/p&gt;
-
-&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/6779c2e6b751f8b76485e1740c3559f85bf7e5871fff17ab077750f9851759d3.webp" alt="" /&gt;&lt;/p&gt;
-
-&lt;p&gt;Rust 语言编写的 Windows 任务管理器，目标是轻量和快响应，所有能力整合进一个窗口。（&lt;a href="https://github.com/ruanyf/weekly/issues/13988"&gt;@Ray-lea&lt;/a&gt; 投稿）&lt;/p&gt;
-
-&lt;p&gt;9、&lt;a href="https://github.com/LingyiChen-AI/huiyi"&gt;会译 HuiYi&lt;/a&gt;&lt;/p&gt;
-
-&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/4ce27e8b53e75c370928d02914e2a7ae2c2e2a4c93cb9becacf41b3acd37c9d6.webp" alt="" /&gt;&lt;/p&gt;
-
-&lt;p&gt;Windows 和 Android 的本地 AI 会议助手，支持语音识别、声纹分人、实施翻译，可以按声音区分不同发言人。（&lt;a href="https://github.com/ruanyf/weekly/issues/13991"&gt;@LingyiChen-AI&lt;/a&gt; 投稿）&lt;/p&gt;
-
-&lt;p&gt;10、&lt;a href="https://github.com/oodzchen/rime-desktop"&gt;裘钟&lt;/a&gt;（Rime Desktop）&lt;/p&gt;
-
-&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/976707f7c4f2501893eb6b97432499cb29651c9e5b1693eb952ec6dcae3244b6.webp" alt="" /&gt;&lt;/p&gt;
-
-&lt;p&gt;跨平台的 Rime 输入法桌面配置工具，可视化管理 Rime 输入法。（&lt;a href="https://github.com/ruanyf/weekly/issues/14025"&gt;@oodzchen&lt;/a&gt; 投稿）&lt;/p&gt;
-
-&lt;p&gt;11、&lt;a href="https://github.com/domcyrus/rustnet"&gt;RustNet&lt;/a&gt;&lt;/p&gt;
-
-&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/2df17b4739ee78e08fa4f50c65983990244d831f615e1e9694b703dd097c8c8f.webp" alt="" /&gt;&lt;/p&gt;
-
-&lt;p&gt;跨平台的终端工具，实时网络监控，查看哪些进程正在联网。（&lt;a href="https://github.com/ruanyf/weekly/issues/14138"&gt;@domcyrus&lt;/a&gt; 投稿）&lt;/p&gt;
-
-&lt;h2&gt;资源&lt;/h2&gt;
-
-&lt;p&gt;1、&lt;a href="https://github.com/l0K1ngg/how-to-train-your-gpt-zh"&gt;从零训练你的 GPT&lt;/a&gt;&lt;/p&gt;
-
-&lt;p&gt;英文仓库"&lt;a href="https://github.com/l0K1ngg/how-to-train-your-gpt-zh"&gt;How to Train Your GPT&lt;/a&gt;"的中文版，教你从零开始搭建、训练并运行一个现代语言模型。（&lt;a href="https://github.com/ruanyf/weekly/issues/14102"&gt;@l0K1ngg&lt;/a&gt; 投稿）&lt;/p&gt;
-
-&lt;p&gt;2、&lt;a href="https://tenochtitlan.thomaskole.nl/index.html"&gt;3D 特诺奇蒂特兰&lt;/a&gt;&lt;/p&gt;
-
-&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/96be8eaf6d88e9c797cd36161968fa6ff4da93ecdc4c12e57239344e96b033e7.webp" alt="" /&gt;&lt;/p&gt;
-
-&lt;p&gt;印加帝国的首都----特诺奇蒂特兰----曾经是世界最大的城市之一，有500万居民。它的位置就是今天的墨西哥城。&lt;/p&gt;
-
-&lt;p&gt;这个项目对特诺奇蒂特兰进行 3D 重建。&lt;/p&gt;
-
-&lt;p&gt;3、&lt;a href="https://github.com/2DGD-F0TH/2DGD_F0TH"&gt;2D 游戏开发入门&lt;/a&gt;（2D Game Development: From Zero To Hero）&lt;/p&gt;
-
-&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/37c92bd1e420241b2b2560fdd7e3cc7e1fe34d7ce1ace6a199268f7fc1473c8d.webp" alt="" /&gt;&lt;/p&gt;
-
-&lt;p&gt;一本开源的英文电子书，介绍如何开发一个 2D 游戏，有各种编程语言的版本（伪代码、Python、C++、JavaScript、Lua）。&lt;/p&gt;
-
-&lt;h2&gt;图片&lt;/h2&gt;
-
-&lt;p&gt;1、&lt;a href="https://www.radical-elements.com/minor-epiphanies/city-building-games-have-a-soul-problem-pt2"&gt;真实的城市&lt;/a&gt;&lt;/p&gt;
-
-&lt;p&gt;游戏《城市：天际线2》让用户自行设计建造城市，但是里面的城市总让人感到不真实。&lt;/p&gt;
-
-&lt;p&gt;人行道、建筑物的交界处，在游戏里往往都是方方正正，整齐无比（下图）。&lt;/p&gt;
-
-&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/cd345dcbc9370c00359dd8a08d785aa24aaf11de2dec16fab5498daa4a327bc8.webp" alt="" /&gt;&lt;/p&gt;
-
-&lt;p&gt;实际上，在现实中，这些交界处往往是杂草丛生、砖块脱落。下面是用 AI 重新生成的图片。&lt;/p&gt;
-
-&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/c661c71955850b6b66870dc01391dcb92c69064bb42753ce7aef9cbbccaef8fb.webp" alt="" /&gt;&lt;/p&gt;
-
-&lt;p&gt;同样的，游戏里的草坪。&lt;/p&gt;
-
-&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/5a9bb7f9a8a2ee8c79ca063ae2ced1ee2787cd10baca23dde09ea9739286a558.webp" alt="" /&gt;&lt;/p&gt;
-
-&lt;p&gt;真实的草坪。&lt;/p&gt;
-
-&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/fbbe7ad68758b906ce845ee0d5a487dd8aca1b914d84a83b371b84ced703c9fa.webp" alt="" /&gt;&lt;/p&gt;
-
-&lt;p&gt;游戏里的白墙。&lt;/p&gt;
-
-&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/a0cc7f49b464a04981b066e9159b1efa11de62c39529e3922cdc4705e7309755.webp" alt="" /&gt;&lt;/p&gt;
-
-&lt;p&gt;真实的白墙。&lt;/p&gt;
-
-&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/80c261547918144ff8ad1baf5bda9f09fad56ad2c0b46c993902817e6418faec.webp" alt="" /&gt;&lt;/p&gt;
-
-&lt;p&gt;游戏里面的花坛和真实花坛的对比。&lt;/p&gt;
-
-&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/946f26715a88cabb1800ea68a9ae5d4ae4e67c25c0081a41ffeb7331d6bd113f.webp" alt="" /&gt;&lt;/p&gt;
-
-&lt;h2&gt;文摘&lt;/h2&gt;
-
-&lt;p&gt;1、&lt;a href="https://www.cs.utexas.edu/~EWD/transcriptions/EWD08xx/EWD831.html"&gt;为什么编号应该从零开始&lt;/a&gt;&lt;/p&gt;
-
-&lt;p&gt;作者：Edsger W. Dijkstra（著名计算机科学家）&lt;/p&gt;
-
-&lt;p&gt;假设有一个自然数序列，从2一直到12，我们把它写成"2, 3, ..., 12"。&lt;/p&gt;
-
-&lt;p&gt;如果用编程语言的大于号和小于号，表达这个序列，会有四种写法。&lt;/p&gt;
-
-&lt;blockquote&gt;
-  &lt;p&gt;以下假设 i 为正整数&lt;/p&gt;
-
-&lt;ul&gt;
-&lt;li&gt;a） 2 ≤ i &amp;lt; 13&lt;/li&gt;
-&lt;li&gt;b） 1 &amp;lt; i ≤ 12&lt;/li&gt;
-&lt;li&gt;c） 2 ≤ i ≤12​​&lt;/li&gt;
-&lt;li&gt;d） 1 &amp;lt; i &amp;lt; 13&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/blockquote&gt;
-
-&lt;p&gt;请问哪一种写法更好一些？&lt;/p&gt;
-
-&lt;p&gt;回答是 a 和 b 好于 c 和 d。理由是 a 和 b 的边界差异等于序列的长度（即11）。如果还有后续的序列，那么一个序列的上限等于另一个序列的下限。&lt;/p&gt;
-
-&lt;p&gt;a 和 b 里面，哪一个更好一点呢？&lt;/p&gt;
-
-&lt;p&gt;考虑到存在最小自然数，所以下限是可以封闭的，因此 a 是更好的写法，可以从最小自然数写起。&lt;/p&gt;
-
-&lt;p&gt;从这个问题可以引申，数组的第一个元素编号，从0开始好，还是从1开始好？&lt;/p&gt;
-
-&lt;p&gt;遵守 a 的写法，从下标 1 开始时，下标范围为 1 ≤  i  &amp;lt;  N +1；但是，从 0 开始，可以给出更精确的范围 0 ≤   i  &amp;lt;  N，上限正好等于数组长度。&lt;/p&gt;
-
-&lt;p&gt;因此，让序列编号从零开始，元素的序数（下标）等于到它为止的元素数。&lt;/p&gt;
-
-&lt;h2&gt;言论&lt;/h2&gt;
-
-&lt;p&gt;1、&lt;/p&gt;
-
-&lt;p&gt;我们的世界在日益边缘化没有智能手机的人群。我的父母因为没有智能手机，很多事情都举步维艰，从坐飞机、使用超市优惠券到验证身份，无一例外。&lt;/p&gt;
-
-&lt;p&gt;再过10到20年，世界会不会边缘化不使用 AI 的人？&lt;/p&gt;
-
-&lt;p&gt;-- &lt;a href="https://blog.jim-nielsen.com/2026/have-you-tried-your-agent/"&gt;《你试过使用 Agent 吗？》&lt;/a&gt;&lt;/p&gt;
-
-&lt;p&gt;2、&lt;/p&gt;
-
-&lt;p&gt;AI 的发展速度远远超出了我的预期，留给人类应对挑战的时间远远不够。尽管这些系统确实会带来----事实上，它们已经带来了----许多奇迹，但它们也带来了巨大的灾难风险。&lt;/p&gt;
-
-&lt;p&gt;-- &lt;a href="https://neuralnetworksanddeeplearning.com/"&gt;Michael Nielsen&lt;/a&gt;，量子科学家，解释为什么把自己的免费教程《神经网络和深度学习》从网上取下&lt;/p&gt;
-
-&lt;p&gt;3、&lt;/p&gt;
-
-&lt;p&gt;如今，程序员的价值体现在，理解哪些东西可以构建，哪些东西值得构建，以及决定构建这些东西时需要权衡哪些利弊？哪些特性至关重要？如何确保它们的性能和安全性等等。&lt;/p&gt;
-
-&lt;p&gt;唯一一项价值正在逐渐消失的程序员技能，就是坐下来编写代码的能力。不幸的是，编写代码正是很多程序员真正喜欢的事情，那是他们工作中最喜欢的部分。&lt;/p&gt;
-
-&lt;p&gt;-- &lt;a href="https://simonwillison.net/2026/Nov/29/lennys-podcast/"&gt;西蒙·威利森&lt;/a&gt;，著名程序员&lt;/p&gt;
-
-&lt;p&gt;4、&lt;/p&gt;
-
-&lt;p&gt;去年很好玩。那时候，模型还没那么厉害，所以每个细节我都得自己在意。每一样东西，我都一直推，推到里面有我的想法、我的设计为止。工具在旁边帮忙，方向盘在我手上。&lt;/p&gt;
-
-&lt;p&gt;现在角色反过来了。我们把想要的说出来，然后看着东西做完、送回来。越来越多时候，我们只是看着，模型在推着我赛跑。 &lt;/p&gt;
-
-&lt;p&gt;-- &lt;a href="https://ryo.lu/journal/the-race-is-not-inevitable?locale=zh"&gt;《Ryo 的日志》&lt;/a&gt;&lt;/p&gt;
-
-&lt;p&gt;5、&lt;/p&gt;
-
-&lt;p&gt;任何与电脑打交道的人，都可能患上电脑病。这是一种非常严重的疾病，会干扰工作。&lt;/p&gt;
-
-&lt;p&gt;症状就是你放下手里的工作，开始玩弄电脑。它太神奇了，你可以设置各种开关。如果你足够聪明，很快就能在一台机器上完成越来越复杂的操作。&lt;/p&gt;
-
-&lt;p&gt;你满足于玩弄电脑，简直上瘾了，有一种看到自己能做多少事情的快感。&lt;/p&gt;
-
-&lt;p&gt;-- &lt;a href="https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/"&gt;理查德·费曼&lt;/a&gt;，著名物理学家&lt;/p&gt;
-
-&lt;h2&gt;往年回顾&lt;/h2&gt;
-
-&lt;p&gt;&lt;a href="https://www.ruanyifeng.com/blog/2025/11/weekly-issue-375.html"&gt;一扇门的 Bug&lt;/a&gt;（#375）&lt;/p&gt;
-
-&lt;p&gt;&lt;a href="https://www.ruanyifeng.com/blog/2024/11/weekly-issue-325.html"&gt;VS Code 编辑器的下一站是 Zed？&lt;/a&gt;（#325）&lt;/p&gt;
-
-&lt;p&gt;&lt;a href="https://www.ruanyifeng.com/blog/2023/10/weekly-issue-275.html"&gt;彼得·蒂尔的实验&lt;/a&gt;（#275）&lt;/p&gt;
-
-&lt;p&gt;&lt;a href="https://www.ruanyifeng.com/blog/2022/09/weekly-issue-225.html"&gt;NPC 演员也是一种职业&lt;/a&gt;（#225）&lt;/p&gt;
-
-&lt;p&gt;（完）&lt;/p&gt;
-
-        &lt;div&gt;&lt;h3&gt;文档信息&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;版权声明：自由转载-非商用-非衍生-保持署名（&lt;a href="http://creativecommons.org/licenses/by-nc-nd/3.0/deed.zh"&gt;创意共享3.0许可证&lt;/a&gt;）&lt;/li&gt;
-&lt;li&gt;发表日期： &lt;abbr&gt;2026年12月 4日&lt;/abbr&gt;&lt;/li&gt;
-
-&lt;/ul&gt;&lt;/div&gt;        
-        &lt;div&gt;&lt;/div&gt;
-    </content>
-    <source>
-      <title>阮一峰的网络日志</title>
-      <link rel="self" href="https://www.ruanyifeng.com/blog/atom.xml"/>
-      <link rel="alternate" href="http://www.ruanyifeng.com/blog/"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:8edb17ab-6921-59c3-9d16-ca3a1b996bcd</id>
-    <title>怎么看待八炯被追杀？</title>
-    <updated>2026-11-25T00:00:00.000Z</updated>
+    <id>urn:uuid:8034dc96-b248-5697-bd17-b030f1a8c9bb</id>
+    <title>如何看待中国籍男子梁杰才在纽约地铁被美国人殴打致死？</title>
+    <updated>2026-12-05T00:00:00.000Z</updated>
     <author>
       <name>新·品葱</name>
     </author>
-    <published>2026-11-25T00:00:00.000Z</published>
-    <link rel="alternate" href="/question/78157"/>
+    <published>2026-12-05T00:00:00.000Z</published>
+    <link rel="alternate" href="/question/78228"/>
     <category term="每日速览"/>
-    <content type="html">八炯在节目中报道说他受到人的追杀令，&lt;br /&gt;&#xD;
-我的疑问：&lt;br /&gt;&#xD;
-你觉得他所述是真是假(我认为是真的）&lt;br /&gt;&#xD;
-你怎么判断这个人？&lt;br /&gt;&#xD;
-你觉得他是自导自演吗？</content>
+    <content type="html">如题</content>
     <source>
       <title>新·品葱</title>
       <link rel="self" href="https://pincong.rocks/feed"/>
       <link rel="alternate" href="/"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:0e8e92bb-b8f3-570c-9297-95d4fe66843e</id>
-    <title>Mac无损扩容4TB太爽了! 苹果官方支持的超稳定方案! 最新macOS外接硬盘安装保姆教程</title>
-    <updated>2026-11-19T10:12:28.000Z</updated>
-    <author>
-      <name>向北</name>
-    </author>
-    <published>2026-11-19T10:12:28.000Z</published>
-    <link rel="alternate" href="https://www.youtube.com/watch?v=Hv1_b1XGQsg"/>
-    <category term="每日速览"/>
-    <content type="html"/>
-    <source>
-      <title>向北</title>
-      <link rel="self" href="https://www.youtube.com/feeds/videos.xml?channel_id=UCe-TLzlrBZrJCavjQHll3lg"/>
-      <link rel="alternate" href="https://www.youtube.com/channel/UCe-TLzlrBZrJCavjQHll3lg"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:27713f41-849d-5fe3-bd0f-0e00d945517c</id>
-    <title>Mac安装Windows11教程,双系统同时用,目前体验最强的方案!小白也能轻松搞定</title>
-    <updated>2026-09-28T10:29:04.000Z</updated>
-    <author>
-      <name>向北</name>
-    </author>
-    <published>2026-09-28T10:29:04.000Z</published>
-    <link rel="alternate" href="https://www.youtube.com/watch?v=_eqvHv9Y_5E"/>
-    <category term="每日速览"/>
-    <content type="html"/>
-    <source>
-      <title>向北</title>
-      <link rel="self" href="https://www.youtube.com/feeds/videos.xml?channel_id=UCe-TLzlrBZrJCavjQHll3lg"/>
-      <link rel="alternate" href="https://www.youtube.com/channel/UCe-TLzlrBZrJCavjQHll3lg"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:0562026b-4cc8-5b82-a153-78fa0a4470b7</id>
-    <title>让NAS自动安装好iStoreOS和OpenList,小白也能玩转Docker和虚拟机,还能秒变打工人超强助理</title>
-    <updated>2026-09-15T09:31:13.000Z</updated>
-    <author>
-      <name>向北</name>
-    </author>
-    <published>2026-09-15T09:31:13.000Z</published>
-    <link rel="alternate" href="https://www.youtube.com/watch?v=LjJkF_m9V2k"/>
-    <category term="每日速览"/>
-    <content type="html"/>
-    <source>
-      <title>向北</title>
-      <link rel="self" href="https://www.youtube.com/feeds/videos.xml?channel_id=UCe-TLzlrBZrJCavjQHll3lg"/>
-      <link rel="alternate" href="https://www.youtube.com/channel/UCe-TLzlrBZrJCavjQHll3lg"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:98685ee0-8c7c-57d0-ad51-43bb5cab293e</id>
-    <title>全新硬件级远程控制神器! 外出轻松操控手机与电脑,熄屏也能唤醒, GL‑RMQ1远程KVM体验分享</title>
-    <updated>2026-09-04T03:42:52.000Z</updated>
-    <author>
-      <name>向北</name>
-    </author>
-    <published>2026-09-04T03:42:52.000Z</published>
-    <link rel="alternate" href="https://www.youtube.com/watch?v=2tqR8hrU2zE"/>
-    <category term="每日速览"/>
-    <content type="html"/>
-    <source>
-      <title>向北</title>
-      <link rel="self" href="https://www.youtube.com/feeds/videos.xml?channel_id=UCe-TLzlrBZrJCavjQHll3lg"/>
-      <link rel="alternate" href="https://www.youtube.com/channel/UCe-TLzlrBZrJCavjQHll3lg"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:fb04dd4b-0d7e-5bb8-b0bd-f4d063fb745f</id>
-    <title>轻松刷OpenWrt,全新高性价比便携WiFi7路由器,硬件全面升级: Cudy TR3600开箱测评</title>
-    <updated>2026-08-04T15:15:11.000Z</updated>
-    <author>
-      <name>向北</name>
-    </author>
-    <published>2026-08-04T15:15:11.000Z</published>
-    <link rel="alternate" href="https://www.youtube.com/watch?v=ZImow75hcXQ"/>
-    <category term="每日速览"/>
-    <content type="html"/>
-    <source>
-      <title>向北</title>
-      <link rel="self" href="https://www.youtube.com/feeds/videos.xml?channel_id=UCe-TLzlrBZrJCavjQHll3lg"/>
-      <link rel="alternate" href="https://www.youtube.com/channel/UCe-TLzlrBZrJCavjQHll3lg"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:34407d2c-dcf7-5982-8eb1-8b2053c48369</id>
-    <title>2026超强配置原生GoogleTV盒子.全新Homatics Box 4K Pro V2开箱评测</title>
-    <updated>2026-06-09T11:44:22.000Z</updated>
-    <author>
-      <name>向北</name>
-    </author>
-    <published>2026-06-09T11:44:22.000Z</published>
-    <link rel="alternate" href="https://www.youtube.com/watch?v=N_5QiHQ7xT8"/>
-    <category term="每日速览"/>
-    <content type="html"/>
-    <source>
-      <title>向北</title>
-      <link rel="self" href="https://www.youtube.com/feeds/videos.xml?channel_id=UCe-TLzlrBZrJCavjQHll3lg"/>
-      <link rel="alternate" href="https://www.youtube.com/channel/UCe-TLzlrBZrJCavjQHll3lg"/>
     </source>
   </entry>
   <entry>
@@ -3287,142 +2738,6 @@ Jesen退出英伟达随着特朗普下台后惨遭民主党迫害，郁郁而终
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:29e063f4-c477-599d-9e76-7557de3c5e64</id>
-    <title>省心易用,这台NAS也许更适合大部分人,绿联DH4300 Plus体验分享</title>
-    <updated>2026-05-29T12:44:45.000Z</updated>
-    <author>
-      <name>向北</name>
-    </author>
-    <published>2026-05-29T12:44:45.000Z</published>
-    <link rel="alternate" href="https://www.youtube.com/watch?v=w981ax318fw"/>
-    <category term="每日速览"/>
-    <content type="html"/>
-    <source>
-      <title>向北</title>
-      <link rel="self" href="https://www.youtube.com/feeds/videos.xml?channel_id=UCe-TLzlrBZrJCavjQHll3lg"/>
-      <link rel="alternate" href="https://www.youtube.com/channel/UCe-TLzlrBZrJCavjQHll3lg"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:4f739b1c-364c-5ff5-8f0d-f2ae8aa74b9d</id>
-    <title>高性价比4K显示器,Mac mini/迷你主机绝配!未来视野RV200Plus</title>
-    <updated>2026-01-28T09:09:05.000Z</updated>
-    <author>
-      <name>向北</name>
-    </author>
-    <published>2026-01-28T09:09:05.000Z</published>
-    <link rel="alternate" href="https://www.youtube.com/watch?v=R6ziWaP8wT0"/>
-    <category term="每日速览"/>
-    <content type="html"/>
-    <source>
-      <title>向北</title>
-      <link rel="self" href="https://www.youtube.com/feeds/videos.xml?channel_id=UCe-TLzlrBZrJCavjQHll3lg"/>
-      <link rel="alternate" href="https://www.youtube.com/channel/UCe-TLzlrBZrJCavjQHll3lg"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:2381fec8-6d10-5c2d-9189-99c3e324fc54</id>
-    <title>这台百元路由器轻松搞定外网访问(异地组网),还能当作轻NAS,蒲公英X1Pro评测分享</title>
-    <updated>2026-01-09T10:19:48.000Z</updated>
-    <author>
-      <name>向北</name>
-    </author>
-    <published>2026-01-09T10:19:48.000Z</published>
-    <link rel="alternate" href="https://www.youtube.com/watch?v=Ig2HWYC1Kew"/>
-    <category term="每日速览"/>
-    <content type="html"/>
-    <source>
-      <title>向北</title>
-      <link rel="self" href="https://www.youtube.com/feeds/videos.xml?channel_id=UCe-TLzlrBZrJCavjQHll3lg"/>
-      <link rel="alternate" href="https://www.youtube.com/channel/UCe-TLzlrBZrJCavjQHll3lg"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:8b67eb9c-feaf-5f93-9ea6-795f0cb07167</id>
-    <title>性能更强的OpenWrt迷你路由器,Wi-Fi7+全2.5G网口:GL-MT3600BE开箱测评</title>
-    <updated>2025-12-15T10:41:30.000Z</updated>
-    <author>
-      <name>向北</name>
-    </author>
-    <published>2025-12-15T10:41:30.000Z</published>
-    <link rel="alternate" href="https://www.youtube.com/watch?v=7Ml3KFVuYqU"/>
-    <category term="每日速览"/>
-    <content type="html"/>
-    <source>
-      <title>向北</title>
-      <link rel="self" href="https://www.youtube.com/feeds/videos.xml?channel_id=UCe-TLzlrBZrJCavjQHll3lg"/>
-      <link rel="alternate" href="https://www.youtube.com/channel/UCe-TLzlrBZrJCavjQHll3lg"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:5767960f-6153-5a13-bb65-1eb914997265</id>
-    <title>全闪NAS+机械NAS的完美组合!这台NAS解决了存储焦虑:铁威马 F4-425 Plus</title>
-    <updated>2025-12-05T11:43:18.000Z</updated>
-    <author>
-      <name>向北</name>
-    </author>
-    <published>2025-12-05T11:43:18.000Z</published>
-    <link rel="alternate" href="https://www.youtube.com/watch?v=yMTjMwMFtg4"/>
-    <category term="每日速览"/>
-    <content type="html"/>
-    <source>
-      <title>向北</title>
-      <link rel="self" href="https://www.youtube.com/feeds/videos.xml?channel_id=UCe-TLzlrBZrJCavjQHll3lg"/>
-      <link rel="alternate" href="https://www.youtube.com/channel/UCe-TLzlrBZrJCavjQHll3lg"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:292e5800-91d8-5a1a-bd89-f990713d7870</id>
-    <title>最酷炫的高性能小主机! 8K秒开,游戏无压力,轻松做主力电脑: 磐镭R9 7940HS评测分享</title>
-    <updated>2025-11-28T14:08:28.000Z</updated>
-    <author>
-      <name>向北</name>
-    </author>
-    <published>2025-11-28T14:08:28.000Z</published>
-    <link rel="alternate" href="https://www.youtube.com/watch?v=K6IbUl-nEyc"/>
-    <category term="每日速览"/>
-    <content type="html"/>
-    <source>
-      <title>向北</title>
-      <link rel="self" href="https://www.youtube.com/feeds/videos.xml?channel_id=UCe-TLzlrBZrJCavjQHll3lg"/>
-      <link rel="alternate" href="https://www.youtube.com/channel/UCe-TLzlrBZrJCavjQHll3lg"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:718e68d9-8a3e-5599-9580-158f2ad549ed</id>
-    <title>随时随地可外网访问!带触摸屏的硬件级远控神器!支持Wi-Fi6,被控机断网也能操控.GL-RM10远程KVM开箱体验</title>
-    <updated>2025-11-09T09:45:15.000Z</updated>
-    <author>
-      <name>向北</name>
-    </author>
-    <published>2025-11-09T09:45:15.000Z</published>
-    <link rel="alternate" href="https://www.youtube.com/watch?v=x5LjbbdHRw8"/>
-    <category term="每日速览"/>
-    <content type="html"/>
-    <source>
-      <title>向北</title>
-      <link rel="self" href="https://www.youtube.com/feeds/videos.xml?channel_id=UCe-TLzlrBZrJCavjQHll3lg"/>
-      <link rel="alternate" href="https://www.youtube.com/channel/UCe-TLzlrBZrJCavjQHll3lg"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:c14e63fb-b294-54d4-b498-d051942bc524</id>
-    <title>一步到位的“软路由”? 5个2.5G网口+ OpenWrt+ Wi-Fi7 一台就够了.GLiNet BE6500路由器开箱体验</title>
-    <updated>2025-11-02T12:22:10.000Z</updated>
-    <author>
-      <name>向北</name>
-    </author>
-    <published>2025-11-02T12:22:10.000Z</published>
-    <link rel="alternate" href="https://www.youtube.com/watch?v=1_4o-b9qvbE"/>
-    <category term="每日速览"/>
-    <content type="html"/>
-    <source>
-      <title>向北</title>
-      <link rel="self" href="https://www.youtube.com/feeds/videos.xml?channel_id=UCe-TLzlrBZrJCavjQHll3lg"/>
-      <link rel="alternate" href="https://www.youtube.com/channel/UCe-TLzlrBZrJCavjQHll3lg"/>
-    </source>
-  </entry>
-  <entry>
     <id>urn:uuid:1666dd95-2dfa-5569-8fd1-97656da74c91</id>
     <title>你是否认为1990~2010是黄金时代，你觉得无论中国还是西方会有多少人有类似看法？</title>
     <updated>2023-01-23T00:00:00.000Z</updated>
@@ -3433,31 +2748,6 @@ Jesen退出英伟达随着特朗普下台后惨遭民主党迫害，郁郁而终
     <link rel="alternate" href="/question/55498"/>
     <category term="每日速览"/>
     <content type="html"/>
-    <source>
-      <title>新·品葱</title>
-      <link rel="self" href="https://pincong.rocks/feed"/>
-      <link rel="alternate" href="/"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:3f070337-07bf-5728-acc6-eeea23601bd3</id>
-    <title>大家觉得，中共审核员制度，会不会成为摧毁中共的稻草</title>
-    <updated>2019-05-18T00:00:00.000Z</updated>
-    <author>
-      <name>新·品葱</name>
-    </author>
-    <published>2019-05-18T00:00:00.000Z</published>
-    <link rel="alternate" href="/question/4276"/>
-    <category term="每日速览"/>
-    <content type="html">今天聊天，得知网络审核员，每个月要学习最新的国外形势，删除的违禁内容等等&lt;br /&gt;
-突然发现，这样中共不是反而，逼迫几百万审核员，了解全国中共做的丑事马？&lt;br /&gt;
-比如他们就会被逼去了解64，去了解郭文贵，去了解习禁评，去了解赵家人的名单，集中营等等&lt;br /&gt;
-&lt;br /&gt;
-那这几百万人，不就等于都是掌握了所有中共的罪证？有点脑子的回家想想，结合国家的形势，不就都明白了吗?&lt;br /&gt;
-&lt;br /&gt;
-而机器审查更危险，做设定的人，将巨有远超政府的权力，他的个人行为就可以彻底摧毁无数评控员的做法&lt;br /&gt;
-&lt;br /&gt;
-中共为何留下这么一个大的漏洞，这不是让所有禁词，等于永远是作为“活的”知识，而被不断地传承下去马？这样十几年后，反党的人民运动，岂不是有了无数掌握真相的人？</content>
     <source>
       <title>新·品葱</title>
       <link rel="self" href="https://pincong.rocks/feed"/>
