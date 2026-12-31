@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:uuid:af33ed77-a8ec-5202-96df-f3e6cff2c40a</id>
   <title>每日速览 — Feeds</title>
-  <updated>2026-12-31T04:00:00.000Z</updated>
+  <updated>2026-12-31T19:39:17.677Z</updated>
   <author>
     <name>Feeds</name>
   </author>
@@ -10,6 +10,698 @@
   <link rel="self" type="application/atom+xml" href="https://yhqyangbin-crypto.github.io/rss-reader/feeds/categories/325214c62997b5dae326b9231565ecc48a3f6156699bc3fe7f548ca4c30ca650.xml"/>
   <link rel="alternate" type="text/html" href="https://yhqyangbin-crypto.github.io/rss-reader/"/>
   <subtitle>Distinct stored items belonging to 每日速览</subtitle>
+  <entry>
+    <id>urn:uuid:ebfb51ce-6466-5b36-bbb0-6ee4a56a0453</id>
+    <title>我们不是什么</title>
+    <updated>2026-12-31T19:39:17.677Z</updated>
+    <author>
+      <name>豆瓣电影 一周口碑榜</name>
+    </author>
+    <published>2026-12-31T19:39:17.677Z</published>
+    <link rel="alternate" href="https://movie.douban.com/subject/37421915/"/>
+    <category term="每日速览"/>
+    <content type="html">&lt;p&gt;评分：6.9分&lt;/p&gt;&lt;p&gt;标签：2026 / 中国香港 / 剧情 同性 犯罪 / 邱礼涛 / 谭耀文 江熚生&lt;/p&gt;&lt;p&gt;影片信息：剧情围绕一宗情人节发生的双层巴士爆炸惨剧展开，重案组邀请已离职的前鉴证专家复出调查，逐步揭开两名乘客背后被社会边缘化的悲剧。&lt;/p&gt;&lt;p&gt;&lt;img src="https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2927581246.webp" /&gt;&lt;img src="https://img9.doubanio.com/view/photo/m/public/p2930607534.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2930607533.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2930809327.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2930809309.webp" /&gt;&lt;/p&gt;</content>
+    <source>
+      <title>豆瓣电影 一周口碑榜</title>
+      <link rel="self" href="https://rsshub.rssforever.com/douban/movie/weekly"/>
+      <link rel="alternate" href="https://m.douban.com/subject_collection/movie_weekly_best"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:40c4b2c7-11ef-5c2b-9eb0-f6755ef01dc6</id>
+    <title>雷·古恩：黑暗星城</title>
+    <updated>2026-12-31T19:39:17.676Z</updated>
+    <author>
+      <name>豆瓣电影 一周口碑榜</name>
+    </author>
+    <published>2026-12-31T19:39:17.676Z</published>
+    <link rel="alternate" href="https://movie.douban.com/subject/35807331/"/>
+    <category term="每日速览"/>
+    <content type="html">&lt;p&gt;评分：7.3分&lt;/p&gt;&lt;p&gt;标签：2026 / 美国 加拿大 西班牙 / 喜剧 动作 科幻 动画 悬疑 家庭 犯罪 冒险 / 布拉德·伯德 / 山姆·洛克威尔 斯嘉丽·约翰逊&lt;/p&gt;&lt;p&gt;影片信息：一个位于平行未来世界的巨型城市里，私家侦探雷蒙德·冈恩被卷入了一起涉及外星人、谋杀案以及一位名叫维纳斯·诺瓦的多媒体明星的案件。&lt;/p&gt;&lt;p&gt;&lt;img src="https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2938412184.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2931451247.webp" /&gt;&lt;img src="https://img9.doubanio.com/view/photo/m/public/p2931451246.webp" /&gt;&lt;img src="https://img9.doubanio.com/view/photo/m/public/p2933530424.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2933530422.webp" /&gt;&lt;/p&gt;</content>
+    <source>
+      <title>豆瓣电影 一周口碑榜</title>
+      <link rel="self" href="https://rsshub.rssforever.com/douban/movie/weekly"/>
+      <link rel="alternate" href="https://m.douban.com/subject_collection/movie_weekly_best"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:b5f7ae60-b287-5b0f-8ca6-8f33dec050cb</id>
+    <title>我演洛奇</title>
+    <updated>2026-12-31T19:39:17.676Z</updated>
+    <author>
+      <name>豆瓣电影 一周口碑榜</name>
+    </author>
+    <published>2026-12-31T19:39:17.676Z</published>
+    <link rel="alternate" href="https://movie.douban.com/subject/36885904/"/>
+    <category term="每日速览"/>
+    <content type="html">&lt;p&gt;评分：7.9分&lt;/p&gt;&lt;p&gt;标签：2026 / 美国 / 剧情 传记 / 彼得·法雷里 / 安东尼·伊波利托 安娜索菲亚·罗伯&lt;/p&gt;&lt;p&gt;影片信息：影片聚焦西尔维斯特·史泰龙和《洛奇》这部经典电影的制作过程，以至背后鲜为人知的传奇故事。&lt;/p&gt;&lt;p&gt;&lt;img src="https://img2.doubanio.com/view/photo/m_ratio_poster/public/p2938331801.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2937077817.webp" /&gt;&lt;img src="https://img2.doubanio.com/view/photo/m/public/p2926366591.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2938427093.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2938427092.webp" /&gt;&lt;/p&gt;</content>
+    <source>
+      <title>豆瓣电影 一周口碑榜</title>
+      <link rel="self" href="https://rsshub.rssforever.com/douban/movie/weekly"/>
+      <link rel="alternate" href="https://m.douban.com/subject_collection/movie_weekly_best"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:b9c5a98c-bfe3-58ff-8c77-211def359030</id>
+    <title>迷鼠</title>
+    <updated>2026-12-31T19:39:17.676Z</updated>
+    <author>
+      <name>豆瓣电影 一周口碑榜</name>
+    </author>
+    <published>2026-12-31T19:39:17.676Z</published>
+    <link rel="alternate" href="https://movie.douban.com/subject/35295315/"/>
+    <category term="每日速览"/>
+    <content type="html">&lt;p&gt;评分：7.3分&lt;/p&gt;&lt;p&gt;标签：2026 / 美国 / 剧情 / 凯莉·奥沙利文 亚历克斯·汤普森 / 苏菲·奥康内多 凯瑟琳·马伦·库普费勒&lt;/p&gt;&lt;p&gt;影片信息：高中毕业前的夏天伊始，凯莉与明妮的亲密关系骤然破裂。失去了这位充满魅力的挚友指引，迷茫的明妮开始与凯莉的母亲建立起一段复杂而微妙的友谊。&lt;/p&gt;&lt;p&gt;&lt;img src="https://img2.doubanio.com/view/photo/m_ratio_poster/public/p2934271761.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2938511608.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2938511609.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2938511597.webp" /&gt;&lt;img src="https://img9.doubanio.com/view/photo/m/public/p2938511594.webp" /&gt;&lt;/p&gt;</content>
+    <source>
+      <title>豆瓣电影 一周口碑榜</title>
+      <link rel="self" href="https://rsshub.rssforever.com/douban/movie/weekly"/>
+      <link rel="alternate" href="https://m.douban.com/subject_collection/movie_weekly_best"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:d43990a0-94d1-5d40-8271-fd125a570425</id>
+    <title>克里夫·布斯的惊险再冒险</title>
+    <updated>2026-12-31T19:39:17.676Z</updated>
+    <author>
+      <name>豆瓣电影 一周口碑榜</name>
+    </author>
+    <published>2026-12-31T19:39:17.676Z</published>
+    <link rel="alternate" href="https://movie.douban.com/subject/37296243/"/>
+    <category term="每日速览"/>
+    <content type="html">&lt;p&gt;评分：7.9分&lt;/p&gt;&lt;p&gt;标签：2026 / 美国 / 剧情 喜剧 惊悚 犯罪 / 大卫·芬奇 / 布拉德·皮特 伊丽莎白·德比齐&lt;/p&gt;&lt;p&gt;影片信息：影片聚焦布拉德·皮特饰演的特技演员克利夫·布斯，讲述他作为片场问题处理人在好莱坞斡旋的故事。&lt;/p&gt;&lt;p&gt;&lt;img src="https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2937172632.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2932587223.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2938542869.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2936883632.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2936849099.webp" /&gt;&lt;/p&gt;</content>
+    <source>
+      <title>豆瓣电影 一周口碑榜</title>
+      <link rel="self" href="https://rsshub.rssforever.com/douban/movie/weekly"/>
+      <link rel="alternate" href="https://m.douban.com/subject_collection/movie_weekly_best"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:2d5f0f94-4b27-5e2c-a672-897dd5a23874</id>
+    <title>附带伤亡</title>
+    <updated>2026-12-31T19:39:17.675Z</updated>
+    <author>
+      <name>豆瓣电影 一周口碑榜</name>
+    </author>
+    <published>2026-12-31T19:39:17.675Z</published>
+    <link rel="alternate" href="https://movie.douban.com/subject/38617828/"/>
+    <category term="每日速览"/>
+    <content type="html">&lt;p&gt;评分：8.4分&lt;/p&gt;&lt;p&gt;标签：2026 / 英国 美国 / 纪录片 / 尤瓦尔·亚伯拉罕 拉谢尔·瑟尔 / 尤瓦尔·亚伯拉罕&lt;/p&gt;&lt;p&gt;影片信息：影片通过内部人士的匿名证词，展示以军AI作战体系如何预先计算平民伤亡，并将生命视作可承受的“附带伤害”。杀戮被简化为屏幕上的远程操作，战争的人性温度由此被剥离。&lt;/p&gt;&lt;p&gt;&lt;img src="https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2936133407.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2935259862.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2937169007.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2938489577.webp" /&gt;&lt;img src="https://img9.doubanio.com/view/photo/m/public/p2938489576.webp" /&gt;&lt;/p&gt;</content>
+    <source>
+      <title>豆瓣电影 一周口碑榜</title>
+      <link rel="self" href="https://rsshub.rssforever.com/douban/movie/weekly"/>
+      <link rel="alternate" href="https://m.douban.com/subject_collection/movie_weekly_best"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:ed0364e0-d2d6-5b20-8fd1-e0a0c216f4db</id>
+    <title>无处安放我的双眼</title>
+    <updated>2026-12-31T19:39:17.675Z</updated>
+    <author>
+      <name>豆瓣电影 一周口碑榜</name>
+    </author>
+    <published>2026-12-31T19:39:17.675Z</published>
+    <link rel="alternate" href="https://movie.douban.com/subject/38208000/"/>
+    <category term="每日速览"/>
+    <content type="html">&lt;p&gt;评分：7.7分&lt;/p&gt;&lt;p&gt;标签：2026 / 韩国 / 剧情 / 洪常秀 / 金敏喜 崔明吉&lt;/p&gt;&lt;p&gt;影片信息：讲述了尚熙时隔10年重返济州岛探望母亲的故事，她在与哥哥重逢、结识继父及其女儿的同时，也在家庭关系与个人追求之间寻求平衡。&lt;/p&gt;&lt;p&gt;&lt;img src="https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2936863130.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2933953957.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2933953958.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2933954143.webp" /&gt;&lt;img src="https://img9.doubanio.com/view/photo/m/public/p2933953956.webp" /&gt;&lt;/p&gt;</content>
+    <source>
+      <title>豆瓣电影 一周口碑榜</title>
+      <link rel="self" href="https://rsshub.rssforever.com/douban/movie/weekly"/>
+      <link rel="alternate" href="https://m.douban.com/subject_collection/movie_weekly_best"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:724ebf5e-4eab-5342-a831-263b9622ad27</id>
+    <title>峡湾</title>
+    <updated>2026-12-31T19:39:17.674Z</updated>
+    <author>
+      <name>豆瓣电影 一周口碑榜</name>
+    </author>
+    <published>2026-12-31T19:39:17.674Z</published>
+    <link rel="alternate" href="https://movie.douban.com/subject/37168181/"/>
+    <category term="每日速览"/>
+    <content type="html">&lt;p&gt;评分：8.0分&lt;/p&gt;&lt;p&gt;标签：2026 / 罗马尼亚 法国 挪威 丹麦 芬兰 瑞典 / 剧情 惊悚 / 克里斯蒂安·蒙吉 / 塞巴斯蒂安·斯坦 雷娜特·赖因斯夫&lt;/p&gt;&lt;p&gt;影片信息：故事聚焦于格奥尔基一家，讲述这家人从罗马尼亚搬迁至挪威一座偏远小村庄后，本与邻居相处融洽，却意外陷入一桩令人不安的指控。&lt;/p&gt;&lt;p&gt;&lt;img src="https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2935830446.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2931864227.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2931864223.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2935830530.webp" /&gt;&lt;img src="https://img2.doubanio.com/view/photo/m/public/p2935830531.webp" /&gt;&lt;/p&gt;</content>
+    <source>
+      <title>豆瓣电影 一周口碑榜</title>
+      <link rel="self" href="https://rsshub.rssforever.com/douban/movie/weekly"/>
+      <link rel="alternate" href="https://m.douban.com/subject_collection/movie_weekly_best"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:4772dce1-06a1-5b7d-8829-430304a64609</id>
+    <title>罗摩衍那：传奇崛起</title>
+    <updated>2026-12-31T19:39:17.673Z</updated>
+    <author>
+      <name>豆瓣电影 一周口碑榜</name>
+    </author>
+    <published>2026-12-31T19:39:17.673Z</published>
+    <link rel="alternate" href="https://movie.douban.com/subject/36899714/"/>
+    <category term="每日速览"/>
+    <content type="html">&lt;p&gt;评分：8.2分&lt;/p&gt;&lt;p&gt;标签：2026 / 印度 / 剧情 动作 奇幻 冒险 / 涅提·蒂瓦里 / 兰比尔·卡普尔 亚什&lt;/p&gt;&lt;p&gt;影片信息：魔王罗波那作恶多端，欲用武力一统三界。毗湿奴神化身罗摩降临凡尘，担起守护众生的重任。&lt;/p&gt;&lt;p&gt;&lt;img src="https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2937913304.webp" /&gt;&lt;img src="https://img9.doubanio.com/view/photo/m/public/p2934525934.webp" /&gt;&lt;img src="https://img9.doubanio.com/view/photo/m/public/p2938500204.webp" /&gt;&lt;img src="https://img2.doubanio.com/view/photo/m/public/p2938456461.webp" /&gt;&lt;img src="https://img9.doubanio.com/view/photo/m/public/p2938456455.webp" /&gt;&lt;/p&gt;</content>
+    <source>
+      <title>豆瓣电影 一周口碑榜</title>
+      <link rel="self" href="https://rsshub.rssforever.com/douban/movie/weekly"/>
+      <link rel="alternate" href="https://m.douban.com/subject_collection/movie_weekly_best"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:ee8a31ec-a2c0-5d66-a9a1-b9ffdad76bcc</id>
+    <title>以他人之名</title>
+    <updated>2026-12-31T19:39:17.668Z</updated>
+    <author>
+      <name>豆瓣电影 一周口碑榜</name>
+    </author>
+    <published>2026-12-31T19:39:17.668Z</published>
+    <link rel="alternate" href="https://movie.douban.com/subject/37854570/"/>
+    <category term="每日速览"/>
+    <content type="html">&lt;p&gt;评分：8.4分&lt;/p&gt;&lt;p&gt;标签：2026 / 西班牙 / 剧情 悬疑 惊悚 犯罪 / 奥里奥尔·保罗 / 爱德华·费尔南德斯 马里奥·卡萨斯&lt;/p&gt;&lt;p&gt;影片信息：故事发生在一场将全国推入混乱与不安的全面大停电中，以此极限情境构建起一部扣人心弦的惊悚悬疑片。&lt;/p&gt;&lt;p&gt;&lt;img src="https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2938352566.webp" /&gt;&lt;img src="https://img2.doubanio.com/view/photo/m/public/p2938261871.webp" /&gt;&lt;img src="https://img9.doubanio.com/view/photo/m/public/p2938261875.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2938261870.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2938261873.webp" /&gt;&lt;/p&gt;</content>
+    <source>
+      <title>豆瓣电影 一周口碑榜</title>
+      <link rel="self" href="https://rsshub.rssforever.com/douban/movie/weekly"/>
+      <link rel="alternate" href="https://m.douban.com/subject_collection/movie_weekly_best"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:e321d0e4-cce9-527f-823e-9cd8ed174644</id>
+    <title>萝卜空手而来，西蒙独揽安利之王！｜《安利之王》第7期</title>
+    <updated>2026-12-31T15:00:00.000Z</updated>
+    <author>
+      <name>机核 GCORES</name>
+    </author>
+    <published>2026-12-31T15:00:00.000Z</published>
+    <link rel="alternate" href="https://www.gcores.com/radios/224006"/>
+    <category term="每日速览"/>
+    <content type="html">&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/8990395ad13f58e16dfe7808e8aaf970d6bce99c07f7d68e51cce60f8cf5ebba.jpg" /&gt;&lt;p&gt;本期时间轴制作：天行&lt;/p&gt;&lt;p&gt;安无可利，新年快乐&lt;/p&gt;</content>
+    <source>
+      <title>机核 GCORES</title>
+      <link rel="self" href="https://www.gcores.com/rss"/>
+      <link rel="alternate" href="https://www.gcores.com"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:098e5a3d-e90c-5bbd-978b-f391dd2fe3a8</id>
+    <title>【CDT月度视频】十二月之声（2026）—— “我们失去的，不仅仅是几个词汇”</title>
+    <updated>2026-12-31T14:40:32.000Z</updated>
+    <author>
+      <name>既要又要还要</name>
+    </author>
+    <published>2026-12-31T14:40:32.000Z</published>
+    <link rel="alternate" href="https://chinadigitaltimes.net/chinese/735472.html"/>
+    <category term="每日速览"/>
+    <content type="html">&lt;a href="https://chinadigitaltimes.net/chinese/735472.html"&gt;&lt;img width="564" height="240" src="https://yhqyangbin-crypto.github.io/rss-reader/media/55cb8a9816f2260c702b5c44ae1d31c0876ecbc54124a9daf52efb6e42b42955.jpg" alt="" loading="lazy" /&gt;&lt;/a&gt;&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;2026年12月，中国数字时代搜集整理了过去一个月（2026.12.1—2026.12.29）期间反映国内热点事件的网络视频，以时间为序进行混剪制作了本月月度视频——《十二月之声（2026）》。&lt;/p&gt;
+&lt;p&gt;在内容上，该片揭示了当局的言论审查、权利打压，也记录了民间疾苦、民众呐喊与抗争；在形式上，该片模仿了2022年4月22日发布、随即风行全网并遭到审查的抗议上海封城的短片《四月之声》。&lt;/p&gt;
+&lt;p&gt;我们谨以此片向这部匿名作品致敬。本项目也将持续更新，直到《四月之声》及同类影片在中国解禁。&lt;/p&gt;
+&lt;p&gt;注：我们会先后发布月度视频彩色版、黑白版。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;致谢：&lt;/strong&gt;感谢 @李老师不是你老师 、@YesterdayBigcat 对中国相关事件素材的收集与分享。&lt;/p&gt;
+&lt;div&gt;
+&lt;div&gt;&lt;div&gt;&lt;span&gt;&lt;/span&gt;CDT 档案卡&lt;/div&gt;&lt;div&gt;
+&lt;strong&gt;标题：&lt;/strong&gt;【CDT月度视频】十二月之声（2026）—— “我们失去的，不仅仅是几个词汇”&lt;br /&gt;
+&lt;strong&gt;作者：&lt;/strong&gt;中国数字时代&lt;br /&gt;
+&lt;strong&gt;发表日期：&lt;/strong&gt;2026.12.31&lt;br /&gt;
+&lt;strong&gt;主题归类：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E5%9B%9B%E6%9C%88%E4%B9%8B%E5%A3%B0" target="_blank"&gt;四月之声&lt;/a&gt;&lt;br /&gt;
+&lt;strong&gt;CDS收藏：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/chinese/chronicle-of-major-events" target="_blank"&gt;大事记&lt;/a&gt;&lt;br /&gt;
+&lt;strong&gt;版权说明：&lt;/strong&gt;该作品版权归中国数字时代所有，欢迎个人、媒体和研究机构在注明来源的前提下免费使用。&lt;a href="https://chinadigitaltimes.net/chinese/copyright"&gt;详细版权说明&lt;/a&gt;。
+&lt;/div&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;ul&gt;
+&lt;li&gt;2026.12.1 中国留学生在东京车站推人致死&lt;/li&gt;
+&lt;li&gt;2026.12.2 安徽砀山电视台称，使用VPN访问外网违法&lt;/li&gt;
+&lt;li&gt;2026.12.2 广州车展应急演练，黑衣人用黑布围住打伞者&lt;/li&gt;
+&lt;li&gt;2026.12.2 网友带无人机乘高铁经北京，遭登记和全程关注&lt;/li&gt;
+&lt;li&gt;2026.12.3 云南陆良摊贩被赶入收费市场，怒斥政府是强盗&lt;/li&gt;
+&lt;li&gt;2026.12.3 西安城管上门要求面馆订阅报纸&lt;/li&gt;
+&lt;li&gt;2026.12.3 广州天河一外卖员当街高喊，我们不做奴隶，要做人&lt;/li&gt;
+&lt;li&gt;2026.12.5 官媒称美国人看病掏空储蓄，网友讽刺请党放心&lt;/li&gt;
+&lt;li&gt;2026.12.5 福建宁德吉坑隧道发生火灾，致26人遇难&lt;/li&gt;
+&lt;li&gt;2026.12.5 郑州钱学森学校停办，近千高中生抗议&lt;/li&gt;
+&lt;li&gt;2026.12.6 博主呼吁学校保障学生如厕时间&lt;/li&gt;
+&lt;li&gt;2026.12.6 深圳城中村居民用灭火器喷退强拆队&lt;/li&gt;
+&lt;li&gt;2026.12.7 广东东莞梨川大桥扶手锈裂，用塑料扎带箍住&lt;/li&gt;
+&lt;li&gt;2026.12.7 广东珠海外卖员按倒保安，大喊得饶人处且饶人&lt;/li&gt;
+&lt;li&gt;2026.12.8 贵阳街头工人凌晨4点戴着安全帽等活&lt;/li&gt;
+&lt;li&gt;2026.12.8 挑山工抬变压器上泰山，网友问薪资多少&lt;/li&gt;
+&lt;li&gt;2026.12.9 辽宁鞍山环卫工清理积雪，连续作业24小时&lt;/li&gt;
+&lt;li&gt;2026.12.9 梁杰财案后“让我们讨论政治”，视频在小红书走红&lt;/li&gt;
+&lt;li&gt;2026.12.10 广东东莞一公司抽查监控，警告上厕所超时员工&lt;/li&gt;
+&lt;li&gt;2026.12.10 吉林白山社区全员打电话催缴医保，自嘲像在园区&lt;/li&gt;
+&lt;li&gt;2026.12.11 湖南长沙某村召开医保催缴紧火会&lt;/li&gt;
+&lt;li&gt;2026.12.11 抖音博主怀念经济上行期的圣诞节&lt;/li&gt;
+&lt;li&gt;2026.12.11 BBC纪录片《上岸》，讲述中国毕业生求职困境&lt;/li&gt;
+&lt;li&gt;2026.12.12 抖音现央国企招聘骗局视频，称毕业生免考即可入职&lt;/li&gt;
+&lt;li&gt;2026.12.12 比亚迪巴西工厂承包商欠薪，中国工人欲跳楼讨薪&lt;/li&gt;
+&lt;li&gt;2026.12.13 媒体炒作学生自费买抗日罪证，批发商出面揭底&lt;/li&gt;
+&lt;li&gt;2026.12.13 美国和加拿大多城集会，举行全美梁杰财纪念日&lt;/li&gt;
+&lt;li&gt;2026.12.14 中国全平台封禁GTA6，相关视频大面积下架&lt;/li&gt;
+&lt;li&gt;2026.12.14 山东阳谷提前关停唯一热电厂，十多万人挨冻20多天&lt;/li&gt;
+&lt;li&gt;2026.12.15 开封街头问哪座城市名不副实，网友晒地名&lt;/li&gt;
+&lt;li&gt;2026.12.17 北京上千人排队卖血领补贴&lt;/li&gt;
+&lt;li&gt;2026.12.17 央视跨年晚会张掖分会场，网友嘲讽群演竭尽全力地笑&lt;/li&gt;
+&lt;li&gt;2026.12.18 男子向甘肃灾区捐1毛，P图称捐百万被拘&lt;/li&gt;
+&lt;li&gt;2026.12.18 海军女兵称我怕打仗不用我，评论区翻车&lt;/li&gt;
+&lt;li&gt;2026.12.18 人民日报再劝青年自找苦吃，评论区被关闭&lt;/li&gt;
+&lt;li&gt;2026.12.18 甘肃会宁灾民缺少物资，官媒宣传挖出马恩文选&lt;/li&gt;
+&lt;li&gt;2026.12.18 湖南长沙骑手领取关怀物资，被要求扫码发抖音&lt;/li&gt;
+&lt;li&gt;2026.12.19 卫健委专家建议外卖骑手，利用跑单间隙健身&lt;/li&gt;
+&lt;li&gt;2026.12.20 上海清退不合规网约车，市民加价也打不到车&lt;/li&gt;
+&lt;li&gt;2026.12.20 西安赛格商场再次发生坠楼事件&lt;/li&gt;
+&lt;li&gt;2026.12.21 安徽安庆外卖骑手大雪天送餐，一单仅2元多&lt;/li&gt;
+&lt;li&gt;2026.12.21 河北保定警察带警犬入户搜查烟花爆竹&lt;/li&gt;
+&lt;li&gt;2026.12.21 网友街头送《共产党宣言》，自己也说不清内容&lt;/li&gt;
+&lt;li&gt;2026.12.22 博主发布视频《言论审查正在杀死中文》&lt;/li&gt;
+&lt;li&gt;2026.12.22 深圳罗湖警察手持盾牌驱赶桥洞露宿者&lt;/li&gt;
+&lt;li&gt;2026.12.22 旅加网友公开新疆警方通话，称被要求删帖&lt;/li&gt;
+&lt;li&gt;2026.12.23 男子收款后账户被冻结，质疑反诈到底在反诈谁&lt;/li&gt;
+&lt;li&gt;2026.12.23 河北雄安残障男子被当苦力至少20年&lt;/li&gt;
+&lt;li&gt;2026.12.24 东南大学学生携带自制炸弹，爆炸后被警察带走&lt;/li&gt;
+&lt;li&gt;2026.12.25 港中深学生在荣誉墙前齐唱歌曲，悼念许艺馨&lt;/li&gt;
+&lt;li&gt;2026.12.26 中国多地禁止学生过圣诞，商圈圣诞树被拆除&lt;/li&gt;
+&lt;li&gt;2026.12.26 贵州铜仁中学批斗圣诞老人，学生高喊滚出去&lt;/li&gt;
+&lt;li&gt;2026.12.26 外卖员走进国新办记者见面会，遭网友质疑身份&lt;/li&gt;
+&lt;li&gt;2026.12.26 湖南韶山毛泽东广场民众高喊，劳动者万岁&lt;/li&gt;
+&lt;li&gt;2026.12.26 人民日报驳斥经济寒冬论，遭网民集体嘲讽&lt;/li&gt;
+&lt;li&gt;2026.12.27 北京锡安教会牧师金明日，讲述被关押266天拒不认罪&lt;/li&gt;
+&lt;li&gt;2026.12.27 本科毕业生月薪2000元，用塑料袋蒙面诉苦&lt;/li&gt;
+&lt;li&gt;2026.12.27 大学毕业生找不到出路，只能做保洁，遭母亲责骂&lt;/li&gt;
+&lt;li&gt;2026.12.27 长津湖纪念日金正恩女儿滑雪，遭网友讽刺&lt;/li&gt;
+&lt;li&gt;2026.12.27 中国版特斯拉内置豆包称，台湾是中国一部分&lt;/li&gt;
+&lt;li&gt;2026.12.28 美国博主格雷老师写歌讽刺中共，B站账号被封&lt;/li&gt;
+&lt;li&gt;2026.12.29 乌克兰动保组织谈及，网红老虎“宫百万”现状&lt;/li&gt;
+&lt;/ul&gt;</content>
+    <source>
+      <title>中国数字时代 CDT 中文</title>
+      <link rel="self" href="https://chinadigitaltimes.net/chinese/feed/"/>
+      <link rel="alternate" href="https://chinadigitaltimes.net/chinese"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:d3141183-5aa4-537b-9133-ff9aa6210aac</id>
+    <title>【年终专题】那些无法用母语讨回的公道……2026年度人物：“告洋状”的中国劳动者</title>
+    <updated>2026-12-31T14:00:09.000Z</updated>
+    <author>
+      <name>不忘初心</name>
+    </author>
+    <published>2026-12-31T14:00:09.000Z</published>
+    <link rel="alternate" href="https://chinadigitaltimes.net/chinese/735177.html"/>
+    <category term="每日速览"/>
+    <content type="html">&lt;a href="https://chinadigitaltimes.net/chinese/735177.html"&gt;&lt;img width="564" height="240" src="https://yhqyangbin-crypto.github.io/rss-reader/media/1b656fd56512e5aa1f65871b2d7960f6d8cddd588641d0ea6075396a96f5024c.jpg" alt="" loading="lazy" /&gt;&lt;/a&gt;&lt;div&gt;
+&lt;div&gt;&lt;div&gt;&lt;span&gt;&lt;/span&gt;CDT 档案卡&lt;/div&gt;&lt;div&gt;
+&lt;strong&gt;标题：&lt;/strong&gt;【年终专题】那些无法用母语讨回的公道……2026年度人物：“告洋状”的中国劳动者&lt;br /&gt;
+&lt;strong&gt;作者：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E4%B8%AD%E5%9B%BD%E6%95%B0%E5%AD%97%E6%97%B6%E4%BB%A3" target="_blank"&gt;中国数字时代&lt;/a&gt;&lt;br /&gt;
+&lt;strong&gt;发表日期：&lt;/strong&gt;2026.12.31&lt;br /&gt;
+&lt;strong&gt;主题归类：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/tag/%E5%B9%B4%E5%BA%A6%E4%BA%BA%E7%89%A9" target="_blank"&gt;CDT年度人物&lt;/a&gt;&lt;br /&gt;
+&lt;strong&gt;CDS收藏：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E4%BA%BA%E7%89%A9%E9%A6%86" target="_blank"&gt;人物馆&lt;/a&gt;&lt;br /&gt;
+&lt;strong&gt;版权说明：&lt;/strong&gt;该作品版权归原作者所有。中国数字时代仅对原作进行存档，以对抗中国的网络审查。&lt;a href="https://chinadigitaltimes.net/chinese/copyright"&gt;详细版权说明&lt;/a&gt;。
+&lt;/div&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;p&gt;&lt;strong&gt;CDT编者按：2026年即将过去，中国数字时代为读者整理了年终专题，包括年度每日一语、年度404文章、年度敏感词、年度报告汇、年度人物等。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;本文是年终专题最后一篇。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;2026年8月8日，常州星宇车灯股份有限公司（下称星宇股份）&lt;a href="https://www.infzm.com/contents/329686" target="_blank"&gt;约谈&lt;/a&gt;了一批入职才一个多月的大学毕业生。人事部门告诉他们，当天签字走人，可以领半个月工资。离职证明上得写“个人原因”。&lt;/p&gt;
+&lt;p&gt;十九天后，星宇股份&lt;a href="https://finance.sina.com.cn/wm/2026-08-27/doc-inipthnu0405583.shtml" target="_blank"&gt;向毕业生和家人公开道歉&lt;/a&gt;。致歉信里写道：&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;“2026年夏天，440名同学满怀憧憬走进星宇大家庭。由于我们的原因，致使107位同学离开了星宇。”&lt;/strong&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;从“个人原因”到“我们的原因”，这群年轻人做了些什么？&lt;/p&gt;
+&lt;p&gt;&lt;img alt="img" src="https://yhqyangbin-crypto.github.io/rss-reader/media/0cc5e1543bd4c6fc0f7c0770f41d1263c4447319d1adfac71c562ed2b2ba83b6.png" /&gt;&lt;/p&gt;
+&lt;p&gt;星宇股份向107位被劝退应届生致歉&lt;/p&gt;
+&lt;p&gt;除了&lt;a href="https://theinitium.com/20260904-whatsnew-xingyu-graduates-recruitment-mercedes-volkswagen-probe-zh-hans/" target="_blank"&gt;与公司协商、联系媒体&lt;/a&gt;、向常州的劳动监察部门投诉之外，这群毕业生还查阅了星宇的客户名单，找到&lt;a href="https://finance.sina.cn/2026-09-11/detail-inirnaiv5326232.d.html" target="_blank"&gt;大众、奔驰、宝马等汽车制造商的供应链合规投诉渠道&lt;/a&gt;，分工将&lt;a href="https://chinadigitaltimes.net/chinese/731439.html"&gt;录用通知、劳动合同、约谈录音和聊天记录整理成上百页的材料，翻译成英文&lt;/a&gt;，向这些采购星宇车灯的跨国企业举报供应商侵犯劳动者权益。此外，他们还将投诉邮件发给了&lt;a href="https://theinitium.com/20260904-whatsnew-xingyu-graduates-recruitment-mercedes-volkswagen-probe-zh-hans/" target="_blank"&gt;正在审核星宇第二次上市申请的香港交易所&lt;/a&gt;。&lt;/p&gt;
+&lt;p&gt;同一个夏天，芬兰广播公司（Yle）的记者也在和&lt;a href="https://yle.fi/a/74-20240660" target="_blank"&gt;一群中国工人通信&lt;/a&gt;。他们正在芬兰东南部的海港城市科特卡（Kotka）建设一座电池材料厂。写信的人不肯透露姓名，也不愿见面，他们害怕老板发现他们私自联系记者。&lt;/p&gt;
+&lt;p&gt;在中文互联网上，“告洋状”这个带着&lt;a href="https://chinadigitaltimes.net/space/%25E5%2591%258A%25E6%25B4%258B%25E7%258A%25B6"&gt;“家丑外扬”意味的老词&lt;/a&gt;，因中国工人向跨国公司和境外监管机构维权而流行起来。中国数字时代将这些&lt;a href="https://chinadigitaltimes.net/chinese/731490.html"&gt;“告洋状”&lt;/a&gt;的中国劳动者选为2026年度人物。&lt;/p&gt;
+&lt;p&gt;&lt;img alt="img" src="https://yhqyangbin-crypto.github.io/rss-reader/media/fc236738ca11b9d1ded35c2ca8a4dc4b7f5984c936f1497d36abfb4e054c40ae.png" /&gt;&lt;/p&gt;
+&lt;p&gt;芬兰国家公共媒体芬兰广播公司 Yle 9月21日报道截图&lt;/p&gt;
+&lt;h2&gt;从“星宇之星”到“星宇受害者联盟”&lt;/h2&gt;
+&lt;p&gt;8月7日下午，刚刚加入星宇的应届毕业生周恺（化名）在飞书上收到公司的面谈通知，他以为要汇报第一个月的工作，特地做了十几页PPT。他的同事李杰（化名）则感到蹊跷：不同部门的新人，为何赶在同一天，以半小时为间隔，一批一批面谈？据&lt;a href="https://www.infzm.com/contents/329686" target="_blank"&gt;《南方周末》报道&lt;/a&gt;，几名新员工商议后猜测，公司可能要裁员，他们决定把面谈的过程录音留底。&lt;/p&gt;
+&lt;p&gt;次日上午，星宇的HR在面谈中&lt;a href="https://www.infzm.com/contents/329686" target="_blank"&gt;对李杰和其他几名应届生说&lt;/a&gt;，市场环境不好，公司经营出现问题。HR提出两种方案，一种主动离职，公司会提供半个月工资作为补偿，条件是员工须在离职证明上标注“个人原因”。如不肯签字走人，公司还有第二种方案，就是将相关员工从研发、管理等岗位调到流水线上，按普通工人的待遇发工资。&lt;/p&gt;
+&lt;p&gt;有人问，能不能把离职的真实原因写上去？&lt;a href="https://m.thepaper.cn/newsDetail_forward_33998069" target="_blank"&gt;在后来曝光的录音&lt;/a&gt;里，星宇的HR这样回答道：&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;“后面的话，我们直接强行调岗，会通知你们。”&lt;/strong&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;另一名员工&lt;a href="https://finance.sina.cn/2026-09-11/detail-inirnaiv5326232.d.html" target="_blank"&gt;杨宇（化名）回忆&lt;/a&gt;，公司给他考虑的时间还不到一个钟头。入职之初，三十多名校招生拉了个微信群，叫“星宇之星”。后来群名改成了“星宇受害者联盟”。有人提议打市长热线，有人说找人社局。还有人想到了港交所，因为就在约谈前十天，星宇股份刚刚&lt;a href="https://m.thepaper.cn/newsDetail_forward_33998069" target="_blank"&gt;再次向港交所递交上市申请&lt;/a&gt;。根据IPO相关文件披露，星宇年营收超过150亿元，是国内车灯龙头企业。&lt;/p&gt;
+&lt;h2&gt;一份劳动合同，几位收信人&lt;/h2&gt;
+&lt;p&gt;&lt;a href="https://finance.sina.cn/2026-09-11/detail-inirnaiv5326232.d.html" target="_blank"&gt;杨宇和同事们&lt;/a&gt;商议后认为，申请劳动仲裁要耗时间，而且他们刚刚入职一个多月，即使仲裁这条路能走通，争取到的补偿也很有限。而一旦在离职文件上签了字，就等于“承认”是因个人原因主动离职，今后的求职身份也将从最有优势的应届生变成零经验的社会招聘人员。&lt;/p&gt;
+&lt;p&gt;据中国数字时代收录的&lt;a href="https://chinadigitaltimes.net/chinese/731439.html"&gt;公众号“陌刀七十万”一文&lt;/a&gt;，星宇的应届生们决定把录用通知、劳动合同、聊天记录和约谈录音整理成英文材料，寄给星宇的外国客户：奔驰、宝马、大众等车企。&lt;/p&gt;
+&lt;p&gt;在常州上班，为什么能找德国车企说理？翻开&lt;a href="https://www.bafa.de/SharedDocs/Downloads/EN/Supply_Chain_Act/guidance_complaints_procedure.pdf" target="_blank"&gt;德国联邦经济与出口管制局的申诉指南&lt;/a&gt;，其中专有一节讲企业应当向谁开放投诉渠道，直接和间接供应商的雇员都在其列。而车厂也要给供应商打分。9月1日，大众汽车集团在对媒体的回应中&lt;a href="https://companies.caixin.com/2026-09-02/102481087.html" target="_blank"&gt;表示&lt;/a&gt;，已就投诉启动专项调查。大众在媒体回函中写道：“尊重劳动者合法权益，是大众汽车集团开展所有经营活动恪守的核心原则”，零部件供应商必须保障员工基本权利。奔驰集团&lt;a href="https://finance.sina.cn/2026-09-11/detail-inirnaiv5326232.d.html" target="_blank"&gt;称&lt;/a&gt;已将举报材料转交专家团队审查。同时，&lt;a href="https://m.thepaper.cn/newsDetail_forward_33998069" target="_blank"&gt;港交所也将举报材料转交上市科进行核查&lt;/a&gt;。&lt;/p&gt;
+&lt;p&gt;&lt;img alt="img" src="https://yhqyangbin-crypto.github.io/rss-reader/media/fd05cd232767fbbcf8a9c29cd76c348d636b4d96250b7f018d0cf88a7792f966.png" /&gt;&lt;/p&gt;
+&lt;p&gt;财新记者周东旭就星宇解聘事件发表的评论文章&lt;/p&gt;
+&lt;p&gt;此外，据财新等多家媒体报道，毕业生还向欧盟监管机构递交了&lt;a href="https://opinion.caixin.com/m/2026-09-04/102482057.html" target="_blank"&gt;材料&lt;/a&gt;。截至目前欧盟并未公开作出回应，CDT无法独立核实相关报道真实性。&lt;a href="https://single-market-economy.ec.europa.eu/single-market/goods/forced-labour-regulation/report-forced-labour_en" target="_blank"&gt;欧盟委员会网站&lt;/a&gt;写明，《禁止强迫劳动产品条例》所设的统一举报入口，要到2027年12月14日才开放。&lt;/p&gt;
+&lt;p&gt;跨国投诉在多大程度上促使星宇改口？仅从目前公开的时间线来看，很难做出判断。在奔驰和大众等公司公开回应之前，常州市人社局已于8月25日&lt;a href="https://www.changzhou.gov.cn/gi_news/784178766226898" target="_blank"&gt;通报&lt;/a&gt;，星宇与107名应届毕业生解除劳动合同，协商时“方法简单生硬，缺乏充分有效沟通”。两天后，星宇&lt;a href="https://finance.sina.com.cn/wm/2026-08-27/doc-inipthnu0405583.shtml" target="_blank"&gt;公开致歉&lt;/a&gt;，承诺到11月底仍未实现单位就业的毕业生，可再获六个月工资的补偿。当天上午，签约岗位为电子项目工程师的张铭（化名）等人已&lt;a href="https://finance.sina.com.cn/roll/2026-08-28/doc-inipwnxp8943678.shtml" target="_blank"&gt;收到三个月的求职补贴&lt;/a&gt;，每人一万五千元。&lt;/p&gt;
+&lt;p&gt;9月2日，董事长周晓萍在业绩说明会上向“社会和广大投资者”道歉。9月7日，星宇&lt;a href="https://www.thepaper.cn/newsDetail_forward_34023151" target="_blank"&gt;公布处理决定&lt;/a&gt;，周晓萍被扣薪一年，人力资源总监被免职。据公司披露，签过三方协议的440人中，372人正式入职。人事部门找了140人谈话，33人保住了原来的岗位，107人签了解约协议。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://finance.sina.cn/2026-09-11/detail-inirnaiv5326232.d.html?vt=4" target="_blank"&gt;杨宇接受《中国新闻周刊》采访时&lt;/a&gt;，已在北京一家科技公司找到实习。杨宇表示，当初他以应届生身份参加春招，“每天都能收到面试通知”，他拿到三份录用通知，从中挑了工资最高的星宇。而如今每天投简历，几乎都石沉大海。&lt;/p&gt;
+&lt;h2&gt;“中国工会在欧盟”&lt;/h2&gt;
+&lt;p&gt;中国工人给工厂的海外客户写信，也早有先例。2007年，工人&lt;a href="https://www.voachinese.com/a/article-20110828-poisoned-workers-apple-128554258/786859.html" target="_blank"&gt;贾景川&lt;/a&gt;大学毕业后的第一份工作，是在江苏苏州的联建科技公司做工人。他所在的工厂是苹果公司的供应商，为iPhone生产触摸屏。2009年8月，他和同一车间的几名工友因触屏清洗剂中的正己烷中毒，一起住进医院，一住就是十个月。&lt;/p&gt;
+&lt;p&gt;2011年1月，贾景川和工友们&lt;a href="https://www.business-humanrights.org/en/latest-news/wintek-workers-letters-to-apple-feb-2011/" target="_blank"&gt;联名写信给苹果公司CEO乔布斯&lt;/a&gt;，希望苹果督促代工厂解决治疗和赔偿问题。那年8月，贾景川对&lt;a href="https://www.voachinese.com/a/article-20110828-poisoned-workers-apple-128554258/786859.html" target="_blank"&gt;美国之音&lt;/a&gt;表示，直到乔布斯离职，他们也没等到他的回信。&lt;/p&gt;
+&lt;p&gt;&lt;img alt="img" src="https://yhqyangbin-crypto.github.io/rss-reader/media/fca430c618792f37a15720aeda871383227e6c248af15294d516d6ccdc7d7a83.png" /&gt;&lt;/p&gt;
+&lt;p&gt;2011年《纽约时报》对苹果代工厂工人中毒事件的报道截图&lt;/p&gt;
+&lt;p&gt;而十五年后，&lt;a href="https://search.laborinfocn.com/articles/107718" target="_blank"&gt;星宇的员工收到了德国车企的回信&lt;/a&gt;。网民&lt;a href="https://theinitium.com/20260904-whatsnew-xingyu-graduates-recruitment-mercedes-volkswagen-probe-zh-hans/" target="_blank"&gt;调侃&lt;/a&gt;，原来“中国工会在欧盟”。&lt;/p&gt;
+&lt;p&gt;有趣的是，在网民把“告洋状”一词和星宇联系起来之前几个月，中华全国总工会在1月6日与全国工商联、人社部联合举办表彰大会，授予星宇公司&lt;a href="https://www.acfic.org.cn/qlyw/202601/t20260106_323654.html" target="_blank"&gt;“全国就业与社会保障先进民营企业”&lt;/a&gt;称号。&lt;a href="https://www.changzhou.gov.cn/ns_news/662176792044889" target="_blank"&gt;常州市政府网站&lt;/a&gt;在介绍这一荣誉时，特别提到星宇“坚持以‘家文化’凝聚员工”。中华全国总工会是中国境内唯一的全国性工会联合会，也是各地方总工会和产业工会的领导机关。&lt;/p&gt;
+&lt;p&gt;等到“家”里的事传到国外，有自媒体建议，把“告洋状”纳入&lt;a href="https://chinadigitaltimes.net/chinese/731490.html"&gt;“扫黑除恶”&lt;/a&gt;的范围，以免给“境外势力”留下插手的机会。微信公众号&lt;a href="https://chinadigitaltimes.net/chinese/731428.html"&gt;“末名先生”反问&lt;/a&gt;道：&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;“当初学生们找劳动监察时，这个作者在哪？当初学生们找12345时，这个作者又在哪？”&lt;/strong&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;也有人盘算起另一件事。要是类似的事情影响到自己，该给谁写信？据&lt;a href="https://theinitium.com/20260904-whatsnew-xingyu-graduates-recruitment-mercedes-volkswagen-probe-zh-hans/" target="_blank"&gt;端传媒报道&lt;/a&gt;，有网友在GitHub上建了一个取名为HOPE的资料库，搜集中国企业在海外做什么生意、和谁做生意，供其他劳动者查找。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://chinadigitaltimes.net/chinese/731490.html"&gt;《CDT周报》&lt;/a&gt;&lt;/strong&gt;当时给这场风波起了个&lt;a href="https://chinadigitaltimes.net/chinese/731490.html"&gt;标题&lt;/a&gt;，“英语还是得好好学，万一哪天要告洋状呢？”&lt;/p&gt;
+&lt;p&gt;参与投诉星宇公司的工人当中，有一位比这批应届生早一年毕业的年轻人。她也有过被另一家公司解约的经历。这一次，她花了好几天帮常州的毕业生整理证据，写信请宝马的合规部门调查。&lt;/p&gt;
+&lt;p&gt;她对&lt;a href="https://www.caixin.com/2026-09-01/102480811.html" target="_blank"&gt;财新记者说&lt;/a&gt;，她想“为未来千千万万个‘我’和星宇的应届生们，争取一份不受欺凌的机会”。&lt;/p&gt;
+&lt;h2&gt;连手也不能拍&lt;/h2&gt;
+&lt;p&gt;与此同时，远在芬兰的300多名中国工人，借助人工智能软件将求助信翻译成芬兰文和英文，寄给芬兰广播公司的记者。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://yle.fi/a/74-20240660" target="_blank"&gt;记者发现&lt;/a&gt;，同一个邮箱寄来的信，口气时常变来变去。原来是几名中国工人在轮流使用这个邮箱。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://chinadigitaltimes.net/chinese/734052.html"&gt;信中说&lt;/a&gt;，芬兰很美，工人们原想能在下班后四处走走。可每天要干九个钟头，一星期干六天，后来连星期天也开始有了活儿。工人们陆续寄来排班表和自己看不大懂的英文工资单。工资单上有一个陌生的名字：Eezy Sonire。工人们&lt;a href="https://yle.fi/a/74-20240660" target="_blank"&gt;问记者&lt;/a&gt;（下文芬兰广播公司的引语均译自芬兰文）：&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;“这是什么意思？Eezy Sonire是什么？”&lt;/strong&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;&lt;a href="https://yle.fi/a/74-20240660" target="_blank"&gt;记者告诉他们&lt;/a&gt;，那就是这些工人隶属的公司的名字。这座&lt;a href="https://chinadigitaltimes.net/chinese/734130.html"&gt;中芬合资的电池材料厂&lt;/a&gt;工地上一共有三百多名中国工人，他们起初受雇于芬兰派遣公司Eezy Sonire，后来一部分人转到了中资分包商江苏省工业设备安装集团有限公司芬兰子公司（Jiangsu Installation Finland，简称JSI）名下，但由于语言障碍，&lt;a href="https://yle.fi/a/74-20256886" target="_blank"&gt;有些工人在用工合同上签字时并不了解详情。&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;有两家芬兰工会先后设法和这些中国工人建立联系，但都没能成功。有一次，芬兰工业工会的成员安蒂拉（Tapio Anttila）趁工人聚在一起抽烟，凑过去先说芬兰语，没人答腔，又试着用英语沟通，有中国工人比划了一下，表示听不懂英语。&lt;/p&gt;
+&lt;p&gt;工人和记者通信几个星期后，终于&lt;a href="https://chinadigitaltimes.net/chinese/734052.html"&gt;答应和记者见面&lt;/a&gt;。&lt;a href="https://yle.fi/a/74-20240660" target="_blank"&gt;记者和工会成员安蒂拉在约好的地方等了五分钟&lt;/a&gt;，迎面走来一群穿着黄色背心的中国人。其中一人和他们对视，笑了一下，点了点头，却又径直走开。&lt;/p&gt;
+&lt;p&gt;过了一会儿，记者收到消息，工人们说他们就在附近，但害怕有人跟踪，所以不敢在户外与记者和工会成员见面。于是一行人另找了间屋子会面，他们拉上百叶窗帘，&lt;a href="https://yle.fi/a/74-20240660" target="_blank"&gt;工人们连自己的手都不肯让记者拍摄&lt;/a&gt;。&lt;/p&gt;
+&lt;p&gt;工人们对记者说，在国内谈好的用工条件是包吃包住，但一到芬兰，&lt;a href="https://yle.fi/a/74-20259370" target="_blank"&gt;每个人的工资都被扣掉了食宿费，最多的时候一个月被扣掉一千六百多欧元&lt;/a&gt;。&lt;a href="https://yle.fi/a/74-20240660" target="_blank"&gt;记者找人把中文合同翻成芬兰文&lt;/a&gt;，发现上面明确写着食宿费用应由中方公司中国港湾工程有限责任公司（China Harbour Engineering Company）承担，但这家公司对记者否认其承诺承担工人的食宿费。&lt;/p&gt;
+&lt;p&gt;部分工人还签署了一份&lt;a href="https://yle.fi/a/74-20240660" target="_blank"&gt;中文补充协议&lt;/a&gt;，上面没有列出雇主的名字，却写明工人如&lt;a href="https://chinadigitaltimes.net/chinese/734052.html"&gt;“恶意毁约”&lt;/a&gt;，须自行承担机票、签证等费用，并退赔公司经济损失。协议规定，恶意毁约行为包括“单方面反悔薪资约定、重复索要补贴、额外、恶意讨薪、虚假仲裁、恶意投诉闹事、拒不配合对账补差”等。&lt;/p&gt;
+&lt;p&gt;&lt;img alt="img" src="https://yhqyangbin-crypto.github.io/rss-reader/media/c71e5ae0725add1592a77aee02ffbcd6a65359ee465763426dbbf962b920a59d.png" /&gt;&lt;/p&gt;
+&lt;p&gt;芬兰媒体 Yle 报道中公开的中文合同内容截图&lt;/p&gt;
+&lt;p&gt;8月，工人&lt;a href="https://yle.fi/a/74-20240660" target="_blank"&gt;给记者发来消息&lt;/a&gt;，说公司威胁要解雇他们、把他们送回中国。后来，其中一些人不再与记者联络。&lt;/p&gt;
+&lt;p&gt;9月25日，项目股东芬兰矿业集团公布了&lt;a href="https://www.mineralsgroup.fi/topical/news/legal-assessment-into-the-kotka-cam-plant-construction-site-completed-employees-rights-were-not-fully-upheld.html" target="_blank"&gt;一家律师事务所的独立调查结果&lt;/a&gt;。部分工人确实签署了退薪协议。企业从工资里扣除食宿费，事先未与工人作书面约定。部分工人的合同变更和转移也未经本人同意。&lt;/p&gt;
+&lt;p&gt;10月30日，&lt;a href="https://poliisi.fi/-/kiinalaisten-tyontekijoiden-epaillaan-joutuneen-tyoperaisen-ihmiskaupan-uhriksi-kotkan-akkutehtaalla?languageId=en_US" target="_blank"&gt;赫尔辛基警方通报&lt;/a&gt;，接到多方举报后，警方已启动刑事调查，怀疑有人以剥削劳工为目的贩运这批中国工人。截至通报当日，警方共拘捕九人，其中四人仍被羁押。&lt;/p&gt;
+&lt;h2&gt;又是“个人原因”&lt;/h2&gt;
+&lt;p&gt;11月20日，&lt;a href="https://yle.fi/a/74-20256886" target="_blank"&gt;芬兰广播公司报道&lt;/a&gt;，过去一个月里，科特卡工地上约有三十名中国工人离职，其中一些人与记者见了面。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://yle.fi/a/74-20256886" target="_blank"&gt;工人们说&lt;/a&gt;，有人以江苏省工业设备安装集团有限公司芬兰子工资（JSI）代表的身份向他们索要部分已经下发的工资，从几百到几千欧元不等。有的工人用微信转了账后，就再也联系不上收钱的人。记者看到了&lt;a href="https://yle.fi/a/74-20256886" target="_blank"&gt;转账截图&lt;/a&gt;，未能独立核实真伪。11月27日，&lt;a href="https://yle.fi/a/74-20258764" target="_blank"&gt;JSI通过律师否认&lt;/a&gt;授权任何人向工人索取薪资，称收钱的人可能是在中国招工的中介。&lt;/p&gt;
+&lt;p&gt;对于工人的陆续离职，&lt;a href="https://yle.fi/a/74-20256886" target="_blank"&gt;派遣公司Eezy向记者解释&lt;/a&gt;，大家有各自的“个人原因”，找不到一个共同的理由。&lt;/p&gt;
+&lt;p&gt;在&lt;a href="https://yle.fi/a/74-20256886" target="_blank"&gt;11月20日的报道&lt;/a&gt;里，辞职的工人说，工地上的问题迟迟得不到解决。那个周末，不少工人就要回国了，但也有人表示，没拿到欠薪就不会离开芬兰。&lt;/p&gt;
+&lt;p&gt;10月底，&lt;a href="https://rakennusliitto.fi/ajankohtaista/2026/10/30/kotkan-akkumateriaalitehtaan-tyontekijat-eivat-voi-enaa-odottaa/" target="_blank"&gt;芬兰建筑工会说&lt;/a&gt;，经工会追讨，数十万欧元的欠薪已获补发。至于伙食费和住宿费，工会跟雇主谈了三个多月。11月28日，&lt;a href="https://rakennusliitto.fi/ajankohtaista/2026/11/28/kotkan-akkumateriaalitehtaan-tyontekijoiden-rahoja-palautetaan/" target="_blank"&gt;工会宣布&lt;/a&gt;，Eezy和JSI承诺退还中国工人在芬兰工作期间被扣的全部食宿费。据&lt;a href="https://yle.fi/a/74-20259370" target="_blank"&gt;芬兰广播公司报道&lt;/a&gt;，部分退款当时已到账。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://yle.fi/a/74-20240660" target="_blank"&gt;芬兰广播公司9月的报道&lt;/a&gt;还留下了一个细节。项目公司、芬兰矿业集团和总承包商中国港湾告诉记者，纠纷已经和解，牵涉其中的大部分中国工人已被送回国。记者追问，和解的条件是什么？对方没有回答。&lt;/p&gt;
+&lt;p&gt;记者又给回到中国的工人发了邮件，&lt;a href="https://yle.fi/a/74-20240660" target="_blank"&gt;但没有收到回信&lt;/a&gt;。&lt;/p&gt;
+&lt;h2&gt;一份按了手印的声明&lt;/h2&gt;
+&lt;p&gt;两年前，在巴西也有记者遇到过&lt;a href="https://apublica.org/2024/11/denuncia-operarios-chineses-estariam-sofrendo-agressoes-em-fabrica-da-byd-na-bahia/" target="_blank"&gt;不肯留下真实姓名的中国工人&lt;/a&gt;。工人给记者发来录音和视频，说在中国车企比亚迪在巴西巴伊亚州卡马萨里市的工地上，有中国工头殴打中国工人。巴西工人对当地新闻机构Agência Pública说，这些中国工人不懂葡萄牙语，要向监管机构投诉，光是语言就很难过关。&lt;/p&gt;
+&lt;p&gt;&lt;img alt="img" src="https://yhqyangbin-crypto.github.io/rss-reader/media/0eb3644894f80626366839238be619ebd9fe739370dacbbbd293367196b44db9.webp" /&gt;&lt;/p&gt;
+&lt;p&gt;2024年，巴西劳动监察院公布的比亚迪工厂工人宿舍照片。（来源：Ministério Público do Trabalho）&lt;/p&gt;
+&lt;p&gt;2024年12月，&lt;a href="https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2025/junho/byd-e-autuada-por-submeter-trabalhadores-chineses-a-condicoes-analogas-a-escravidao-na-bahia" target="_blank"&gt;巴西劳动与就业部&lt;/a&gt;表示，从比亚迪工地解救了163名处境“类似奴隶”的中国工人。这些工人有时每周连续工作七天，劳动条件恶劣，缺乏基本的安全保障；居住条件“令人震惊”，极度违反人类尊严，平均31个人共用一个卫生间，工人凌晨四点就得起床排队洗漱。&lt;/p&gt;
+&lt;p&gt;几天后，中资承包商金匠集团巴西分公司在微博上发布了一份按满手印的声明，称工人“莫名被扣上‘奴役’的帽子……人格受到侮辱，人权受到了侵犯，严重伤害了中国人尊严”。&lt;/p&gt;
+&lt;p&gt;&lt;img alt="img" src="https://q5.itc.cn/q_70/images03/20241226/792f30b00f6c428dbbfd1ce6f87d0d33.jpeg" /&gt;&lt;/p&gt;
+&lt;p&gt;2024年12月，比亚迪公关负责人李云飞转发合作伙伴金匠集团巴西分公司的微博。&lt;/p&gt;
+&lt;p&gt;比亚迪公关负责人李云飞转发了这条微博，并评论道这回见识了“境外相关势力如何恶意关联、蓄意抹黑”。&lt;/p&gt;
+&lt;p&gt;后来，&lt;a href="https://www1.folha.uol.com.br/mercado/2026/12/byd-rescinde-contrato-com-construtora-apos-denuncia-trabalhista-na-bahia.shtml" target="_blank"&gt;比亚迪和两家承包商与巴西劳动检察机关达成和解&lt;/a&gt;，同意向巴西政府支付约4600万人民币的罚款。&lt;/p&gt;
+&lt;p&gt;几个月后的2025年9月，在匈牙利的一座比亚迪工厂里，&lt;a href="https://chinalaborwatch.org/building-byd-szeged-labor-risks-for-chinese-migrant-workers-in-hungarys-ev-supply-chain/" target="_blank"&gt;一名中国工人与“中国劳工观察”&lt;/a&gt;取得联系，说比亚迪拖延工期，他希望能尽快按照合同约定回国。中国劳工观察是关注中国劳工权利的非政府组织，总部设在纽约。&lt;/p&gt;
+&lt;p&gt;这名工人说，雇主答应他干满半年就可以回国。但半年到了，工地却在赶工，归期一拖再拖。&lt;a href="https://chinalaborwatch.org/building-byd-szeged-labor-risks-for-chinese-migrant-workers-in-hungarys-ev-supply-chain/" target="_blank"&gt;照他自己的说法&lt;/a&gt;，如果擅自回国，每个月的工资都要被扣掉一部分，签证费、中介费、机票钱也得由他自己承担，他出不起这笔钱。&lt;/p&gt;
+&lt;p&gt;接到投诉后，中国劳工观察&lt;a href="https://chinalaborwatch.org/building-byd-szeged-labor-risks-for-chinese-migrant-workers-in-hungarys-ev-supply-chain/" target="_blank"&gt;派人到工厂所在地塞格德市走访&lt;/a&gt;。同年12月，向匈牙利劳动部门投诉，也向欧盟机构递交了材料。&lt;a href="https://chinadigitaltimes.net/chinese/726647.html"&gt;《CDT报告汇》&lt;/a&gt;今年4月详细介绍了这份调查结果。5月27日，&lt;a href="https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp_Asw/E-10-2026-001437-ASW/E-10-2026-001437-ASW_en.pdf%23page=1" target="_blank"&gt;欧盟委员会表示&lt;/a&gt;案件正由匈牙利劳动监察部门处理。6月，当地政府发言人确认，三家参与建厂的企业受到处罚，其中一家被罚款。&lt;/p&gt;
+&lt;p&gt;今年12月11日，又是在巴西卡马萨里市的一座比亚迪工厂，&lt;a href="https://www1.folha.uol.com.br/mercado/2026/12/byd-rescinde-contrato-com-construtora-apos-denuncia-trabalhista-na-bahia.shtml" target="_blank"&gt;一群被拖欠工资的中国工人登上厂房的屋顶&lt;/a&gt;抗议。据&lt;a href="https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/13/chineses-sobem-em-telhado-para-cobrar-melhorias-em-fabrica-da-byd-na-bahia.ghtm" target="_blank"&gt;当地建筑工会&lt;/a&gt;说，工人找他们帮忙追讨欠薪。僵持了八个多小时后，中国工人在当地工会负责人的劝说下结束抗议活动。15日，&lt;a href="https://www1.folha.uol.com.br/mercado/2026/12/byd-rescinde-contrato-com-construtora-apos-denuncia-trabalhista-na-bahia.shtml" target="_blank"&gt;比亚迪宣布&lt;/a&gt;已与承包商Falcão解约。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://jtv.com.br/trabalhadores-chineses-denunciam-irregularidades-trabalhistas-obras-fabrica-byd/" target="_blank"&gt;据比拉介绍&lt;/a&gt;，中国工人请巴西工会代表他们。到12月15日，至少已有八十人申请入会。&lt;/p&gt;
+&lt;p&gt;两年前，让工会犯难的语言障碍是如何解决的呢？&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.nsctotal.com.br/economia/antes-de-subir-em-telhado-da-byd-chineses-descobriram-diferencas-no-trabalho-em-relacao-aos-brasileiros-querem-ser-clt" target="_blank"&gt;工会负责人比拉（Bira）说&lt;/a&gt;，他们通过自动翻译功能的聊天软件与中国工人交流，工会发过去的是葡萄牙文，工人收到的是中文。工人用中文回话，工会读到的是葡萄牙文。&lt;/p&gt;
+&lt;h2&gt;谁的工资结清了？&lt;/h2&gt;
+&lt;p&gt;除了拖欠薪水、克扣食宿，中国外派劳工还面临和当地工人不同的待遇。星宇解约事件发生后不久，人们也从媒体上得知了星宇派往欧洲的工人是怎样工作的。星宇前员工林喆&lt;a href="https://i.ifeng.com/c/8w1xwGjPV01" target="_blank"&gt;告诉凤凰网科技&lt;/a&gt;，在星宇的塞尔维亚工厂，当地工人通常朝九晚五准点下班。而到了下午五点，如果当天的活儿还没做完，中国派来的工人就得留下来接着干。据林喆说，中方员工平均一天工作十个小时。&lt;/p&gt;
+&lt;p&gt;而当星宇的年轻人把投诉信寄往海外，一名被派往柬埔寨的中国工人却把投诉信写回了国内。11月28日，微信公众号&lt;a href="https://chinadigitaltimes.net/chinese/734577.html"&gt;“电商纯牛马”&lt;/a&gt;介绍了一名外派工人递交给中国商务部境外商务投诉平台的投诉信。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://chinadigitaltimes.net/chinese/734577.html"&gt;文章写道&lt;/a&gt;，这名工人受江苏一家企业派遣，参与柬埔寨教育部的高等教育改善项目。根据工人自己的计算，2024年和2025年，他被拖欠的工资合计为人民币27万零795元3角。如今工程早已结束，工地也清了场，他的工资却迟迟没有拿到。从2025年3月起，他一再找分公司负责人交涉，又找总公司和国内有关部门。&lt;a href="https://chinadigitaltimes.net/chinese/734577.html"&gt;他列出的证据&lt;/a&gt;有派遣函、考勤表、工资单、工作证明，还有自己的柬埔寨签证。&lt;/p&gt;
+&lt;p&gt;据&lt;a href="https://chinadigitaltimes.net/chinese/734577.html"&gt;“电商纯牛马”援引的柬方通告和当地媒体报道&lt;/a&gt;，今年3月，柬埔寨劳工部门宣布这家企业的劳资纠纷已“全部妥善解决”，279名工人领到了工资和补偿款。按投诉人的说法，拿到钱的是当地工人，并不包括他这样的中方派遣工人。&lt;/p&gt;
+&lt;p&gt;他在&lt;a href="https://chinadigitaltimes.net/chinese/734577.html"&gt;投诉书&lt;/a&gt;里预先列出了自己不能接受的几种答复，“正在协商、境外无管辖权、起诉仲裁、无回款、未结算、无力支付”。&lt;/p&gt;
+&lt;p&gt;据文章转述，&lt;a href="https://chinadigitaltimes.net/chinese/734577.html"&gt;商务部平台&lt;/a&gt;给了他一个电话号码，建议他联系中国对外承包工程商会外派劳务人员投诉中心，或咨询贸法通热线。至于钱最终有没有到账，文章没有交代。&lt;/p&gt;
+&lt;h2&gt;“今天修改一下，再发”&lt;/h2&gt;
+&lt;p&gt;在墙内，写工人讨薪的文章仍在遭受404。&lt;/p&gt;
+&lt;p&gt;11月，&lt;strong&gt;中国数字时代的404文库&lt;/strong&gt;先后收录了&lt;a href="https://chinadigitaltimes.net/chinese/734052.html"&gt;“星球商业评论”&lt;/a&gt;和&lt;a href="https://chinadigitaltimes.net/chinese/734130.html"&gt;“合作与劳动”&lt;/a&gt;写科特卡工人的两篇文章。12月初，&lt;a href="https://chinadigitaltimes.net/chinese/734575.html"&gt;“星评书馆”的文章&lt;/a&gt;《为什么越来越多劳动者开始“告洋状”？》也&lt;a href="https://chinadigitaltimes.net/chinese/734942.html"&gt;被删了&lt;/a&gt;。&lt;/p&gt;
+&lt;p&gt;12月14日，微信公众号&lt;a href="https://chinadigitaltimes.net/chinese/734976.html"&gt;“出国劳务防坑指南”&lt;/a&gt;说，自己写芬兰工人讨薪的文章遭到投诉，前一天被平台删了。作者在重发的文章开头写道，“今天修改一下，再发”。&lt;/p&gt;</content>
+    <source>
+      <title>中国数字时代 CDT 中文</title>
+      <link rel="self" href="https://chinadigitaltimes.net/chinese/feed/"/>
+      <link rel="alternate" href="https://chinadigitaltimes.net/chinese"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:03462749-314b-547f-bd1b-21a82fc6d688</id>
+    <title>公民金建国｜“辱华”的《沙丘3》，为何能如期上映？</title>
+    <updated>2026-12-31T13:45:51.000Z</updated>
+    <author>
+      <name>既要又要还要</name>
+    </author>
+    <published>2026-12-31T13:45:51.000Z</published>
+    <link rel="alternate" href="https://chinadigitaltimes.net/chinese/735475.html"/>
+    <category term="每日速览"/>
+    <content type="html">&lt;a href="https://chinadigitaltimes.net/chinese/735475.html"&gt;&lt;img width="564" height="240" src="https://yhqyangbin-crypto.github.io/rss-reader/media/56ee03487663b3b4b089dfeb8372c10da0bfac7b7e16121dbcc94e11f234d39c.jpg" alt="" loading="lazy" /&gt;&lt;/a&gt;&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/f7080b176ee372bd9da60f1d76731bf355ba467d14c8904d3e1a2b20d3d5487d.jpg" alt="img" /&gt;&lt;/p&gt;
+&lt;p&gt;12月19日，电影《沙丘3》宣布取消中国首映礼及相关观影活动，与此同时，全国多地的提前点映也相继取消。&lt;/p&gt;
+&lt;div&gt;
+&lt;div&gt;&lt;div&gt;&lt;span&gt;&lt;/span&gt;CDT 档案卡&lt;/div&gt;&lt;div&gt;
+&lt;strong&gt;标题：&lt;/strong&gt;公民金建国｜“辱华”的《沙丘3》，为何能如期上映？&lt;br /&gt;
+&lt;strong&gt;作者：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E5%85%AC%E6%B0%91%E9%87%91%E5%BB%BA%E5%9B%BD" target="_blank"&gt;土星公民&lt;/a&gt;&lt;br /&gt;
+&lt;strong&gt;发表日期：&lt;/strong&gt;2026.12.31&lt;br /&gt;
+&lt;strong&gt;来源：&lt;/strong&gt;&lt;a href="https://mp.weixin.qq.com/s/yvAdc7W3CYx6prAYKDcUlg" target="_blank"&gt;微信公众号-公民金建国&lt;/a&gt;&lt;br /&gt;
+&lt;strong&gt;主题归类：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E7%94%B5%E5%BD%B1%E5%AE%A1%E6%9F%A5" target="_blank"&gt;电影审查&lt;/a&gt;&lt;br /&gt;
+&lt;strong&gt;CDS收藏：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E5%85%AC%E6%B0%91%E9%A6%86" target="_blank"&gt;公民馆&lt;/a&gt;&lt;br /&gt;
+&lt;strong&gt;版权说明：&lt;/strong&gt;该作品版权归原作者所有。中国数字时代仅对原作进行存档，以对抗中国的网络审查。&lt;a href="https://chinadigitaltimes.net/chinese/copyright"&gt;详细版权说明&lt;/a&gt;。
+&lt;/div&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;p&gt;事情的起因，是该电影的服装设计师在接受媒体采访时透露，男主保罗所穿的一件长袍，其设计灵感来自某位争议人物。&lt;/p&gt;
+&lt;p&gt;对于不了解这一设计背景的观众而言，在服装设计师接受采访之前，保罗身上的长袍只是一件科幻电影里的戏服。&lt;/p&gt;
+&lt;p&gt;采访之后，这件长袍便被赋予了明确的政治联想。&lt;/p&gt;
+&lt;p&gt;一时间，《沙丘3》能否在中国上映，成了一个悬念，很多人一口咬定，该电影必被封杀。&lt;/p&gt;
+&lt;p&gt;然而，12月29日，中国电影数据信息网发布新片上映预告，《沙丘3》赫然在列，并将于12月31日如期公映。&lt;/p&gt;
+&lt;p&gt;由于此前并未正式宣布禁止该电影上映，严格来说，这甚至算不上一次解禁。&lt;/p&gt;
+&lt;p&gt;不过，这并不妨碍我们产生一个疑问：为什么一件长袍所引发的风波，会让同一部电影在短短十余天内经历如此不同的处境？&lt;/p&gt;
+&lt;p&gt;假如你是一名负责相关活动的管理者，在舆论争议爆发之后，你坚持如期举办首映礼。万一活动进一步引发政治争议，你可能需要解释，为什么在已经出现争议的情况下，没有及时采取措施。&lt;/p&gt;
+&lt;p&gt;但如果你取消了首映礼，哪怕电影并不存在实质上的问题，你却未必要为取消活动所造成的经济损失，承担同等程度的责任。&lt;/p&gt;
+&lt;p&gt;毕竟，退还电影票的是电影院，损失宣传费用的是发行商。两种选择所带来的收益和风险，并不对称。&lt;/p&gt;
+&lt;p&gt;在这种情况下，先暂停相关活动，再考虑如何处理问题，便成了一种相对安全的选择。&lt;/p&gt;
+&lt;p&gt;然而，取消首映礼是一回事，禁止一部电影在全国上映，则是另一回事。要决定是否采取后一种措施，就不得不考虑一个问题：由谁来承担抵制的成本？&lt;/p&gt;
+&lt;p&gt;当我们在舆论场上观察公众对某项措施的支持程度时，很容易忽略一个因素——表达支持的人，需要为这项措施付出多少代价。&lt;/p&gt;
+&lt;p&gt;换言之，舆论所表达的抵制意愿，不一定能够准确反映整个社会对抵制成本的接受程度。&lt;/p&gt;
+&lt;p&gt;一个人可以非常激烈地要求禁止某部电影上映，因为他本来就不打算去看。对他而言，抵制的成本接近于零。但对于一家正在为租金、工资和客流发愁的电影院来说，情况显然不同。&lt;/p&gt;
+&lt;p&gt;截至12月30日，2026年中国电影市场的年度票房约为339亿元，而上一年是518亿元，减少了约35%，《沙丘》系列的前两部电影，则分别在中国内地取得了2.68亿元和3.59亿元的票房。&lt;/p&gt;
+&lt;p&gt;倘若《沙丘3》最终无法上映，损失的不仅是外国电影公司的收入，还有国内电影院的票房、发行环节的收入，以及相关商业活动所能带来的消费。&lt;/p&gt;
+&lt;p&gt;这意味着，要求限制一部电影上映，与亲自作出限制上映的决定，是两件不同的事。前者可以只考虑自己所认同的价值观，后者却需要考虑这项决定将对其他人产生怎样的影响。&lt;/p&gt;
+&lt;p&gt;除此之外，取消首映礼与禁止电影上映，在政治上所能产生的效果，也未必相差悬殊。&lt;/p&gt;
+&lt;p&gt;一场有外国导演出席、受到媒体广泛关注的首映礼，本身就是一项具有较高公共关注度的宣传活动。取消它，足以向外界释放相当明确的信号。&lt;/p&gt;
+&lt;p&gt;倘若这种处理方式已经起到表明态度的作用，那么进一步禁止电影上映所能带来的额外政治收益，或许就没那么大了。何况，从取消首映礼到禁止全国公映，需要付出的经济代价还会大幅增加。&lt;/p&gt;
+&lt;p&gt;在经济学中，这涉及边际收益与边际成本的权衡。&lt;/p&gt;
+&lt;p&gt;如此看来，取消首映礼与允许电影上映，虽然看起来是两种截然不同的决定，却未必遵循着两套截然不同的逻辑。&lt;/p&gt;
+&lt;p&gt;至于《沙丘3》最终得以如期上映，究竟经历了怎样的沟通和权衡，目前尚无公开的解释。此前流传的发行商致歉信，BBC也因无法核实真实性而撤回了相关内容。&lt;/p&gt;
+&lt;p&gt;尽管不知道这部电影的风波最终是如何平息的，但有一点是肯定的。对于管理者来说，不急于对一件事情作出明确的定性，有一个显而易见的好处：它为之后调整决定保留了足够的空间。&lt;/p&gt;
+&lt;p&gt;如果最初就明确宣布一部电影因辱华而遭到禁映，那么后来允许它上映，便需要向公众解释，甚至可能引发新的争议。&lt;/p&gt;
+&lt;p&gt;但如果最初只是取消了一些活动，而没有下令封禁，那后来允许电影正常上映，甚至不用找任何借口。&lt;/p&gt;
+&lt;p&gt;这种灵活性对于管理者来说或许很有价值，可对经营者而言，却意味着不确定性。&lt;/p&gt;
+&lt;p&gt;一家电影院可以根据明确的规则决定是否引进一部电影，却很难预测电影的某位服装设计师会在海外的采访中说些什么，更难预测这番话会在国内引发怎样的舆论，以及这些舆论会在多大程度上影响电影的上映。&lt;/p&gt;
+&lt;p&gt;管理者可以根据形势变化调整决定，但电影院的租金、员工的工资以及已经投入的宣传费用，却不能同样灵活地进行调整。&lt;/p&gt;
+&lt;p&gt;规则的灵活性是一种收益，不确定性则是一种成本。遗憾的是，享受这种收益的人，与承担这种成本的人，未必是同一批人。&lt;/p&gt;</content>
+    <source>
+      <title>中国数字时代 CDT 中文</title>
+      <link rel="self" href="https://chinadigitaltimes.net/chinese/feed/"/>
+      <link rel="alternate" href="https://chinadigitaltimes.net/chinese"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:77900bc5-cd2a-59b7-872f-719314f0e914</id>
+    <title>亮见｜不要忘记谭秦东！</title>
+    <updated>2026-12-31T13:16:52.000Z</updated>
+    <author>
+      <name>既要又要还要</name>
+    </author>
+    <published>2026-12-31T13:16:52.000Z</published>
+    <link rel="alternate" href="https://chinadigitaltimes.net/chinese/735470.html"/>
+    <category term="每日速览"/>
+    <content type="html">&lt;a href="https://chinadigitaltimes.net/chinese/735470.html"&gt;&lt;img width="564" height="240" src="https://yhqyangbin-crypto.github.io/rss-reader/media/893be8a921674523c76e3ff209ab26081059fc962ae4ecfd682ae35f51eac271.jpg" alt="" loading="lazy" /&gt;&lt;/a&gt;&lt;div&gt;
+&lt;div&gt;&lt;div&gt;&lt;span&gt;&lt;/span&gt;CDT 档案卡&lt;/div&gt;&lt;div&gt;
+&lt;strong&gt;标题：&lt;/strong&gt;不要忘记谭秦东！&lt;br /&gt;
+&lt;strong&gt;作者：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E4%BA%AE%E8%A7%81" target="_blank"&gt;亮见&lt;/a&gt;&lt;br /&gt;
+&lt;strong&gt;发表日期：&lt;/strong&gt;2026.12.31&lt;br /&gt;
+&lt;strong&gt;来源：&lt;/strong&gt;&lt;a href="https://mp.weixin.qq.com/s/fDyqD7qFUYEVCgFEFpQyhg" target="_blank"&gt;微信公众号-亮见&lt;/a&gt;&lt;br /&gt;
+&lt;strong&gt;主题归类：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E8%B0%AD%E7%A7%A6%E4%B8%9C" target="_blank"&gt;谭秦东&lt;/a&gt;&lt;br /&gt;
+&lt;strong&gt;CDS收藏：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E4%BA%BA%E7%89%A9%E9%A6%86" target="_blank"&gt;人物馆&lt;/a&gt;&lt;br /&gt;
+&lt;strong&gt;版权说明：&lt;/strong&gt;该作品版权归原作者所有。中国数字时代仅对原作进行存档，以对抗中国的网络审查。&lt;a href="https://chinadigitaltimes.net/chinese/copyright"&gt;详细版权说明&lt;/a&gt;。
+&lt;/div&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;p&gt;谭秦东医生那篇《中国神酒“鸿毛药酒”，来自天堂的毒药》（注：原文将“鸿茅”写作了“鸿毛”），我第一次看完后，产生了一种强烈的落差感。&lt;/p&gt;
+&lt;p&gt;它根本就不是一篇战斗檄文，而是一篇科普贴，甚至是有点枯燥的科普贴。&lt;/p&gt;
+&lt;p&gt;谭秦东从一个医生的视角指出，人到老年，心脏和血管都会发生明显的变化，他举了五个例子：&lt;/p&gt;
+&lt;p&gt;1.心肌功能衰退&lt;/p&gt;
+&lt;p&gt;2.心脏传导系统异常&lt;/p&gt;
+&lt;p&gt;3.心瓣膜功能受损&lt;/p&gt;
+&lt;p&gt;4.血管老化与动脉硬化&lt;/p&gt;
+&lt;p&gt;5.动脉粥样硬化&lt;/p&gt;
+&lt;p&gt;正是在这个基础上，谭秦东医生提醒老年人，尤其是合并高血压、糖尿病的老年人，绝对不能饮酒。&lt;/p&gt;
+&lt;p&gt;而鸿茅药酒的广告主要针对老年人，鸿茅药酒对老年消费者构成健康威胁，其广告宣传存在误导性。&lt;/p&gt;
+&lt;p&gt;是的，就是这样一篇平平无奇的科普贴，发在只有5个粉丝的美篇账号上，阅读量只有2241次，却给谭秦东医生换来了97天的关押，和疾病缠身的后半生。&lt;/p&gt;
+&lt;p&gt;我一直不认为谭秦东是一个孤勇者，这不是对他的贬低，而是更接近真实境况的描述。&lt;/p&gt;
+&lt;p&gt;他做的，不是什么惊天地泣鬼神的大事，他不过是基于自己的专业知识，出于一种朴素的道德正义感，说了一些实话和真话。&lt;/p&gt;
+&lt;p&gt;我相信，他写这篇文章的时候，没有要准备要牺牲自己，更没有想要以鸡蛋的姿态，面对坚硬的石头。&lt;/p&gt;
+&lt;p&gt;我相信，他根本就不会想到，这篇不起眼的文章，会给他带来灭顶之灾。&lt;/p&gt;
+&lt;p&gt;我也相信，他肯定觉得，发那样的文章，不过是一个公民的基本权利，他有 说真话的空间。那些常识，本不应该成为罪证。&lt;/p&gt;
+&lt;p&gt;就像有朋友说的，谭秦东不是大V，也不是媒体人，在这件事上，他是一个比普通人多了一些医学常识又多了一些发言冲动的普通人。&lt;/p&gt;
+&lt;p&gt;也像他自己取保出来那天对媒体说的：“不后悔发文，这是一个执业医生应该做的事。”&lt;/p&gt;
+&lt;p&gt;这是最让我难过的地方，谭秦东医生要是孤勇者，那97天，就是在为他的义举加冕，那他会以此为荣；&lt;/p&gt;
+&lt;p&gt;可他不是孤勇者，他只不过做了一件稀松平常的事，然后给自己和家人带来了如此惨烈的后果，他的内心得有多自责、多痛苦？&lt;/p&gt;
+&lt;p&gt;谭秦东是这个时代的化石，即使千百年过去，后世的人只要想到他，就能知道，说真话，说实话，可能要付出多大的代价。&lt;/p&gt;
+&lt;p&gt;巴金说，讲真话不应当是艰难的事情。一个普通人，质疑一个品牌，说出一些真话，不应当付出这么难以承受的代价的。&lt;/p&gt;
+&lt;p&gt;“呦呦鹿鸣”评论区有句话说得好：&lt;/p&gt;
+&lt;p&gt;愿诚实不需要勇气，善良不需要代价，批评不需要胆量，沉默也不再是一种自我保护。&lt;/p&gt;
+&lt;p&gt;不要忘记谭秦东，因为他的遭遇很可能就是我们的命运。&lt;/p&gt;</content>
+    <source>
+      <title>中国数字时代 CDT 中文</title>
+      <link rel="self" href="https://chinadigitaltimes.net/chinese/feed/"/>
+      <link rel="alternate" href="https://chinadigitaltimes.net/chinese"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:38616efa-2cc6-5753-865d-f98174e6fe41</id>
+    <title>新玩意 258｜少数派的编辑们最近买了啥？</title>
+    <updated>2026-12-31T10:29:45.000Z</updated>
+    <author>
+      <name>少数派</name>
+    </author>
+    <published>2026-12-31T10:29:45.000Z</published>
+    <link rel="alternate" href="https://sspai.com/post/122084"/>
+    <category term="每日速览"/>
+    <content type="html">编注：很多读者都会好奇少数派的编辑们到底平时都「买了啥」。我们希望通过「编辑部的新玩意」介绍编辑部成员们最近在用的新奇产品，让他们自己来谈谈这些新玩意的使用体验究竟如何。内容声明：《新玩意》栏目如含有 ...&lt;a href="https://sspai.com/post/122084" target="_blank"&gt;查看全文&lt;/a&gt;</content>
+    <source>
+      <title>少数派</title>
+      <link rel="self" href="https://sspai.com/feed"/>
+      <link rel="alternate" href="https://sspai.com"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:6b28522f-df4b-5465-b5b3-11f2990cd0bf</id>
+    <title>3GA颁奖典礼已盛大开启</title>
+    <updated>2026-12-31T10:00:00.000Z</updated>
+    <author>
+      <name>机核 GCORES</name>
+    </author>
+    <published>2026-12-31T10:00:00.000Z</published>
+    <link rel="alternate" href="https://www.gcores.com/videos/224203"/>
+    <category term="每日速览"/>
+    <content type="html">&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/7b11cc6223072246d72fa5976d96a89c355d1477193cb69789850326b810b876.png" /&gt;&lt;p&gt;&lt;span&gt;【前置叠甲 / 非正式组委会声明】&lt;/span&gt;&lt;/p&gt;&lt;ol&gt;
+&lt;li&gt;本活动由一群普通玩家自建、非盈利、纯用爱发电，&lt;span&gt;与机核官方无任何隶属或合作关系&lt;/span&gt;；文中涉及的社区文化、电台名言与“金机奖”等称呼，仅作同好之间的玩梗与致敬。&lt;/li&gt;
+&lt;li&gt;我们长期坚持“&lt;span&gt;不权威、不专业、不客观&lt;/span&gt;”的三不原则，最终结果仅代表参与玩家的个人喜好，不具备任何行业参考价值。&lt;/li&gt;
+&lt;li&gt;网站与影片中涉及的素材版权均归原作者及厂商所有，仅作交流分享；如涉不妥，请联系我们立即修改或下架。&lt;/li&gt;
+&lt;li&gt;网页是业余选手现学现卖搓的，片子是草台班子下班使用AI硬肝的，如有Bug或粗糙之处，先给各位老哥滑跪磕一个。&lt;/li&gt;
+&lt;/ol&gt;&lt;h1&gt;
+&lt;span&gt;一、颁奖概况：&lt;/span&gt;&lt;/h1&gt;&lt;p&gt;几个月前，我们在机组发过一个帖子，做出了自己搭的网站——&lt;span&gt;「3GA·2026 年度游戏大赏」&lt;/span&gt;（&lt;a href="https://3ga-awards.asia/"&gt;https://3ga-awards.asia/&lt;/a&gt; ）。&lt;/p&gt;&lt;p&gt;当时就有路人老哥锐评：“这什么野鸡奖？” 我们肯定了这句话：确实野鸡，于是干脆认领了这个称号，一路野鸡到了最后。&lt;/p&gt;&lt;p&gt;现在投票已经正式结束：&lt;span&gt;15 个奖项，124 个候选，总共 1,859 票。&lt;/span&gt;在真正的大奖面前，这点数据自然上不了台面。但对我们来说，它意味着有将近两千次“这游戏我得投一票”的念头，被认真地按进了那个简陋的按钮里。&lt;/p&gt;&lt;p&gt;本着“大家投出来的奖，得给大家一个体面交代”的原则，我们放弃了拿张 Excel 表糊弄了事的想法，而是加班加点整出了一部颁奖影片。&lt;/p&gt;&lt;h1&gt;
+&lt;span&gt;二、诚意拉满..吗？&lt;/span&gt;&lt;/h1&gt;&lt;p&gt;&lt;span&gt;「3GA·2026 年度游戏大赏」颁奖影片&lt;/span&gt;现已挂在 3GA 主页，全长约 15 分钟，完整公布了包括最高荣誉“金机奖”在内的全部 15 个奖项归属。&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;没有红毯，没有提词器，没有正装颁奖嘉宾；&lt;/li&gt;
+&lt;li&gt;剪辑、字幕、混音全由群友业余时间使用AI制作；&lt;/li&gt;
+&lt;li&gt;旁白与颁奖词里夹带了不少只有在QQ群里老哥才懂的私货烂梗；&lt;/li&gt;
+&lt;/ul&gt;&lt;p&gt;至于为什么拖到现在才发？
+因为我们连“为什么2025年没办”的理由都是“偷懒摆烂也是野鸡奖不得不品的一环”（不是）。&lt;/p&gt;&lt;h1&gt;
+&lt;span&gt;三、为什么非要做这件事？&lt;/span&gt;&lt;/h1&gt;&lt;p&gt;3GA 网站刚上线时，我们在首页敲过一段话：&lt;/p&gt;&lt;blockquote&gt;
+&lt;span&gt;“不是销量榜，不是热度榜。只记录那些真正留在身体里的东西。”&lt;/span&gt;&lt;/blockquote&gt;&lt;p&gt;这一千八百多票里，有多少投给了声量拉满的大作，有多少投给了体量不大却陪了自己很久的作品，我们没做分类统计，也不打算做（可能明年会做）。因为“留在自己心里的东西”，本来就没法按销量和体量来归类。&lt;/p&gt;&lt;p&gt;也有人提出反对的声音：一群群友自己搞的野鸡奖，还拍颁奖片，是不是有点用力过猛？&lt;/p&gt;&lt;p&gt;但是我们玩家凑在一起，想为喜欢的游戏做点什么，本身就不需要什么高大上的理由，也没有这些高大上的理由，既然把“玩游戏的都是朋友”放在在了最显眼的位置，那至少得对得起这句话——大家投出来的奖，得给大家一个体面的交代。&lt;/p&gt;&lt;p&gt;TGA的全名是“The Game Awards”，中文直译的话就是游戏奖项，&lt;/p&gt;&lt;p&gt;而3GA的意思则是“Great G*y Game  Awards”—— 伟大的G*y游戏奖项，足以体现我们的野鸡成分了。&lt;/p&gt;&lt;div&gt;
+&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/7319a51ce2441575e52c9b12a36fcfa7f067988287881cc91a3e0c765511b2df.png" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;h1&gt;
+&lt;span&gt;四、传送门与最后的话&lt;/span&gt;&lt;/h1&gt;&lt;ul&gt;&lt;li&gt;
+&lt;span&gt;3GA·2026 主页（含颁奖影片、结果页面）：&lt;/span&gt;&lt;a href="https://3ga-awards.asia/"&gt;https://3ga-awards.asia/&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;如果哪个奖让你觉得“这什么**玩意儿”，或者哪个得主让你觉得“确实该是它”，或者还有什么意见建议，欢迎回来在评论区开喷或者开夸。&lt;span&gt;野鸡奖最大的好处就是不怕骂，怕的是没人骂。&lt;/span&gt;&lt;/p&gt;&lt;p&gt;最后在说一句：谢谢每一个在提名阶段往列表里塞名字的人，谢谢每一个投完票还截图发回群里的朋友。游戏是大家玩出来的，奖是大家投出来的，片子也是拍给所有同好看的。&lt;/p&gt;&lt;p&gt;特别感谢&lt;span&gt;本群网管NG师傅&lt;/span&gt;和&lt;span&gt;3GA官设饼饼饼&lt;/span&gt;先生对本奖项网页和视频方面的大力制作（实在是太辛苦了）&lt;/p&gt;&lt;div&gt;
+&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/b599d900849b0fea8a7a08f1894336963daaf05ebb29a293a66a0e52a54e8e1e.png" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
+&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/5c9d88e2baf0a81c6bc08ee472ea1b42fc3cacc1ecb069552178fb93981ab065.png" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;&lt;span&gt;再次感谢全体玩家，这是属于我们所有人的奖项。&lt;/span&gt;&lt;/p&gt;&lt;p&gt;本文章发布于2026年12月31日，下周的事让我们明年再聊，这里是3GA，玩游戏的都是朋友。 &lt;/p&gt;&lt;p&gt;祝大家新年快乐！我们明年见（如果还办的话）。&lt;/p&gt;</content>
+    <source>
+      <title>机核 GCORES</title>
+      <link rel="self" href="https://www.gcores.com/rss"/>
+      <link rel="alternate" href="https://www.gcores.com"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:1682a622-1604-56e2-8fc3-099baeb2165c</id>
+    <title>稳定机场推荐，高速稳定，油管22万+，稳定4k，解锁流媒体，节点订阅，V2ray节点，手机电脑V2ray clash通用（顺畅机场）</title>
+    <updated>2026-12-31T09:59:39.000Z</updated>
+    <author>
+      <name>资源分享师</name>
+    </author>
+    <published>2026-12-31T09:59:39.000Z</published>
+    <link rel="alternate" href="https://www.youtube.com/watch?v=eDraW8ssMfE"/>
+    <category term="每日速览"/>
+    <content type="html"/>
+    <source>
+      <title>资源分享师</title>
+      <link rel="self" href="https://www.youtube.com/feeds/videos.xml?channel_id=UC_xA9Rqnme55LCQOJIMcyJQ"/>
+      <link rel="alternate" href="https://www.youtube.com/channel/UC_xA9Rqnme55LCQOJIMcyJQ"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:4a20bef6-dea4-5aff-9fc2-f9a6b7a94e11</id>
+    <title>2027年了是谁还在玩黑夜君临 再荐茶社47</title>
+    <updated>2026-12-31T09:23:46.000Z</updated>
+    <author>
+      <name>机核 GCORES</name>
+    </author>
+    <published>2026-12-31T09:23:46.000Z</published>
+    <link rel="alternate" href="https://www.gcores.com/radios/224265"/>
+    <category term="每日速览"/>
+    <content type="html">&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/fc4b9f9dbd6484ffced85095362231e8c8929c57dc7a4db97290c16a666c3191.jpg" /&gt;&lt;p&gt;🐧👉《再荐茶社》更新通知QQ群：1055561149&lt;/p&gt;&lt;p&gt;感谢大家一直以来的赞赏、订阅和支持，欢迎朋友们在评论中和我们一起分享游戏体验！&lt;/p&gt;&lt;p&gt;BGM: 《monomoon 幻月迷踪》 OST Gentle Wind&lt;/p&gt;&lt;p&gt;-----------------&lt;/p&gt;&lt;p&gt;&lt;span&gt;01:16 近期新闻雏选&lt;/span&gt;&lt;/p&gt;&lt;p&gt;TGA颁奖结果以及各种饼&lt;/p&gt;&lt;p&gt;&lt;span&gt;27:37 monomoon幻月迷踪&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span&gt;38:02 银松镇&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span&gt;51:28 The Thief, the Witch, the Toad, and the Mushroom.&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span&gt;1:04:16 艾尔登法环 黑夜君临 - 基米包&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span&gt;1:16:18 梅尔沃放置2：符文世界之旅&lt;/span&gt;&lt;/p&gt;</content>
+    <source>
+      <title>机核 GCORES</title>
+      <link rel="self" href="https://www.gcores.com/rss"/>
+      <link rel="alternate" href="https://www.gcores.com"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:5a0513d4-158c-5ff7-bb35-82f76dec00cb</id>
+    <title>新·奥特曼入坑，录音笔VOL.859</title>
+    <updated>2026-12-31T09:00:00.000Z</updated>
+    <author>
+      <name>机核 GCORES</name>
+    </author>
+    <published>2026-12-31T09:00:00.000Z</published>
+    <link rel="alternate" href="https://www.gcores.com/radios/224208"/>
+    <category term="每日速览"/>
+    <content type="html">&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/732b0a2fe19c526aaeaf0944575212b4bb64d9e5ca32558cb51393a0e8ae2778.jpg" /&gt;&lt;p&gt;【录音笔】是GPASS推出的一档会员专享节目，内容来自机核办公室日程生活和工作中的一些短小记录，每期时长十几分钟左右（大概吧）。内容也许是一些不成体统的碎碎念，也许是一些突然发疯的暴言，还有可能是哪个缺德的把办公室里真实的日常对话（dui ma）偷偷录了下来，总之就连我们自己现在也不知道每期会有哪些人参与，会录些什么。&lt;/p&gt;</content>
+    <source>
+      <title>机核 GCORES</title>
+      <link rel="self" href="https://www.gcores.com/rss"/>
+      <link rel="alternate" href="https://www.gcores.com"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:b13fbe08-6543-5a43-8f7f-4e4f5f65f327</id>
+    <title>告别 2026，用这些数据回顾这一年</title>
+    <updated>2026-12-31T07:58:46.000Z</updated>
+    <author>
+      <name>少数派</name>
+    </author>
+    <published>2026-12-31T07:58:46.000Z</published>
+    <link rel="alternate" href="https://sspai.com/post/121840"/>
+    <category term="每日速览"/>
+    <content type="html">一起来看看你在这些数字载体上留下的痕迹吧。&lt;a href="https://sspai.com/post/121840" target="_blank"&gt;查看全文&lt;/a&gt;</content>
+    <source>
+      <title>少数派</title>
+      <link rel="self" href="https://sspai.com/feed"/>
+      <link rel="alternate" href="https://sspai.com"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:cf0cc3f7-b582-5ef4-b1e3-f701249c3a03</id>
+    <title>《零境·入侵》已获游戏版号 确认参展第40届广州萤火虫</title>
+    <updated>2026-12-31T07:06:22.000Z</updated>
+    <author>
+      <name>机核 GCORES</name>
+    </author>
+    <published>2026-12-31T07:06:22.000Z</published>
+    <link rel="alternate" href="https://www.gcores.com/articles/224256"/>
+    <category term="每日速览"/>
+    <content type="html">&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/5f01557e1aae162828d72c5b40bf1674dedc09638180450259212603b241e5f8.jpg" /&gt;&lt;p&gt;昨日，由 Streetlamp Studio 研发的3D横版动作肉鸽游戏《零境·入侵》（SlashZero）正式获得游戏版号，国内发行筹备工作有序推进中。同时游戏将亮相第40届萤火虫动漫游戏嘉年华广州站。展会期间，玩家可前往广州琶洲·保利世贸博览馆3层5号馆U02-12独立游戏区体验游戏，并参与展位互动，领取菲娜、尼克斯全新双闪徽章及「权能」主题贴纸等限量周边。&lt;/p&gt;&lt;div&gt;
+&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/21cdd00c45e84c5da555b169893234bb5d48759e57e5e15cc5475ffc4cb50ab9.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;《零境·入侵》参展第40届萤火虫官方海报
+&lt;/p&gt;&lt;p&gt;&lt;span&gt;现场试玩：从地面打到空中，试出自己的连招&lt;/span&gt;&lt;/p&gt;&lt;p&gt;在《零境·入侵》中，玩家将化身「时间骇客」，穿梭于不同时间线，在赛博朋克世界中追查「虚世之主」耶罗索的踪迹。游戏采用3D卡通渲染风格，以空中连招和自由构筑为核心。玩家可以在地面与空中衔接招式，也能选择擅长近身格斗、远程射击或攻防兼备的角色，再搭配权能恩赐、时空残片与升格芯片，让同一角色打出不同的战斗流派。&lt;/p&gt;&lt;div&gt;
+&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/19e24da395a323ffb4ced52bc2a72ce773a7f5c9013d6b913779de67a2afc193.png" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;游戏实机截图
+&lt;/p&gt;&lt;p&gt;&lt;span&gt;展位互动：菲娜、尼克斯双闪徽章限量派送&lt;/span&gt;&lt;/p&gt;&lt;p&gt;展会期间，玩家关注《零境·入侵》官方B站账号并加入官方粉丝群，可领取定制贴纸；将游戏加入Steam愿望单并完成试玩，可领取定制徽章。玩家也可前往展会现场抽奖处扫码，在「最具潜力奖」评选中为《零境·入侵》投票。&lt;/p&gt;&lt;div&gt;
+&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/90a02f4d90c76a03f4ca993b7c03b09e8a62946aeb436a2460b277826e3df4bc.png" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;游戏实机截图
+&lt;/p&gt;&lt;p&gt;&lt;span&gt;游戏取得版号，《零境·入侵》距离上线更进一步&lt;/span&gt;&lt;/p&gt;&lt;p&gt;据国家新闻出版署近期公布的游戏审批信息，《零境·入侵》正式获得国内游戏版号，标志着游戏在国内市场的合规发行路径已经打通。获得版号后，《零境·入侵》将以更完整的姿态与国内玩家见面；现阶段玩家仍可通过Steam商店页下载试玩版demo、加入愿望单，关注后续发售与社区动态。&lt;/p&gt;&lt;div&gt;
+&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/3721c4c2ceecf2527db58f8dcc1616238519953fc3e8d0ce78324ffe5fe54079.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;&lt;span&gt;参展信息&lt;/span&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;
+&lt;span&gt;活动：&lt;/span&gt;第40届萤火虫动漫游戏嘉年华·广州站。&lt;/li&gt;
+&lt;li&gt;
+&lt;span&gt;时间：&lt;/span&gt;2027年1月1日至3日，每日09:00–17:00，16:00停止检票入场。&lt;/li&gt;
+&lt;li&gt;
+&lt;span&gt;地点：&lt;/span&gt;广州琶洲·保利世贸博览馆1–6号馆，前往独立游戏区U02-12。&lt;/li&gt;
+&lt;/ul&gt;&lt;p&gt;无法到场的玩家也可前往&lt;a href="https://store.steampowered.com/app/4061170/SlashZero/"&gt;《零境·入侵》Steam商店页&lt;/a&gt;下载免费试玩版，并将游戏加入愿望单，关注后续发售消息。&lt;/p&gt;</content>
+    <source>
+      <title>机核 GCORES</title>
+      <link rel="self" href="https://www.gcores.com/rss"/>
+      <link rel="alternate" href="https://www.gcores.com"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:bbe36841-3c6f-5a20-9d5c-48c557f43c6d</id>
+    <title>只有法国人能写出来这样的故事？！深度解析《光与影：33号远征队》剧情设计 | 玩的核WonderCores</title>
+    <updated>2026-12-31T06:00:00.000Z</updated>
+    <author>
+      <name>机核 GCORES</name>
+    </author>
+    <published>2026-12-31T06:00:00.000Z</published>
+    <link rel="alternate" href="https://www.gcores.com/videos/224235"/>
+    <category term="每日速览"/>
+    <content type="html">&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/06f815ff1c360120330df8cf89125e1bd448f5a35939de82470659847ce4a885.jpg" /&gt;&lt;p&gt;距离《光与影：33号远征队》拿下年度游戏已经过了一年了，但我们玩完游戏那股后劲还是久久没有消散。&lt;/p&gt;&lt;p&gt;一个看起来波澜壮阔的远征故事，为什么最后落回到了家长里短？为什么这个游戏的剧情只有法国人能写得出来？一个画家沉迷画界的故事，又和19世纪的法国有着怎样的共振？&lt;/p&gt;&lt;p&gt;今天这期视频，欧洲语言本科生带你深度解析《光与影：33号远征队》的剧情设计，希望你看完也能被它那种法式浪漫所打动！&lt;/p&gt;&lt;p&gt;如果你喜欢我们的视频，别忘了一键三连！新年快乐！&lt;/p&gt;</content>
+    <source>
+      <title>机核 GCORES</title>
+      <link rel="self" href="https://www.gcores.com/rss"/>
+      <link rel="alternate" href="https://www.gcores.com"/>
+    </source>
+  </entry>
   <entry>
     <id>urn:uuid:99b1051e-7eec-5ced-bd4d-77d28fbfebda</id>
     <title>游戏媒体会说实话么……</title>
@@ -20,7 +712,7 @@
     <published>2026-12-31T04:00:00.000Z</published>
     <link rel="alternate" href="https://www.gcores.com/videos/224244"/>
     <category term="每日速览"/>
-    <content type="html">&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/98ead104b3e9ef51e2a1eaa20819b021570f0c5792f15d87ff9c70a01be4b1dd.png" /&gt;&lt;p&gt;大家好，机核旗下新账号【核意味HYW】就这样跟大家见面了……非常好奇同事们平时做商单是否真诚，于是决定考验一下人性……&lt;/p&gt;</content>
+    <content type="html">&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/98ead104b3e9ef51e2a1eaa20819b021570f0c5792f15d87ff9c70a01be4b1dd.png" /&gt;&lt;p&gt;大家好，机核旗下新账号&lt;a href="https://www.bilibili.com/video/BV1yM2QzQEEr/?share_source=copy_web&amp;amp;vd_source=db297fd1d93c78a4efca083ed24de16f"&gt;【核意味HYW】&lt;/a&gt;就这样跟大家见面了……非常好奇同事们平时做商单是否真诚，于是决定考验一下人性……&lt;/p&gt;</content>
     <source>
       <title>机核 GCORES</title>
       <link rel="self" href="https://www.gcores.com/rss"/>
@@ -110,6 +802,23 @@
     </source>
   </entry>
   <entry>
+    <id>urn:uuid:1c53039e-dbab-5611-a0dc-160d2212ac56</id>
+    <title>2026年12月31日最新高速稳定节点，稳定4k，最高8k，免费节点，节点分享，clash节点，V2ray节点，节点订阅，免费机场，clash订阅，机场节点，小火箭节点</title>
+    <updated>2026-12-31T01:10:22.000Z</updated>
+    <author>
+      <name>资源分享师</name>
+    </author>
+    <published>2026-12-31T01:10:22.000Z</published>
+    <link rel="alternate" href="https://www.youtube.com/watch?v=Zqj1y6e1t9s"/>
+    <category term="每日速览"/>
+    <content type="html"/>
+    <source>
+      <title>资源分享师</title>
+      <link rel="self" href="https://www.youtube.com/feeds/videos.xml?channel_id=UC_xA9Rqnme55LCQOJIMcyJQ"/>
+      <link rel="alternate" href="https://www.youtube.com/channel/UC_xA9Rqnme55LCQOJIMcyJQ"/>
+    </source>
+  </entry>
+  <entry>
     <id>urn:uuid:7e888dbd-971c-595c-b1b8-7a61d87a8395</id>
     <title>《影之刃零》评测数居Steam年度“好评如潮”新作之首</title>
     <updated>2026-12-31T01:08:00.000Z</updated>
@@ -185,6 +894,102 @@
     </source>
   </entry>
   <entry>
+    <id>urn:uuid:8d73adb1-98c4-5242-8cd4-81a80b4235d9</id>
+    <title>EP39 AI 在用：医生的外脑与持续学习 · Case</title>
+    <updated>2026-12-31T00:30:00.000Z</updated>
+    <author>
+      <name>机核 GCORES</name>
+    </author>
+    <published>2026-12-31T00:30:00.000Z</published>
+    <link rel="alternate" href="https://www.gcores.com/radios/224247"/>
+    <category term="每日速览"/>
+    <content type="html">&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/ce383add03321abd71bf2be4f07427766b1fe1ec87ee61ba62730530519e57b9.png" /&gt;&lt;p&gt;本期嘉宾是北京大学第一医院介入血管外科的佘康大夫。佘大夫向我非常清楚地展现了，医生自身知识体系，与外脑的关系，破除了很多专业人士或者说专业主义的迷思。专业，很多时候不体现在博闻强识，相反，它体现在有效信息的可获得性、和连贯通畅的输入和输出。&lt;/p&gt;&lt;p&gt;更重要的一点启示是关于表达作为学习过程。佘大夫的目标是学习，为了摄入和消化复杂的知识体系，他给自己建立了一套长期的AI排课、自动写文章、做 PPT、出题给自己测试的循环，而且顺道给同事和同行们产出了易读的学习材料。这个状态太好了，让我感到羡慕，并且再一次验证了：我们不用在意追求或者学习 AI 本身，因为 AI 在有企图心的人手里会自然演化成此人需要的形状。&lt;/p&gt;&lt;p&gt;嘉宾：佘康&lt;/p&gt;&lt;p&gt;主播：重轻&lt;/p&gt;&lt;p&gt;感谢腾讯出品的办公 AI 智能体 WorkBuddy 对“AI 在用”系列节目的支持！&lt;/p&gt;&lt;p&gt;WorkBuddy 是腾讯出品的办公 AI 智能体。你只需要说清楚要做什么任务，WorkBuddy 它会自主规划任务，读文件、查资料、用工具，最终把文档表格，或 PPT 等结果完整交付给你。WorkBuddy 内置了国内主流模型，DeepSeek、Kimi、智谱等都能自由切换，还提供丰富的专家、技能、连接器工具。现在注册就送免费积分，搜索 WorkBuddy 就可以下载。&lt;/p&gt;&lt;p&gt;相关链接：&lt;/p&gt;&lt;p&gt;&lt;a href="https://mp.weixin.qq.com/s?__biz=MzYzODgxODMzNQ==&amp;amp;mid=2247496358&amp;amp;idx=1&amp;amp;sn=69148c70cd04341fada2a07b1ad3e1de&amp;amp;chksm=f1b43e934f314d50b82a032e80217b9d7c72fbd27c5dd94d4e0b4f6e5269ad68c8295031966a&amp;amp;scene=0&amp;amp;xtrack=1#rd"&gt;外科医生佘康，和他的WorkBuddy个人助理（腾讯 WorkBuddy 采访）&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://bynews.bjmu.edu.cn/zhxw/2026/0ca935d51b61420e91cf200313dab543.htm"&gt;北医重症医学教育实战营&lt;/a&gt;&lt;/p&gt;&lt;p&gt;知行录　在 WorkBuddy 客户端的&lt;a href="https://open.workbuddy.cn/docs/skill#%E6%8A%80%E8%83%BD%E5%B8%82%E5%9C%BA"&gt;技能市场&lt;/a&gt;搜索「知行录」，开发者为「佘康医生」。这是节目里佘医生用来安排每日学习、做课件和连载文章的付费技能。&lt;/p&gt;&lt;p&gt;节目提及&lt;a href="https://www.nature.com/articles/s44222-025-00323-4"&gt;Writing is thinking（Nature Reviews Bioengineering）&lt;/a&gt;&lt;/p&gt;&lt;p&gt;相关图片：&lt;/p&gt;&lt;p&gt;&lt;a href="https://mp.weixin.qq.com/s?__biz=MzYzODgxODMzNQ==&amp;amp;mid=2247496358&amp;amp;idx=1&amp;amp;sn=69148c70cd04341fada2a07b1ad3e1de&amp;amp;chksm=f1b43e934f314d50b82a032e80217b9d7c72fbd27c5dd94d4e0b4f6e5269ad68c8295031966a&amp;amp;scene=0&amp;amp;xtrack=1#rd"&gt;医生怎样完成一次静脉血栓栓塞症（VTE）会诊？&lt;/a&gt;&lt;/p&gt;&lt;p&gt;从左上角顺时针看，医生去床旁看病人、查病史、看片子，一路到写下会诊意见。右边是佘医生想让 AI 跟着学的四件事。&lt;/p&gt;&lt;div&gt;
+&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/3e3d60cbbb0ce7245002b9a8019d1868200d9b11ba6f133e80e35e391196edb1.png" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;&lt;a href="https://mp.weixin.qq.com/s?__biz=MzYzODgxODMzNQ==&amp;amp;mid=2247496358&amp;amp;idx=1&amp;amp;sn=69148c70cd04341fada2a07b1ad3e1de&amp;amp;chksm=f1b43e934f314d50b82a032e80217b9d7c72fbd27c5dd94d4e0b4f6e5269ad68c8295031966a&amp;amp;scene=0&amp;amp;xtrack=1#rd"&gt;佘医生给 WorkBuddy 排的定时任务&lt;/a&gt;&lt;/p&gt;&lt;p&gt;第二排从左往右，凌晨三点做总结，早上六点半送来医疗新闻，周一晚上还有一份专讲剪切力的周报。两图均来自腾讯 WorkBuddy 对佘医生的采访。&lt;/p&gt;&lt;div&gt;
+&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/703571dac0a0091fdcd0af3de87b48446feda2f2927209725bab18d9e753e6bc.png" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;封面、时间戳和文字稿由 WorkBuddy 辅助制作生成&lt;/p&gt;&lt;p&gt;00:00:00 重轻开场：医生的知识和他的外脑
+00:02:24 隔年再讲 AI，课件只剩一两页能用
+00:06:45 佘医生给 AI 会诊助手装了套记忆系统
+00:12:18 AI 圈出一百处，医生怎么学会删掉九十处？
+00:21:37 做了十次实验，没发表的那九次呢？
+00:24:42 既怕出血，又怕血栓，医生怎么拿主意？
+00:27:50 病人拿着豆包来门诊，佘医生怎么看？
+00:31:07 捻转导丝的手感，机器人学得会吗？
+00:34:27 三本书、十二篇论文，每天只学一个知识点
+00:39:17 把逼自己学习的办法做成了「知行录」
+00:44:00 知识库存两百篇和五万篇，哪个更好用？
+00:46:25 AI 不能出错，可医学本身有多确定？
+00:54:25 留下来的静脉，有多少真用来搭桥了？
+01:03:08 交作业，连同你和 AI 的聊天记录一起交
+01:07:47 学开刀，老师离你越来越远
+01:14:10 自己掏钱，医生愿意为 AI 花多少？
+01:16:11 为什么聊到医生用 AI，重轻觉得特别踏实？
+01:18:26 重轻补充：哪些小细节让学习变成了习惯？&lt;/p&gt;&lt;p&gt;诗梳风由汉洋和重轻主持，如需联系请致信&lt;a href="mailto:hy@funes.world"&gt;hy@funes.world&lt;/a&gt;&lt;/p&gt;</content>
+    <source>
+      <title>机核 GCORES</title>
+      <link rel="self" href="https://www.gcores.com/rss"/>
+      <link rel="alternate" href="https://www.gcores.com"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:197cea03-15f2-5873-9eaa-85d27415097e</id>
+    <title>人民币是否有可能大幅贬值？如果会，大约是什么时候？</title>
+    <updated>2026-12-31T00:00:00.000Z</updated>
+    <author>
+      <name>新·品葱</name>
+    </author>
+    <published>2026-12-31T00:00:00.000Z</published>
+    <link rel="alternate" href="/question/78357"/>
+    <category term="每日速览"/>
+    <content type="html">化债多年，地方政府反而欠下了更加天量的债务，感觉像是破产前夕。&lt;br /&gt;&#xD;
+&lt;br /&gt;&#xD;
+中央是否会通过人民币贬值的方式为地方减轻压力呢？</content>
+    <source>
+      <title>新·品葱</title>
+      <link rel="self" href="https://pincong.rocks/feed"/>
+      <link rel="alternate" href="/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:5e4649ff-b9b8-53d1-8fa7-2be7e23db893</id>
+    <title>为什么没人像梁杰才那样为谭秦东设立捐款基金？是谭秦东的亲友里，缺一个像梁杰才表弟那样出面张罗的人吗？</title>
+    <updated>2026-12-31T00:00:00.000Z</updated>
+    <author>
+      <name>新·品葱</name>
+    </author>
+    <published>2026-12-31T00:00:00.000Z</published>
+    <link rel="alternate" href="/question/78356"/>
+    <category term="每日速览"/>
+    <content type="html">梁杰才案能迅速出现千万美元级公开捐款基金，核心原因之一确实是有吴继明这样的人出面。他长期在美国生活、熟悉规则，事发后几乎立刻在GoFundMe上发起筹款，目标明确、宣传有效，再加上事件触及亚裔安全议题，动员了广泛海外华人社群。&lt;br /&gt;&#xD;
+&lt;br /&gt;&#xD;
+谭秦东这边没有出现类似的大规模公开基金，亲友中缺少这样一位既有意愿、又具备操作能力、且身处开放环境的人，是重要因素。目前公开可见的支持，主要是网民大量下单他生前网店、部分朋友私下捐助，以及一家公益基金会提出约69.5万元的结构化援助方案。妻子也表示部分捐助已收、部分未收，后续会统一说明，整体更偏向低调、可控的处理方式。&lt;br /&gt;&#xD;
+&lt;br /&gt;&#xD;
+除此之外，还有环境差异：中国国内公开个人大额募捐受更严格监管，平台审核严格，敏感案件更容易被谨慎对待；而梁杰才案发生在美国，众筹门槛低、传播快。</content>
+    <source>
+      <title>新·品葱</title>
+      <link rel="self" href="https://pincong.rocks/feed"/>
+      <link rel="alternate" href="/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:74bd8d2a-08cf-5c8d-abb2-45cb4c65a523</id>
+    <title>137.最近玩了啥:影之刃零+空之轨迹+GTA6</title>
+    <updated>2026-12-30T23:00:00.000Z</updated>
+    <author>
+      <name>机核 GCORES</name>
+    </author>
+    <published>2026-12-30T23:00:00.000Z</published>
+    <link rel="alternate" href="https://www.gcores.com/radios/224246"/>
+    <category term="每日速览"/>
+    <content type="html">&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/8222127472c8ee9b2b5cb3918ca58edfacc14e33078ae5e6c33d632996f140b7.jpg" /&gt;&lt;p&gt;2026好玩的游戏也太多了！&lt;/p&gt;&lt;p&gt;Host：罗宾，萌仔，Mikasa&lt;/p&gt;&lt;p&gt;邮箱：hxssmmw@163.com&lt;/p&gt;&lt;p&gt;听友群：添加微信youjimeng666&lt;/p&gt;&lt;p&gt;【最近好好玩游戏了吗友友们？】&lt;/p&gt;&lt;p&gt;今天又是喜闻乐见的游戏茶话会~&lt;/p&gt;&lt;p&gt;动作游戏爱好者Mikasa将为大家带来村里的第二个大学生《影之刃零》的一手游玩体验（并按头安利《明末》）；1米48的萌仔将重返日式RPG的怀抱，带大家重温《空之轨迹》的感动；罗宾则先是扮演宫本武藏，之后又来到雷奥纳达，化身迈阿密人格，激情开展GTA6无法无天的亡命旅途！&lt;/p&gt;&lt;p&gt;Ready，Goooooo！&lt;/p&gt;&lt;p&gt;【本期节目您将听到】&lt;/p&gt;&lt;p&gt;00:00    地狱三头犬火热开场
+01:26    动作游戏大乱炖：影之刃零+明末+鬼武者剑之道
+36:24    萌仔与日式RPG的羁绊、空之轨迹重制版
+1:12:38    GTA6&lt;/p&gt;</content>
+    <source>
+      <title>机核 GCORES</title>
+      <link rel="self" href="https://www.gcores.com/rss"/>
+      <link rel="alternate" href="https://www.gcores.com"/>
+    </source>
+  </entry>
+  <entry>
     <id>urn:uuid:c950c05e-a9b7-57c5-9208-a1ab337676f7</id>
     <title>呦呦鹿鸣｜谭秦东之殇，两种疾病交织</title>
     <updated>2026-12-30T17:00:12.000Z</updated>
@@ -194,7 +999,7 @@
     <published>2026-12-30T17:00:12.000Z</published>
     <link rel="alternate" href="https://chinadigitaltimes.net/chinese/735462.html"/>
     <category term="每日速览"/>
-    <content type="html">&lt;a href="https://chinadigitaltimes.net/chinese/735462.html"&gt;&lt;img width="240" height="240" src="https://yhqyangbin-crypto.github.io/rss-reader/media/aea81e2a6166d1ad9590444a340794f19a0a28a95a9ffc703651186d9228aa52.jpg" alt="" srcset="https://yhqyangbin-crypto.github.io/rss-reader/media/aea81e2a6166d1ad9590444a340794f19a0a28a95a9ffc703651186d9228aa52.jpg 240w, https://yhqyangbin-crypto.github.io/rss-reader/media/79de2d0cb0fbb2e9dc2a54061edf5dec3372bf4cab63777a9cd2d7a33b7fd75e.jpg 150w, https://yhqyangbin-crypto.github.io/rss-reader/media/1b18056ce3d8880fbeb5124d87254e40ead2552f46114455f06398c6cdc3065b.jpg 300w, https://yhqyangbin-crypto.github.io/rss-reader/media/b45a88dda02f8a4e73a9aefbfd9555248d035d3e9bbd566dc81970955d68a02a.jpg 768w, https://yhqyangbin-crypto.github.io/rss-reader/media/4f0943c614e90ace32686dcf86773706f3b424e50d32f8632e0695b0682eaa81.jpg 1024w, https://yhqyangbin-crypto.github.io/rss-reader/media/74422efcc670eea1e37140b9856a0e06d66ad5b01e6c0f400868775ac324fa26.jpg 1080w, https://yhqyangbin-crypto.github.io/rss-reader/media/f8b849cbae75a95560658c08a79e3e1b4efd10e4c0c0c171450e33ed3faadc4c.jpg 440w, https://yhqyangbin-crypto.github.io/rss-reader/media/d5ff1b8e1304eb5c61a1939d750f0156ab4f23e537e84f647935f8ae047b93cd.jpg 630w, https://yhqyangbin-crypto.github.io/rss-reader/media/87f569b293f45ed8e863520cd467c59ec7a0ce052c5fee7e3e49d2f98f556d29.jpg 1200w" /&gt;&lt;/a&gt;&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/8b0a70ed8a836934190082bebbdac9b16e25779bac9637477c302b1077d55f46.jpg" alt="imgv" /&gt;&lt;/p&gt;
+    <content type="html">&lt;a href="https://chinadigitaltimes.net/chinese/735462.html"&gt;&lt;img width="240" height="240" src="https://yhqyangbin-crypto.github.io/rss-reader/media/aea81e2a6166d1ad9590444a340794f19a0a28a95a9ffc703651186d9228aa52.jpg" alt="" loading="lazy" srcset="https://yhqyangbin-crypto.github.io/rss-reader/media/aea81e2a6166d1ad9590444a340794f19a0a28a95a9ffc703651186d9228aa52.jpg 240w, https://yhqyangbin-crypto.github.io/rss-reader/media/79de2d0cb0fbb2e9dc2a54061edf5dec3372bf4cab63777a9cd2d7a33b7fd75e.jpg 150w, https://yhqyangbin-crypto.github.io/rss-reader/media/1b18056ce3d8880fbeb5124d87254e40ead2552f46114455f06398c6cdc3065b.jpg 300w, https://yhqyangbin-crypto.github.io/rss-reader/media/b45a88dda02f8a4e73a9aefbfd9555248d035d3e9bbd566dc81970955d68a02a.jpg 768w, https://yhqyangbin-crypto.github.io/rss-reader/media/4f0943c614e90ace32686dcf86773706f3b424e50d32f8632e0695b0682eaa81.jpg 1024w, https://yhqyangbin-crypto.github.io/rss-reader/media/74422efcc670eea1e37140b9856a0e06d66ad5b01e6c0f400868775ac324fa26.jpg 1080w, https://yhqyangbin-crypto.github.io/rss-reader/media/f8b849cbae75a95560658c08a79e3e1b4efd10e4c0c0c171450e33ed3faadc4c.jpg 440w, https://yhqyangbin-crypto.github.io/rss-reader/media/d5ff1b8e1304eb5c61a1939d750f0156ab4f23e537e84f647935f8ae047b93cd.jpg 630w, https://yhqyangbin-crypto.github.io/rss-reader/media/87f569b293f45ed8e863520cd467c59ec7a0ce052c5fee7e3e49d2f98f556d29.jpg 1200w" /&gt;&lt;/a&gt;&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/8b0a70ed8a836934190082bebbdac9b16e25779bac9637477c302b1077d55f46.jpg" alt="imgv" /&gt;&lt;/p&gt;
 &lt;div&gt;
 &lt;div&gt;&lt;div&gt;&lt;span&gt;&lt;/span&gt;CDT 档案卡&lt;/div&gt;&lt;div&gt;
 &lt;strong&gt;标题：&lt;/strong&gt;呦呦鹿鸣｜谭秦东之殇，两种疾病交织&lt;br /&gt;
@@ -364,160 +1169,6 @@
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:7bd6ee89-6ce9-542e-9e97-6382f4aec410</id>
-    <title>冰川思享号｜谭秦东之死，不应该只教会我们“少管闲事”</title>
-    <updated>2026-12-30T16:00:32.000Z</updated>
-    <author>
-      <name>ajohn</name>
-    </author>
-    <published>2026-12-30T16:00:32.000Z</published>
-    <link rel="alternate" href="https://chinadigitaltimes.net/chinese/735457.html"/>
-    <category term="每日速览"/>
-    <content type="html">&lt;a href="https://chinadigitaltimes.net/chinese/735457.html"&gt;&lt;img width="240" height="240" src="https://yhqyangbin-crypto.github.io/rss-reader/media/160074f622c9e97823870262dfdd871dc0172cd78110a4416e0b45043f099811.jpg" alt="" loading="lazy" srcset="https://yhqyangbin-crypto.github.io/rss-reader/media/160074f622c9e97823870262dfdd871dc0172cd78110a4416e0b45043f099811.jpg 240w, https://yhqyangbin-crypto.github.io/rss-reader/media/4b5a71be2f883e923a1123edcc02b52b2ec42c5786f5f10085dd8beda4bf9d8e.jpg 300w, https://yhqyangbin-crypto.github.io/rss-reader/media/31dd5b89f308acc5c6ea664d2e9ba2105cb78d07b8359f354067601535cc99b9.jpg 150w, https://yhqyangbin-crypto.github.io/rss-reader/media/f16610f5bc56eba6fc20a5fc52c4a8afa640a2ee9f855122f362de97217e001e.jpg 768w, https://yhqyangbin-crypto.github.io/rss-reader/media/e3f21cfb36d196e53fac05eeb9b6a5706f1afff18f3dc8c2a3688b122d3babf8.jpg 1024w, https://yhqyangbin-crypto.github.io/rss-reader/media/070d75e6660368e631cd5d980a1067427b655c69ab399f47127cf18d919db619.jpg 1080w, https://yhqyangbin-crypto.github.io/rss-reader/media/f1df54394eeaec56c8544fefdeef861000b5495c4070f8f31e39ea20c1dc27b9.jpg 440w, https://yhqyangbin-crypto.github.io/rss-reader/media/e0586fa64f2ac39c28a7e26073905dd7c0817d30f26021c7071bf336e3913217.jpg 630w, https://yhqyangbin-crypto.github.io/rss-reader/media/087c021852dccbc61754c7af850257ecf19bb5d21f6d0b0f17607ad46b015f22.jpg 1200w" /&gt;&lt;/a&gt;&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/3efd6f2256ac1a0e50db9f30f65b3af375c1c120dff276dc7f9d1b7458451a94.jpg" alt="img" /&gt;&lt;/p&gt;
-&lt;div&gt;
-&lt;div&gt;&lt;div&gt;&lt;span&gt;&lt;/span&gt;CDT 档案卡&lt;/div&gt;&lt;div&gt;
-&lt;strong&gt;标题：&lt;/strong&gt;冰川思享号｜谭秦东之死，不应该只教会我们“少管闲事”&lt;br /&gt;
-&lt;strong&gt;作者：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E5%86%B0%E5%B7%9D%E6%80%9D%E4%BA%AB%E5%8F%B7" target="_blank"&gt;吕明合&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;发表日期：&lt;/strong&gt;2026.12.29&lt;br /&gt;
-&lt;strong&gt;来源：&lt;/strong&gt;&lt;a href="https://mp.weixin.qq.com/s/P0QirG1q3eMegM7ge_rtLQ" target="_blank"&gt;微信公众号-冰川思享号&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;主题归类：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E8%B0%AD%E7%A7%A6%E4%B8%9C%E4%BA%8B%E4%BB%B6" target="_blank"&gt;谭秦东事件&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;CDS收藏：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E4%BA%BA%E7%89%A9%E9%A6%86" target="_blank"&gt;人物馆&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;版权说明：&lt;/strong&gt;该作品版权归原作者所有。中国数字时代仅对原作进行存档，以对抗中国的网络审查。&lt;a href="https://chinadigitaltimes.net/chinese/copyright"&gt;详细版权说明&lt;/a&gt;。
-&lt;/div&gt;&lt;/div&gt;
-&lt;/div&gt;
-&lt;p&gt;谭秦东去世后，大量网友涌入鸿茅药酒账号评论区，这无疑社会情绪的另一种释放。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;撰文丨吕明合&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;又一个好医生走了，再度上了热搜。&lt;/p&gt;
-&lt;p&gt;2026年只剩两天，谭医生没能熬过去。12月29日，“鸿茅药酒事件”当事人谭秦东的妻子刘璇发布讣告，谭医生因病去世，终年47岁。&lt;/p&gt;
-&lt;p&gt;讣告里写得很具体：12月上旬，谭秦东因心衰引发全身多器官衰竭，在ICU住了半个多月，12月28日凌晨突发心脏骤停，经抢救8小时，没留住。&lt;/p&gt;
-&lt;p&gt;这事多少有点让人意外。互联网一向健忘。鸿茅药酒事件过去这么多年了，一个早已淡出公众视野的医生离世，本不该激起多大的波澜。&lt;/p&gt;
-&lt;p&gt;但是，“闻讯而来”的人们涌进他生前带货的商品橱窗，下单几块钱的瓜子花生、几十块钱的书。中国政法大学教授罗翔转发报道，配了四个字：“无语凝噎”。&lt;/p&gt;
-&lt;p&gt;另一头，大量网友涌入鸿茅药酒的账号评论区。鸿茅多个线上官方店铺紧急下架商品链接，其中抖音旗舰店在29日下午4时30分左右清空。&lt;/p&gt;
-&lt;p&gt;一个已经离世的人，让一个活着的企业因为被他批评过而把货架清空了。这大概是多年来头一遭。&lt;/p&gt;
-&lt;p&gt;01&lt;/p&gt;
-&lt;p&gt;谭秦东本来是可以“忍住”的。&lt;/p&gt;
-&lt;p&gt;林语堂在《吾国与吾民》里写过：中国母亲对儿子的临别嘱咐，往往是“少管闲事”。所谓“闲事”，在漫长的生存经验里，指的从来不只是邻里纠纷，而是所有与自家利益没有直接关联的公共事务。&lt;/p&gt;
-&lt;p&gt;这套教育的底子是一道很朴素的算术题：你说的话，可能会给你带来什么。算清楚了，多数人就会把话咽回去。&lt;/p&gt;
-&lt;p&gt;药品安全、广告真伪、老年人的用药风险，在“少管闲事”的尺子下，统统可以被归入“与己无关”。这套训诫的功能是清晰的：它把公共生活切割成无数个互不连接的私人单元，让每个人学会在权力和资本面前收敛自己的判断，把沉默包装成成熟，把退缩解释为智慧。&lt;/p&gt;
-&lt;p&gt;但谭秦东没忍住。&lt;/p&gt;
-&lt;p&gt;2017年12月19日，这位麻醉医师用自己专业知识范围内的话，评论了一种专业知识范围内不太靠谱的商品，从心肌变化、血管老化、动脉粥样硬化的角度，提醒高血压、糖尿病患者慎用药酒。&lt;/p&gt;
-&lt;p&gt;三天后，鸿茅国药到内蒙古凉城县公安局报案。2018年1月2日立案，1月10日晚，凉城县警方跨省抓捕谭秦东，关押97天。&lt;/p&gt;
-&lt;p&gt;案件最终以“事实不清、证据不足”收场，他取保候审，道歉，对方撤诉。&lt;/p&gt;
-&lt;p&gt;然后呢？然后他失去了工作，在孩子正要上学的当口失去了收入。创伤后应激障碍（PTSD）、糖尿病、高血压、尿毒症接踵而至。2023年11月，急性肾衰竭把他推入慢性肾衰竭四期。2024年12月，一次由尿毒症引发的急性心梗，几乎把他带走。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/3473f7d40310cad58b613930a804522b20b839edca9d261f72eee069b7d1948c.png" alt="img" /&gt;&lt;/p&gt;
-&lt;p&gt;谭秦东生前自己在家做腹部透析（图/羊城晚报）&lt;/p&gt;
-&lt;p&gt;“创伤后应激障碍”，或许听起来太过学术。&lt;/p&gt;
-&lt;p&gt;他在自述文章《&lt;a href="https://mp.weixin.qq.com/s?__biz=MzkzNDI3MzgwMA==&amp;amp;mid=2247484345&amp;amp;idx=1&amp;amp;sn=a92c0381510dbdae6727af92113277da&amp;amp;scene=21#wechat_redirect" target="_blank"&gt;谭秦东：生如蝼蚁，命若琴弦！&lt;/a&gt;》里，详尽描述过2018年药酒事件后的状况：“在之后的很长一段时间里，我会害怕黑夜降临，因为我会感到恐惧，黑夜里我会整晚整晚地做噩梦、有时候甚至在梦中大喊大叫，我还经常在半夜三更惊醒，跳起来就往门口跑……惊醒后则再也无法继续入睡，然后是彻夜的失眠与恐惧，漫漫长夜对我来说简直就是一种煎熬。”&lt;/p&gt;
-&lt;p&gt;02&lt;/p&gt;
-&lt;p&gt;因为没忍住。从2018年那场跨省抓捕算起，谭医生的人生被切成两段：一段是一个麻醉学硕士、借了50万元准备开诊所的普通医生；另一段是一个贴着“鸿茅药酒事件当事人”标签、在PTSD、糖尿病、尿毒症之间辗转求生的人。&lt;/p&gt;
-&lt;p&gt;一次因言获罪的跨省抓捕，改变了一个青年医生的一生，也改变了他的家庭。&lt;/p&gt;
-&lt;p&gt;更令人放不下的，是这件事至今没有下文。没有任何一个人因此受到法律的惩处，也没有任何一个人向谭秦东道歉或赔偿。&lt;/p&gt;
-&lt;p&gt;那家企业呢？它照常经营。天猫、抖音、京东的店里，500毫升×3瓶的礼盒标价10485元，宣传的功效，依然是当年被谭医生批评过的“祛风除湿，补气通络，舒筋活血，健脾温肾”。&lt;/p&gt;
-&lt;p&gt;让人难受的是，就在他躺在ICU的这几天，鸿茅药业高调亮相2026海南国际知识产权交易大会，还拿了两个“海知奖”。对比之下，更显刺目。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/f3221537fe0538c0b8f5c41e99a81ca3ab372cc5cf0d35bbd071afcb58385b92.png" alt="img" /&gt;&lt;/p&gt;
-&lt;p&gt;鸿茅药酒账号评论区（图/网络）&lt;/p&gt;
-&lt;p&gt;谭秦东去世后，大量网友涌入鸿茅药酒账号评论区，这无疑社会情绪的另一种释放。&lt;/p&gt;
-&lt;p&gt;03&lt;/p&gt;
-&lt;p&gt;更深层的社会情绪，是职业群体的代入感。&lt;/p&gt;
-&lt;p&gt;谭医生不是匿名的网络批评者，也不是靠情绪驱动的看客。他受过完整的医学训练，做过麻醉医师，当年那篇文章是从心肌变化、血管老化、动脉粥样硬化的角度切入的，提醒的是高血压、糖尿病患者慎用药酒。他说的每一句，都落在自己的专业范围之内。&lt;/p&gt;
-&lt;p&gt;一个受过专业训练、有职业身份的人，在自己专业范围内对涉及公众健康的产品提出质疑，本该是一个正常社会最平常、也最该被鼓励的事。可代价是97天羁押，在病痛和困顿中早早结束人生。这才是谭秦东触动这么多人的深层原因。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/e6b495b65a75da1beb73bff4e4b12bf1d496e7888cff99f3d8cd316623a21344.jpg" alt="img" /&gt;&lt;/p&gt;
-&lt;p&gt;谭秦东（图/网络）&lt;/p&gt;
-&lt;p&gt;“生如蝼蚁，命若琴弦。命运的每一次变故落在普通人肩上，就是一座沉重的大山。”生前，谭秦东这样感慨，“我现在深感遗憾的是长久地离开了医生的岗位，痛苦的是自己一身伤病不能照顾家人，恐惧的是对死亡的未知，担忧的是没有保障的未来。”&lt;/p&gt;
-&lt;p&gt;也许那些夜里，他后悔过。&lt;/p&gt;
-&lt;p&gt;他自述曾不止一次在深夜里失声痛哭：&lt;/p&gt;
-&lt;p&gt;我感觉我对不起我的妻女，我对不起我的老母亲，我是一个失败的男人，我不但没有给我家人幸福，甚至还让一家子替我担惊受怕，是我连累了我的一家。&lt;/p&gt;
-&lt;p&gt;但热心公益的他，始终没学会“忍住”。红星新闻12月29日报道，近年来谭秦东身体和经济状况不佳，却依旧关注公共话题，他提醒记者关注嚼食槟榔从湖南向全国蔓延，并推介多名口腔科医生，对嚼食槟榔与口腔癌的因果关系进行深入解读。去世前一个月，湖南多家槟榔企业发通知称“因政策不确定性暂停收果”，他仍在相关关注群里分析、解读，并告知记者广东已对中小学周边槟榔销售现象进行严管。&lt;/p&gt;
-&lt;p&gt;一个被“没忍住”彻底击倒的人，到死都没有学会“忍住”。&lt;/p&gt;
-&lt;p&gt;04&lt;/p&gt;
-&lt;p&gt;寒蝉效应最可怕的地方在于，它不需要直接禁止你说什么，只需要让你在说之前，先算一算账。&lt;/p&gt;
-&lt;p&gt;谭秦东这笔账，已经摊在所有人面前：97天羁押，创业中断，债务缠身，PTSD，长期失眠，血糖失控，肾功能不可逆地走向衰竭，最终47岁心脏停跳。&lt;/p&gt;
-&lt;p&gt;八年里，谭秦东的遭遇像一根看不见的标尺，量着每个人说话的尺度。&lt;/p&gt;
-&lt;p&gt;写好的文章，手指在删除键上停一会儿，最后还是删了；到了嘴边的话，咽回去，咽得不动声色；看见问题的人选择沉默，面对荒谬的人把目光移开，像什么都没有发生。&lt;/p&gt;
-&lt;p&gt;没有谁下命令，也没有谁敲锣，大家只是各自把稿子在心里审了一遍，然后关掉屏幕。一个社会就是这样安静下来的。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/b8f65feeb8613fd79bb171209dd4f2f7d65637a66157fa61b0a3781cc34e0fab.png" alt="img" /&gt;&lt;/p&gt;
-&lt;p&gt;法治的进步依然值得记录和肯定。2018年公安部就本案启动执法监督；2025年3月，最高检在全国部署“违规异地执法和趋利性执法司法专项监督”，跨省办案协作的规范逐步收紧。但制度上的“亡羊补牢”，和个体生命的不可逆之间，隔着一条用反思和文件填不平的代价鸿沟。&lt;/p&gt;
-&lt;p&gt;明哲保身最终成了一种体面的生存技术，“理性”得无可指摘。&lt;/p&gt;
-&lt;p&gt;可这种“理性”是有代价的。一个社会为这种理性付出的代价，就是错误可以多跑一会儿，等它长成事故，等它变成新闻，等它终于大到没人能假装没看见。&lt;/p&gt;
-&lt;p&gt;更何况，撤案决定不会让一个尿毒症患者回到2018年1月之前，也不会让一个13岁的女儿，重新拥有一个健康的、还活着的父亲。&lt;/p&gt;
-&lt;p&gt;死而不亡者寿。&lt;/p&gt;
-&lt;p&gt;谭医生千古！&lt;/p&gt;</content>
-    <source>
-      <title>中国数字时代 CDT 中文</title>
-      <link rel="self" href="https://chinadigitaltimes.net/chinese/feed/"/>
-      <link rel="alternate" href="https://chinadigitaltimes.net/chinese"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:5436e955-544c-5320-abd5-1445a2ce4750</id>
-    <title>此地无言｜谭秦东走了，“无人担责”是最大的痛</title>
-    <updated>2026-12-30T15:41:50.000Z</updated>
-    <author>
-      <name>ajohn</name>
-    </author>
-    <published>2026-12-30T15:41:50.000Z</published>
-    <link rel="alternate" href="https://chinadigitaltimes.net/chinese/735455.html"/>
-    <category term="每日速览"/>
-    <content type="html">&lt;a href="https://chinadigitaltimes.net/chinese/735455.html"&gt;&lt;img width="240" height="240" src="https://yhqyangbin-crypto.github.io/rss-reader/media/a574541669b87c1ccf34c0b71155798839c86fdb4ebfb1276311d1f2c375c143.jpg" alt="" loading="lazy" srcset="https://yhqyangbin-crypto.github.io/rss-reader/media/a574541669b87c1ccf34c0b71155798839c86fdb4ebfb1276311d1f2c375c143.jpg 240w, https://yhqyangbin-crypto.github.io/rss-reader/media/f4f17fac24800a75ccae35961206561e0eee5aa31e042961031f9af18337b027.jpg 150w, https://yhqyangbin-crypto.github.io/rss-reader/media/ac8d91accf4b20ae1813ae3e08b6f7670b4bb1ec430714f09186c7975882b09b.jpg 300w, https://yhqyangbin-crypto.github.io/rss-reader/media/3c524a5017572a0da2ad523c5d7ecdcd3c8db89264db515a45ff221926bb433e.jpg 768w, https://yhqyangbin-crypto.github.io/rss-reader/media/9da5a6dae4b3e5f438370ea071efb669fcc8d71345768ca33a39c714b04028bc.jpg 1024w, https://yhqyangbin-crypto.github.io/rss-reader/media/d914934ad202ab53fc57db34b528bed17b3109b6c1040e6be55a07c34098163b.jpg 1080w, https://yhqyangbin-crypto.github.io/rss-reader/media/7d18d44b504a083ef8e9ef11fa9124c5785210d786947bab8a8f3821ff917e8c.jpg 440w, https://yhqyangbin-crypto.github.io/rss-reader/media/44ddb44d015e825c0523f2ef8e12c6a8e25abe5fef2ec0402b610a9569cb5646.jpg 630w, https://yhqyangbin-crypto.github.io/rss-reader/media/6c19b27134cf840ceb4f1eecb9b3d01936e15a8a1e34b8f0d60761912c554750.jpg 1200w" /&gt;&lt;/a&gt;&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/99cb2ed80d73679de55c41547b7e07f6e437bfc2d580c37f927435fc8754d381.jpg" alt="img" /&gt;&lt;/p&gt;
-&lt;div&gt;
-&lt;div&gt;&lt;div&gt;&lt;span&gt;&lt;/span&gt;CDT 档案卡&lt;/div&gt;&lt;div&gt;
-&lt;strong&gt;标题：&lt;/strong&gt;此地无言｜谭秦东走了，“无人担责”是最大的痛&lt;br /&gt;
-&lt;strong&gt;作者：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E6%AD%A4%E5%9C%B0%E6%97%A0%E8%A8%80" target="_blank"&gt;此间飞&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;发表日期：&lt;/strong&gt;2026.12.30&lt;br /&gt;
-&lt;strong&gt;来源：&lt;/strong&gt;&lt;a href="https://mp.weixin.qq.com/s/3HHAPx2TXc7dTAPFrO-ZfQ" target="_blank"&gt;微信公众号-此地无言&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;主题归类：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E8%B0%AD%E7%A7%A6%E4%B8%9C%E4%BA%8B%E4%BB%B6" target="_blank"&gt;谭秦东事件&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;CDS收藏：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E4%BA%BA%E7%89%A9%E9%A6%86" target="_blank"&gt;人物馆&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;版权说明：&lt;/strong&gt;该作品版权归原作者所有。中国数字时代仅对原作进行存档，以对抗中国的网络审查。&lt;a href="https://chinadigitaltimes.net/chinese/copyright"&gt;详细版权说明&lt;/a&gt;。
-&lt;/div&gt;&lt;/div&gt;
-&lt;/div&gt;
-&lt;p&gt;1、&lt;/p&gt;
-&lt;p&gt;鸿茅药酒跨省抓捕案当事人谭秦东走了，他的妻子刘璇在其个人账号发布了讣告。&lt;/p&gt;
-&lt;p&gt;谭医生的英年早逝，几乎重现了6年多前的那次悼念狂潮。这令人感动，也令人格外悲伤。人心向善，正义不灭，但依然无法挽救一个善良而富有正义感的生命。&lt;/p&gt;
-&lt;p&gt;谭医生的死因是心衰引发全身多器官衰竭，生命定格在47岁。而过去的三年多时间，谭医生一直与尿毒症、冠心病抗争。生命的最后几年，谭医生过得非常痛苦。&lt;/p&gt;
-&lt;p&gt;讣告中还特意提到，谭医生的自媒体账号由助播小闫接替直播，直播收入是这个家庭目前重要的收入来源。他的爱人“希望广大网友能够理解、体谅”。&lt;/p&gt;
-&lt;p&gt;对直播带货我有一种生理性的反感，这是我第一次看到这几个字落泪。&lt;/p&gt;
-&lt;p&gt;对这个不幸的家庭来说，苦难并没有因为死亡而结束，只会变得更加举步维艰。有他在，这个家是完整的，女儿有父亲，母亲有儿子，妻子有丈夫，他是撑起家庭的支柱。&lt;/p&gt;
-&lt;p&gt;如今支柱倒了，妻子只能求理解，求体谅，求放过，她清楚地知道可能遭到的网络恶意，也知道丈夫英雄般的形象，以及无限的赞美与敬仰，都是民间自发给予的，并不能带来实质性的帮助。&lt;/p&gt;
-&lt;p&gt;生存才是第一要务，低调卑微才是生存法则。&lt;/p&gt;
-&lt;p&gt;这比死亡还要悲凉。&lt;/p&gt;
-&lt;p&gt;2、&lt;/p&gt;
-&lt;p&gt;谭秦东走出看守所大门的那一刻，大概就想明白了这个道理。&lt;/p&gt;
-&lt;p&gt;2017年12月19日，谭秦东发文质疑鸿茅药酒夸大宣传，提醒老年人不宜饮用。鸿茅随后报警。2018年1月10日，内蒙古凉城县警方跨省抓捕谭秦东，羁押于凉城看守所。2018年4月17日，谭秦东取保候审。&lt;/p&gt;
-&lt;p&gt;谭秦东一共被关押了97天。这97天足以改变一个人，从一个意气风发的麻醉科医师，变成一个目光呆滞毫无生气的老汉。这是一张可以载入史册的照片，一个人肉眼可见地枯萎。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/3c5da5cee0b91c57cb1bc6bad08f204875664f8f6f877521179b52ba74e175d2.jpg" alt="img" /&gt;&lt;/p&gt;
-&lt;p&gt;出去之后的谭秦东果然平和了不少。他似乎接受了命运的不公，在那篇流传最广的文章中，他自称自己“生如蝼蚁，命若琴弦”，&lt;/p&gt;
-&lt;p&gt;短短几年里，我就数次与死神擦肩而过，命运的残酷与生命的无常在我的身上体现得淋漓尽致。&lt;/p&gt;
-&lt;p&gt;他屈服了，不再抗争。变得沉默，哪怕是直播时话也不多。&lt;/p&gt;
-&lt;p&gt;这是因为生活所迫。风波之后，谭秦东求职受阻，多家公立医院不予录用，后又因为创伤后应激障碍提前退休。当然更重要的，应该是他感受到了深不见底的不可抗力。&lt;/p&gt;
-&lt;p&gt;人出来了，但身体永远囚禁在那97天里。这样的遭遇，既是对个体身心的反复折磨，也是对正义本身的凌迟。不是一下子击倒，而是在痛苦中失去声音，直到生命最后一刻。&lt;/p&gt;
-&lt;p&gt;3、&lt;/p&gt;
-&lt;p&gt;谭秦乐始终没有讨回一个公道。&lt;/p&gt;
-&lt;p&gt;该事件中，唯一道歉的是谭秦东。他说：文章标题用词考虑不周、不够严谨，对鸿茅国药造成的影响致歉。&lt;/p&gt;
-&lt;p&gt;而鸿茅药酒给出的答复是：&lt;/p&gt;
-&lt;p&gt;接受道歉。&lt;/p&gt;
-&lt;p&gt;不知道怎么形容这种撕裂和巨大的荒诞。我们拿一个违法2650次的企业毫无办法，但这家企业却可以因为一篇点击量只有2000多次的文章，让一名医生失去97天的自由。&lt;/p&gt;
-&lt;p&gt;谭医生去世后，鸿茅药酒官方下架产品，我感觉不是回避和退让，而是威压和宣示，以一种最沉默的方式来展示肌肉和力量。&lt;/p&gt;
-&lt;p&gt;除了谭秦东，所有人都全身而退。至始至终，没有一句道歉，没有一分钱的赔偿。&lt;/p&gt;
-&lt;p&gt;实话实说，不是没有努力过。&lt;/p&gt;
-&lt;p&gt;舆论发酵后，国家药监局表态，要求核查鸿茅药酒安全性、有效性与广告问题。中国医师协会呼吁刑法保持谦抑，避免把专业争议、言论批评刑事化。公安部启动执法监督，内蒙古自治区检察院经审查认为案件事实不清、证据不足，指令凉城县检察院退回补充侦查、变更强制措施。&lt;/p&gt;
-&lt;p&gt;多部门联动，省部级施压，这个干预力量并不算小，但依然没有撼动县级权力半分。至今无一人被追责。&lt;/p&gt;
-&lt;p&gt;这是鸿茅药酒的底气，也是需要达到的效果。&lt;/p&gt;
-&lt;p&gt;没有态度就是态度。没有说法就是说法。很清楚，谭秦东不是榜样，而是教材，让我们所有人都读懂，你可以敬仰谭秦东，但不能成为谭秦东。&lt;/p&gt;
-&lt;p&gt;4、&lt;/p&gt;
-&lt;p&gt;我们经常说，为众人抱薪者，不使其冻毙于风雪。&lt;/p&gt;
-&lt;p&gt;但说这句话的时候，其实我多少还是有点发虚的。因为很多时候我们不了解事情的全部真相，不知道中间有没有信息差，媒体是否夸大宣传。有些人嘴上喊着正义，背地里可没少干不正义的事。&lt;/p&gt;
-&lt;p&gt;但这一次，我们亲眼目睹了全过程：一个为众人抱薪者，是如何一步步缓慢冻毙于风雪的。&lt;/p&gt;
-&lt;p&gt;我们看着他被跨省，被囚禁，走出看守所时身心俱毁，四处碰壁，疾病缠身，看着他直播带货，艰难求生，脸色一天天发黑，也看着他死去。但却无力伸手改变他的命运。&lt;/p&gt;
-&lt;p&gt;我们做的太少了。如果当初声势再大点，表达再激烈点，是不是会不一样？&lt;/p&gt;
-&lt;p&gt;谭秦东走了，没有等来2027年的新年献词。&lt;/p&gt;
-&lt;p&gt;但是希望他是勇于发声者最后的献祭。也希望谭秦东的死和他遭遇的那一切不幸，能够改变一点什么。当然也要去他留下的直播间，多买的他的保温杯。&lt;/p&gt;</content>
-    <source>
-      <title>中国数字时代 CDT 中文</title>
-      <link rel="self" href="https://chinadigitaltimes.net/chinese/feed/"/>
-      <link rel="alternate" href="https://chinadigitaltimes.net/chinese"/>
-    </source>
-  </entry>
-  <entry>
     <id>urn:uuid:02a3c778-db10-541a-b840-19deb2a0215f</id>
     <title>“神鹰”振翅之前，中国的孩子们都在玩什么游戏？| 中国单机游戏30年 Vol.01</title>
     <updated>2026-12-30T13:00:00.000Z</updated>
@@ -556,96 +1207,6 @@
       <title>机核 GCORES</title>
       <link rel="self" href="https://www.gcores.com/rss"/>
       <link rel="alternate" href="https://www.gcores.com"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:68988ada-9007-54e0-ae8c-762e612d47f9</id>
-    <title>【异闻观止】第一财经｜多地明确：跨年夜不组织官方庆祝活动</title>
-    <updated>2026-12-30T10:26:34.000Z</updated>
-    <author>
-      <name>既要又要还要</name>
-    </author>
-    <published>2026-12-30T10:26:34.000Z</published>
-    <link rel="alternate" href="https://chinadigitaltimes.net/chinese/735454.html"/>
-    <category term="每日速览"/>
-    <content type="html">&lt;a href="https://chinadigitaltimes.net/chinese/735454.html"&gt;&lt;img width="564" height="240" src="https://yhqyangbin-crypto.github.io/rss-reader/media/7771f1c4321270b28e34982882fd3f70a93857eae1aa52c325ef34661d45962d.jpg" alt="" loading="lazy" /&gt;&lt;/a&gt;&lt;div&gt;
-&lt;div&gt;&lt;div&gt;&lt;span&gt;&lt;/span&gt;CDT 档案卡&lt;/div&gt;&lt;div&gt;
-&lt;strong&gt;标题：&lt;/strong&gt;【异闻观止】第一财经｜多地明确：跨年夜不组织官方庆祝活动&lt;br /&gt;
-&lt;strong&gt;作者：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E7%AC%AC%E4%B8%80%E8%B4%A2%E7%BB%8F" target="_blank"&gt;第一财经&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;发表日期：&lt;/strong&gt;2026.12.28&lt;br /&gt;
-&lt;strong&gt;来源：&lt;/strong&gt;&lt;a href="https://mp.weixin.qq.com/s/bHsQ0jK1zT-CWnAi2DHYfQ" target="_blank"&gt;微信公众号-第一财经&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;主题归类：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E7%BB%B4%E7%A8%B3" target="_blank"&gt;维稳&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;CDS收藏：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E8%80%81%E5%A4%A7%E5%93%A5%E9%A6%86" target="_blank"&gt;老大哥馆&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;版权说明：&lt;/strong&gt;该作品版权归原作者所有。中国数字时代仅对原作进行存档，以对抗中国的网络审查。&lt;a href="https://chinadigitaltimes.net/chinese/copyright"&gt;详细版权说明&lt;/a&gt;。
-&lt;/div&gt;&lt;/div&gt;
-&lt;/div&gt;
-&lt;p&gt;福建泉州明确，古城钟楼区域不组织任何官方跨年活动。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;根据泉州市公安局交通管理支队鲤城大队12月23日所发公告，为保障跨年夜期间道路交通安全、有序，根据《中华人民共和国道路交通安全法》等相关规定，决定对东街（南俊路路口至钟楼路口）、中山北路（爱国路路口至钟楼路口）、中山中路（钟楼路口至打锡街路口）、西街（钟楼路口至新华路路口）实施临时交通限制。&lt;/p&gt;
-&lt;p&gt;公告还称，跨年夜期间，钟楼区域不组织任何官方跨年活动。请广大市民不轻信网络传言，不盲目前往钟楼区域，不在周边聚集、停留。跨年夜期间交通流量较大，请提前规划出行路线，尽量避开交通限制路段，服从现场执勤人员指挥引导，共同维护安全、有序的道路交通环境。&lt;/p&gt;
-&lt;p&gt;稍早前，陕西西安市公安局、市城市管理和综合执法局等部门在12月22日通告中表示，为有效防范拥挤踩踏风险、应对大客流，跨年夜期间以钟鼓楼为中心，将北大街（西一路丁字路口以南）、东大街（案板街—骡马市路口以西）、南大街（东西木头市路口以北）、西大街（竹笆市丁字路口以东）路面、人行道合围区域，以及钟鼓楼广场、易俗社街区、骡马市街区划设为核心管控区。12月31日，视情对核心管控区内钟楼环道、钟鼓楼广场、邮局广场、钟楼地下通道、开元商城门前、钟楼饭店门前等区域实施人员疏导管控。&lt;/p&gt;
-&lt;p&gt;同时，公安机关将根据人流情况适时动态调整城墙区域内管控措施。当区域内人流量达到预警阈值时，将视情启动相应响应机制，采取远端截流、近端疏导、只出不进等管控方式，必要时对核心区域内人员实施临时疏散措施。请广大市民、游客积极配合现场工作人员指挥，按引导方向有序行进，请勿逆行、滞留。&lt;/p&gt;
-&lt;p&gt;该通告明确，12月31日当天，城墙区域内不举办跨年庆祝活动。&lt;/p&gt;
-&lt;p&gt;在河南开封，相国寺街道办事处12月22日也称，为保障群众人身财产安全，维护节日期间公共秩序，元旦节前后（2026年12月23日至2027年1月3日）鼓楼广场及寺后街、鼓楼街、书店街、马道街、鼓楼特色文化商业区等周边区域，不组织、不举办、不承办跨年庆祝、集会祈福等大型群众性及商业促销活动，倡导人员不聚集。&lt;/p&gt;
-&lt;p&gt;依据有关法律法规，上述区域内，禁止售卖、携带、放飞各类气球、孔明灯；全域全时段禁止燃放烟花爆竹；严禁违规摆摊设点、占道经营，严禁占用消防通道。公安、交管部门将根据实时人流车流采取临时交通管控和安全管理措施，请市民和游客合理安排出行，优先选择公共交通工具，自觉服从现场指挥。&lt;/p&gt;
-&lt;p&gt;来源：澎湃新闻&lt;/p&gt;</content>
-    <source>
-      <title>中国数字时代 CDT 中文</title>
-      <link rel="self" href="https://chinadigitaltimes.net/chinese/feed/"/>
-      <link rel="alternate" href="https://chinadigitaltimes.net/chinese"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:b693f100-66a5-595d-b480-fb4d3988063d</id>
-    <title>非虚构故事｜那个为众人抱薪的谭秦东，冻毙于风雪</title>
-    <updated>2026-12-30T10:13:27.000Z</updated>
-    <author>
-      <name>既要又要还要</name>
-    </author>
-    <published>2026-12-30T10:13:27.000Z</published>
-    <link rel="alternate" href="https://chinadigitaltimes.net/chinese/735452.html"/>
-    <category term="每日速览"/>
-    <content type="html">&lt;a href="https://chinadigitaltimes.net/chinese/735452.html"&gt;&lt;img width="564" height="240" src="https://yhqyangbin-crypto.github.io/rss-reader/media/440354fb9e0bbfe80c2af54bc642df70e7a9729f162e57cc905bb64310137e05.jpg" alt="" loading="lazy" /&gt;&lt;/a&gt;&lt;div&gt;
-&lt;div&gt;&lt;div&gt;&lt;span&gt;&lt;/span&gt;CDT 档案卡&lt;/div&gt;&lt;div&gt;
-&lt;strong&gt;标题：&lt;/strong&gt;非虚构故事｜那个为众人抱薪的谭秦东，冻毙于风雪&lt;br /&gt;
-&lt;strong&gt;作者：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E9%9D%9E%E8%99%9A%E6%9E%84%E6%95%85%E4%BA%8B" target="_blank"&gt;我是葱哥&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;发表日期：&lt;/strong&gt;2026.12.29&lt;br /&gt;
-&lt;strong&gt;来源：&lt;/strong&gt;&lt;a href="https://mp.weixin.qq.com/s/kV8YkjQf2s_wMHhIFWB3QQ" target="_blank"&gt;微信公众号-非虚构故事&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;主题归类：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E8%B0%AD%E7%A7%A6%E4%B8%9C" target="_blank"&gt;谭秦东&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;CDS收藏：&lt;/strong&gt;&lt;a href="https://chinadigitaltimes.net/space/%E4%BA%BA%E7%89%A9%E9%A6%86" target="_blank"&gt;人物馆&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;版权说明：&lt;/strong&gt;该作品版权归原作者所有。中国数字时代仅对原作进行存档，以对抗中国的网络审查。&lt;a href="https://chinadigitaltimes.net/chinese/copyright"&gt;详细版权说明&lt;/a&gt;。
-&lt;/div&gt;&lt;/div&gt;
-&lt;/div&gt;
-&lt;p&gt;刚刚，谭秦东妻女发布讣告：&lt;/p&gt;
-&lt;p&gt;2026年12月上旬，秦东因心衰引发全身多器官衰竭，在ICU重症监护室治疗了半个多月；2026年12月28日凌晨1点30分，秦东突发心脏骤停，经医院八个小时的全力抢救，仍未能留住他，2026年12月28日早上9点，秦东永远地离开了我们，生命定格在47岁。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/6abcdac18888fc5c4bc784c301b987f2aaf0087430bfadfc8be4359facf33243.png" alt="imgv" /&gt;&lt;/p&gt;
-&lt;p&gt;看到讣告，我内心久久不能平静，很难相信那个乐观坚强的谭医生就这样离开这个世界。谭医生出名是因为鸿茅药酒事件。这件事我可印象太深了。2017年，在谭秦东被抓之前，我老婆叔叔叫她去药店买了8瓶鸿茅药酒，用来给老家亲戚送礼。我和我老婆一起去买的，花了大几千块钱。这是我第一次知道这个酒。我当时一看就觉得不靠谱，居然当做保健品来宣传，说是养生酒， 含67味补药，功能一通胡吹，包括：祛风除湿、补气通络、舒筋活血、健脾温肾，用于风寒湿痹、筋骨疼痛、脾胃虚寒、肾亏腰酸及妇女气虚血亏等等。酒精，作为世界卫生组织公认的一级致癌物，被他们宣传成养生的保健品，真是滑天下之大稽。我当时还跟我老婆battle 了一番，说买这玩意就是妥妥的智商税。我老婆叫我别管，又不是我买。没多久，谭秦东被鸿茅药酒“跨省”抓捕事件爆发，闹得举国皆知。我跟我老婆叔叔说起这事，我说你叫我们买的这些鸿茅药酒就是“毒酒”。叔叔说，人家做大了，网上说什么的都有，真是毒酒，电视上还到处是它的广告。看到没，这就是人家到处投广告的效果。谭秦东被抓的新闻，我全程追踪过。谭秦东那篇惹祸的文章发布在美篇上叫《中国神酒“鸿毛药酒”，来自天堂的毒药》，阅读量只有2000多。他作为一个医生给读者科普，提醒高血压、糖尿病老人不宜饮酒，质疑广告夸大疗效。没想到这样一篇小文被内蒙古鸿茅国药注意点，并报案，称文章致7 名市民退货，损失约 140 余万元。2018年1月10日，谭秦东在广州自家楼下电梯间被凉城警方跨省抓捕，次日押往凉城县看守所；1 月 25 日以损害商品声誉罪批捕。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/1300348b24ebb046e259f1b04528c9c7f5d53d0a1b648dcd08b508ddb64c6026.png" alt="imgv" /&gt;&lt;/p&gt;
-&lt;p&gt;此事一经媒体报道，引发全国关注。几个月后，内蒙古自治区人民检察院以“事实不清、证据不足”，指令退回补充侦查并变更强制措施。2018年4月17日，谭秦东取保候审走出看守所，结束了 97 天的牢狱生涯。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/fa57a1d46cce188e9c200554c368e2c5bde8fef4588b26bf0e31f5d6d20a64a5.png" alt="img" /&gt;&lt;/p&gt;
-&lt;p&gt;出来后，他被确诊创伤后应激障碍（PTSD）。网友把他进去之前的形象和出来之后的放在一起对比，强烈的反差在全网刷屏。他也因此走红。谭秦东重获自由后，虽然有了名气，但求职之路反而更不顺了。应聘公立医院屡屡被拒，有三甲医院院长看完简历称“这个人有问题不能要，怕不安全”；一家民营三级医院已让他出了两天门诊，运营部门发现他是“新闻人物”后叫停。2022年，他在广州一位朋友的民营门诊部做门诊医生，一度用网名“谭彦祖”做科普，只想让公众忘掉“谭秦东”这个名字。&lt;/p&gt;
-&lt;p&gt;一年多后，他患上尿毒症，需透析维持生命。2024年3月25日，谭秦东在其自媒体账号发文《谭秦东：我是一个命苦之人》，宣布因病离开医生岗位，“人生已经进入倒计时，不如索性做点自己觉得有意义的事”。&lt;/p&gt;
-&lt;p&gt;此后，他通过自媒体带货等维持生计。&lt;/p&gt;
-&lt;p&gt;经常在微博上看他与网友的互动，开一些地狱玩笑，被他的乐观开朗感染，有时候忘了了他是一个身处终末期的病人。&lt;/p&gt;
-&lt;p&gt;没想到，与病魔只抗争了3年，他就扛不住了。谭医生走过了一段充满波折的人生旅程，一路风雨。讣告说：“他是那么努力想留下来，却还是走得太急，留下了太多不舍。”&lt;/p&gt;
-&lt;p&gt;再多的坚持和不舍终究抵不过命运无常，太让人难受了。&lt;/p&gt;
-&lt;p&gt;他妈妈受不了这个打击，高血压病倒住院；家里还有 13 岁的女儿要养。家属说不办追悼会，丧事从简，今天下午火化，葬回湖南益阳老家。&lt;/p&gt;
-&lt;p&gt;网友说：那个为众人抱薪者，冻毙于风雪。&lt;/p&gt;
-&lt;p&gt;而那款知名的“毒酒”，历年被通报2630次，如今还在堂而皇之地经营着，依然到处打广告，活得好好的。&lt;/p&gt;
-&lt;p&gt;谭秦东医生因为一句真话，半生凄惨。真应了那句：杀人放火金腰带，修桥补路无尸骸。&lt;/p&gt;
-&lt;p&gt;“该死的没死，不该死的死了。”&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/b00f2150b8711ddd6429d107f2141ee395c7805b58f9d4b455803d2d6ff16377.png" alt="img" /&gt;&lt;/p&gt;
-&lt;p&gt;知名医疗大V@成都下水道 今日发文说：&lt;/p&gt;
-&lt;p&gt;您让全世界都知道了，鸿茅药酒是毒药，绝对的毒药。虽然有钱能使鬼推磨；虽然造假、注毒、虚假宣传成了疯狂敛财的方式；虽然财富的一骑绝尘，让N个类似企业从粗蠢的毛毛虫蜕变成翩翩的蝴蝶，但蝴蝶的寿命不长，褪去了招摇的羽毛，注定完蛋。&lt;/p&gt;
-&lt;p&gt;您用行动证明了，您数着身体里的灯盏，它们照着您敞亮的心灵，照着您压弯了的腰，却绝不屈服的命运。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/dacbd94db1b690dc3ead726fc05a17a301d0d3bcd1b343074a5d69927eb8b230.png" alt="imgv" /&gt;&lt;/p&gt;
-&lt;p&gt;如果谭秦东没有经历那次事件，也许他能够安稳度过这一生。&lt;/p&gt;
-&lt;p&gt;2026年6月接受《羊城晚报》采访时，谭秦东谈及“鸿茅药酒事件”明确表示“没有恨也没有怨了，就这么过去了”，称时间能够治愈一切。&lt;/p&gt;
-&lt;p&gt;如今，谭秦东医生走了，鸿茅药酒公司和内蒙古凉城县某局却从没有公开向谭秦东医生道歉。&lt;/p&gt;</content>
-    <source>
-      <title>中国数字时代 CDT 中文</title>
-      <link rel="self" href="https://chinadigitaltimes.net/chinese/feed/"/>
-      <link rel="alternate" href="https://chinadigitaltimes.net/chinese"/>
     </source>
   </entry>
   <entry>
@@ -832,6 +1393,23 @@
     </source>
   </entry>
   <entry>
+    <id>urn:uuid:5c7fde45-8cc7-59b9-b819-c1d4b77cdebc</id>
+    <title>2026年12月30日最新高速稳定节点，稳定4k，最高8k，免费节点，节点分享，clash节点，V2ray节点，节点订阅，免费机场，clash订阅，机场节点，小火箭节点</title>
+    <updated>2026-12-30T02:20:59.000Z</updated>
+    <author>
+      <name>资源分享师</name>
+    </author>
+    <published>2026-12-30T02:20:59.000Z</published>
+    <link rel="alternate" href="https://www.youtube.com/watch?v=R4llx1Z_pqE"/>
+    <category term="每日速览"/>
+    <content type="html"/>
+    <source>
+      <title>资源分享师</title>
+      <link rel="self" href="https://www.youtube.com/feeds/videos.xml?channel_id=UC_xA9Rqnme55LCQOJIMcyJQ"/>
+      <link rel="alternate" href="https://www.youtube.com/channel/UC_xA9Rqnme55LCQOJIMcyJQ"/>
+    </source>
+  </entry>
+  <entry>
     <id>urn:uuid:51bbb367-25f6-5aba-855c-30d5f87295f8</id>
     <title>App+1 | TypingVE：用 Vim 或 Emacs 的方式全局移动光标</title>
     <updated>2026-12-30T02:13:39.000Z</updated>
@@ -846,160 +1424,6 @@
       <title>少数派</title>
       <link rel="self" href="https://sspai.com/feed"/>
       <link rel="alternate" href="https://sspai.com"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:80a881ec-1716-56b5-aa59-a8d42e512eb5</id>
-    <title>《GTA6》演员起诉R星未经许可使用其肖像</title>
-    <updated>2026-12-30T01:29:56.000Z</updated>
-    <author>
-      <name>机核 GCORES</name>
-    </author>
-    <published>2026-12-30T01:29:56.000Z</published>
-    <link rel="alternate" href="https://www.gcores.com/articles/224180"/>
-    <category term="每日速览"/>
-    <content type="html">&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/eb917ee51a9b8a13e872557f99e04c58f648f176a005bc7df2219d121ca8b55b.jpg" /&gt;&lt;p&gt;据 Dexerto 报道，曾参与《GTA 6》制作的演员 George Anthony Richardson 近日在纽约起诉 R星，指控对方未经许可将自己的外貌特征用于角色 Boobie Ike 及游戏宣传材料。&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/8d6485b5d18e080c3822f34c03caa7a76336eebc8e49db06d9693580863ca290.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;Richardson 表示，自己自2022年6月起参与《GTA 6》的动作捕捉、配音和其他录音工作，并承认已收到相关报酬。但他表示，成品角色使用了「可识别的面部、身体和表演特征」，超出了双方协议的授权范围。&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/44d415ca0b892262808c0720d4cda3eb9e5fa98633eac79f1f73e0933bdd775f.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;他表示，自己提出疑问后，选角导演否认R星扫描过他的脸，或以他为基础设计 Boobie Ike，并表示项目只使用了他的声音。他还称，自己要求修改游戏演职员表中的署名，但被告知不会更新。R星据称否认 Boobie Ike 的外貌取自 Richardson，而演员表则显示脸模来自演员 Mike Forbs 。目前 Richardson 正以涉嫌违约为由采取法律行动。&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</content>
-    <source>
-      <title>机核 GCORES</title>
-      <link rel="self" href="https://www.gcores.com/rss"/>
-      <link rel="alternate" href="https://www.gcores.com"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:8963ca6d-d622-5d6e-8ebf-2a9c0c9ebb6f</id>
-    <title>《机动战士高达 激战任务2》将于2027年春季前后停服，离线版正在制作中</title>
-    <updated>2026-12-30T01:25:00.000Z</updated>
-    <author>
-      <name>机核 GCORES</name>
-    </author>
-    <published>2026-12-30T01:25:00.000Z</published>
-    <link rel="alternate" href="https://www.gcores.com/articles/224129"/>
-    <category term="每日速览"/>
-    <content type="html">&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/40bbdcccec50af03d41c1ffc08b5db684014943902ed317800bb4aa9a2f96107.jpg" /&gt;&lt;p&gt;《机动战士高达 激战任务2》官方近日在 YouTube 节目中宣布，游戏计划于2027年春季前后停服，离线版正在制作中。离线版将保留部分功能，玩家可以查看已获得的机体，也可以在自由演习中驾驶机体。官方还计划调整 Steam 版的运营日程，确保玩家能获得的机体与 PS4 和 PS5 版一致。完整公告如下：&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/408bebec79e343bb03a6834dd346f77d908df1b327e0f31e79b0c8bb96472e15.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;&lt;span&gt;关于在线服务终止&lt;/span&gt;&lt;/p&gt;&lt;p&gt;《机动战士高达 激战任务２》预计将于2027年春季左右结束在线服务，届时，包括“军团”相关功能、各种对战模式的出击功能等在线服务，都将停止提供。确切的服务终止日期及相关详情，将于日后另行公告。&lt;/p&gt;&lt;p&gt;此外，Steam版后续的运营时间安排也将进行调整，以确保玩家可获取的机体不会与PlayStation版存在差异。&lt;/p&gt;&lt;p&gt;&lt;span&gt;■关于离线版的制作及迁移&lt;/span&gt;&lt;/p&gt;&lt;p&gt;在线服务结束后，我们计划推出以现行游戏为基础的离线版。在离线版中，玩家仍可通过“MS预览”功能查看已获取的机体，并使用“自由演习”功能操作MS。此外，关于玩家已持有的配乐包、VR通讯员等内容，目前也正在评估保留部分功能，以便玩家在在线服务结束后仍可继续使用。&lt;/p&gt;&lt;p&gt;关于离线版的详细信息，包括离线版的切换时间、游戏数据的继承方式等，我们将在相关内容确定后另行公告。&lt;/p&gt;&lt;p&gt;&lt;span&gt;■官方寄语&lt;/span&gt;&lt;/p&gt;&lt;p&gt;对于至今 8 年来在 PS 版、3 年来在 Steam 版与我们一同驰骋战场的所有驾驶员，以及一路走来共同缔造的无数场精彩战斗，开发及运营团队全体成员在此致以最诚挚的感谢。正因为有各位一路以来的热情支持与宝贵意见，《机动战士高达 激战任务２》才能持续运营至今。为了回应各位长久以来的支持，我们也将怀抱着这份感谢之情，全力投入离线版的开发工作。
-&lt;/p&gt;&lt;p&gt;衷心感谢各位玩家长期以来对《机动战士高达 激战任务２》的支持与厚爱。在在线服务正式结束之前，玩家仍可正常使用“军团”相关功能，并在各种对战模式中出击。今后也请各位继续支持《机动战士高达 激战任务》系列。&lt;/p&gt;</content>
-    <source>
-      <title>机核 GCORES</title>
-      <link rel="self" href="https://www.gcores.com/rss"/>
-      <link rel="alternate" href="https://www.gcores.com"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:3eb1393c-c135-5966-ac21-2aad13e3c7a0</id>
-    <title>任天堂公布日本2026年NS2及NS游戏下载榜，《宝可梦 Pokopia》登顶NS2榜单</title>
-    <updated>2026-12-30T01:15:00.000Z</updated>
-    <author>
-      <name>机核 GCORES</name>
-    </author>
-    <published>2026-12-30T01:15:00.000Z</published>
-    <link rel="alternate" href="https://www.gcores.com/articles/224156"/>
-    <category term="每日速览"/>
-    <content type="html">&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/0079dbf3b18009375be53a1205bd5b625965bcb94912158312240a5fab496b55.jpg" /&gt;&lt;p&gt;据 Nintendo Everything 报道，任天堂近日公布了日本2026年 Switch 2 及 Switch 游戏下载量前20名。《宝可梦 Pokopia》登顶 Switch 2 榜单，而初代 Switch 上下载量最高的游戏是《节奏天国 奇迹之星》。完整表单如下：&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/0e6b8ccb31cafe29c3d3302dea29a78a28121e463a6b3129ab0dadd0734891e8.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;&lt;span&gt;Nintendo Switch 2&lt;/span&gt;&lt;/p&gt;&lt;ol&gt;
-&lt;li&gt;宝可梦 Pokopia&lt;/li&gt;
-&lt;li&gt;斯普拉遁 涂击队&lt;/li&gt;
-&lt;li&gt;塞尔达传说 时之笛&lt;/li&gt;
-&lt;li&gt;火焰纹章：万缕千丝&lt;/li&gt;
-&lt;li&gt;勇者斗恶龙怪物仙境4 枯木国的碧安卡与芙萝拉&lt;/li&gt;
-&lt;li&gt;勇者斗恶龙VII Reimagined&lt;/li&gt;
-&lt;li&gt;马力欧卡丁车 世界&lt;/li&gt;
-&lt;li&gt;怪物猎人：荒野&lt;/li&gt;
-&lt;li&gt;Nintendo Switch 运动度假胜地&lt;/li&gt;
-&lt;li&gt;桃太郎电铁2（Switch 2版，东日本篇+西日本篇）&lt;/li&gt;
-&lt;li&gt;Village in the Shade&lt;/li&gt;
-&lt;li&gt;艾尔登法环褪色者版&lt;/li&gt;
-&lt;li&gt;马力欧网球 狂热&lt;/li&gt;
-&lt;li&gt;雷顿教授与蒸汽新世界&lt;/li&gt;
-&lt;li&gt;集合啦！动物森友会（Switch 2版）&lt;/li&gt;
-&lt;li&gt;宝可梦传说 Z-A（Switch 2版）&lt;/li&gt;
-&lt;li&gt;最终幻想VII 重生&lt;/li&gt;
-&lt;li&gt;特鲁尼克大冒险 不可思议迷宫 重制版&lt;/li&gt;
-&lt;li&gt;王国之心合集 [I～III]&lt;/li&gt;
-&lt;li&gt;德比赛马2&lt;/li&gt;
-&lt;/ol&gt;&lt;p&gt;&lt;span&gt;Nintendo Switch&lt;/span&gt;&lt;/p&gt;&lt;ol&gt;
-&lt;li&gt;节奏天国 奇迹之星&lt;/li&gt;
-&lt;li&gt;Tomodachi Life 朋友收集梦想生活&lt;/li&gt;
-&lt;li&gt;宝可梦 火红&lt;/li&gt;
-&lt;li&gt;实况力量棒球2026-2027&lt;/li&gt;
-&lt;li&gt;宝可梦 叶绿&lt;/li&gt;
-&lt;li&gt;我的世界&lt;/li&gt;
-&lt;li&gt;集合啦！动物森友会&lt;/li&gt;
-&lt;li&gt;勇者斗恶龙VII Reimagined&lt;/li&gt;
-&lt;li&gt;任天堂明星大乱斗 特别版&lt;/li&gt;
-&lt;li&gt;斯普拉遁3&lt;/li&gt;
-&lt;li&gt;世界游戏大全51&lt;/li&gt;
-&lt;li&gt;桃太郎电铁2（东日本篇+西日本篇）&lt;/li&gt;
-&lt;li&gt;Pokémon Champions + 新手包&lt;/li&gt;
-&lt;li&gt;大盗五右卫门大集合&lt;/li&gt;
-&lt;li&gt;超级马力欧派对 空前盛会&lt;/li&gt;
-&lt;li&gt;胡闹厨房&lt;/li&gt;
-&lt;li&gt;勇者斗恶龙怪物仙境4 枯木国的碧安卡与芙萝拉&lt;/li&gt;
-&lt;li&gt;PARANORMASIGHT FILE38 伊势人鱼物语&lt;/li&gt;
-&lt;li&gt;马力欧卡丁车8 豪华版&lt;/li&gt;
-&lt;li&gt;女神异闻录5 皇家版&lt;/li&gt;
-&lt;/ol&gt;</content>
-    <source>
-      <title>机核 GCORES</title>
-      <link rel="self" href="https://www.gcores.com/rss"/>
-      <link rel="alternate" href="https://www.gcores.com"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:0a9aaecb-0538-5da7-a60a-25daa16a5b9b</id>
-    <title>2026年Steam新作首次突破3万款，约为去年的1.6倍</title>
-    <updated>2026-12-30T01:05:00.000Z</updated>
-    <author>
-      <name>机核 GCORES</name>
-    </author>
-    <published>2026-12-30T01:05:00.000Z</published>
-    <link rel="alternate" href="https://www.gcores.com/articles/224155"/>
-    <category term="每日速览"/>
-    <content type="html">&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/d0e8d1725fc76df37bfcfe450fcff8897b6d105423df27a916c0a31be4fe79be.jpg" /&gt;&lt;p&gt;据 Sensor Tower 旗下 Video Game Insights 的估算数据显示，截至12月20日，2026年 Steam 新作发行量首次突破3万款，达到约3.2万款。相比2025年全年增长约58%，平均每天有90多款新作上架。&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/7a876dba609781dc2eb9c8ab2cbd1621b8a66e3106c5b1c47312ce018a5139e2.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;今年 Steam 新作中约88%为付费游戏，11月至12月这一比例升至约91%。截至12月20日，Steam 付费游戏本体的预估销售额已略高于2025年全年，约为2018年的2.1倍。这一数据包含老游戏的销售额，未扣除 Steam 平台分成，也不含免费游戏内购、付费 DLC 和季票等收入。&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/d905228f6a634c3a6cc008293b2bb18dbf32bc833bf1d64923a2928ca19c9257.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;据悉，今年约八成付费新作的售价低于10美元，售价不超过4.99美元的占付费新作总数的约46%。按游戏本体的预估销售额计算，今年约72%的付费新作销售额不足1000美元。开发者在 Steam 上架游戏时每款需缴纳100美元的 Steam Direct 费用，扣除退款等款项后总销售额达到1000美元即可收回这笔费用。即便只统计1月至10月发售的付费新作，销售额达到1000美元的也只有约31%。&lt;/p&gt;&lt;p&gt;今年的付费新作中，预估销售额达到1万美元的占13.8%，达到100万美元的占1.2%。仅约4%的付费新作销售额高于平均值，而排名前1%的游戏销售额均达到平均值的8倍以上。&lt;/p&gt;</content>
-    <source>
-      <title>机核 GCORES</title>
-      <link rel="self" href="https://www.gcores.com/rss"/>
-      <link rel="alternate" href="https://www.gcores.com"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:ce3d0d6f-94e9-5191-aff6-f9c240370e11</id>
-    <title>「机品 LIVE #1」《叫魂》试玩：近期值得关注的国产恐怖佳作</title>
-    <updated>2026-12-30T01:00:00.000Z</updated>
-    <author>
-      <name>机核 GCORES</name>
-    </author>
-    <published>2026-12-30T01:00:00.000Z</published>
-    <link rel="alternate" href="https://www.gcores.com/videos/224178"/>
-    <category term="每日速览"/>
-    <content type="html">&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/899847dce1c74248f83e38df30e8f808a3c183b3c6be74e73a1fae6b073a9d86.jpg" /&gt;&lt;p&gt;你现在看到的是《叫魂》国内线下首次试玩解说视频！制作组大大方方地提供了一整章的游戏内容，玩法，解密，甚至故事都值得一看，游戏目前的完成度很高，恐怖氛围极佳。特别是用UE5搭建的熟悉的90年代场景老物件值得停下来仔细把玩。&lt;/p&gt;</content>
-    <source>
-      <title>机核 GCORES</title>
-      <link rel="self" href="https://www.gcores.com/rss"/>
-      <link rel="alternate" href="https://www.gcores.com"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:b7bb6b78-9af4-5373-86b9-9ad0e3ef2ed1</id>
-    <title>用“人体炼成”复活亡妹的养成游戏《Hollow Heart》正式公布，预计2027年登陆Steam</title>
-    <updated>2026-12-30T00:50:00.000Z</updated>
-    <author>
-      <name>机核 GCORES</name>
-    </author>
-    <published>2026-12-30T00:50:00.000Z</published>
-    <link rel="alternate" href="https://www.gcores.com/articles/224115"/>
-    <category term="每日速览"/>
-    <content type="html">&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/4b5f0b036f2ea4f6081c9b2be659f542797c3f0e9a0e272b56fc19b018ab25d6.jpg" /&gt;&lt;p&gt;Phantom Doll Lab 近日公开了养成模拟游戏《Hollow Heart》详情。本作预计于2027年登陆 Steam。玩家将扮演一位失去挚爱妹妹的姐姐。为了让妹妹重返人世，姐姐要收集素材进行人体炼成，再通过锻炼妹妹的肉体与灵魂，打造出一个更「完美」的妹妹。官方用一句话概括了本作的主题：「爱能让人宽恕多大的罪？」&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/623e2feee0ed0f15008428e6f4cf93fd872c11481f287025edccbbbff1201edb.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;游戏分为人体炼成、养成和探险三个部分。要复活妹妹，玩家需要献上肉体和祭品。为了抹去祭品的人格，让妹妹的灵魂在新的躯体中安定下来，玩家还得将不同的肉体拼接在一起。肉体越强韧、祭品越优秀，炼成的妹妹就越接近姐姐心中的理想模样。&lt;/p&gt;&lt;p&gt;刚复活的妹妹无论肉体还是灵魂都尚未发育成熟，活不了多久。玩家需要通过教育和锻炼让妹妹逐渐成长，在建立信任的过程中一同克服困难。一旦妹妹寿命耗尽，玩家就得用妹妹的灵魂和新的肉体重新炼成。&lt;/p&gt;&lt;p&gt;炼成和养成所需的素材都要靠探险获取。除了原生生物，途中还会有官方所说的「被无聊的伦理观念束缚的人类」挡住去路，玩家需要和妹妹并肩作战，杀出一条路。&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/a7736aa7b88e9dce4250d18d044b15ab900bd1a4026dbfcc1590dbe814811209.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/a695a8c632392466d2b6c43ab0e7e0f596a015e5e27be85be8372d6870804a6b.jpg" alt="" /&gt;&lt;/figure&gt;&lt;/div&gt;</content>
-    <source>
-      <title>机核 GCORES</title>
-      <link rel="self" href="https://www.gcores.com/rss"/>
-      <link rel="alternate" href="https://www.gcores.com"/>
     </source>
   </entry>
   <entry>
@@ -1127,42 +1551,6 @@ AI甚至沒有被宣傳為社會帶來什麼好處, 他們就算怎麼虛偽也�
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:98a26a5a-2805-51dc-ad6f-63512d795461</id>
-    <title>我们的年度游戏2026</title>
-    <updated>2026-12-29T15:00:00.000Z</updated>
-    <author>
-      <name>机核 GCORES</name>
-    </author>
-    <published>2026-12-29T15:00:00.000Z</published>
-    <link rel="alternate" href="https://www.gcores.com/radios/224005"/>
-    <category term="每日速览"/>
-    <content type="html">&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/442384ecc5fdb9c7b9fae99f9730581800366aee653c489146ed76c64144c53b.jpg" /&gt;&lt;p&gt;本期时间轴制作：猪猪米&lt;/p&gt;&lt;p&gt;欢迎来到一年一度的《我们的年度游戏》！&lt;/p&gt;&lt;p&gt;2026 年注定是一个不平凡的年份：有人说这是一个游戏大作交汇的时间，是一个电子游戏的大年；也有人说相比起时代的变革，游戏的事情都算不上大。总之，这是个很多人兴奋、也让很多人迷茫、让很多人焦躁、也让很多人玩得非常开心的一年。&lt;/p&gt;&lt;p&gt;在 2026 的最后几天，各位请收下来自机核编辑部「真诚」「激动」又「温暖」的一击！&lt;/p&gt;</content>
-    <source>
-      <title>机核 GCORES</title>
-      <link rel="self" href="https://www.gcores.com/rss"/>
-      <link rel="alternate" href="https://www.gcores.com"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:64f31115-6074-5821-aac5-193266a67e7f</id>
-    <title>《原子之心：The CUBE》首支实机公布，Mundfish联合创始人谈《原子之心》的视觉特色</title>
-    <updated>2026-12-29T10:00:00.000Z</updated>
-    <author>
-      <name>机核 GCORES</name>
-    </author>
-    <published>2026-12-29T10:00:00.000Z</published>
-    <link rel="alternate" href="https://www.gcores.com/videos/224163"/>
-    <category term="每日速览"/>
-    <content type="html">&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/71c301bcbd67aeb8d9200723a9e973f15d75932b1088bd7090e46510d119ab3a.jpg" /&gt;&lt;p&gt;《原子之心：The CUBE》近期公布了首支实机演示。这是一款以PvE体验优先的RPG射击游戏：不断旋转的世界、多人协作探索，以及远征之外的社交生活，让玩家看到了《原子之心》宇宙的全新玩法方向。 &lt;/p&gt;&lt;p&gt;而这份新鲜感的底色，依然是Mundfish团队一以贯之的独特风格——那股一眼就能认出的苏联复古未来主义，曾让全球千万玩家记住了初代《原子之心》。&lt;/p&gt;&lt;p&gt;这份特别视觉风格从何而来？Mundfish联合创始人在纪录片《科隆在场》中给出了答案：团队从童年熟悉的意象出发，为它们构想另一种未来。对他们而言，美学不仅仅是游戏体验的锦上添花，而是游戏的核心基础系统之一。&lt;/p&gt;&lt;p&gt;更多采访内容，见纪录片《科隆在场》。
-&lt;a href="https://www.gcores.com/videos/224117"&gt;&lt;span&gt;《科隆在场》：变局中的游戏创作者｜下集 &lt;/span&gt;&lt;/a&gt;&lt;span&gt;
-&lt;/span&gt;&lt;a href="https://www.gcores.com/videos/224116"&gt;&lt;span&gt;《科隆在场》：变局中的游戏创作者｜上集&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;</content>
-    <source>
-      <title>机核 GCORES</title>
-      <link rel="self" href="https://www.gcores.com/rss"/>
-      <link rel="alternate" href="https://www.gcores.com"/>
-    </source>
-  </entry>
-  <entry>
     <id>urn:uuid:39a7b4c6-7cc7-5425-8388-933e8406804c</id>
     <title>社区速递 172｜徕卡 Q2 Monochrom、国行 Apple 智能与派友 AI 账单</title>
     <updated>2026-12-29T09:03:00.000Z</updated>
@@ -1180,37 +1568,20 @@ AI甚至沒有被宣傳為社會帶來什麼好處, 他們就算怎麼虛偽也�
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:5278132a-13db-537c-966c-45b91ed86ac3</id>
-    <title>对话 INFTYLAB：一个「设计师团队」的产品哲学</title>
-    <updated>2026-12-29T06:23:05.000Z</updated>
+    <id>urn:uuid:984695a8-e8b6-5690-a4cd-d957852c43ce</id>
+    <title>2026年12月29日最新高速稳定节点，稳定4k，最高8k，免费节点，节点分享，clash节点，V2ray节点，节点订阅，免费机场，clash订阅，机场节点，小火箭节点</title>
+    <updated>2026-12-29T02:02:24.000Z</updated>
     <author>
-      <name>少数派</name>
+      <name>资源分享师</name>
     </author>
-    <published>2026-12-29T06:23:05.000Z</published>
-    <link rel="alternate" href="https://sspai.com/post/121807"/>
+    <published>2026-12-29T02:02:24.000Z</published>
+    <link rel="alternate" href="https://www.youtube.com/watch?v=bvzrUfbV7hI"/>
     <category term="每日速览"/>
-    <content type="html">和 INFTYLAB 聊聊他们如何看待设计与功能的平衡，以及如何在「追求美感」与「满足用户需求」之间做出取舍。&lt;a href="https://sspai.com/post/121807" target="_blank"&gt;查看全文&lt;/a&gt;</content>
+    <content type="html"/>
     <source>
-      <title>少数派</title>
-      <link rel="self" href="https://sspai.com/feed"/>
-      <link rel="alternate" href="https://sspai.com"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:a9d78c46-9d11-5480-9ff5-edd8847a4740</id>
-    <title>App+1｜LightLog：把信息和日志放进手机，给热爱胶片摄影的你</title>
-    <updated>2026-12-29T02:39:23.000Z</updated>
-    <author>
-      <name>少数派</name>
-    </author>
-    <published>2026-12-29T02:39:23.000Z</published>
-    <link rel="alternate" href="https://sspai.com/post/120982"/>
-    <category term="每日速览"/>
-    <content type="html">我原本只是想重新搞清楚「摄影」到底是怎么一回事。结果折腾了一圈，居然还整了个 App。&lt;a href="https://sspai.com/post/120982" target="_blank"&gt;查看全文&lt;/a&gt;</content>
-    <source>
-      <title>少数派</title>
-      <link rel="self" href="https://sspai.com/feed"/>
-      <link rel="alternate" href="https://sspai.com"/>
+      <title>资源分享师</title>
+      <link rel="self" href="https://www.youtube.com/feeds/videos.xml?channel_id=UC_xA9Rqnme55LCQOJIMcyJQ"/>
+      <link rel="alternate" href="https://www.youtube.com/channel/UC_xA9Rqnme55LCQOJIMcyJQ"/>
     </source>
   </entry>
   <entry>
@@ -1251,6 +1622,23 @@ AI甚至沒有被宣傳為社會帶來什麼好處, 他們就算怎麼虛偽也�
     </source>
   </entry>
   <entry>
+    <id>urn:uuid:c819cd20-f0e4-55a3-ac4c-535933da9e0a</id>
+    <title>2026年12月28日最新高速稳定节点，稳定4k，最高8k，免费节点，节点分享，clash节点，V2ray节点，节点订阅，免费机场，clash订阅，机场节点，小火箭节点</title>
+    <updated>2026-12-28T01:09:02.000Z</updated>
+    <author>
+      <name>资源分享师</name>
+    </author>
+    <published>2026-12-28T01:09:02.000Z</published>
+    <link rel="alternate" href="https://www.youtube.com/watch?v=EvcnLdojUxM"/>
+    <category term="每日速览"/>
+    <content type="html"/>
+    <source>
+      <title>资源分享师</title>
+      <link rel="self" href="https://www.youtube.com/feeds/videos.xml?channel_id=UC_xA9Rqnme55LCQOJIMcyJQ"/>
+      <link rel="alternate" href="https://www.youtube.com/channel/UC_xA9Rqnme55LCQOJIMcyJQ"/>
+    </source>
+  </entry>
+  <entry>
     <id>urn:uuid:4ac30c78-cd86-5cf1-92a1-10adffed8774</id>
     <title>穷人家的孩子应该怨恨父母吗？</title>
     <updated>2026-12-28T00:00:00.000Z</updated>
@@ -1266,40 +1654,6 @@ AI甚至沒有被宣傳為社會帶來什麼好處, 他們就算怎麼虛偽也�
 流浪猫生很多冬天冻死了很可怜，但是流浪猫生孩子有罪吗？这题可怎么解？&lt;br /&gt;&#xD;
 &lt;br /&gt;&#xD;
 我觉得恨的不是生，而是带着目的生。</content>
-    <source>
-      <title>新·品葱</title>
-      <link rel="self" href="https://pincong.rocks/feed"/>
-      <link rel="alternate" href="/"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:4ccbae0b-bae5-51ba-8873-e9bdf0956340</id>
-    <title>西安出租车冲撞4.3公里导致39死77伤，大家怎么看？</title>
-    <updated>2026-12-28T00:00:00.000Z</updated>
-    <author>
-      <name>新·品葱</name>
-    </author>
-    <published>2026-12-28T00:00:00.000Z</published>
-    <link rel="alternate" href="/question/78344"/>
-    <category term="每日速览"/>
-    <content type="html">&lt;a href="https://yhqyangbin-crypto.github.io/rss-reader/url/img/aHR0cHM6Ly9tZWRpYS5waW5jb25nLnJvY2tzL3UvNjZmNWY0ODRmNjY4YjliNTkxZDE3ODdiNmQwN2JmODQ0ZjYwNGM4OTlmZDhiYjEwMzk0M2JhNzg3ZjllOWJlNS5qcGc_d2lkdGg9MTA4MCZoZWlnaHQ9MTkyMA" target="_blank"&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/c50fc8c7ae17dc8179aa16bd2660e8fb53ed9ea3b64bb3df3f0a2c44f0723cfc.jpg" alt="https://media.pincong.rocks/u/66f5f484f668b9b591d1787b6d07bf844f604c899fd8bb103943ba787f9e9be5.jpg?width=1080&amp;amp;height=1920" loading="lazy" /&gt;&lt;/a&gt;</content>
-    <source>
-      <title>新·品葱</title>
-      <link rel="self" href="https://pincong.rocks/feed"/>
-      <link rel="alternate" href="/"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:e3cbd2d4-9b4f-53af-b2c1-58209e2e5648</id>
-    <title>如何评价万历年间的平播之役和宁夏之役，明王朝是否是邪恶的一方？</title>
-    <updated>2026-12-28T00:00:00.000Z</updated>
-    <author>
-      <name>新·品葱</name>
-    </author>
-    <published>2026-12-28T00:00:00.000Z</published>
-    <link rel="alternate" href="/question/78340"/>
-    <category term="每日速览"/>
-    <content type="html">人家杨应龙和哱拜过得好好的非要逼反</content>
     <source>
       <title>新·品葱</title>
       <link rel="self" href="https://pincong.rocks/feed"/>
@@ -1326,6 +1680,23 @@ PS：大家都知道在一个国际环境下，每个人的言行都代表着自
     </source>
   </entry>
   <entry>
+    <id>urn:uuid:0ab85ede-9324-5667-8eb1-587b6a058d0c</id>
+    <title>2026年12月27日最新高速稳定节点，稳定4k，最高8k，免费节点，节点分享，clash节点，V2ray节点，节点订阅，免费机场，clash订阅，机场节点，小火箭节点</title>
+    <updated>2026-12-27T02:12:28.000Z</updated>
+    <author>
+      <name>资源分享师</name>
+    </author>
+    <published>2026-12-27T02:12:28.000Z</published>
+    <link rel="alternate" href="https://www.youtube.com/watch?v=yPLx3lb7Zqg"/>
+    <category term="每日速览"/>
+    <content type="html"/>
+    <source>
+      <title>资源分享师</title>
+      <link rel="self" href="https://www.youtube.com/feeds/videos.xml?channel_id=UC_xA9Rqnme55LCQOJIMcyJQ"/>
+      <link rel="alternate" href="https://www.youtube.com/channel/UC_xA9Rqnme55LCQOJIMcyJQ"/>
+    </source>
+  </entry>
+  <entry>
     <id>urn:uuid:1d98f270-632b-5301-a36d-f1e78d1f2a15</id>
     <title>习猪头对老逼中比真正红匪共产党还是要好的吧？</title>
     <updated>2026-12-27T00:00:00.000Z</updated>
@@ -1340,6 +1711,41 @@ PS：大家都知道在一个国际环境下，每个人的言行都代表着自
       <title>新·品葱</title>
       <link rel="self" href="https://pincong.rocks/feed"/>
       <link rel="alternate" href="/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:b08c04b6-667f-52f8-a350-e22548785dd2</id>
+    <title>上海清退不合规网约车，打车难成热议：大家怎么看？</title>
+    <updated>2026-12-27T00:00:00.000Z</updated>
+    <author>
+      <name>新·品葱</name>
+    </author>
+    <published>2026-12-27T00:00:00.000Z</published>
+    <link rel="alternate" href="/question/78336"/>
+    <category term="每日速览"/>
+    <content type="html">上海清退不合规网约车，打车难成热议：大家怎么看？&lt;br /&gt;&#xD;
+&lt;a href="https://yhqyangbin-crypto.github.io/rss-reader/url/img/aHR0cHM6Ly9tZWRpYS5waW5jb25nLnJvY2tzL3UvYzkwYWZmMTlmNTI4YWI4NjAwYmVjZjczZmYxMTU3MGJjNzc2MzI0OTZhNDVmNzJmMDJkOTE3OWU2MjRkOTMzZS5qcGc_d2lkdGg9OTQyJmhlaWdodD0yMDQ4" target="_blank"&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/d09cfacee1c8e1051280960da95f48de72d2029e045daaf13d925fe0305ab6b6.jpg" alt="https://media.pincong.rocks/u/c90aff19f528ab8600becf73ff11570bc77632496a45f72f02d9179e624d933e.jpg?width=942&amp;amp;height=2048" loading="lazy" /&gt;&lt;/a&gt;</content>
+    <source>
+      <title>新·品葱</title>
+      <link rel="self" href="https://pincong.rocks/feed"/>
+      <link rel="alternate" href="/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:f8e9f0ec-f3fa-5dc4-b082-6194bcb16f39</id>
+    <title>2026年12月26日最新高速稳定节点，稳定4k，最高8k，免费节点，节点分享，clash节点，V2ray节点，节点订阅，免费机场，clash订阅，机场节点，小火箭节点</title>
+    <updated>2026-12-26T03:14:26.000Z</updated>
+    <author>
+      <name>资源分享师</name>
+    </author>
+    <published>2026-12-26T03:14:26.000Z</published>
+    <link rel="alternate" href="https://www.youtube.com/watch?v=mZP8WeIbAFg"/>
+    <category term="每日速览"/>
+    <content type="html"/>
+    <source>
+      <title>资源分享师</title>
+      <link rel="self" href="https://www.youtube.com/feeds/videos.xml?channel_id=UC_xA9Rqnme55LCQOJIMcyJQ"/>
+      <link rel="alternate" href="https://www.youtube.com/channel/UC_xA9Rqnme55LCQOJIMcyJQ"/>
     </source>
   </entry>
   <entry>
@@ -1359,6 +1765,40 @@ PS：大家都知道在一个国际环境下，每个人的言行都代表着自
       <title>新·品葱</title>
       <link rel="self" href="https://pincong.rocks/feed"/>
       <link rel="alternate" href="/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:a51c391f-81fc-558f-ac69-942b7c153f3f</id>
+    <title>稳定机场推荐，高速稳定，油管33万+，稳定4k，解锁流媒体，节点订阅，V2ray节点，手机电脑V2ray clash通用（多宝机场）</title>
+    <updated>2026-12-25T09:30:22.000Z</updated>
+    <author>
+      <name>资源分享师</name>
+    </author>
+    <published>2026-12-25T09:30:22.000Z</published>
+    <link rel="alternate" href="https://www.youtube.com/watch?v=qHNQ0p26cPg"/>
+    <category term="每日速览"/>
+    <content type="html"/>
+    <source>
+      <title>资源分享师</title>
+      <link rel="self" href="https://www.youtube.com/feeds/videos.xml?channel_id=UC_xA9Rqnme55LCQOJIMcyJQ"/>
+      <link rel="alternate" href="https://www.youtube.com/channel/UC_xA9Rqnme55LCQOJIMcyJQ"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:839e4173-577a-5667-b710-a3d7a2cd8c96</id>
+    <title>2026年12月25日最新高速稳定节点，稳定4k，最高8k，免费节点，节点分享，clash节点，V2ray节点，节点订阅，免费机场，clash订阅，机场节点，小火箭节点</title>
+    <updated>2026-12-25T03:04:00.000Z</updated>
+    <author>
+      <name>资源分享师</name>
+    </author>
+    <published>2026-12-25T03:04:00.000Z</published>
+    <link rel="alternate" href="https://www.youtube.com/watch?v=_5CLeIY_Jng"/>
+    <category term="每日速览"/>
+    <content type="html"/>
+    <source>
+      <title>资源分享师</title>
+      <link rel="self" href="https://www.youtube.com/feeds/videos.xml?channel_id=UC_xA9Rqnme55LCQOJIMcyJQ"/>
+      <link rel="alternate" href="https://www.youtube.com/channel/UC_xA9Rqnme55LCQOJIMcyJQ"/>
     </source>
   </entry>
   <entry>
@@ -1745,20 +2185,105 @@ PS：大家都知道在一个国际环境下，每个人的言行都代表着自
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:55787af3-df9b-5038-8e2b-348d7be93fe3</id>
-    <title>王思聪发帖说他不死，我绝不会回国，大家说“他”指的谁？</title>
-    <updated>2026-12-23T00:00:00.000Z</updated>
+    <id>urn:uuid:5d531e2d-0964-5640-96c4-0c65f7ebc37e</id>
+    <title>2026年12月24日最新高速稳定节点，稳定4k，最高8k，免费节点，节点分享，clash节点，V2ray节点，节点订阅，免费机场，clash订阅，机场节点，小火箭节点</title>
+    <updated>2026-12-24T02:11:09.000Z</updated>
     <author>
-      <name>新·品葱</name>
+      <name>资源分享师</name>
     </author>
-    <published>2026-12-23T00:00:00.000Z</published>
-    <link rel="alternate" href="/question/78318"/>
+    <published>2026-12-24T02:11:09.000Z</published>
+    <link rel="alternate" href="https://www.youtube.com/watch?v=HwumDuKd_zE"/>
     <category term="每日速览"/>
-    <content type="html">&lt;a href="https://yhqyangbin-crypto.github.io/rss-reader/url/img/aHR0cHM6Ly9tZWRpYS5waW5jb25nLnJvY2tzL3UvMzY5ZmFhMzg5YjcyNjNjMzhmZjY3MTZkYmEyNjc4N2FlMTkwZWI2ZmY5MWViZjk4NWYxMjdkZTFkNjg0ZjRlZC5qcGc_d2lkdGg9MTA5MCZoZWlnaHQ9NjE3" target="_blank"&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/220bc99da548251bcf6f11c6f7feb3edf85ef1452ed517833927dcad63b262f1.jpg" alt="https://media.pincong.rocks/u/369faa389b7263c38ff6716dba26787ae190eb6ff91ebf985f127de1d684f4ed.jpg?width=1090&amp;amp;height=617" loading="lazy" /&gt;&lt;/a&gt;</content>
+    <content type="html"/>
     <source>
-      <title>新·品葱</title>
-      <link rel="self" href="https://pincong.rocks/feed"/>
-      <link rel="alternate" href="/"/>
+      <title>资源分享师</title>
+      <link rel="self" href="https://www.youtube.com/feeds/videos.xml?channel_id=UC_xA9Rqnme55LCQOJIMcyJQ"/>
+      <link rel="alternate" href="https://www.youtube.com/channel/UC_xA9Rqnme55LCQOJIMcyJQ"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:431bb68d-1b92-535a-95d6-e1feba118853</id>
+    <title>2026年12月23日最新高速稳定节点，稳定4k，最高8k，免费节点，节点分享，clash节点，V2ray节点，节点订阅，免费机场，clash订阅，机场节点，小火箭节点</title>
+    <updated>2026-12-23T01:48:55.000Z</updated>
+    <author>
+      <name>资源分享师</name>
+    </author>
+    <published>2026-12-23T01:48:55.000Z</published>
+    <link rel="alternate" href="https://www.youtube.com/watch?v=QQNR9cSarG4"/>
+    <category term="每日速览"/>
+    <content type="html"/>
+    <source>
+      <title>资源分享师</title>
+      <link rel="self" href="https://www.youtube.com/feeds/videos.xml?channel_id=UC_xA9Rqnme55LCQOJIMcyJQ"/>
+      <link rel="alternate" href="https://www.youtube.com/channel/UC_xA9Rqnme55LCQOJIMcyJQ"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:94c9d17c-4265-5baf-9646-1c3ba77edc8a</id>
+    <title>2026年12月22日最新高速稳定节点，稳定4k，最高8k，免费节点，节点分享，clash节点，V2ray节点，节点订阅，免费机场，clash订阅，机场节点，小火箭节点</title>
+    <updated>2026-12-22T00:42:52.000Z</updated>
+    <author>
+      <name>资源分享师</name>
+    </author>
+    <published>2026-12-22T00:42:52.000Z</published>
+    <link rel="alternate" href="https://www.youtube.com/watch?v=v1nlqxqez20"/>
+    <category term="每日速览"/>
+    <content type="html"/>
+    <source>
+      <title>资源分享师</title>
+      <link rel="self" href="https://www.youtube.com/feeds/videos.xml?channel_id=UC_xA9Rqnme55LCQOJIMcyJQ"/>
+      <link rel="alternate" href="https://www.youtube.com/channel/UC_xA9Rqnme55LCQOJIMcyJQ"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:e5df1802-1b74-56a4-9ff1-d96fb8409b70</id>
+    <title>2026年12月21日最新高速稳定节点，稳定4k，最高8k，免费节点，节点分享，clash节点，V2ray节点，节点订阅，免费机场，clash订阅，机场节点，小火箭节点</title>
+    <updated>2026-12-21T01:18:18.000Z</updated>
+    <author>
+      <name>资源分享师</name>
+    </author>
+    <published>2026-12-21T01:18:18.000Z</published>
+    <link rel="alternate" href="https://www.youtube.com/watch?v=LunuTZ-7BQY"/>
+    <category term="每日速览"/>
+    <content type="html"/>
+    <source>
+      <title>资源分享师</title>
+      <link rel="self" href="https://www.youtube.com/feeds/videos.xml?channel_id=UC_xA9Rqnme55LCQOJIMcyJQ"/>
+      <link rel="alternate" href="https://www.youtube.com/channel/UC_xA9Rqnme55LCQOJIMcyJQ"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:dacd45b6-eeb1-528c-b43e-7a6d6c7c4c6e</id>
+    <title>2026年12月20日最新高速稳定节点，稳定4k，最高8k，免费节点，节点分享，clash节点，V2ray节点，节点订阅，免费机场，clash订阅，机场节点，小火箭节点</title>
+    <updated>2026-12-20T01:45:16.000Z</updated>
+    <author>
+      <name>资源分享师</name>
+    </author>
+    <published>2026-12-20T01:45:16.000Z</published>
+    <link rel="alternate" href="https://www.youtube.com/watch?v=Nr6gUMAG42U"/>
+    <category term="每日速览"/>
+    <content type="html"/>
+    <source>
+      <title>资源分享师</title>
+      <link rel="self" href="https://www.youtube.com/feeds/videos.xml?channel_id=UC_xA9Rqnme55LCQOJIMcyJQ"/>
+      <link rel="alternate" href="https://www.youtube.com/channel/UC_xA9Rqnme55LCQOJIMcyJQ"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:7083a245-d77f-54a7-a40a-2b974688f538</id>
+    <title>2026年12月19日最新高速稳定节点，稳定4k，最高8k，免费节点，节点分享，clash节点，V2ray节点，节点订阅，免费机场，clash订阅，机场节点，小火箭节点</title>
+    <updated>2026-12-19T01:39:14.000Z</updated>
+    <author>
+      <name>资源分享师</name>
+    </author>
+    <published>2026-12-19T01:39:14.000Z</published>
+    <link rel="alternate" href="https://www.youtube.com/watch?v=u84HzhUVwKk"/>
+    <category term="每日速览"/>
+    <content type="html"/>
+    <source>
+      <title>资源分享师</title>
+      <link rel="self" href="https://www.youtube.com/feeds/videos.xml?channel_id=UC_xA9Rqnme55LCQOJIMcyJQ"/>
+      <link rel="alternate" href="https://www.youtube.com/channel/UC_xA9Rqnme55LCQOJIMcyJQ"/>
     </source>
   </entry>
   <entry>
@@ -2096,6 +2621,23 @@ PS：大家都知道在一个国际环境下，每个人的言行都代表着自
       <title>阮一峰的网络日志</title>
       <link rel="self" href="https://www.ruanyifeng.com/blog/atom.xml"/>
       <link rel="alternate" href="http://www.ruanyifeng.com/blog/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:86127dab-718a-5f59-ab50-a2db367352ea</id>
+    <title>无网也能轻松远程操控手机和电脑,硬件级控制,向日葵 Q1 Pro</title>
+    <updated>2026-12-16T14:10:07.000Z</updated>
+    <author>
+      <name>向北</name>
+    </author>
+    <published>2026-12-16T14:10:07.000Z</published>
+    <link rel="alternate" href="https://www.youtube.com/watch?v=hYdTYlbor2I"/>
+    <category term="每日速览"/>
+    <content type="html"/>
+    <source>
+      <title>向北</title>
+      <link rel="self" href="https://www.youtube.com/feeds/videos.xml?channel_id=UCe-TLzlrBZrJCavjQHll3lg"/>
+      <link rel="alternate" href="https://www.youtube.com/channel/UCe-TLzlrBZrJCavjQHll3lg"/>
     </source>
   </entry>
   <entry>
@@ -2515,6 +3057,74 @@ PS：大家都知道在一个国际环境下，每个人的言行都代表着自
     </source>
   </entry>
   <entry>
+    <id>urn:uuid:0e8e92bb-b8f3-570c-9297-95d4fe66843e</id>
+    <title>Mac无损扩容4TB太爽了! 苹果官方支持的超稳定方案! 最新macOS外接硬盘安装保姆教程</title>
+    <updated>2026-11-19T10:12:28.000Z</updated>
+    <author>
+      <name>向北</name>
+    </author>
+    <published>2026-11-19T10:12:28.000Z</published>
+    <link rel="alternate" href="https://www.youtube.com/watch?v=Hv1_b1XGQsg"/>
+    <category term="每日速览"/>
+    <content type="html"/>
+    <source>
+      <title>向北</title>
+      <link rel="self" href="https://www.youtube.com/feeds/videos.xml?channel_id=UCe-TLzlrBZrJCavjQHll3lg"/>
+      <link rel="alternate" href="https://www.youtube.com/channel/UCe-TLzlrBZrJCavjQHll3lg"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:27713f41-849d-5fe3-bd0f-0e00d945517c</id>
+    <title>Mac安装Windows11教程,双系统同时用,目前体验最强的方案!小白也能轻松搞定</title>
+    <updated>2026-09-28T10:29:04.000Z</updated>
+    <author>
+      <name>向北</name>
+    </author>
+    <published>2026-09-28T10:29:04.000Z</published>
+    <link rel="alternate" href="https://www.youtube.com/watch?v=_eqvHv9Y_5E"/>
+    <category term="每日速览"/>
+    <content type="html"/>
+    <source>
+      <title>向北</title>
+      <link rel="self" href="https://www.youtube.com/feeds/videos.xml?channel_id=UCe-TLzlrBZrJCavjQHll3lg"/>
+      <link rel="alternate" href="https://www.youtube.com/channel/UCe-TLzlrBZrJCavjQHll3lg"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:0562026b-4cc8-5b82-a153-78fa0a4470b7</id>
+    <title>让NAS自动安装好iStoreOS和OpenList,小白也能玩转Docker和虚拟机,还能秒变打工人超强助理</title>
+    <updated>2026-09-15T09:31:13.000Z</updated>
+    <author>
+      <name>向北</name>
+    </author>
+    <published>2026-09-15T09:31:13.000Z</published>
+    <link rel="alternate" href="https://www.youtube.com/watch?v=LjJkF_m9V2k"/>
+    <category term="每日速览"/>
+    <content type="html"/>
+    <source>
+      <title>向北</title>
+      <link rel="self" href="https://www.youtube.com/feeds/videos.xml?channel_id=UCe-TLzlrBZrJCavjQHll3lg"/>
+      <link rel="alternate" href="https://www.youtube.com/channel/UCe-TLzlrBZrJCavjQHll3lg"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:98685ee0-8c7c-57d0-ad51-43bb5cab293e</id>
+    <title>全新硬件级远程控制神器! 外出轻松操控手机与电脑,熄屏也能唤醒, GL‑RMQ1远程KVM体验分享</title>
+    <updated>2026-09-04T03:42:52.000Z</updated>
+    <author>
+      <name>向北</name>
+    </author>
+    <published>2026-09-04T03:42:52.000Z</published>
+    <link rel="alternate" href="https://www.youtube.com/watch?v=2tqR8hrU2zE"/>
+    <category term="每日速览"/>
+    <content type="html"/>
+    <source>
+      <title>向北</title>
+      <link rel="self" href="https://www.youtube.com/feeds/videos.xml?channel_id=UCe-TLzlrBZrJCavjQHll3lg"/>
+      <link rel="alternate" href="https://www.youtube.com/channel/UCe-TLzlrBZrJCavjQHll3lg"/>
+    </source>
+  </entry>
+  <entry>
     <id>urn:uuid:083639a7-3c44-573a-9c87-2108c305277d</id>
     <title>品葱人为什么会反感“听床”？</title>
     <updated>2026-09-01T00:00:00.000Z</updated>
@@ -2558,6 +3168,176 @@ PS：大家都知道在一个国际环境下，每个人的言行都代表着自
       <title>新·品葱</title>
       <link rel="self" href="https://pincong.rocks/feed"/>
       <link rel="alternate" href="/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:fb04dd4b-0d7e-5bb8-b0bd-f4d063fb745f</id>
+    <title>轻松刷OpenWrt,全新高性价比便携WiFi7路由器,硬件全面升级: Cudy TR3600开箱测评</title>
+    <updated>2026-08-04T15:15:11.000Z</updated>
+    <author>
+      <name>向北</name>
+    </author>
+    <published>2026-08-04T15:15:11.000Z</published>
+    <link rel="alternate" href="https://www.youtube.com/watch?v=ZImow75hcXQ"/>
+    <category term="每日速览"/>
+    <content type="html"/>
+    <source>
+      <title>向北</title>
+      <link rel="self" href="https://www.youtube.com/feeds/videos.xml?channel_id=UCe-TLzlrBZrJCavjQHll3lg"/>
+      <link rel="alternate" href="https://www.youtube.com/channel/UCe-TLzlrBZrJCavjQHll3lg"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:34407d2c-dcf7-5982-8eb1-8b2053c48369</id>
+    <title>2026超强配置原生GoogleTV盒子.全新Homatics Box 4K Pro V2开箱评测</title>
+    <updated>2026-06-09T11:44:22.000Z</updated>
+    <author>
+      <name>向北</name>
+    </author>
+    <published>2026-06-09T11:44:22.000Z</published>
+    <link rel="alternate" href="https://www.youtube.com/watch?v=N_5QiHQ7xT8"/>
+    <category term="每日速览"/>
+    <content type="html"/>
+    <source>
+      <title>向北</title>
+      <link rel="self" href="https://www.youtube.com/feeds/videos.xml?channel_id=UCe-TLzlrBZrJCavjQHll3lg"/>
+      <link rel="alternate" href="https://www.youtube.com/channel/UCe-TLzlrBZrJCavjQHll3lg"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:29e063f4-c477-599d-9e76-7557de3c5e64</id>
+    <title>省心易用,这台NAS也许更适合大部分人,绿联DH4300 Plus体验分享</title>
+    <updated>2026-05-29T12:44:45.000Z</updated>
+    <author>
+      <name>向北</name>
+    </author>
+    <published>2026-05-29T12:44:45.000Z</published>
+    <link rel="alternate" href="https://www.youtube.com/watch?v=w981ax318fw"/>
+    <category term="每日速览"/>
+    <content type="html"/>
+    <source>
+      <title>向北</title>
+      <link rel="self" href="https://www.youtube.com/feeds/videos.xml?channel_id=UCe-TLzlrBZrJCavjQHll3lg"/>
+      <link rel="alternate" href="https://www.youtube.com/channel/UCe-TLzlrBZrJCavjQHll3lg"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:4f739b1c-364c-5ff5-8f0d-f2ae8aa74b9d</id>
+    <title>高性价比4K显示器,Mac mini/迷你主机绝配!未来视野RV200Plus</title>
+    <updated>2026-01-28T09:09:05.000Z</updated>
+    <author>
+      <name>向北</name>
+    </author>
+    <published>2026-01-28T09:09:05.000Z</published>
+    <link rel="alternate" href="https://www.youtube.com/watch?v=R6ziWaP8wT0"/>
+    <category term="每日速览"/>
+    <content type="html"/>
+    <source>
+      <title>向北</title>
+      <link rel="self" href="https://www.youtube.com/feeds/videos.xml?channel_id=UCe-TLzlrBZrJCavjQHll3lg"/>
+      <link rel="alternate" href="https://www.youtube.com/channel/UCe-TLzlrBZrJCavjQHll3lg"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:2381fec8-6d10-5c2d-9189-99c3e324fc54</id>
+    <title>这台百元路由器轻松搞定外网访问(异地组网),还能当作轻NAS,蒲公英X1Pro评测分享</title>
+    <updated>2026-01-09T10:19:48.000Z</updated>
+    <author>
+      <name>向北</name>
+    </author>
+    <published>2026-01-09T10:19:48.000Z</published>
+    <link rel="alternate" href="https://www.youtube.com/watch?v=Ig2HWYC1Kew"/>
+    <category term="每日速览"/>
+    <content type="html"/>
+    <source>
+      <title>向北</title>
+      <link rel="self" href="https://www.youtube.com/feeds/videos.xml?channel_id=UCe-TLzlrBZrJCavjQHll3lg"/>
+      <link rel="alternate" href="https://www.youtube.com/channel/UCe-TLzlrBZrJCavjQHll3lg"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:8b67eb9c-feaf-5f93-9ea6-795f0cb07167</id>
+    <title>性能更强的OpenWrt迷你路由器,Wi-Fi7+全2.5G网口:GL-MT3600BE开箱测评</title>
+    <updated>2025-12-15T10:41:30.000Z</updated>
+    <author>
+      <name>向北</name>
+    </author>
+    <published>2025-12-15T10:41:30.000Z</published>
+    <link rel="alternate" href="https://www.youtube.com/watch?v=7Ml3KFVuYqU"/>
+    <category term="每日速览"/>
+    <content type="html"/>
+    <source>
+      <title>向北</title>
+      <link rel="self" href="https://www.youtube.com/feeds/videos.xml?channel_id=UCe-TLzlrBZrJCavjQHll3lg"/>
+      <link rel="alternate" href="https://www.youtube.com/channel/UCe-TLzlrBZrJCavjQHll3lg"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:5767960f-6153-5a13-bb65-1eb914997265</id>
+    <title>全闪NAS+机械NAS的完美组合!这台NAS解决了存储焦虑:铁威马 F4-425 Plus</title>
+    <updated>2025-12-05T11:43:18.000Z</updated>
+    <author>
+      <name>向北</name>
+    </author>
+    <published>2025-12-05T11:43:18.000Z</published>
+    <link rel="alternate" href="https://www.youtube.com/watch?v=yMTjMwMFtg4"/>
+    <category term="每日速览"/>
+    <content type="html"/>
+    <source>
+      <title>向北</title>
+      <link rel="self" href="https://www.youtube.com/feeds/videos.xml?channel_id=UCe-TLzlrBZrJCavjQHll3lg"/>
+      <link rel="alternate" href="https://www.youtube.com/channel/UCe-TLzlrBZrJCavjQHll3lg"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:292e5800-91d8-5a1a-bd89-f990713d7870</id>
+    <title>最酷炫的高性能小主机! 8K秒开,游戏无压力,轻松做主力电脑: 磐镭R9 7940HS评测分享</title>
+    <updated>2025-11-28T14:08:28.000Z</updated>
+    <author>
+      <name>向北</name>
+    </author>
+    <published>2025-11-28T14:08:28.000Z</published>
+    <link rel="alternate" href="https://www.youtube.com/watch?v=K6IbUl-nEyc"/>
+    <category term="每日速览"/>
+    <content type="html"/>
+    <source>
+      <title>向北</title>
+      <link rel="self" href="https://www.youtube.com/feeds/videos.xml?channel_id=UCe-TLzlrBZrJCavjQHll3lg"/>
+      <link rel="alternate" href="https://www.youtube.com/channel/UCe-TLzlrBZrJCavjQHll3lg"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:718e68d9-8a3e-5599-9580-158f2ad549ed</id>
+    <title>随时随地可外网访问!带触摸屏的硬件级远控神器!支持Wi-Fi6,被控机断网也能操控.GL-RM10远程KVM开箱体验</title>
+    <updated>2025-11-09T09:45:15.000Z</updated>
+    <author>
+      <name>向北</name>
+    </author>
+    <published>2025-11-09T09:45:15.000Z</published>
+    <link rel="alternate" href="https://www.youtube.com/watch?v=x5LjbbdHRw8"/>
+    <category term="每日速览"/>
+    <content type="html"/>
+    <source>
+      <title>向北</title>
+      <link rel="self" href="https://www.youtube.com/feeds/videos.xml?channel_id=UCe-TLzlrBZrJCavjQHll3lg"/>
+      <link rel="alternate" href="https://www.youtube.com/channel/UCe-TLzlrBZrJCavjQHll3lg"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:c14e63fb-b294-54d4-b498-d051942bc524</id>
+    <title>一步到位的“软路由”? 5个2.5G网口+ OpenWrt+ Wi-Fi7 一台就够了.GLiNet BE6500路由器开箱体验</title>
+    <updated>2025-11-02T12:22:10.000Z</updated>
+    <author>
+      <name>向北</name>
+    </author>
+    <published>2025-11-02T12:22:10.000Z</published>
+    <link rel="alternate" href="https://www.youtube.com/watch?v=1_4o-b9qvbE"/>
+    <category term="每日速览"/>
+    <content type="html"/>
+    <source>
+      <title>向北</title>
+      <link rel="self" href="https://www.youtube.com/feeds/videos.xml?channel_id=UCe-TLzlrBZrJCavjQHll3lg"/>
+      <link rel="alternate" href="https://www.youtube.com/channel/UCe-TLzlrBZrJCavjQHll3lg"/>
     </source>
   </entry>
   <entry>
