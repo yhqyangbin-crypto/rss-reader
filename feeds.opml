@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+  <head>
+    <title>我的 RSS 订阅 - 2026-11-28</title>
+    <dateCreated>Fri, 28 Nov 2026 12:30:00 +0800</dateCreated>
+  </head>
+  <body>
+    <outline text="每日速览" title="每日速览">
+      <outline type="rss" text="机器之心" title="机器之心" xmlUrl="https://rsshub.app/jiqizhixin/latest" htmlUrl="https://www.jiqizhixin.com/"/>
+      <outline type="rss" text="豆瓣电影 一周口碑榜" title="豆瓣电影 一周口碑榜" xmlUrl="https://rsshub.rssforever.com/douban/movie/weekly" htmlUrl="https://movie.douban.com/"/>
+      <outline type="rss" text="豆瓣电影 正在热映" title="豆瓣电影 正在热映" xmlUrl="https://rsshub.app/douban/movie/playing" htmlUrl="https://movie.douban.com/"/>
+      <outline type="rss" text="机核 GCORES" title="机核 GCORES" xmlUrl="https://www.gcores.com/rss" htmlUrl="https://www.gcores.com/"/>
+      <outline type="rss" text="少数派" title="少数派" xmlUrl="https://sspai.com/feed" htmlUrl="https://sspai.com/"/>
+      <outline type="rss" text="阮一峰的网络日志" title="阮一峰的网络日志" xmlUrl="https://www.ruanyifeng.com/blog/atom.xml" htmlUrl="https://www.ruanyifeng.com/blog/"/>
+      <outline type="rss" text="中国数字时代 CDT 中文" title="中国数字时代 CDT 中文" xmlUrl="https://chinadigitaltimes.net/chinese/feed/" htmlUrl="https://chinadigitaltimes.net/chinese/"/>
+      <outline type="rss" text="新·品葱" title="新·品葱" xmlUrl="https://pincong.rocks/feed" htmlUrl="https://pincong.rocks/"/>
+      <outline type="rss" text="资源分享师" title="资源分享师" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UC_xA9Rqnme55LCQOJIMcyJQ" htmlUrl="https://www.youtube.com/@ZYFXS"/>
+      <outline type="rss" text="向北" title="向北" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCe-TLzlrBZrJCavjQHll3lg" htmlUrl="https://www.youtube.com/@xiangbei"/>
+    </outline>
+    <outline text="深度技巧" title="深度技巧">
+      <outline type="rss" text="WonderLantern GitHub 组织动态" title="WonderLantern GitHub 组织动态" xmlUrl="https://github.com/WonderLantern.atom" htmlUrl="https://github.com/WonderLantern"/>
+    </outline>
+    <outline text="墙外中文" title="墙外中文">
+      <outline type="rss" text="中央社即時新聞 國際焦點" title="中央社即時新聞 國際焦點" xmlUrl="https://feeds.feedburner.com/rsscna/intworld" htmlUrl="https://www.cna.com.tw/list/aopl.aspx"/>
+      <outline type="rss" text="日经中文网" title="日经中文网" xmlUrl="https://cn.nikkei.com/rss.html" htmlUrl="https://cn.nikkei.com/"/>
+      <outline type="rss" text="報導者" title="報導者" xmlUrl="https://www.twreporter.org/a/rss2.xml" htmlUrl="https://www.twreporter.org/"/>
+      <outline type="rss" text="美国之音中文 新闻" title="美国之音中文 新闻" xmlUrl="https://www.voachinese.com/rss/?count=50&amp;zoneid=1739" htmlUrl="https://www.voachinese.com/"/>
+      <outline type="rss" text="联合早报 中港台即时" title="联合早报 中港台即时" xmlUrl="https://plink.anyfeeder.com/zaobao/realtime/china" htmlUrl="https://www.zaobao.com/realtime/china"/>
+      <outline type="rss" text="BBC中文" title="BBC中文" xmlUrl="https://feeds.bbci.co.uk/zhongwen/trad/rss.xml" htmlUrl="https://www.bbc.com/zhongwen/trad"/>
+      <outline type="rss" text="德国之声中文" title="德国之声中文" xmlUrl="https://rss.dw.com/rdf/rss-chi-all" htmlUrl="https://www.dw.com/zh"/>
+      <outline type="rss" text="纽约时报中文网 国际纵览" title="纽约时报中文网 国际纵览" xmlUrl="http://cn.nytimes.com/rss.html" htmlUrl="https://cn.nytimes.com/"/>
+    </outline>
+  </body>
+</opml>
