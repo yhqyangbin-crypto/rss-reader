@@ -80,39 +80,4 @@
       <link rel="alternate" href="https://github.com/WonderLantern"/>
     </source>
   </entry>
-  <entry>
-    <id>urn:uuid:16767765-7b55-5f28-a224-a13023a0047e</id>
-    <title>WonderLantern added honokaoshi83-max to WonderLantern/z5-sapp-rescue</title>
-    <updated>2026-12-02T00:09:32.000Z</updated>
-    <author>
-      <name>WonderLantern</name>
-    </author>
-    <published>2026-12-02T00:09:32.000Z</published>
-    <link rel="alternate" href="https://github.com/WonderLantern/z5-sapp-rescue"/>
-    <category term="深度技巧"/>
-    <content type="html">&lt;div&gt;&lt;div&gt;
-
-&lt;div&gt;
-  &lt;div&gt;
-    &lt;div&gt;
-      &lt;span&gt;&lt;a href="https://github.com/WonderLantern"&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/19e35b9f8ccdcfd55cc76b9ba6cc339d3cd3686ca71d3c0c3da18709a5335c33.png" width="32" height="32" alt="@WonderLantern" /&gt;&lt;/a&gt;&lt;/span&gt;
-      &lt;a href="https://github.com/WonderLantern"&gt;WonderLantern&lt;/a&gt;
-      
-      added
-      &lt;a href="https://github.com/honokaoshi83-max"&gt;honokaoshi83-max&lt;/a&gt;
-      to
-      &lt;a href="https://github.com/WonderLantern/z5-sapp-rescue"&gt;WonderLantern/z5-sapp-rescue&lt;/a&gt;
-      &lt;span&gt;
-        · December 1, 2026 16:09
-      &lt;/span&gt;
-    &lt;/div&gt;
-  &lt;/div&gt;
-&lt;/div&gt;
-&lt;/div&gt;&lt;/div&gt;</content>
-    <source>
-      <title>WonderLantern GitHub 组织动态</title>
-      <link rel="self" href="https://github.com/WonderLantern.atom"/>
-      <link rel="alternate" href="https://github.com/WonderLantern"/>
-    </source>
-  </entry>
 </feed>

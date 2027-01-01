@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:uuid:af33ed77-a8ec-5202-96df-f3e6cff2c40a</id>
   <title>每日速览 — Feeds</title>
-  <updated>2027-01-01T05:48:12.783Z</updated>
+  <updated>2027-01-01T19:34:30.296Z</updated>
   <author>
     <name>Feeds</name>
   </author>
@@ -11,16 +11,16 @@
   <link rel="alternate" type="text/html" href="https://yhqyangbin-crypto.github.io/rss-reader/"/>
   <subtitle>Distinct stored items belonging to 每日速览</subtitle>
   <entry>
-    <id>urn:uuid:ebfb51ce-6466-5b36-bbb0-6ee4a56a0453</id>
-    <title>我们不是什么</title>
-    <updated>2027-01-01T05:48:12.783Z</updated>
+    <id>urn:uuid:51116fce-c0cc-572e-b8c5-ff77a71a5f93</id>
+    <title>人生来点甜</title>
+    <updated>2027-01-01T19:34:30.296Z</updated>
     <author>
       <name>豆瓣电影 一周口碑榜</name>
     </author>
-    <published>2027-01-01T05:48:12.783Z</published>
-    <link rel="alternate" href="https://movie.douban.com/subject/37421915/"/>
+    <published>2027-01-01T19:34:30.296Z</published>
+    <link rel="alternate" href="https://movie.douban.com/subject/37816724/"/>
     <category term="每日速览"/>
-    <content type="html">&lt;p&gt;评分：6.9分&lt;/p&gt;&lt;p&gt;标签：2026 / 中国香港 / 剧情 同性 犯罪 / 邱礼涛 / 谭耀文 江熚生&lt;/p&gt;&lt;p&gt;影片信息：剧情围绕一宗情人节发生的双层巴士爆炸惨剧展开，重案组邀请已离职的前鉴证专家复出调查，逐步揭开两名乘客背后被社会边缘化的悲剧。&lt;/p&gt;&lt;p&gt;&lt;img src="https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2927581246.webp" /&gt;&lt;img src="https://img9.doubanio.com/view/photo/m/public/p2930607534.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2930607533.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2930809327.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2930809309.webp" /&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;p&gt;评分：7.0分&lt;/p&gt;&lt;p&gt;标签：2026 / 美国 / 剧情 / 塔莎·史密斯 / 塔拉吉·P·汉森 安洁纽·艾莉丝-泰勒&lt;/p&gt;&lt;p&gt;影片信息：&lt;/p&gt;&lt;p&gt;&lt;img src="https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2937797609.webp" /&gt;&lt;img src="https://img9.doubanio.com/view/photo/m/public/p2937744756.webp" /&gt;&lt;img src="https://img9.doubanio.com/view/photo/m/public/p2937744755.webp" /&gt;&lt;img src="https://img9.doubanio.com/view/photo/m/public/p2937744754.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2937744753.webp" /&gt;&lt;/p&gt;</content>
     <source>
       <title>豆瓣电影 一周口碑榜</title>
       <link rel="self" href="https://rsshub.rssforever.com/douban/movie/weekly"/>
@@ -28,16 +28,33 @@
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:40c4b2c7-11ef-5c2b-9eb0-f6755ef01dc6</id>
-    <title>雷·古恩：黑暗星城</title>
-    <updated>2027-01-01T05:48:12.782Z</updated>
+    <id>urn:uuid:5e1fcbf7-b5b8-5dbe-bd4f-0473650dbaf1</id>
+    <title>故土</title>
+    <updated>2027-01-01T19:34:30.296Z</updated>
     <author>
       <name>豆瓣电影 一周口碑榜</name>
     </author>
-    <published>2027-01-01T05:48:12.782Z</published>
-    <link rel="alternate" href="https://movie.douban.com/subject/35807331/"/>
+    <published>2027-01-01T19:34:30.296Z</published>
+    <link rel="alternate" href="https://movie.douban.com/subject/37487816/"/>
     <category term="每日速览"/>
-    <content type="html">&lt;p&gt;评分：7.3分&lt;/p&gt;&lt;p&gt;标签：2026 / 美国 加拿大 西班牙 / 喜剧 动作 科幻 动画 悬疑 家庭 犯罪 冒险 / 布拉德·伯德 / 山姆·洛克威尔 斯嘉丽·约翰逊&lt;/p&gt;&lt;p&gt;影片信息：一个位于平行未来世界的巨型城市里，私家侦探雷蒙德·冈恩被卷入了一起涉及外星人、谋杀案以及一位名叫维纳斯·诺瓦的多媒体明星的案件。&lt;/p&gt;&lt;p&gt;&lt;img src="https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2938412184.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2931451247.webp" /&gt;&lt;img src="https://img9.doubanio.com/view/photo/m/public/p2931451246.webp" /&gt;&lt;img src="https://img9.doubanio.com/view/photo/m/public/p2933530424.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2933530422.webp" /&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;p&gt;评分：7.6分&lt;/p&gt;&lt;p&gt;标签：2026 / 波兰 德国 意大利 法国 / 剧情 传记 / 帕维乌·帕夫利科夫斯基 / 桑德拉·惠勒 汉斯·齐施勒&lt;/p&gt;&lt;p&gt;影片信息：&lt;/p&gt;&lt;p&gt;&lt;img src="https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2935691855.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2932424333.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2935678488.webp" /&gt;&lt;img src="https://img9.doubanio.com/view/photo/m/public/p2935678485.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2931896249.webp" /&gt;&lt;/p&gt;</content>
+    <source>
+      <title>豆瓣电影 一周口碑榜</title>
+      <link rel="self" href="https://rsshub.rssforever.com/douban/movie/weekly"/>
+      <link rel="alternate" href="https://m.douban.com/subject_collection/movie_weekly_best"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:7c07e2b1-1cfa-57dd-ba90-7b3b062b7580</id>
+    <title>寻找哈利：魔法背后的匠心</title>
+    <updated>2027-01-01T19:34:30.296Z</updated>
+    <author>
+      <name>豆瓣电影 一周口碑榜</name>
+    </author>
+    <published>2027-01-01T19:34:30.296Z</published>
+    <link rel="alternate" href="https://movie.douban.com/subject/38407728/"/>
+    <category term="每日速览"/>
+    <content type="html">&lt;p&gt;评分：8.4分&lt;/p&gt;&lt;p&gt;标签：2026 / 美国 英国 / 纪录片 / 埃利奥特·劳施 / 尼克·弗罗斯特 多米尼克·麦克劳克林&lt;/p&gt;&lt;p&gt;影片信息：&lt;/p&gt;&lt;p&gt;&lt;img src="https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2931262342.webp" /&gt;&lt;img src="https://img9.doubanio.com/view/photo/m/public/p2931251694.webp" /&gt;&lt;img src="https://img2.doubanio.com/view/photo/m/public/p2931446151.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2931446152.webp" /&gt;&lt;img src="https://img9.doubanio.com/view/photo/m/public/p2933900994.webp" /&gt;&lt;/p&gt;</content>
     <source>
       <title>豆瓣电影 一周口碑榜</title>
       <link rel="self" href="https://rsshub.rssforever.com/douban/movie/weekly"/>
@@ -47,48 +64,14 @@
   <entry>
     <id>urn:uuid:b5f7ae60-b287-5b0f-8ca6-8f33dec050cb</id>
     <title>我演洛奇</title>
-    <updated>2027-01-01T05:48:12.782Z</updated>
+    <updated>2027-01-01T19:34:30.296Z</updated>
     <author>
       <name>豆瓣电影 一周口碑榜</name>
     </author>
-    <published>2027-01-01T05:48:12.782Z</published>
+    <published>2027-01-01T19:34:30.296Z</published>
     <link rel="alternate" href="https://movie.douban.com/subject/36885904/"/>
     <category term="每日速览"/>
-    <content type="html">&lt;p&gt;评分：7.9分&lt;/p&gt;&lt;p&gt;标签：2026 / 美国 / 剧情 传记 / 彼得·法雷里 / 安东尼·伊波利托 安娜索菲亚·罗伯&lt;/p&gt;&lt;p&gt;影片信息：影片聚焦西尔维斯特·史泰龙和《洛奇》这部经典电影的制作过程，以至背后鲜为人知的传奇故事。&lt;/p&gt;&lt;p&gt;&lt;img src="https://img2.doubanio.com/view/photo/m_ratio_poster/public/p2938331801.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2937077817.webp" /&gt;&lt;img src="https://img2.doubanio.com/view/photo/m/public/p2926366591.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2938427093.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2938427092.webp" /&gt;&lt;/p&gt;</content>
-    <source>
-      <title>豆瓣电影 一周口碑榜</title>
-      <link rel="self" href="https://rsshub.rssforever.com/douban/movie/weekly"/>
-      <link rel="alternate" href="https://m.douban.com/subject_collection/movie_weekly_best"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:b9c5a98c-bfe3-58ff-8c77-211def359030</id>
-    <title>迷鼠</title>
-    <updated>2027-01-01T05:48:12.782Z</updated>
-    <author>
-      <name>豆瓣电影 一周口碑榜</name>
-    </author>
-    <published>2027-01-01T05:48:12.782Z</published>
-    <link rel="alternate" href="https://movie.douban.com/subject/35295315/"/>
-    <category term="每日速览"/>
-    <content type="html">&lt;p&gt;评分：7.3分&lt;/p&gt;&lt;p&gt;标签：2026 / 美国 / 剧情 / 凯莉·奥沙利文 亚历克斯·汤普森 / 苏菲·奥康内多 凯瑟琳·马伦·库普费勒&lt;/p&gt;&lt;p&gt;影片信息：高中毕业前的夏天伊始，凯莉与明妮的亲密关系骤然破裂。失去了这位充满魅力的挚友指引，迷茫的明妮开始与凯莉的母亲建立起一段复杂而微妙的友谊。&lt;/p&gt;&lt;p&gt;&lt;img src="https://img2.doubanio.com/view/photo/m_ratio_poster/public/p2934271761.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2938511608.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2938511609.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2938511597.webp" /&gt;&lt;img src="https://img9.doubanio.com/view/photo/m/public/p2938511594.webp" /&gt;&lt;/p&gt;</content>
-    <source>
-      <title>豆瓣电影 一周口碑榜</title>
-      <link rel="self" href="https://rsshub.rssforever.com/douban/movie/weekly"/>
-      <link rel="alternate" href="https://m.douban.com/subject_collection/movie_weekly_best"/>
-    </source>
-  </entry>
-  <entry>
-    <id>urn:uuid:d43990a0-94d1-5d40-8271-fd125a570425</id>
-    <title>克里夫·布斯的惊险再冒险</title>
-    <updated>2027-01-01T05:48:12.782Z</updated>
-    <author>
-      <name>豆瓣电影 一周口碑榜</name>
-    </author>
-    <published>2027-01-01T05:48:12.782Z</published>
-    <link rel="alternate" href="https://movie.douban.com/subject/37296243/"/>
-    <category term="每日速览"/>
-    <content type="html">&lt;p&gt;评分：7.9分&lt;/p&gt;&lt;p&gt;标签：2026 / 美国 / 剧情 喜剧 惊悚 犯罪 / 大卫·芬奇 / 布拉德·皮特 伊丽莎白·德比齐&lt;/p&gt;&lt;p&gt;影片信息：影片聚焦布拉德·皮特饰演的特技演员克利夫·布斯，讲述他作为片场问题处理人在好莱坞斡旋的故事。&lt;/p&gt;&lt;p&gt;&lt;img src="https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2937172632.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2932587223.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2938542869.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2936883632.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2936849099.webp" /&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;p&gt;评分：7.9分&lt;/p&gt;&lt;p&gt;标签：2026 / 美国 / 剧情 传记 / 彼得·法雷里 / 安东尼·伊波利托 安娜索菲亚·罗伯&lt;/p&gt;&lt;p&gt;影片信息：&lt;/p&gt;&lt;p&gt;&lt;img src="https://img2.doubanio.com/view/photo/m_ratio_poster/public/p2938331801.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2937077817.webp" /&gt;&lt;img src="https://img2.doubanio.com/view/photo/m/public/p2926366591.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2938427093.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2938427092.webp" /&gt;&lt;/p&gt;</content>
     <source>
       <title>豆瓣电影 一周口碑榜</title>
       <link rel="self" href="https://rsshub.rssforever.com/douban/movie/weekly"/>
@@ -98,14 +81,14 @@
   <entry>
     <id>urn:uuid:ed0364e0-d2d6-5b20-8fd1-e0a0c216f4db</id>
     <title>无处安放我的双眼</title>
-    <updated>2027-01-01T05:48:12.782Z</updated>
+    <updated>2027-01-01T19:34:30.296Z</updated>
     <author>
       <name>豆瓣电影 一周口碑榜</name>
     </author>
-    <published>2027-01-01T05:48:12.782Z</published>
+    <published>2027-01-01T19:34:30.296Z</published>
     <link rel="alternate" href="https://movie.douban.com/subject/38208000/"/>
     <category term="每日速览"/>
-    <content type="html">&lt;p&gt;评分：7.7分&lt;/p&gt;&lt;p&gt;标签：2026 / 韩国 / 剧情 / 洪常秀 / 金敏喜 崔明吉&lt;/p&gt;&lt;p&gt;影片信息：讲述了尚熙时隔10年重返济州岛探望母亲的故事，她在与哥哥重逢、结识继父及其女儿的同时，也在家庭关系与个人追求之间寻求平衡。&lt;/p&gt;&lt;p&gt;&lt;img src="https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2936863130.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2933953957.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2933953958.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2933954143.webp" /&gt;&lt;img src="https://img9.doubanio.com/view/photo/m/public/p2933953956.webp" /&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;p&gt;评分：7.7分&lt;/p&gt;&lt;p&gt;标签：2026 / 韩国 / 剧情 / 洪常秀 / 金敏喜 崔明吉&lt;/p&gt;&lt;p&gt;影片信息：&lt;/p&gt;&lt;p&gt;&lt;img src="https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2936863130.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2933953957.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2933953958.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2933954143.webp" /&gt;&lt;img src="https://img9.doubanio.com/view/photo/m/public/p2933953956.webp" /&gt;&lt;/p&gt;</content>
     <source>
       <title>豆瓣电影 一周口碑榜</title>
       <link rel="self" href="https://rsshub.rssforever.com/douban/movie/weekly"/>
@@ -115,14 +98,14 @@
   <entry>
     <id>urn:uuid:2d5f0f94-4b27-5e2c-a672-897dd5a23874</id>
     <title>附带伤亡</title>
-    <updated>2027-01-01T05:48:12.781Z</updated>
+    <updated>2027-01-01T19:34:30.295Z</updated>
     <author>
       <name>豆瓣电影 一周口碑榜</name>
     </author>
-    <published>2027-01-01T05:48:12.781Z</published>
+    <published>2027-01-01T19:34:30.295Z</published>
     <link rel="alternate" href="https://movie.douban.com/subject/38617828/"/>
     <category term="每日速览"/>
-    <content type="html">&lt;p&gt;评分：8.4分&lt;/p&gt;&lt;p&gt;标签：2026 / 英国 美国 / 纪录片 / 尤瓦尔·亚伯拉罕 拉谢尔·瑟尔 / 尤瓦尔·亚伯拉罕&lt;/p&gt;&lt;p&gt;影片信息：影片通过内部人士的匿名证词，展示以军AI作战体系如何预先计算平民伤亡，并将生命视作可承受的“附带伤害”。杀戮被简化为屏幕上的远程操作，战争的人性温度由此被剥离。&lt;/p&gt;&lt;p&gt;&lt;img src="https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2936133407.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2935259862.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2937169007.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2938489577.webp" /&gt;&lt;img src="https://img9.doubanio.com/view/photo/m/public/p2938489576.webp" /&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;p&gt;评分：8.4分&lt;/p&gt;&lt;p&gt;标签：2026 / 英国 美国 / 纪录片 / 尤瓦尔·亚伯拉罕 拉谢尔·瑟尔 / 尤瓦尔·亚伯拉罕&lt;/p&gt;&lt;p&gt;影片信息：&lt;/p&gt;&lt;p&gt;&lt;img src="https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2936133407.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2935259862.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2937169007.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2938489577.webp" /&gt;&lt;img src="https://img9.doubanio.com/view/photo/m/public/p2938489576.webp" /&gt;&lt;/p&gt;</content>
     <source>
       <title>豆瓣电影 一周口碑榜</title>
       <link rel="self" href="https://rsshub.rssforever.com/douban/movie/weekly"/>
@@ -132,14 +115,31 @@
   <entry>
     <id>urn:uuid:724ebf5e-4eab-5342-a831-263b9622ad27</id>
     <title>峡湾</title>
-    <updated>2027-01-01T05:48:12.781Z</updated>
+    <updated>2027-01-01T19:34:30.295Z</updated>
     <author>
       <name>豆瓣电影 一周口碑榜</name>
     </author>
-    <published>2027-01-01T05:48:12.781Z</published>
+    <published>2027-01-01T19:34:30.295Z</published>
     <link rel="alternate" href="https://movie.douban.com/subject/37168181/"/>
     <category term="每日速览"/>
-    <content type="html">&lt;p&gt;评分：8.0分&lt;/p&gt;&lt;p&gt;标签：2026 / 罗马尼亚 法国 挪威 丹麦 芬兰 瑞典 / 剧情 惊悚 / 克里斯蒂安·蒙吉 / 塞巴斯蒂安·斯坦 雷娜特·赖因斯夫&lt;/p&gt;&lt;p&gt;影片信息：故事聚焦于格奥尔基一家，讲述这家人从罗马尼亚搬迁至挪威一座偏远小村庄后，本与邻居相处融洽，却意外陷入一桩令人不安的指控。&lt;/p&gt;&lt;p&gt;&lt;img src="https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2935830446.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2931864227.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2931864223.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2935830530.webp" /&gt;&lt;img src="https://img2.doubanio.com/view/photo/m/public/p2935830531.webp" /&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;p&gt;评分：8.0分&lt;/p&gt;&lt;p&gt;标签：2026 / 罗马尼亚 法国 挪威 丹麦 芬兰 瑞典 / 剧情 惊悚 / 克里斯蒂安·蒙吉 / 塞巴斯蒂安·斯坦 雷娜特·赖因斯夫&lt;/p&gt;&lt;p&gt;影片信息：&lt;/p&gt;&lt;p&gt;&lt;img src="https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2935830446.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2931864227.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2931864223.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2935830530.webp" /&gt;&lt;img src="https://img2.doubanio.com/view/photo/m/public/p2935830531.webp" /&gt;&lt;/p&gt;</content>
+    <source>
+      <title>豆瓣电影 一周口碑榜</title>
+      <link rel="self" href="https://rsshub.rssforever.com/douban/movie/weekly"/>
+      <link rel="alternate" href="https://m.douban.com/subject_collection/movie_weekly_best"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:d43990a0-94d1-5d40-8271-fd125a570425</id>
+    <title>克里夫·布斯的惊险再冒险</title>
+    <updated>2027-01-01T19:34:30.295Z</updated>
+    <author>
+      <name>豆瓣电影 一周口碑榜</name>
+    </author>
+    <published>2027-01-01T19:34:30.295Z</published>
+    <link rel="alternate" href="https://movie.douban.com/subject/37296243/"/>
+    <category term="每日速览"/>
+    <content type="html">&lt;p&gt;评分：8.0分&lt;/p&gt;&lt;p&gt;标签：2026 / 美国 / 剧情 喜剧 惊悚 犯罪 / 大卫·芬奇 / 布拉德·皮特 伊丽莎白·德比齐&lt;/p&gt;&lt;p&gt;影片信息：&lt;/p&gt;&lt;p&gt;&lt;img src="https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2937172632.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2932587223.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2938542869.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2936883632.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2936864848.webp" /&gt;&lt;/p&gt;</content>
     <source>
       <title>豆瓣电影 一周口碑榜</title>
       <link rel="self" href="https://rsshub.rssforever.com/douban/movie/weekly"/>
@@ -149,14 +149,14 @@
   <entry>
     <id>urn:uuid:4772dce1-06a1-5b7d-8829-430304a64609</id>
     <title>罗摩衍那：传奇崛起</title>
-    <updated>2027-01-01T05:48:12.780Z</updated>
+    <updated>2027-01-01T19:34:30.294Z</updated>
     <author>
       <name>豆瓣电影 一周口碑榜</name>
     </author>
-    <published>2027-01-01T05:48:12.780Z</published>
+    <published>2027-01-01T19:34:30.294Z</published>
     <link rel="alternate" href="https://movie.douban.com/subject/36899714/"/>
     <category term="每日速览"/>
-    <content type="html">&lt;p&gt;评分：8.2分&lt;/p&gt;&lt;p&gt;标签：2026 / 印度 / 剧情 动作 奇幻 冒险 / 涅提·蒂瓦里 / 兰比尔·卡普尔 亚什&lt;/p&gt;&lt;p&gt;影片信息：魔王罗波那作恶多端，欲用武力一统三界。毗湿奴神化身罗摩降临凡尘，担起守护众生的重任。&lt;/p&gt;&lt;p&gt;&lt;img src="https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2937913304.webp" /&gt;&lt;img src="https://img9.doubanio.com/view/photo/m/public/p2934525934.webp" /&gt;&lt;img src="https://img9.doubanio.com/view/photo/m/public/p2938500204.webp" /&gt;&lt;img src="https://img2.doubanio.com/view/photo/m/public/p2938456461.webp" /&gt;&lt;img src="https://img9.doubanio.com/view/photo/m/public/p2938456455.webp" /&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;p&gt;评分：8.2分&lt;/p&gt;&lt;p&gt;标签：2026 / 印度 / 剧情 动作 奇幻 冒险 / 涅提·蒂瓦里 / 兰比尔·卡普尔 亚什&lt;/p&gt;&lt;p&gt;影片信息：&lt;/p&gt;&lt;p&gt;&lt;img src="https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2937913304.webp" /&gt;&lt;img src="https://img9.doubanio.com/view/photo/m/public/p2934525934.webp" /&gt;&lt;img src="https://img9.doubanio.com/view/photo/m/public/p2938500204.webp" /&gt;&lt;img src="https://img9.doubanio.com/view/photo/m/public/p2938500156.webp" /&gt;&lt;img src="https://img2.doubanio.com/view/photo/m/public/p2938456461.webp" /&gt;&lt;/p&gt;</content>
     <source>
       <title>豆瓣电影 一周口碑榜</title>
       <link rel="self" href="https://rsshub.rssforever.com/douban/movie/weekly"/>
@@ -166,14 +166,14 @@
   <entry>
     <id>urn:uuid:ee8a31ec-a2c0-5d66-a9a1-b9ffdad76bcc</id>
     <title>以他人之名</title>
-    <updated>2027-01-01T05:48:12.776Z</updated>
+    <updated>2027-01-01T19:34:30.291Z</updated>
     <author>
       <name>豆瓣电影 一周口碑榜</name>
     </author>
-    <published>2027-01-01T05:48:12.776Z</published>
+    <published>2027-01-01T19:34:30.291Z</published>
     <link rel="alternate" href="https://movie.douban.com/subject/37854570/"/>
     <category term="每日速览"/>
-    <content type="html">&lt;p&gt;评分：8.4分&lt;/p&gt;&lt;p&gt;标签：2026 / 西班牙 / 剧情 悬疑 惊悚 犯罪 / 奥里奥尔·保罗 / 爱德华·费尔南德斯 马里奥·卡萨斯&lt;/p&gt;&lt;p&gt;影片信息：故事发生在一场将全国推入混乱与不安的全面大停电中，以此极限情境构建起一部扣人心弦的惊悚悬疑片。&lt;/p&gt;&lt;p&gt;&lt;img src="https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2938352566.webp" /&gt;&lt;img src="https://img2.doubanio.com/view/photo/m/public/p2938261871.webp" /&gt;&lt;img src="https://img9.doubanio.com/view/photo/m/public/p2938261875.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2938261870.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2938261873.webp" /&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;p&gt;评分：8.4分&lt;/p&gt;&lt;p&gt;标签：2026 / 西班牙 / 剧情 悬疑 惊悚 犯罪 / 奥里奥尔·保罗 / 爱德华·费尔南德斯 马里奥·卡萨斯&lt;/p&gt;&lt;p&gt;影片信息：&lt;/p&gt;&lt;p&gt;&lt;img src="https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2938352566.webp" /&gt;&lt;img src="https://img2.doubanio.com/view/photo/m/public/p2938261871.webp" /&gt;&lt;img src="https://img9.doubanio.com/view/photo/m/public/p2938261875.webp" /&gt;&lt;img src="https://img3.doubanio.com/view/photo/m/public/p2938261870.webp" /&gt;&lt;img src="https://img9.doubanio.com/view/photo/m/public/p2938261874.webp" /&gt;&lt;/p&gt;</content>
     <source>
       <title>豆瓣电影 一周口碑榜</title>
       <link rel="self" href="https://rsshub.rssforever.com/douban/movie/weekly"/>
@@ -181,62 +181,37 @@
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:c601e07b-bed3-50c3-97a8-04e0eb2b25a2</id>
-    <title>机核主播“关系网”</title>
-    <updated>2027-01-01T02:09:48.000Z</updated>
+    <id>urn:uuid:e626cd7d-af54-5d08-9138-b0982e3d1f00</id>
+    <title>《哈利·波特》新剧观后闲聊，核市奇谭Vol.133</title>
+    <updated>2027-01-01T15:00:00.000Z</updated>
     <author>
       <name>机核 GCORES</name>
     </author>
-    <published>2027-01-01T02:09:48.000Z</published>
-    <link rel="alternate" href="https://www.gcores.com/articles/224284"/>
+    <published>2027-01-01T15:00:00.000Z</published>
+    <link rel="alternate" href="https://www.gcores.com/radios/224007"/>
     <category term="每日速览"/>
-    <content type="html">&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/13369ad01a95eb4b57011f6776b97c9b671ca9aaaa31e4399274d55c73c56493.png" /&gt;&lt;h1&gt;&lt;/h1&gt;&lt;blockquote&gt;
-&lt;span&gt;先叠个甲&lt;/span&gt;：本文纯属娱乐向数据统计。&lt;span&gt;播客的主持关系，只反映栏目排班、分工和凑局，完全不代表线下真实关系。&lt;/span&gt;图一乐，切勿过度解读！&lt;/blockquote&gt;&lt;p&gt;平时听机核电台到一定数量，多少有一些朦胧的体感，比如感觉四十二哪儿都能聊，某些主播似乎从来没有一起录过节目，或者有哪位录的越来越少了（并没有特指希易欧）。&lt;/p&gt;&lt;p&gt;这两天用机核公开的API接口，把从 &lt;span&gt;2010 年 5 月第一期 GADIO&lt;/span&gt; 到 &lt;span&gt;2026 年底&lt;/span&gt;的所有官方播客元数据拉了下来，用Antigravity搓了个项目，把播客主播的共同出场数据可视化成了（伪）主播关系网，不少是一致结论（错觉）的可视化，也可能有一些有趣发现。&lt;/p&gt;&lt;p&gt;网址&lt;a href="https://gcores-podcast-graph.kudalfzhou.workers.dev/"&gt;在这里&lt;/a&gt;，欢迎大家随意玩耍。 &lt;/p&gt;&lt;h1&gt;
-&lt;span&gt;一、统计范围&lt;/span&gt;&lt;/h1&gt;&lt;ol&gt;
-&lt;li&gt;
-&lt;span&gt;只算机核自己的播客&lt;/span&gt;：站内的“入驻播客”全排除了。像重轻老师虽然不是机核内部编辑，但他在机核自己节目里录的 &lt;span&gt;133 期&lt;/span&gt;都在统计里。&lt;/li&gt;
-&lt;li&gt;
-&lt;span&gt;把《录音笔》和会员节目算进去了&lt;/span&gt;：这几年大量日常闲聊都在《录音笔》（共 1,402 期付费/会员限定节目）。&lt;/li&gt;
-&lt;li&gt;
-&lt;span&gt;排除了有声书和机构子账号&lt;/span&gt;：单人朗读的有声书（1,966 期）不算；像 暴造喵、吉考斯工业、玩的核WonderCores 这种栏目/品牌子账号也摘出去了。&lt;/li&gt;
-&lt;/ol&gt;&lt;p&gt;最后一共留下 &lt;span&gt;4,620 期&lt;/span&gt;有效官方播客（占全部非有声书节目的 97.5%；截止2026.12.31），涉及 &lt;span&gt;621 位&lt;/span&gt;主播和嘉宾。&lt;/p&gt;&lt;h1&gt;
-&lt;span&gt;二、诸侯割据&lt;/span&gt;&lt;/h1&gt;&lt;p&gt;让&lt;span&gt;社区发现算法&lt;/span&gt;（Louvain）根据“谁平时最常跟谁一块录节目”自己聚堆，聚出了几个和日常认知差不多的圈子。&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/77c7410e5f91df20bd1066b6d8ff11c79b52d34ff83c0b81e0dcad8e17a38083.png" alt="割据" /&gt;&lt;figcaption&gt;(割据)&lt;/figcaption&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/f666a44a1f4c58899ff875408ba9957f9de081e1f93daab564612887aad42a93.png" alt="图例" /&gt;&lt;figcaption&gt;(图例)&lt;/figcaption&gt;&lt;/figure&gt;&lt;/div&gt;&lt;ul&gt;
-&lt;li&gt;
-&lt;span&gt;主站铁三角 &amp;amp; 知识线（蓝圈，34 人）&lt;/span&gt;：核电波加西总布带队，外加麦教授、重轻、朱博士这批老核与知识向嘉宾。&lt;/li&gt;
-&lt;li&gt;
-&lt;span&gt;核市奇谭 &amp;amp; 新生代（橙圈，26 人）&lt;/span&gt;：以《核市奇谭》班底安老师、鼠鼠、搞搞、Jerry为中心，连着柏亚舟、蛙子、8号等这几年高频出镜的新核。&lt;/li&gt;
-&lt;li&gt;
-&lt;span&gt;老登整活 &amp;amp; 专题线（紫圈，23 人）&lt;/span&gt;：四十二（1,597 期，全站第一劳模）和 白广大（1,053 期）这一条线，加上萝卜（这组油吗？）、引擎以及各种历史/奇幻/冷知识专题嘉宾。&lt;/li&gt;
-&lt;li&gt;
-&lt;span&gt;天天ACG &amp;amp; 二次元线（绿圈，10 人）&lt;/span&gt;：雪豆、大巴车司机、日天嗷、猫牧师、雨川翼、小五_Klaus……（男默女泪）&lt;/li&gt;
-&lt;/ul&gt;&lt;h1&gt;
-&lt;span&gt;三、一些insights&lt;/span&gt;&lt;/h1&gt;&lt;h1&gt;
-&lt;span&gt;1. 2026 年存在感飙升的组合：安老师 × 鼠鼠&lt;/span&gt;&lt;/h1&gt;&lt;p&gt;从《女子酒桌会》入的坑买的pass，今年安鼠陶组合听爽了：&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;2024 年：鼠刚上来录（7 期），两人 &lt;span&gt;0 次&lt;/span&gt;同框；&lt;/li&gt;
-&lt;li&gt;2025 年：两人合体录了 &lt;span&gt;27 期&lt;/span&gt;；&lt;/li&gt;
-&lt;li&gt;
-&lt;span&gt;2026 年直接翻倍冲到 64 期&lt;/span&gt;，排进了 &lt;span&gt;2026 全年合作榜第 4 名&lt;/span&gt;（仅次于龙马× Nadya 的 99 期、四十二 × Jerry 的 72 期、四十二 × 萝卜的 65 期）。&lt;/li&gt;
-&lt;/ul&gt;&lt;h1&gt;
-&lt;span&gt;2. 全站第一“串场王”：四十二&lt;/span&gt;&lt;/h1&gt;&lt;p&gt;不管怎么算，四十二都是整个网络里核心的黏合剂。他和登圈白老师一起录了 &lt;span&gt;417 期&lt;/span&gt;，同时又跟龙马（440 期）、Nadya（300 期）、西蒙（270 期），以及另一圈的萝卜（314 期）、Jerry（278 期）全保持着超高合作量。&lt;/p&gt;&lt;p&gt;从热力图上能直观感受到42海豹那一行的耀眼高亮：&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/867bbdea11c9f23258ad61fdbeb0b7351c64eecbda6b39bc5a85719532e7c524.png" alt="Top 24 主播邻接矩阵热力图" /&gt;&lt;figcaption&gt;(Top 24 主播邻接矩阵热力图)&lt;/figcaption&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;这家没了你要散（bushi）！&lt;/p&gt;&lt;h1&gt;
-&lt;span&gt;3. “我和重轻关系很好”&lt;/span&gt;&lt;/h1&gt;&lt;p&gt;重轻老师在机核官方录了 &lt;span&gt;133 期&lt;/span&gt;节目，其中 &lt;span&gt;98 期（73.7%）&lt;/span&gt; 都有龙马，其次是西蒙（69 期）。&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/0d033c4e13f442ae47c24d9955e84bf5763fbaabae570e82931fe0718d5e4ae9.png" alt="咱俩谁跟谁" /&gt;&lt;figcaption&gt;(咱俩谁跟谁)&lt;/figcaption&gt;&lt;/figure&gt;&lt;/div&gt;&lt;h1&gt;
-&lt;span&gt;4. 几个图表&lt;/span&gt;&lt;/h1&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/8388375a40edbded2cbb70b9b34346142a49325d63191d959ed0f67ba5fcea2a.png" alt="GillBoard" /&gt;&lt;figcaption&gt;(GillBoard)&lt;/figcaption&gt;&lt;/figure&gt;&lt;/div&gt;&lt;p&gt;&lt;/p&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/44669e6d2a496ba8f4c2fcc3e8ec5071b3e4206fd45f64f51e922356bf500afe.png" alt="师傅领进门" /&gt;&lt;figcaption&gt;(师傅领进门)&lt;/figcaption&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/abc404e36b7d06527fdbdf755cfc996471b0d9c1eb9c1b7d3d4f30beb5f37574.png" alt="最熟悉的陌生人" /&gt;&lt;figcaption&gt;(最熟悉的陌生人)&lt;/figcaption&gt;&lt;/figure&gt;&lt;/div&gt;&lt;div&gt;
-&lt;figure&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/5afbca7bcd176aca01d7e01cfe3527412f2a0f7d2c60297f00df1049180d0611.png" alt="死去的什么东西在攻击我" /&gt;&lt;figcaption&gt;(死去的什么东西在攻击我)&lt;/figcaption&gt;&lt;/figure&gt;&lt;/div&gt;&lt;h1&gt;
-&lt;span&gt;四、工具开源，感兴趣可以自己去搜着玩&lt;/span&gt;&lt;/h1&gt;&lt;p&gt;整个项目做成了一个纯静态网页（每周自动从机核公开接口同步一次新节目），支持各种节目筛选、主播中心查询或其他探索。&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;
-&lt;a href="https://gcores-podcast-graph.kudalfzhou.workers.dev/"&gt;网页&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;GitHub &lt;a href="https://github.com/Kudalf/gcores-podcast-graph"&gt;仓库&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;&lt;p&gt;欢迎大家上去看看感兴趣的网络圈子，切换数据范围看看历年变化，等等。&lt;/p&gt;</content>
+    <content type="html">&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/3c7ac7080249658803f4f94de1395e6f1dbe4bf402c3dba8a2a90c5c17092ae1.jpg" /&gt;&lt;p&gt;本期时间轴制作：老斧子&lt;/p&gt;&lt;p&gt;本期我们聊了《哈利·波特》新剧的观后感（有前两集剧情剧透），以及自己印象深刻的改编作品！最后也推荐了最近看的其他作品。祝大家新年快乐！&lt;/p&gt;</content>
     <source>
       <title>机核 GCORES</title>
       <link rel="self" href="https://www.gcores.com/rss"/>
       <link rel="alternate" href="https://www.gcores.com"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:edcc7404-88eb-5926-88ea-6dc9a2915eab</id>
+    <title>本周看什么 | 最近值得一看的 9 部作品</title>
+    <updated>2027-01-01T09:00:00.000Z</updated>
+    <author>
+      <name>少数派</name>
+    </author>
+    <published>2027-01-01T09:00:00.000Z</published>
+    <link rel="alternate" href="https://sspai.com/post/122079"/>
+    <category term="每日速览"/>
+    <content type="html">☕️TL;DR近期佳作推荐：[电影]罗摩衍那：传奇崛起、[电影]戴高乐之战：我写下你的名字、[电影]沙丘3、[英剧]少年阿莫的秘密日记、[英剧]万物生灵2026圣诞特别集、[动画]魂环、[纪录片]守护 ...&lt;a href="https://sspai.com/post/122079" target="_blank"&gt;查看全文&lt;/a&gt;</content>
+    <source>
+      <title>少数派</title>
+      <link rel="self" href="https://sspai.com/feed"/>
+      <link rel="alternate" href="https://sspai.com"/>
     </source>
   </entry>
   <entry>
@@ -276,6 +251,23 @@
     </source>
   </entry>
   <entry>
+    <id>urn:uuid:59b9784f-78e9-5151-abef-742d8bc5e62a</id>
+    <title>2027年1月1日最新高速稳定节点，稳定4k，最高8k，免费节点，节点分享，clash节点，V2ray节点，节点订阅，免费机场，clash订阅，机场节点，小火箭节点</title>
+    <updated>2027-01-01T01:06:26.000Z</updated>
+    <author>
+      <name>资源分享师</name>
+    </author>
+    <published>2027-01-01T01:06:26.000Z</published>
+    <link rel="alternate" href="https://www.youtube.com/watch?v=FRq7xEwaLfk"/>
+    <category term="每日速览"/>
+    <content type="html"/>
+    <source>
+      <title>资源分享师</title>
+      <link rel="self" href="https://www.youtube.com/feeds/videos.xml?channel_id=UC_xA9Rqnme55LCQOJIMcyJQ"/>
+      <link rel="alternate" href="https://www.youtube.com/channel/UC_xA9Rqnme55LCQOJIMcyJQ"/>
+    </source>
+  </entry>
+  <entry>
     <id>urn:uuid:6a7ec105-baff-5860-ad2a-628f6579712f</id>
     <title>【CDT关注】低音｜京师学人：一个学生媒体的噩梦循环</title>
     <updated>2027-01-01T00:13:59.000Z</updated>
@@ -306,6 +298,23 @@
       <title>中国数字时代 CDT 中文</title>
       <link rel="self" href="https://chinadigitaltimes.net/chinese/feed/"/>
       <link rel="alternate" href="https://chinadigitaltimes.net/chinese"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:2b93d7b4-831e-5e79-bae9-945852222311</id>
+    <title>講好中國共產黨故事是什麼鬼？</title>
+    <updated>2027-01-01T00:00:00.000Z</updated>
+    <author>
+      <name>新·品葱</name>
+    </author>
+    <published>2027-01-01T00:00:00.000Z</published>
+    <link rel="alternate" href="/question/78362"/>
+    <category term="每日速览"/>
+    <content type="html">以前是說講好中國故事，今天又說講好中國共產黨故事……那麼能不能講好文革故事，講好六四故事，講好反送中故事，講好無限期連任故事？這群沒羞沒臊的人還能荒堂到何等地步？</content>
+    <source>
+      <title>新·品葱</title>
+      <link rel="self" href="https://pincong.rocks/feed"/>
+      <link rel="alternate" href="/"/>
     </source>
   </entry>
   <entry>
@@ -750,6 +759,23 @@
     </source>
   </entry>
   <entry>
+    <id>urn:uuid:80dfedfb-7694-5f9c-8ef2-613461919c89</id>
+    <title>2026全球动漫年终盘点丨这一年，动漫世界发生了什么？</title>
+    <updated>2026-12-31T11:18:39.000Z</updated>
+    <author>
+      <name>机核 GCORES</name>
+    </author>
+    <published>2026-12-31T11:18:39.000Z</published>
+    <link rel="alternate" href="https://www.gcores.com/radios/224295"/>
+    <category term="每日速览"/>
+    <content type="html">&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/256d4fda279cbe0d749e38b7dba1912e28c1d70bf16f936ad2db4f1bb887db90.jpg" /&gt;&lt;p&gt;这期太厉害了，你就听吧～&lt;/p&gt;&lt;p&gt;新年快乐！&lt;/p&gt;</content>
+    <source>
+      <title>机核 GCORES</title>
+      <link rel="self" href="https://www.gcores.com/rss"/>
+      <link rel="alternate" href="https://www.gcores.com"/>
+    </source>
+  </entry>
+  <entry>
     <id>urn:uuid:38616efa-2cc6-5753-865d-f98174e6fe41</id>
     <title>新玩意 258｜少数派的编辑们最近买了啥？</title>
     <updated>2026-12-31T10:29:45.000Z</updated>
@@ -800,6 +826,23 @@
       <title>机核 GCORES</title>
       <link rel="self" href="https://www.gcores.com/rss"/>
       <link rel="alternate" href="https://www.gcores.com"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:1682a622-1604-56e2-8fc3-099baeb2165c</id>
+    <title>稳定机场推荐，高速稳定，油管22万+，稳定4k，解锁流媒体，节点订阅，V2ray节点，手机电脑V2ray clash通用（顺畅机场）</title>
+    <updated>2026-12-31T09:59:39.000Z</updated>
+    <author>
+      <name>资源分享师</name>
+    </author>
+    <published>2026-12-31T09:59:39.000Z</published>
+    <link rel="alternate" href="https://www.youtube.com/watch?v=eDraW8ssMfE"/>
+    <category term="每日速览"/>
+    <content type="html"/>
+    <source>
+      <title>资源分享师</title>
+      <link rel="self" href="https://www.youtube.com/feeds/videos.xml?channel_id=UC_xA9Rqnme55LCQOJIMcyJQ"/>
+      <link rel="alternate" href="https://www.youtube.com/channel/UC_xA9Rqnme55LCQOJIMcyJQ"/>
     </source>
   </entry>
   <entry>
@@ -998,6 +1041,23 @@
       <title>机核 GCORES</title>
       <link rel="self" href="https://www.gcores.com/rss"/>
       <link rel="alternate" href="https://www.gcores.com"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:1c53039e-dbab-5611-a0dc-160d2212ac56</id>
+    <title>2026年12月31日最新高速稳定节点，稳定4k，最高8k，免费节点，节点分享，clash节点，V2ray节点，节点订阅，免费机场，clash订阅，机场节点，小火箭节点</title>
+    <updated>2026-12-31T01:10:22.000Z</updated>
+    <author>
+      <name>资源分享师</name>
+    </author>
+    <published>2026-12-31T01:10:22.000Z</published>
+    <link rel="alternate" href="https://www.youtube.com/watch?v=Zqj1y6e1t9s"/>
+    <category term="每日速览"/>
+    <content type="html"/>
+    <source>
+      <title>资源分享师</title>
+      <link rel="self" href="https://www.youtube.com/feeds/videos.xml?channel_id=UC_xA9Rqnme55LCQOJIMcyJQ"/>
+      <link rel="alternate" href="https://www.youtube.com/channel/UC_xA9Rqnme55LCQOJIMcyJQ"/>
     </source>
   </entry>
   <entry>
@@ -1295,23 +1355,6 @@ btw，来看看现在的品葱和很多年前有啥区别。当年这个号就�
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:8448caa6-00a8-5568-adfe-aa31d408506c</id>
-    <title>今年再也不录酒桌会了，《真是购了》第三期，录音笔VOL.858</title>
-    <updated>2026-12-30T09:00:00.000Z</updated>
-    <author>
-      <name>机核 GCORES</name>
-    </author>
-    <published>2026-12-30T09:00:00.000Z</published>
-    <link rel="alternate" href="https://www.gcores.com/radios/224198"/>
-    <category term="每日速览"/>
-    <content type="html">&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/5a8d9347718b18507398d91754bd450a26e6df940991c81281592e1a7b005883.jpg" /&gt;&lt;p&gt;【录音笔】是GPASS推出的一档会员专享节目，内容来自机核办公室日程生活和工作中的一些短小记录，每期时长十几分钟左右（大概吧）。内容也许是一些不成体统的碎碎念，也许是一些突然发疯的暴言，还有可能是哪个缺德的把办公室里真实的日常对话（dui ma）偷偷录了下来，总之就连我们自己现在也不知道每期会有哪些人参与，会录些什么。&lt;/p&gt;</content>
-    <source>
-      <title>机核 GCORES</title>
-      <link rel="self" href="https://www.gcores.com/rss"/>
-      <link rel="alternate" href="https://www.gcores.com"/>
-    </source>
-  </entry>
-  <entry>
     <id>urn:uuid:11c34992-e21e-5261-a14a-f603665afce0</id>
     <title>看什么·特别篇 | 为你的 2026 年度最佳颁个奖</title>
     <updated>2026-12-30T07:00:00.000Z</updated>
@@ -1343,6 +1386,23 @@ btw，来看看现在的品葱和很多年前有啥区别。当年这个号就�
       <title>少数派</title>
       <link rel="self" href="https://sspai.com/feed"/>
       <link rel="alternate" href="https://sspai.com"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:5c7fde45-8cc7-59b9-b819-c1d4b77cdebc</id>
+    <title>2026年12月30日最新高速稳定节点，稳定4k，最高8k，免费节点，节点分享，clash节点，V2ray节点，节点订阅，免费机场，clash订阅，机场节点，小火箭节点</title>
+    <updated>2026-12-30T02:20:59.000Z</updated>
+    <author>
+      <name>资源分享师</name>
+    </author>
+    <published>2026-12-30T02:20:59.000Z</published>
+    <link rel="alternate" href="https://www.youtube.com/watch?v=R4llx1Z_pqE"/>
+    <category term="每日速览"/>
+    <content type="html"/>
+    <source>
+      <title>资源分享师</title>
+      <link rel="self" href="https://www.youtube.com/feeds/videos.xml?channel_id=UC_xA9Rqnme55LCQOJIMcyJQ"/>
+      <link rel="alternate" href="https://www.youtube.com/channel/UC_xA9Rqnme55LCQOJIMcyJQ"/>
     </source>
   </entry>
   <entry>
@@ -1487,20 +1547,20 @@ AI甚至沒有被宣傳為社會帶來什麼好處, 他們就算怎麼虛偽也�
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:39a7b4c6-7cc7-5425-8388-933e8406804c</id>
-    <title>社区速递 172｜徕卡 Q2 Monochrom、国行 Apple 智能与派友 AI 账单</title>
-    <updated>2026-12-29T09:03:00.000Z</updated>
+    <id>urn:uuid:984695a8-e8b6-5690-a4cd-d957852c43ce</id>
+    <title>2026年12月29日最新高速稳定节点，稳定4k，最高8k，免费节点，节点分享，clash节点，V2ray节点，节点订阅，免费机场，clash订阅，机场节点，小火箭节点</title>
+    <updated>2026-12-29T02:02:24.000Z</updated>
     <author>
-      <name>少数派</name>
+      <name>资源分享师</name>
     </author>
-    <published>2026-12-29T09:03:00.000Z</published>
-    <link rel="alternate" href="https://sspai.com/post/121846"/>
+    <published>2026-12-29T02:02:24.000Z</published>
+    <link rel="alternate" href="https://www.youtube.com/watch?v=bvzrUfbV7hI"/>
     <category term="每日速览"/>
-    <content type="html">除了首页时间流和侧栏的精选展位，少数派Matrix社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启Matrix周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。上周社区速递 ...&lt;a href="https://sspai.com/post/121846" target="_blank"&gt;查看全文&lt;/a&gt;</content>
+    <content type="html"/>
     <source>
-      <title>少数派</title>
-      <link rel="self" href="https://sspai.com/feed"/>
-      <link rel="alternate" href="https://sspai.com"/>
+      <title>资源分享师</title>
+      <link rel="self" href="https://www.youtube.com/feeds/videos.xml?channel_id=UC_xA9Rqnme55LCQOJIMcyJQ"/>
+      <link rel="alternate" href="https://www.youtube.com/channel/UC_xA9Rqnme55LCQOJIMcyJQ"/>
     </source>
   </entry>
   <entry>
@@ -1541,6 +1601,23 @@ AI甚至沒有被宣傳為社會帶來什麼好處, 他們就算怎麼虛偽也�
     </source>
   </entry>
   <entry>
+    <id>urn:uuid:c819cd20-f0e4-55a3-ac4c-535933da9e0a</id>
+    <title>2026年12月28日最新高速稳定节点，稳定4k，最高8k，免费节点，节点分享，clash节点，V2ray节点，节点订阅，免费机场，clash订阅，机场节点，小火箭节点</title>
+    <updated>2026-12-28T01:09:02.000Z</updated>
+    <author>
+      <name>资源分享师</name>
+    </author>
+    <published>2026-12-28T01:09:02.000Z</published>
+    <link rel="alternate" href="https://www.youtube.com/watch?v=EvcnLdojUxM"/>
+    <category term="每日速览"/>
+    <content type="html"/>
+    <source>
+      <title>资源分享师</title>
+      <link rel="self" href="https://www.youtube.com/feeds/videos.xml?channel_id=UC_xA9Rqnme55LCQOJIMcyJQ"/>
+      <link rel="alternate" href="https://www.youtube.com/channel/UC_xA9Rqnme55LCQOJIMcyJQ"/>
+    </source>
+  </entry>
+  <entry>
     <id>urn:uuid:f7af057d-ae1a-519b-b1bd-4b95a3a96942</id>
     <title>葱友如何看待美国打击古巴一事？</title>
     <updated>2026-12-28T00:00:00.000Z</updated>
@@ -1560,6 +1637,23 @@ PS：大家都知道在一个国际环境下，每个人的言行都代表着自
     </source>
   </entry>
   <entry>
+    <id>urn:uuid:0ab85ede-9324-5667-8eb1-587b6a058d0c</id>
+    <title>2026年12月27日最新高速稳定节点，稳定4k，最高8k，免费节点，节点分享，clash节点，V2ray节点，节点订阅，免费机场，clash订阅，机场节点，小火箭节点</title>
+    <updated>2026-12-27T02:12:28.000Z</updated>
+    <author>
+      <name>资源分享师</name>
+    </author>
+    <published>2026-12-27T02:12:28.000Z</published>
+    <link rel="alternate" href="https://www.youtube.com/watch?v=yPLx3lb7Zqg"/>
+    <category term="每日速览"/>
+    <content type="html"/>
+    <source>
+      <title>资源分享师</title>
+      <link rel="self" href="https://www.youtube.com/feeds/videos.xml?channel_id=UC_xA9Rqnme55LCQOJIMcyJQ"/>
+      <link rel="alternate" href="https://www.youtube.com/channel/UC_xA9Rqnme55LCQOJIMcyJQ"/>
+    </source>
+  </entry>
+  <entry>
     <id>urn:uuid:b08c04b6-667f-52f8-a350-e22548785dd2</id>
     <title>上海清退不合规网约车，打车难成热议：大家怎么看？</title>
     <updated>2026-12-27T00:00:00.000Z</updated>
@@ -1575,6 +1669,57 @@ PS：大家都知道在一个国际环境下，每个人的言行都代表着自
       <title>新·品葱</title>
       <link rel="self" href="https://pincong.rocks/feed"/>
       <link rel="alternate" href="/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:f8e9f0ec-f3fa-5dc4-b082-6194bcb16f39</id>
+    <title>2026年12月26日最新高速稳定节点，稳定4k，最高8k，免费节点，节点分享，clash节点，V2ray节点，节点订阅，免费机场，clash订阅，机场节点，小火箭节点</title>
+    <updated>2026-12-26T03:14:26.000Z</updated>
+    <author>
+      <name>资源分享师</name>
+    </author>
+    <published>2026-12-26T03:14:26.000Z</published>
+    <link rel="alternate" href="https://www.youtube.com/watch?v=mZP8WeIbAFg"/>
+    <category term="每日速览"/>
+    <content type="html"/>
+    <source>
+      <title>资源分享师</title>
+      <link rel="self" href="https://www.youtube.com/feeds/videos.xml?channel_id=UC_xA9Rqnme55LCQOJIMcyJQ"/>
+      <link rel="alternate" href="https://www.youtube.com/channel/UC_xA9Rqnme55LCQOJIMcyJQ"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:a51c391f-81fc-558f-ac69-942b7c153f3f</id>
+    <title>稳定机场推荐，高速稳定，油管33万+，稳定4k，解锁流媒体，节点订阅，V2ray节点，手机电脑V2ray clash通用（多宝机场）</title>
+    <updated>2026-12-25T09:30:22.000Z</updated>
+    <author>
+      <name>资源分享师</name>
+    </author>
+    <published>2026-12-25T09:30:22.000Z</published>
+    <link rel="alternate" href="https://www.youtube.com/watch?v=qHNQ0p26cPg"/>
+    <category term="每日速览"/>
+    <content type="html"/>
+    <source>
+      <title>资源分享师</title>
+      <link rel="self" href="https://www.youtube.com/feeds/videos.xml?channel_id=UC_xA9Rqnme55LCQOJIMcyJQ"/>
+      <link rel="alternate" href="https://www.youtube.com/channel/UC_xA9Rqnme55LCQOJIMcyJQ"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:839e4173-577a-5667-b710-a3d7a2cd8c96</id>
+    <title>2026年12月25日最新高速稳定节点，稳定4k，最高8k，免费节点，节点分享，clash节点，V2ray节点，节点订阅，免费机场，clash订阅，机场节点，小火箭节点</title>
+    <updated>2026-12-25T03:04:00.000Z</updated>
+    <author>
+      <name>资源分享师</name>
+    </author>
+    <published>2026-12-25T03:04:00.000Z</published>
+    <link rel="alternate" href="https://www.youtube.com/watch?v=_5CLeIY_Jng"/>
+    <category term="每日速览"/>
+    <content type="html"/>
+    <source>
+      <title>资源分享师</title>
+      <link rel="self" href="https://www.youtube.com/feeds/videos.xml?channel_id=UC_xA9Rqnme55LCQOJIMcyJQ"/>
+      <link rel="alternate" href="https://www.youtube.com/channel/UC_xA9Rqnme55LCQOJIMcyJQ"/>
     </source>
   </entry>
   <entry>
@@ -1961,6 +2106,91 @@ PS：大家都知道在一个国际环境下，每个人的言行都代表着自
     </source>
   </entry>
   <entry>
+    <id>urn:uuid:5d531e2d-0964-5640-96c4-0c65f7ebc37e</id>
+    <title>2026年12月24日最新高速稳定节点，稳定4k，最高8k，免费节点，节点分享，clash节点，V2ray节点，节点订阅，免费机场，clash订阅，机场节点，小火箭节点</title>
+    <updated>2026-12-24T02:11:09.000Z</updated>
+    <author>
+      <name>资源分享师</name>
+    </author>
+    <published>2026-12-24T02:11:09.000Z</published>
+    <link rel="alternate" href="https://www.youtube.com/watch?v=HwumDuKd_zE"/>
+    <category term="每日速览"/>
+    <content type="html"/>
+    <source>
+      <title>资源分享师</title>
+      <link rel="self" href="https://www.youtube.com/feeds/videos.xml?channel_id=UC_xA9Rqnme55LCQOJIMcyJQ"/>
+      <link rel="alternate" href="https://www.youtube.com/channel/UC_xA9Rqnme55LCQOJIMcyJQ"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:431bb68d-1b92-535a-95d6-e1feba118853</id>
+    <title>2026年12月23日最新高速稳定节点，稳定4k，最高8k，免费节点，节点分享，clash节点，V2ray节点，节点订阅，免费机场，clash订阅，机场节点，小火箭节点</title>
+    <updated>2026-12-23T01:48:55.000Z</updated>
+    <author>
+      <name>资源分享师</name>
+    </author>
+    <published>2026-12-23T01:48:55.000Z</published>
+    <link rel="alternate" href="https://www.youtube.com/watch?v=QQNR9cSarG4"/>
+    <category term="每日速览"/>
+    <content type="html"/>
+    <source>
+      <title>资源分享师</title>
+      <link rel="self" href="https://www.youtube.com/feeds/videos.xml?channel_id=UC_xA9Rqnme55LCQOJIMcyJQ"/>
+      <link rel="alternate" href="https://www.youtube.com/channel/UC_xA9Rqnme55LCQOJIMcyJQ"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:94c9d17c-4265-5baf-9646-1c3ba77edc8a</id>
+    <title>2026年12月22日最新高速稳定节点，稳定4k，最高8k，免费节点，节点分享，clash节点，V2ray节点，节点订阅，免费机场，clash订阅，机场节点，小火箭节点</title>
+    <updated>2026-12-22T00:42:52.000Z</updated>
+    <author>
+      <name>资源分享师</name>
+    </author>
+    <published>2026-12-22T00:42:52.000Z</published>
+    <link rel="alternate" href="https://www.youtube.com/watch?v=v1nlqxqez20"/>
+    <category term="每日速览"/>
+    <content type="html"/>
+    <source>
+      <title>资源分享师</title>
+      <link rel="self" href="https://www.youtube.com/feeds/videos.xml?channel_id=UC_xA9Rqnme55LCQOJIMcyJQ"/>
+      <link rel="alternate" href="https://www.youtube.com/channel/UC_xA9Rqnme55LCQOJIMcyJQ"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:e5df1802-1b74-56a4-9ff1-d96fb8409b70</id>
+    <title>2026年12月21日最新高速稳定节点，稳定4k，最高8k，免费节点，节点分享，clash节点，V2ray节点，节点订阅，免费机场，clash订阅，机场节点，小火箭节点</title>
+    <updated>2026-12-21T01:18:18.000Z</updated>
+    <author>
+      <name>资源分享师</name>
+    </author>
+    <published>2026-12-21T01:18:18.000Z</published>
+    <link rel="alternate" href="https://www.youtube.com/watch?v=LunuTZ-7BQY"/>
+    <category term="每日速览"/>
+    <content type="html"/>
+    <source>
+      <title>资源分享师</title>
+      <link rel="self" href="https://www.youtube.com/feeds/videos.xml?channel_id=UC_xA9Rqnme55LCQOJIMcyJQ"/>
+      <link rel="alternate" href="https://www.youtube.com/channel/UC_xA9Rqnme55LCQOJIMcyJQ"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:dacd45b6-eeb1-528c-b43e-7a6d6c7c4c6e</id>
+    <title>2026年12月20日最新高速稳定节点，稳定4k，最高8k，免费节点，节点分享，clash节点，V2ray节点，节点订阅，免费机场，clash订阅，机场节点，小火箭节点</title>
+    <updated>2026-12-20T01:45:16.000Z</updated>
+    <author>
+      <name>资源分享师</name>
+    </author>
+    <published>2026-12-20T01:45:16.000Z</published>
+    <link rel="alternate" href="https://www.youtube.com/watch?v=Nr6gUMAG42U"/>
+    <category term="每日速览"/>
+    <content type="html"/>
+    <source>
+      <title>资源分享师</title>
+      <link rel="self" href="https://www.youtube.com/feeds/videos.xml?channel_id=UC_xA9Rqnme55LCQOJIMcyJQ"/>
+      <link rel="alternate" href="https://www.youtube.com/channel/UC_xA9Rqnme55LCQOJIMcyJQ"/>
+    </source>
+  </entry>
+  <entry>
     <id>urn:uuid:7ec0042a-ce18-5cb3-9312-f34da86b8244</id>
     <title>科技爱好者周刊（第 424 期）：Awesome 仓库不再 awesome</title>
     <updated>2026-12-18T00:12:18.000Z</updated>
@@ -2295,6 +2525,23 @@ PS：大家都知道在一个国际环境下，每个人的言行都代表着自
       <title>阮一峰的网络日志</title>
       <link rel="self" href="https://www.ruanyifeng.com/blog/atom.xml"/>
       <link rel="alternate" href="http://www.ruanyifeng.com/blog/"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:86127dab-718a-5f59-ab50-a2db367352ea</id>
+    <title>无网也能轻松远程操控手机和电脑,硬件级控制,向日葵 Q1 Pro</title>
+    <updated>2026-12-16T14:10:07.000Z</updated>
+    <author>
+      <name>向北</name>
+    </author>
+    <published>2026-12-16T14:10:07.000Z</published>
+    <link rel="alternate" href="https://www.youtube.com/watch?v=hYdTYlbor2I"/>
+    <category term="每日速览"/>
+    <content type="html"/>
+    <source>
+      <title>向北</title>
+      <link rel="self" href="https://www.youtube.com/feeds/videos.xml?channel_id=UCe-TLzlrBZrJCavjQHll3lg"/>
+      <link rel="alternate" href="https://www.youtube.com/channel/UCe-TLzlrBZrJCavjQHll3lg"/>
     </source>
   </entry>
   <entry>
@@ -2714,6 +2961,74 @@ PS：大家都知道在一个国际环境下，每个人的言行都代表着自
     </source>
   </entry>
   <entry>
+    <id>urn:uuid:0e8e92bb-b8f3-570c-9297-95d4fe66843e</id>
+    <title>Mac无损扩容4TB太爽了! 苹果官方支持的超稳定方案! 最新macOS外接硬盘安装保姆教程</title>
+    <updated>2026-11-19T10:12:28.000Z</updated>
+    <author>
+      <name>向北</name>
+    </author>
+    <published>2026-11-19T10:12:28.000Z</published>
+    <link rel="alternate" href="https://www.youtube.com/watch?v=Hv1_b1XGQsg"/>
+    <category term="每日速览"/>
+    <content type="html"/>
+    <source>
+      <title>向北</title>
+      <link rel="self" href="https://www.youtube.com/feeds/videos.xml?channel_id=UCe-TLzlrBZrJCavjQHll3lg"/>
+      <link rel="alternate" href="https://www.youtube.com/channel/UCe-TLzlrBZrJCavjQHll3lg"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:27713f41-849d-5fe3-bd0f-0e00d945517c</id>
+    <title>Mac安装Windows11教程,双系统同时用,目前体验最强的方案!小白也能轻松搞定</title>
+    <updated>2026-09-28T10:29:04.000Z</updated>
+    <author>
+      <name>向北</name>
+    </author>
+    <published>2026-09-28T10:29:04.000Z</published>
+    <link rel="alternate" href="https://www.youtube.com/watch?v=_eqvHv9Y_5E"/>
+    <category term="每日速览"/>
+    <content type="html"/>
+    <source>
+      <title>向北</title>
+      <link rel="self" href="https://www.youtube.com/feeds/videos.xml?channel_id=UCe-TLzlrBZrJCavjQHll3lg"/>
+      <link rel="alternate" href="https://www.youtube.com/channel/UCe-TLzlrBZrJCavjQHll3lg"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:0562026b-4cc8-5b82-a153-78fa0a4470b7</id>
+    <title>让NAS自动安装好iStoreOS和OpenList,小白也能玩转Docker和虚拟机,还能秒变打工人超强助理</title>
+    <updated>2026-09-15T09:31:13.000Z</updated>
+    <author>
+      <name>向北</name>
+    </author>
+    <published>2026-09-15T09:31:13.000Z</published>
+    <link rel="alternate" href="https://www.youtube.com/watch?v=LjJkF_m9V2k"/>
+    <category term="每日速览"/>
+    <content type="html"/>
+    <source>
+      <title>向北</title>
+      <link rel="self" href="https://www.youtube.com/feeds/videos.xml?channel_id=UCe-TLzlrBZrJCavjQHll3lg"/>
+      <link rel="alternate" href="https://www.youtube.com/channel/UCe-TLzlrBZrJCavjQHll3lg"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:98685ee0-8c7c-57d0-ad51-43bb5cab293e</id>
+    <title>全新硬件级远程控制神器! 外出轻松操控手机与电脑,熄屏也能唤醒, GL‑RMQ1远程KVM体验分享</title>
+    <updated>2026-09-04T03:42:52.000Z</updated>
+    <author>
+      <name>向北</name>
+    </author>
+    <published>2026-09-04T03:42:52.000Z</published>
+    <link rel="alternate" href="https://www.youtube.com/watch?v=2tqR8hrU2zE"/>
+    <category term="每日速览"/>
+    <content type="html"/>
+    <source>
+      <title>向北</title>
+      <link rel="self" href="https://www.youtube.com/feeds/videos.xml?channel_id=UCe-TLzlrBZrJCavjQHll3lg"/>
+      <link rel="alternate" href="https://www.youtube.com/channel/UCe-TLzlrBZrJCavjQHll3lg"/>
+    </source>
+  </entry>
+  <entry>
     <id>urn:uuid:083639a7-3c44-573a-9c87-2108c305277d</id>
     <title>品葱人为什么会反感“听床”？</title>
     <updated>2026-09-01T00:00:00.000Z</updated>
@@ -2760,22 +3075,173 @@ PS：大家都知道在一个国际环境下，每个人的言行都代表着自
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:c3d91ab7-40d8-5c4f-bae7-b2bb7bd1724c</id>
-    <title>大家怎麽理解“沒有真相，只有詮釋”這句話？</title>
-    <updated>2025-02-27T00:00:00.000Z</updated>
+    <id>urn:uuid:fb04dd4b-0d7e-5bb8-b0bd-f4d063fb745f</id>
+    <title>轻松刷OpenWrt,全新高性价比便携WiFi7路由器,硬件全面升级: Cudy TR3600开箱测评</title>
+    <updated>2026-08-04T15:15:11.000Z</updated>
     <author>
-      <name>新·品葱</name>
+      <name>向北</name>
     </author>
-    <published>2025-02-27T00:00:00.000Z</published>
-    <link rel="alternate" href="/question/72613"/>
+    <published>2026-08-04T15:15:11.000Z</published>
+    <link rel="alternate" href="https://www.youtube.com/watch?v=ZImow75hcXQ"/>
     <category term="每日速览"/>
-    <content type="html">這句話是著名的德國哲學家尼采的名言，原文是“There are no facts, only interpretations.”，也譯作“沒有真相，只有視角”。&lt;br /&gt;&#xD;
-&lt;br /&gt;&#xD;
-你覺得這句話對粉蛆來説是至寶嗎？</content>
+    <content type="html"/>
     <source>
-      <title>新·品葱</title>
-      <link rel="self" href="https://pincong.rocks/feed"/>
-      <link rel="alternate" href="/"/>
+      <title>向北</title>
+      <link rel="self" href="https://www.youtube.com/feeds/videos.xml?channel_id=UCe-TLzlrBZrJCavjQHll3lg"/>
+      <link rel="alternate" href="https://www.youtube.com/channel/UCe-TLzlrBZrJCavjQHll3lg"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:34407d2c-dcf7-5982-8eb1-8b2053c48369</id>
+    <title>2026超强配置原生GoogleTV盒子.全新Homatics Box 4K Pro V2开箱评测</title>
+    <updated>2026-06-09T11:44:22.000Z</updated>
+    <author>
+      <name>向北</name>
+    </author>
+    <published>2026-06-09T11:44:22.000Z</published>
+    <link rel="alternate" href="https://www.youtube.com/watch?v=N_5QiHQ7xT8"/>
+    <category term="每日速览"/>
+    <content type="html"/>
+    <source>
+      <title>向北</title>
+      <link rel="self" href="https://www.youtube.com/feeds/videos.xml?channel_id=UCe-TLzlrBZrJCavjQHll3lg"/>
+      <link rel="alternate" href="https://www.youtube.com/channel/UCe-TLzlrBZrJCavjQHll3lg"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:29e063f4-c477-599d-9e76-7557de3c5e64</id>
+    <title>省心易用,这台NAS也许更适合大部分人,绿联DH4300 Plus体验分享</title>
+    <updated>2026-05-29T12:44:45.000Z</updated>
+    <author>
+      <name>向北</name>
+    </author>
+    <published>2026-05-29T12:44:45.000Z</published>
+    <link rel="alternate" href="https://www.youtube.com/watch?v=w981ax318fw"/>
+    <category term="每日速览"/>
+    <content type="html"/>
+    <source>
+      <title>向北</title>
+      <link rel="self" href="https://www.youtube.com/feeds/videos.xml?channel_id=UCe-TLzlrBZrJCavjQHll3lg"/>
+      <link rel="alternate" href="https://www.youtube.com/channel/UCe-TLzlrBZrJCavjQHll3lg"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:4f739b1c-364c-5ff5-8f0d-f2ae8aa74b9d</id>
+    <title>高性价比4K显示器,Mac mini/迷你主机绝配!未来视野RV200Plus</title>
+    <updated>2026-01-28T09:09:05.000Z</updated>
+    <author>
+      <name>向北</name>
+    </author>
+    <published>2026-01-28T09:09:05.000Z</published>
+    <link rel="alternate" href="https://www.youtube.com/watch?v=R6ziWaP8wT0"/>
+    <category term="每日速览"/>
+    <content type="html"/>
+    <source>
+      <title>向北</title>
+      <link rel="self" href="https://www.youtube.com/feeds/videos.xml?channel_id=UCe-TLzlrBZrJCavjQHll3lg"/>
+      <link rel="alternate" href="https://www.youtube.com/channel/UCe-TLzlrBZrJCavjQHll3lg"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:2381fec8-6d10-5c2d-9189-99c3e324fc54</id>
+    <title>这台百元路由器轻松搞定外网访问(异地组网),还能当作轻NAS,蒲公英X1Pro评测分享</title>
+    <updated>2026-01-09T10:19:48.000Z</updated>
+    <author>
+      <name>向北</name>
+    </author>
+    <published>2026-01-09T10:19:48.000Z</published>
+    <link rel="alternate" href="https://www.youtube.com/watch?v=Ig2HWYC1Kew"/>
+    <category term="每日速览"/>
+    <content type="html"/>
+    <source>
+      <title>向北</title>
+      <link rel="self" href="https://www.youtube.com/feeds/videos.xml?channel_id=UCe-TLzlrBZrJCavjQHll3lg"/>
+      <link rel="alternate" href="https://www.youtube.com/channel/UCe-TLzlrBZrJCavjQHll3lg"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:8b67eb9c-feaf-5f93-9ea6-795f0cb07167</id>
+    <title>性能更强的OpenWrt迷你路由器,Wi-Fi7+全2.5G网口:GL-MT3600BE开箱测评</title>
+    <updated>2025-12-15T10:41:30.000Z</updated>
+    <author>
+      <name>向北</name>
+    </author>
+    <published>2025-12-15T10:41:30.000Z</published>
+    <link rel="alternate" href="https://www.youtube.com/watch?v=7Ml3KFVuYqU"/>
+    <category term="每日速览"/>
+    <content type="html"/>
+    <source>
+      <title>向北</title>
+      <link rel="self" href="https://www.youtube.com/feeds/videos.xml?channel_id=UCe-TLzlrBZrJCavjQHll3lg"/>
+      <link rel="alternate" href="https://www.youtube.com/channel/UCe-TLzlrBZrJCavjQHll3lg"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:5767960f-6153-5a13-bb65-1eb914997265</id>
+    <title>全闪NAS+机械NAS的完美组合!这台NAS解决了存储焦虑:铁威马 F4-425 Plus</title>
+    <updated>2025-12-05T11:43:18.000Z</updated>
+    <author>
+      <name>向北</name>
+    </author>
+    <published>2025-12-05T11:43:18.000Z</published>
+    <link rel="alternate" href="https://www.youtube.com/watch?v=yMTjMwMFtg4"/>
+    <category term="每日速览"/>
+    <content type="html"/>
+    <source>
+      <title>向北</title>
+      <link rel="self" href="https://www.youtube.com/feeds/videos.xml?channel_id=UCe-TLzlrBZrJCavjQHll3lg"/>
+      <link rel="alternate" href="https://www.youtube.com/channel/UCe-TLzlrBZrJCavjQHll3lg"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:292e5800-91d8-5a1a-bd89-f990713d7870</id>
+    <title>最酷炫的高性能小主机! 8K秒开,游戏无压力,轻松做主力电脑: 磐镭R9 7940HS评测分享</title>
+    <updated>2025-11-28T14:08:28.000Z</updated>
+    <author>
+      <name>向北</name>
+    </author>
+    <published>2025-11-28T14:08:28.000Z</published>
+    <link rel="alternate" href="https://www.youtube.com/watch?v=K6IbUl-nEyc"/>
+    <category term="每日速览"/>
+    <content type="html"/>
+    <source>
+      <title>向北</title>
+      <link rel="self" href="https://www.youtube.com/feeds/videos.xml?channel_id=UCe-TLzlrBZrJCavjQHll3lg"/>
+      <link rel="alternate" href="https://www.youtube.com/channel/UCe-TLzlrBZrJCavjQHll3lg"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:718e68d9-8a3e-5599-9580-158f2ad549ed</id>
+    <title>随时随地可外网访问!带触摸屏的硬件级远控神器!支持Wi-Fi6,被控机断网也能操控.GL-RM10远程KVM开箱体验</title>
+    <updated>2025-11-09T09:45:15.000Z</updated>
+    <author>
+      <name>向北</name>
+    </author>
+    <published>2025-11-09T09:45:15.000Z</published>
+    <link rel="alternate" href="https://www.youtube.com/watch?v=x5LjbbdHRw8"/>
+    <category term="每日速览"/>
+    <content type="html"/>
+    <source>
+      <title>向北</title>
+      <link rel="self" href="https://www.youtube.com/feeds/videos.xml?channel_id=UCe-TLzlrBZrJCavjQHll3lg"/>
+      <link rel="alternate" href="https://www.youtube.com/channel/UCe-TLzlrBZrJCavjQHll3lg"/>
+    </source>
+  </entry>
+  <entry>
+    <id>urn:uuid:c14e63fb-b294-54d4-b498-d051942bc524</id>
+    <title>一步到位的“软路由”? 5个2.5G网口+ OpenWrt+ Wi-Fi7 一台就够了.GLiNet BE6500路由器开箱体验</title>
+    <updated>2025-11-02T12:22:10.000Z</updated>
+    <author>
+      <name>向北</name>
+    </author>
+    <published>2025-11-02T12:22:10.000Z</published>
+    <link rel="alternate" href="https://www.youtube.com/watch?v=1_4o-b9qvbE"/>
+    <category term="每日速览"/>
+    <content type="html"/>
+    <source>
+      <title>向北</title>
+      <link rel="self" href="https://www.youtube.com/feeds/videos.xml?channel_id=UCe-TLzlrBZrJCavjQHll3lg"/>
+      <link rel="alternate" href="https://www.youtube.com/channel/UCe-TLzlrBZrJCavjQHll3lg"/>
     </source>
   </entry>
   <entry>
@@ -2796,16 +3262,24 @@ PS：大家都知道在一个国际环境下，每个人的言行都代表着自
     </source>
   </entry>
   <entry>
-    <id>urn:uuid:f3a89f46-660e-5f98-b0b9-45edc8919f21</id>
-    <title>台湾人民现在是怎么看待蒋经国此人的？</title>
-    <updated>2020-09-09T00:00:00.000Z</updated>
+    <id>urn:uuid:3f070337-07bf-5728-acc6-eeea23601bd3</id>
+    <title>大家觉得，中共审核员制度，会不会成为摧毁中共的稻草</title>
+    <updated>2019-05-18T00:00:00.000Z</updated>
     <author>
       <name>新·品葱</name>
     </author>
-    <published>2020-09-09T00:00:00.000Z</published>
-    <link rel="alternate" href="/question/30788"/>
+    <published>2019-05-18T00:00:00.000Z</published>
+    <link rel="alternate" href="/question/4276"/>
     <category term="每日速览"/>
-    <content type="html">作为大陆人只能从网上了解到蒋经国在台湾执政的情形，作为江西人 对蒋经国在江西赣南的运动略有耳闻其人对民众还是很关心的，其中有功有过 十大建设、台湾八十年代经济腾飞、解严、开放党报禁令等，也有人说 蒋家父子是独裁者（江南案、美丽岛事件） 刽子手 白色恐怖的头号罪人，蒋经国最后推动民主化只不过是 江南案受到了美国的政治压力不得已而放权而已，真正的民主之父是李登辉前总统，可是最近看李前总统的访谈中，对蒋经国极其推崇（可能跟一直受到蒋经国的提拔有关）而且说台湾民主化是从经国先生手上开始的。我很好奇现在的年轻台湾人是怎么看待他的？</content>
+    <content type="html">今天聊天，得知网络审核员，每个月要学习最新的国外形势，删除的违禁内容等等&lt;br /&gt;
+突然发现，这样中共不是反而，逼迫几百万审核员，了解全国中共做的丑事马？&lt;br /&gt;
+比如他们就会被逼去了解64，去了解郭文贵，去了解习禁评，去了解赵家人的名单，集中营等等&lt;br /&gt;
+&lt;br /&gt;
+那这几百万人，不就等于都是掌握了所有中共的罪证？有点脑子的回家想想，结合国家的形势，不就都明白了吗?&lt;br /&gt;
+&lt;br /&gt;
+而机器审查更危险，做设定的人，将巨有远超政府的权力，他的个人行为就可以彻底摧毁无数评控员的做法&lt;br /&gt;
+&lt;br /&gt;
+中共为何留下这么一个大的漏洞，这不是让所有禁词，等于永远是作为“活的”知识，而被不断地传承下去马？这样十几年后，反党的人民运动，岂不是有了无数掌握真相的人？</content>
     <source>
       <title>新·品葱</title>
       <link rel="self" href="https://pincong.rocks/feed"/>
