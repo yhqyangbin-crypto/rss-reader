@@ -45,39 +45,4 @@
       <link rel="alternate" href="https://github.com/WonderLantern"/>
     </source>
   </entry>
-  <entry>
-    <id>urn:uuid:a8a539ce-4cb0-5558-a4f0-d118d140f068</id>
-    <title>WonderLantern added RealCaCl2 to WonderLantern/z30-sapp</title>
-    <updated>2026-12-02T12:28:33.000Z</updated>
-    <author>
-      <name>WonderLantern</name>
-    </author>
-    <published>2026-12-02T12:28:33.000Z</published>
-    <link rel="alternate" href="https://github.com/WonderLantern/z30-sapp"/>
-    <category term="深度技巧"/>
-    <content type="html">&lt;div&gt;&lt;div&gt;
-
-&lt;div&gt;
-  &lt;div&gt;
-    &lt;div&gt;
-      &lt;span&gt;&lt;a href="https://github.com/WonderLantern"&gt;&lt;img src="https://yhqyangbin-crypto.github.io/rss-reader/media/19e35b9f8ccdcfd55cc76b9ba6cc339d3cd3686ca71d3c0c3da18709a5335c33.png" width="32" height="32" alt="@WonderLantern" /&gt;&lt;/a&gt;&lt;/span&gt;
-      &lt;a href="https://github.com/WonderLantern"&gt;WonderLantern&lt;/a&gt;
-      
-      added
-      &lt;a href="https://github.com/RealCaCl2"&gt;RealCaCl2&lt;/a&gt;
-      to
-      &lt;a href="https://github.com/WonderLantern/z30-sapp"&gt;WonderLantern/z30-sapp&lt;/a&gt;
-      &lt;span&gt;
-        · December 2, 2026 04:28
-      &lt;/span&gt;
-    &lt;/div&gt;
-  &lt;/div&gt;
-&lt;/div&gt;
-&lt;/div&gt;&lt;/div&gt;</content>
-    <source>
-      <title>WonderLantern GitHub 组织动态</title>
-      <link rel="self" href="https://github.com/WonderLantern.atom"/>
-      <link rel="alternate" href="https://github.com/WonderLantern"/>
-    </source>
-  </entry>
 </feed>
